@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-29T03:14:20Z",
+ "generated_at": "2026-11-29T03:29:26Z",
  "topics": 95,
  "cards": 209,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 162,
- "elapsed_seconds": 2640,
+ "requests": 218,
+ "elapsed_seconds": 3546,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 470
   },
   "deep": {
-   "words": 14,
-   "requests": 162,
-   "seconds": 2640
+   "words": 18,
+   "requests": 218,
+   "seconds": 3546
   },
   "seeds": {
    "seeds": 34
@@ -39,9 +39,16 @@
   "intermittent-fasting",
   "strength-training-over-50",
   "meal-prep",
-  "air-fryer"
+  "air-fryer",
+  "sourdough",
+  "canning-and-preserving",
+  "vegetable-gardening",
+  "beekeeping"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "homesteading"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -129,7 +136,7 @@
   },
   "beekeeping": {
    "keyword": "beekeeping",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-29"
   },
   "beginner-friendly-patterns": {
    "keyword": "beginner-friendly patterns",
@@ -165,7 +172,7 @@
   },
   "canning-and-preserving": {
    "keyword": "canning and preserving",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-29"
   },
   "care-scripts": {
    "keyword": "care scripts",
@@ -753,7 +760,7 @@
   },
   "sourdough": {
    "keyword": "sourdough",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-29"
   },
   "speak-up": {
    "keyword": "speak up",
@@ -829,7 +836,7 @@
   },
   "vegetable-gardening": {
    "keyword": "vegetable gardening",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-29"
   },
   "vocabulary-builder": {
    "keyword": "vocabulary builder",
@@ -923,8 +930,8 @@
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
   "cards/bambu-studio/card.md": "edb663c1a9a59aabf4ac34a79c35a5cad793434a76664fba9cc8c94a4995ca41",
   "cards/bambu-studio/competitors.json": "18e3db6bdde2fc10dac9aa48da0e8345e8138a31539634a747e56c7acb0f5aef",
-  "cards/beekeeping/card.md": "bb1dcf3b49d9ba8f1fc03e285bfed54d104415612b8695c496388ab066886ff1",
-  "cards/beekeeping/competitors.json": "7f2a05bc02bd3ddb3aa28c7a5633a3d1a4984ea01ce471e5fc9701cc3af350d2",
+  "cards/beekeeping/card.md": "da175876cd64e23dcfdde22a5844f625505a0648820fdd897f57375bd02b342a",
+  "cards/beekeeping/competitors.json": "5bb72a35878de68207a24ff52e5367a6cb15abef623ffe7d15495386b1681bb0",
   "cards/beginner-friendly-patterns/card.md": "66fd4cd4deea14dfd11e57994a492cd1c804568078133dd7e86a80867b28aee7",
   "cards/beginner-friendly-patterns/competitors.json": "857ff7af28ac4ac44f4e8d2bba15ff914d62a1af3a13b2ca78eb5abb2af6eaec",
   "cards/bestselling-author/card.md": "f530dbcb53937dc863dcedd2221dd725790dd5cfa94dc6d961e7d15ca5282094",
@@ -941,8 +948,8 @@
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
   "cards/budgeting/card.md": "02ad3579e54088a10341ac29ef26431a78956b589178c2b53da140906786c9f0",
   "cards/budgeting/competitors.json": "7316b01f9df2662e01c77d4b6746f55e25f427588914d8082c5365ee2ee8e188",
-  "cards/canning-and-preserving/card.md": "9c8121a22a96580d59aba1b97d8b7e784ce2e8702231b5bd0f19590207a12755",
-  "cards/canning-and-preserving/competitors.json": "4d5264a564a9942486c05bd2f433fcd74daca05d9f0aebd24ae9d72e2985e65b",
+  "cards/canning-and-preserving/card.md": "950b8f9a961a1c866fb49c4ada22c6e25c7c7dc9a5477f2c521951446866e6ce",
+  "cards/canning-and-preserving/competitors.json": "9a19eacaf8da872206df8a6e7d6ed926576b902a8b125a999bbe29fcd326d3d4",
   "cards/care-scripts/card.md": "0c7c14e2c6e240b4c0e0567ab30a40ab49630344ef528fef6509edb49955ad8b",
   "cards/care-scripts/competitors.json": "00f66807763c68aff5d464194461c26a48fc3b53da91c244f0aa7ab9f986e985",
   "cards/center-stage/card.md": "3a920319950e7a2a29620cb35dd32467ed99ec0ffdcf45ba7f4471aa11546015",
@@ -1235,8 +1242,8 @@
   "cards/smart-decisions/competitors.json": "15cb428ee58fc287829ef28bcec81ec0ff782e8fe4e873f4a2ab0e034cf72035",
   "cards/smarter-decisions/card.md": "9fcb54a8cf48d5929d6ce7cf926317a697da3b252768bff503fce29f7f46fa27",
   "cards/smarter-decisions/competitors.json": "9a298ed3a0379b56ef43bac95129130eb8dc38154712570adc009241ccab9678",
-  "cards/sourdough/card.md": "0d20f1cb1e05607526a66c2c0671612e9092ffdfe4d40eb20c1b1c9b5761cde4",
-  "cards/sourdough/competitors.json": "e1238b62ca563775f9dc79a7c1c4551d3b7fbf596b531810f9b30750108316ac",
+  "cards/sourdough/card.md": "b3f80b30a4809370c5ddb614ce1f436bf9c078e1c60b671e01b0d67897734c59",
+  "cards/sourdough/competitors.json": "48b16484bfaa190534fb1dd4b1f164890d8d0ca21ac1c22467cf27c1f1a43de8",
   "cards/speak-up/card.md": "6b23cfdc5423b7b7e0e0df194e890703e4a97ced67ebeda82d299a11a2b79aa0",
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
@@ -1273,8 +1280,8 @@
   "cards/transformative-power/competitors.json": "d41b1ae9613e32e56e8059821a1ba0ee9d6a595b129e5639902850edc3c90af8",
   "cards/usa-road/card.md": "0e0d5419935946f9cb5a2d6196078e544e295e8686d0fa818c5aecf270c0b2c5",
   "cards/usa-road/competitors.json": "272018d473babd6eace1a33a723b2b4c325570de5f4777e22c237c24e7aff596",
-  "cards/vegetable-gardening/card.md": "2e46fa139182795afa43db57f52f793da02dbe0492874e8366e6c6fd0c81fc7b",
-  "cards/vegetable-gardening/competitors.json": "c75e0f3f6ed6c104e7430a1b4155d840686e43e42d1dd1924220929cd6e14595",
+  "cards/vegetable-gardening/card.md": "d3fe2036af622a77ead3da2b3ce5effaa610c33811203100e3caa96c06951815",
+  "cards/vegetable-gardening/competitors.json": "6a2dda514b1c91c77a6a6ba56216b9eaa42b0b5adca24f79187fb6e707006593",
   "cards/vocabulary-builder/card.md": "85ece951cfa6ac811dd0aa6d0c067b77a0203f611bc64933a6095f25bd7d8115",
   "cards/vocabulary-builder/competitors.json": "86811ac4de945f25b057cceb8f21ccc12a83d6126dc72f646b4e75adbb5aefcb",
   "cards/walt-disney/card.md": "170705276d6ddde822cec8910998e741ef73292f21369bac2b2dffd3f754719d",
@@ -1303,75 +1310,51 @@
  },
  "queue": [
   {
-   "slug": "sourdough",
-   "keyword": "sourdough",
-   "position": 1,
-   "eta_date": "2026-11-29"
-  },
-  {
-   "slug": "canning-and-preserving",
-   "keyword": "canning and preserving",
-   "position": 2,
-   "eta_date": "2026-11-29"
-  },
-  {
-   "slug": "vegetable-gardening",
-   "keyword": "vegetable gardening",
-   "position": 3,
-   "eta_date": "2026-11-29"
-  },
-  {
-   "slug": "beekeeping",
-   "keyword": "beekeeping",
-   "position": 4,
-   "eta_date": "2026-11-30"
-  },
-  {
    "slug": "homesteading",
    "keyword": "homesteading",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-11-30"
   }
  ],
  "budget": {
   "date": "2026-11-29",
-  "used": 162,
+  "used": 218,
   "limit": 240
  }
 }
