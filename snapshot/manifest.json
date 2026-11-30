@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-30T03:12:58Z",
+ "generated_at": "2026-11-30T03:29:19Z",
  "topics": 95,
  "cards": 209,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 162,
- "elapsed_seconds": 2572,
+ "requests": 225,
+ "elapsed_seconds": 3553,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 470
   },
   "deep": {
-   "words": 12,
-   "requests": 162,
-   "seconds": 2572
+   "words": 16,
+   "requests": 225,
+   "seconds": 3553
   },
   "seeds": {
    "seeds": 34
@@ -37,7 +37,11 @@
   "excel",
   "homesteading",
   "woodworking",
-  "home-repair"
+  "home-repair",
+  "dog-training",
+  "watercolor-painting",
+  "crochet",
+  "genealogy"
  ],
  "stopped": null,
  "card_index": {
@@ -235,7 +239,7 @@
   },
   "crochet": {
    "keyword": "crochet",
-   "fetched_at": "2026-11-08"
+   "fetched_at": "2026-11-30"
   },
   "diy-atmospheric": {
    "keyword": "diy atmospheric",
@@ -247,7 +251,7 @@
   },
   "dog-training": {
    "keyword": "dog training",
-   "fetched_at": "2026-11-08"
+   "fetched_at": "2026-11-30"
   },
   "draw-faces": {
    "keyword": "draw faces",
@@ -331,7 +335,7 @@
   },
   "genealogy": {
    "keyword": "genealogy",
-   "fetched_at": "2026-11-08"
+   "fetched_at": "2026-11-30"
   },
   "gods-goddesses": {
    "keyword": "gods goddesses",
@@ -847,7 +851,7 @@
   },
   "watercolor-painting": {
    "keyword": "watercolor painting",
-   "fetched_at": "2026-11-08"
+   "fetched_at": "2026-11-30"
   },
   "weight-loss": {
    "keyword": "weight loss",
@@ -975,14 +979,14 @@
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
   "cards/credit-repair/card.md": "6993c33fa10dc44171b811e06588e2a8291cb4bc128bd25de5655d4b18afafae",
   "cards/credit-repair/competitors.json": "5ca82f12a04b1db45e95dcaba282bd69d90492d2ba8fd54681a189addb53d6ce",
-  "cards/crochet/card.md": "76d6e5f1ca0db393e1839c560b6643bb3b9b47ed50b805c9d5746a6b30cbbb1a",
-  "cards/crochet/competitors.json": "41e70bbb192590690f614ebe70bff590112b4e8506f535a6a6be7619d1d9754b",
+  "cards/crochet/card.md": "1d568985607f4f0cbee35866500a3ba0b6ee988360b81cce08d9ac2ef779a38b",
+  "cards/crochet/competitors.json": "7fb8b1cc9af57eff7d25e1dabfcc1a370ae532ef8ea8302fa3728c74c55cbc2c",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
   "cards/diy-atmospheric/competitors.json": "44bcde02bb85a5eeec19adf46e45b18b5c00e5062ee01b535f04ce91149a7015",
   "cards/diy-projects/card.md": "a2014d90227d9ce277ce20e070b56e2636b3ba013636a4b11274f5cab842a540",
   "cards/diy-projects/competitors.json": "37b9dedeb1bae41f641197d30f25dad158cf043a284381d612c3307e62378255",
-  "cards/dog-training/card.md": "960fca77a16c6edb8451fd695fa86e504887b53997a3020abfa0c8e41d2a483d",
-  "cards/dog-training/competitors.json": "3cd476256747acaba031273ba655922e250d3cd9fc90184931d5dffa5fa3d782",
+  "cards/dog-training/card.md": "fc0aa202d0541d270daace7a7fe0d48e22770e65adb7e3b7afd10f0e47c303ce",
+  "cards/dog-training/competitors.json": "3bb471418707a5df475bc7d096156ad05677917311af6f2da538ef54560a7b9a",
   "cards/draw-faces/card.md": "02369da2a7571ed691a910884b6e3a28781dea5a68bc3f51f9f6a50a00058c6d",
   "cards/draw-faces/competitors.json": "0ae3a3480e6d83cf4575ff4cb971df5bc1d03fcdc8a33eb3a13f127dd42187fa",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
@@ -1023,8 +1027,8 @@
   "cards/gaap-explained/competitors.json": "ead0579bc590257e0b5c3806f6c68262503250c4e452376c71691d50874d43fa",
   "cards/ged-study/card.md": "b8d0a8d631f151bc35ef4f5258f200eec93e0501348ac3596b6298e2683aabfc",
   "cards/ged-study/competitors.json": "1cef0097486fe928258757b8ecc2674327de9b8cab6bce91f7c937737edc819d",
-  "cards/genealogy/card.md": "ddbaffb4677be5d84325bf499bbb5725db04296beb76a01c398c949e09de56b8",
-  "cards/genealogy/competitors.json": "402cb6384b7034f9e645e09e665110e7abf3f2ead47d67b38c1c4716a6ccb57e",
+  "cards/genealogy/card.md": "88ea1f6be71ddcf1cf64483bb4cfa95bc8317343b096a9529e4bd4765becefb6",
+  "cards/genealogy/competitors.json": "a06107dd499603b25f646f8f79f16a531a24bd1c1d89695477202330b61dc965",
   "cards/gods-goddesses/card.md": "7edc8308ed8f6a2be96d21499b063c7a97d494ecd366387948d599edb8087e4c",
   "cards/gods-goddesses/competitors.json": "7ff9ce6e55f1a07c298effe62f327771bb53e8789772acce1397fb72a3a4353f",
   "cards/going-out/card.md": "90a9e4a777e6f3fab116af93fdb076355ca1aaefbc28f51f30bf8d3b724a33be",
@@ -1281,8 +1285,8 @@
   "cards/water-freedom/competitors.json": "a76c069741867e28956890c17c2ece2ad000db20da6cae7a207b83e9e96f8495",
   "cards/water-independence/card.md": "08c090eebfa8786ade41603844b69f37d15bd73ab2d41ff1db5cec02ffeea17b",
   "cards/water-independence/competitors.json": "d31a3e790b6f6c7d076930a62d4abd45179790e5cedfd2225f6ae8ff9f450f36",
-  "cards/watercolor-painting/card.md": "17bd4d0886ad5d287b3788599ac8b5c2dcb568369309d82969d8eebcfe08eff5",
-  "cards/watercolor-painting/competitors.json": "191cd449d230bb612b312aad4c762fe1352ea76f19d31fd784f4a1dbd9276033",
+  "cards/watercolor-painting/card.md": "e11e050b9d4508a10656ad304726d12ef3df8fe920d2b29864556cdeb63b72f9",
+  "cards/watercolor-painting/competitors.json": "43bdc5b48141ae9a4c608d8be7aec303d87fc252bc1e66741c7a8caf2ddfb65e",
   "cards/weight-loss/card.md": "80f14378091c2acdd3cb7ec55e507b7495f74df6edf76a48af442a545a5ee084",
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
@@ -1299,35 +1303,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "f122a0e0a0239fe714cb58767297e905dcf8ec32c072975f4eceaf4d40e6fdfb"
  },
- "queue": [
-  {
-   "slug": "dog-training",
-   "keyword": "dog training",
-   "position": 1,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "watercolor-painting",
-   "keyword": "watercolor painting",
-   "position": 2,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "crochet",
-   "keyword": "crochet",
-   "position": 3,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "genealogy",
-   "keyword": "genealogy",
-   "position": 4,
-   "eta_date": "2026-12-01"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-11-30",
-  "used": 162,
+  "used": 225,
   "limit": 240
  }
 }
