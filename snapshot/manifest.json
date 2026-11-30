@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-29T03:29:26Z",
+ "generated_at": "2026-11-30T02:41:59Z",
  "topics": 95,
  "cards": 209,
  "skill": {
@@ -9,46 +9,29 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 218,
- "elapsed_seconds": 3546,
+ "requests": 45,
+ "elapsed_seconds": 713,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 470
   },
   "deep": {
-   "words": 18,
-   "requests": 218,
-   "seconds": 3546
+   "words": 4,
+   "requests": 45,
+   "seconds": 713
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "artificial-intelligence",
-  "stress-less",
-  "side-hustles",
-  "ai-side-hustles",
-  "passive-income",
-  "chatgpt-for-beginners",
-  "real-estate-investing",
-  "stock-market",
-  "anxiety-relief",
-  "sleep-better",
-  "intermittent-fasting",
-  "strength-training-over-50",
-  "meal-prep",
-  "air-fryer",
-  "sourdough",
-  "canning-and-preserving",
-  "vegetable-gardening",
-  "beekeeping"
+  "ged-study",
+  "ai-for-beginners",
+  "budgeting",
+  "credit-repair"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "homesteading"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -92,7 +75,7 @@
   },
   "ai-for-beginners": {
    "keyword": "ai for beginners",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "ai-industry": {
    "keyword": "ai industry",
@@ -168,7 +151,7 @@
   },
   "budgeting": {
    "keyword": "budgeting",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "canning-and-preserving": {
    "keyword": "canning and preserving",
@@ -240,7 +223,7 @@
   },
   "credit-repair": {
    "keyword": "credit repair",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "crochet": {
    "keyword": "crochet",
@@ -336,7 +319,7 @@
   },
   "ged-study": {
    "keyword": "ged study",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "genealogy": {
    "keyword": "genealogy",
@@ -908,8 +891,8 @@
   "cards/ai-agents/competitors.json": "acd3f7794612c90979b093349eef3dee313da2eca086c7f3a090a8a7207aaca6",
   "cards/ai-apocalypse/card.md": "ea1f613a732bec7e14760e16ea8e279239e60c1ba69c93902ac4199b6de359c2",
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
-  "cards/ai-for-beginners/card.md": "b33b58d800882b2f878d96e01b5ccb249a5aa893c4ef26b308d7abdd4f9e73fc",
-  "cards/ai-for-beginners/competitors.json": "360e9aad961c9a6bd4815db09ed53926a3a23a9e9e389610f30c4e080cdbece6",
+  "cards/ai-for-beginners/card.md": "fb1c48f1ff71f078389065ed66d7c2842a449388bf5212e54789f717234117b3",
+  "cards/ai-for-beginners/competitors.json": "dd878bace08fd92f41540364c98449200ede097f740644abb53c66842352f675",
   "cards/ai-industry/card.md": "3317cb6ef43915ff049089469fda256e348ebceafce2337afc8771feb2eccd09",
   "cards/ai-industry/competitors.json": "73e7a28ba541b85642c08da505879587ead2cef6b719a951175da138381ead36",
   "cards/ai-side-hustles/card.md": "3641cdabea57ce245cf7023f6c524da1157670713c05ebbf518d6c5c19c191a2",
@@ -946,8 +929,8 @@
   "cards/bucket-retirement/competitors.json": "d09b2645792112115fcc50787a513f8e28a14ba5c84f32a6b57c459436a55ace",
   "cards/budget-friendly-recipes/card.md": "f6ccc6f8fe362736e40917d14d8f4f48699906d57bfca1a837f8b2c6e2f70d96",
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
-  "cards/budgeting/card.md": "02ad3579e54088a10341ac29ef26431a78956b589178c2b53da140906786c9f0",
-  "cards/budgeting/competitors.json": "7316b01f9df2662e01c77d4b6746f55e25f427588914d8082c5365ee2ee8e188",
+  "cards/budgeting/card.md": "6b34ab6fce046eec85eea7a40371cddca113de90b1dbf7e53b779f1c1eddf8b7",
+  "cards/budgeting/competitors.json": "fae27764a708c83552a9cac9daa99bff0f1a1047bb838d3c181fe43ab89c2581",
   "cards/canning-and-preserving/card.md": "950b8f9a961a1c866fb49c4ada22c6e25c7c7dc9a5477f2c521951446866e6ce",
   "cards/canning-and-preserving/competitors.json": "9a19eacaf8da872206df8a6e7d6ed926576b902a8b125a999bbe29fcd326d3d4",
   "cards/care-scripts/card.md": "0c7c14e2c6e240b4c0e0567ab30a40ab49630344ef528fef6509edb49955ad8b",
@@ -982,8 +965,8 @@
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
-  "cards/credit-repair/card.md": "4d52bad3ce778ef15f15c5215a84b7489bafee37d4f4519a902650f4e3325895",
-  "cards/credit-repair/competitors.json": "67856b445a83eee3146e1dcc1f1fcabb3c8888d53c0518e9f03bede541e12314",
+  "cards/credit-repair/card.md": "6993c33fa10dc44171b811e06588e2a8291cb4bc128bd25de5655d4b18afafae",
+  "cards/credit-repair/competitors.json": "5ca82f12a04b1db45e95dcaba282bd69d90492d2ba8fd54681a189addb53d6ce",
   "cards/crochet/card.md": "76d6e5f1ca0db393e1839c560b6643bb3b9b47ed50b805c9d5746a6b30cbbb1a",
   "cards/crochet/competitors.json": "41e70bbb192590690f614ebe70bff590112b4e8506f535a6a6be7619d1d9754b",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
@@ -1030,8 +1013,8 @@
   "cards/full-length-practice/competitors.json": "338bf658467b0b07645259f2a1e41a46dc6353e1536e19211ec864ccedc40f17",
   "cards/gaap-explained/card.md": "66a3553da0df80ed106a893a6132fea4655d279edaf8d7ab4d33eae3b9d4a57c",
   "cards/gaap-explained/competitors.json": "ead0579bc590257e0b5c3806f6c68262503250c4e452376c71691d50874d43fa",
-  "cards/ged-study/card.md": "5ec17bc36f53cec320bf37985d53ab253757218628efe82983e3fcb3d5de4ccc",
-  "cards/ged-study/competitors.json": "687a0667816e8526b6c30038661aa0381285c689625321e10a4be07ee81b8965",
+  "cards/ged-study/card.md": "b8d0a8d631f151bc35ef4f5258f200eec93e0501348ac3596b6298e2683aabfc",
+  "cards/ged-study/competitors.json": "1cef0097486fe928258757b8ecc2674327de9b8cab6bce91f7c937737edc819d",
   "cards/genealogy/card.md": "ddbaffb4677be5d84325bf499bbb5725db04296beb76a01c398c949e09de56b8",
   "cards/genealogy/competitors.json": "402cb6384b7034f9e645e09e665110e7abf3f2ead47d67b38c1c4716a6ccb57e",
   "cards/gods-goddesses/card.md": "7edc8308ed8f6a2be96d21499b063c7a97d494ecd366387948d599edb8087e4c",
@@ -1310,51 +1293,81 @@
  },
  "queue": [
   {
+   "slug": "retirement-planning",
+   "keyword": "retirement planning",
+   "position": 1,
+   "eta_date": "2026-11-30"
+  },
+  {
+   "slug": "etsy-selling",
+   "keyword": "etsy selling",
+   "position": 2,
+   "eta_date": "2026-11-30"
+  },
+  {
+   "slug": "youtube-channel",
+   "keyword": "youtube channel",
+   "position": 3,
+   "eta_date": "2026-11-30"
+  },
+  {
+   "slug": "self-publishing",
+   "keyword": "self publishing",
+   "position": 4,
+   "eta_date": "2026-11-30"
+  },
+  {
+   "slug": "excel",
+   "keyword": "excel",
+   "position": 5,
+   "eta_date": "2026-11-30"
+  },
+  {
    "slug": "homesteading",
    "keyword": "homesteading",
-   "position": 1,
+   "position": 6,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 2,
+   "position": 7,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 3,
+   "position": 8,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 4,
+   "position": 9,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 5,
-   "eta_date": "2026-11-30"
+   "position": 10,
+   "eta_date": "2026-12-01"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 6,
-   "eta_date": "2026-11-30"
+   "position": 11,
+   "eta_date": "2026-12-01"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 7,
-   "eta_date": "2026-11-30"
+   "position": 12,
+   "eta_date": "2026-12-01"
   }
  ],
  "budget": {
-  "date": "2026-11-29",
-  "used": 218,
+  "date": "2026-11-30",
+  "used": 45,
   "limit": 240
  }
 }
