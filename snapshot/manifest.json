@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-30T02:41:59Z",
+ "generated_at": "2026-11-30T02:58:16Z",
  "topics": 95,
  "cards": 209,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 713,
+ "requests": 107,
+ "elapsed_seconds": 1690,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 470
   },
   "deep": {
-   "words": 4,
-   "requests": 45,
-   "seconds": 713
+   "words": 8,
+   "requests": 107,
+   "seconds": 1690
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "ged-study",
   "ai-for-beginners",
   "budgeting",
-  "credit-repair"
+  "credit-repair",
+  "retirement-planning",
+  "etsy-selling",
+  "youtube-channel",
+  "self-publishing"
  ],
  "stopped": null,
  "card_index": {
@@ -267,7 +271,7 @@
   },
   "etsy-selling": {
    "keyword": "etsy selling",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "etymological-past": {
    "keyword": "etymological past",
@@ -655,7 +659,7 @@
   },
   "retirement-planning": {
    "keyword": "retirement planning",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "rick-steves": {
    "keyword": "rick steves",
@@ -691,7 +695,7 @@
   },
   "self-publishing": {
    "keyword": "self publishing",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "show-up": {
    "keyword": "show up",
@@ -863,7 +867,7 @@
   },
   "youtube-channel": {
    "keyword": "youtube channel",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "youtube-millionaire": {
    "keyword": "youtube millionaire",
@@ -987,8 +991,8 @@
   "cards/emergency-preparedness/competitors.json": "fc3ec5c2836a22d658cd7d6e907ffccad5848e299c7eb963dc643be21c2169f9",
   "cards/english-grammar/card.md": "025c36abb2fac5ffcac7e6abb11f4fb30919897a5dd4312a1f86fe7b61418190",
   "cards/english-grammar/competitors.json": "3db5b5a578611690d859721e1da08711f240a72a89fd9ce99a9fa95c3d1293bb",
-  "cards/etsy-selling/card.md": "04b4182edf2ffdc487314e52505f0ff96ffbf56745837f494b43d6f4ef19e201",
-  "cards/etsy-selling/competitors.json": "7cf3147b24101c53b02c4eb019de74c6c71b77df5afe2a06133df2a3d6c90f25",
+  "cards/etsy-selling/card.md": "38f291c398651ed43b14053e60b8e5a929ad45f21f53465a32a6ba093261554f",
+  "cards/etsy-selling/competitors.json": "752cde1b4793e6147712fd232ed6d9e5d7589b0ddb49631416ca9c03d4fe687d",
   "cards/etymological-past/card.md": "5d894086d07fb6c8d0aab78ee10be18ad05e2ab2d9150ba71a9e9d413f1ffb24",
   "cards/etymological-past/competitors.json": "76022816313ea3239f167f9f6e3f6ece4e95a8bb99d3a443ddd8bba19e63cd8d",
   "cards/etymologist-field/card.md": "b08ad74b0eaaf6985c223c55945635f82036f20241a6fab76becd0f6b55e808f",
@@ -1181,8 +1185,8 @@
   "cards/relieve-stress/competitors.json": "73add4649ceac5b30626f9e6041e18602f1589a10c66dccee3d627850b3ee806",
   "cards/restaurant-favorites/card.md": "154ab00814bbdd99b711010ebe4d838b9ec0843e077d96c538f7cf877dbcd3df",
   "cards/restaurant-favorites/competitors.json": "83ff22548ce3699561284395f44311e00939d3e8470fb1d6ada9865ae5afc622",
-  "cards/retirement-planning/card.md": "e4a9d5a35eb863cbb7218fbfad879c599863b04c66db22cf9bd6283a2aca94dc",
-  "cards/retirement-planning/competitors.json": "ca6c09a989f4c599346592ddee6c53c4a947cccda2b8f98f38aca02c11351f11",
+  "cards/retirement-planning/card.md": "53c784bd64a67695e87986419c30fd312e781ccffe13c2be686e623ba8c1c648",
+  "cards/retirement-planning/competitors.json": "fa2da6b600f15af8e92da3e633979f4c6b30692b281ae244152ed1ef8cb556d6",
   "cards/rick-steves/card.md": "cfbf958647df664f2823d01b93b51b03345e797e61cc5fbbdb58d339b0ad1e4e",
   "cards/rick-steves/competitors.json": "a692999a920a1babc50b9fc9127fbfa6572e2e06e6c3ebd253d224f690b3cff3",
   "cards/right-broke/card.md": "377e4447b568df595f3da26f4cbddfba714e7b6112f1bf498ba7d4e809aeab06",
@@ -1199,8 +1203,8 @@
   "cards/scaffolding-complex/competitors.json": "a7771a1196c4c0a7244bf5762088c07553e563e80a7eb718a2086dd088980e76",
   "cards/self-help-author/card.md": "3e3bea8d531f506b5e3bde913fb34d21e79132c139093126394ad9c425d25149",
   "cards/self-help-author/competitors.json": "1530ad39cfb205a60042cdf2eedd0a4b2c5ab4b01c989e62a8300759ebe194c6",
-  "cards/self-publishing/card.md": "5943fa4f4fe4c45b500e27792cece04a921e736be75617739a8f081dc1eb0eb4",
-  "cards/self-publishing/competitors.json": "0b3441b38063837ceeda2fdb9f1f162db5c5163a6ec4dcc3b723c4632be62ded",
+  "cards/self-publishing/card.md": "3015a667b37394a98a6dfd46b28a0871c6f0f17c9a754c0a7430a1f2ce339a3f",
+  "cards/self-publishing/competitors.json": "b88fa206843a0c4d60d244cb63a9c510ec8b2e8263dd1b05e498df618f1a2cdc",
   "cards/show-up/card.md": "740d6e3afca3f22a280c8d84a446a5044e7d6dc79ac8248f66b87688af087b2d",
   "cards/show-up/competitors.json": "4e9ef07e0c74238e462fccb565213de62a29458c2b5cbbed59a1e650f4cc6d6a",
   "cards/side-hustles/card.md": "32038fa81ca080495b9a475cc7d6154cd6d316930e15eed1d3c0726123a14747",
@@ -1285,89 +1289,65 @@
   "cards/writing-empowered/competitors.json": "849dda93d997b9dace6674a215aa200344101b86d5458638cfea8e0fe45cd5d2",
   "cards/younger-forever/card.md": "2f4cd6a4438667c23a3bb531612b153748e70c51d791509a97da94eb08908e5b",
   "cards/younger-forever/competitors.json": "50795dae1d04f06f778c8ac6356ed02433b201b8f2e954c7683028a7de1a5a29",
-  "cards/youtube-channel/card.md": "721a797bf3aa87d3f8355cc9a2cf205478dc4768b18f17b2dd1597af0e179dd8",
-  "cards/youtube-channel/competitors.json": "f17347953a7b8cfc30784e2efbc25ca1b1882793dc8adb3def77161b823d08d5",
+  "cards/youtube-channel/card.md": "f18c52c3935fa8722e0dc101588b121c2bf847995818260fd863a73fe552d879",
+  "cards/youtube-channel/competitors.json": "8789ba9fae66e6ff71b4b12172cfeb7d925f03ed7ac1cce8a3dcd376840df311",
   "cards/youtube-millionaire/card.md": "22d672d8f9adc57574a27c6e41d5ba30c1d4e6bfc42e68dd3694b8f7a3a2d4bb",
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "f122a0e0a0239fe714cb58767297e905dcf8ec32c072975f4eceaf4d40e6fdfb"
  },
  "queue": [
   {
-   "slug": "retirement-planning",
-   "keyword": "retirement planning",
-   "position": 1,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "etsy-selling",
-   "keyword": "etsy selling",
-   "position": 2,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "youtube-channel",
-   "keyword": "youtube channel",
-   "position": 3,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "self-publishing",
-   "keyword": "self publishing",
-   "position": 4,
-   "eta_date": "2026-11-30"
-  },
-  {
    "slug": "excel",
    "keyword": "excel",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "homesteading",
    "keyword": "homesteading",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 10,
-   "eta_date": "2026-12-01"
+   "position": 6,
+   "eta_date": "2026-11-30"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-01"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-01"
   }
  ],
  "budget": {
   "date": "2026-11-30",
-  "used": 45,
+  "used": 107,
   "limit": 240
  }
 }
