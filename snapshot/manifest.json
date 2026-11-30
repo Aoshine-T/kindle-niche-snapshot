@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-30T02:58:16Z",
+ "generated_at": "2026-11-30T03:12:58Z",
  "topics": 95,
  "cards": 209,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 107,
- "elapsed_seconds": 1690,
+ "requests": 162,
+ "elapsed_seconds": 2572,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 470
   },
   "deep": {
-   "words": 8,
-   "requests": 107,
-   "seconds": 1690
+   "words": 12,
+   "requests": 162,
+   "seconds": 2572
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "retirement-planning",
   "etsy-selling",
   "youtube-channel",
-  "self-publishing"
+  "self-publishing",
+  "excel",
+  "homesteading",
+  "woodworking",
+  "home-repair"
  ],
  "stopped": null,
  "card_index": {
@@ -283,7 +287,7 @@
   },
   "excel": {
    "keyword": "excel",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-11-30"
   },
   "fandom-playbook": {
    "keyword": "fandom playbook",
@@ -391,7 +395,7 @@
   },
   "home-repair": {
    "keyword": "home repair",
-   "fetched_at": "2026-11-08"
+   "fetched_at": "2026-11-30"
   },
   "homemade-bread": {
    "keyword": "homemade bread",
@@ -415,7 +419,7 @@
   },
   "homesteading": {
    "keyword": "homesteading",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-30"
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
@@ -855,7 +859,7 @@
   },
   "woodworking": {
    "keyword": "woodworking",
-   "fetched_at": "2026-11-07"
+   "fetched_at": "2026-11-30"
   },
   "writing-empowered": {
    "keyword": "writing empowered",
@@ -997,8 +1001,8 @@
   "cards/etymological-past/competitors.json": "76022816313ea3239f167f9f6e3f6ece4e95a8bb99d3a443ddd8bba19e63cd8d",
   "cards/etymologist-field/card.md": "b08ad74b0eaaf6985c223c55945635f82036f20241a6fab76becd0f6b55e808f",
   "cards/etymologist-field/competitors.json": "ca2c5461207ed65a0e563611861440ccb45852b456633b55fe6703a7b316af82",
-  "cards/excel/card.md": "c6986527368d7cd98e79e4b02bef0d7f82a8920dd9a3a4cebf0c54762ab2876c",
-  "cards/excel/competitors.json": "4115bd6018186f058d695d057c80219c5c841e8948713c3ea73076e68deebcaa",
+  "cards/excel/card.md": "9b6dd4c0db42ddd3ca9c836a23486d1ab2133828eee87390f11c5e9bf5915aff",
+  "cards/excel/competitors.json": "5a59a235333944780e8bbeb79390c48fff3b27157cb1af83cf16869de071c656",
   "cards/fandom-playbook/card.md": "11f23c3bad7a79a1c312f21f02505ec2b25837694627b3e828e6ad96531cfa2e",
   "cards/fandom-playbook/competitors.json": "56b105e61f93e74497b433e6bc64a345feb0a6c8de776a7bf50b30989abc5e37",
   "cards/financial-resiliency/card.md": "14d3b344359e29d6a779b92e82c83f8022575d584304b0b75f5d486896d15994",
@@ -1051,8 +1055,8 @@
   "cards/hindenburg-disaster/competitors.json": "b4aab18e6be9785aef531ceae3db787ae28995695ddbdc99f20afe7e9e697492",
   "cards/historic-cemeteries/card.md": "7cf8a96a84b32c3799a51907a84bf29d1b06d7b10fcb584e7311d1325c378d78",
   "cards/historic-cemeteries/competitors.json": "5feb05963710bed19a43aaf6af48d27a379f2d893688ec176977584ede6df002",
-  "cards/home-repair/card.md": "6bab7a0dfc6224c54d34feaa214122f31adbacc5658fc133532f5b5161cd0029",
-  "cards/home-repair/competitors.json": "709272f6ab5017862575293248f103c7ebba2bcfb02040f1f850bea24e7f64a2",
+  "cards/home-repair/card.md": "33ea2d98f3e921956dc06dc805909cd4b33e4f4c4ee3d22231c1b67eb98e8e08",
+  "cards/home-repair/competitors.json": "a8952e34ee2b0d44e6384568e5c67cfb890181fa8757b54f94fd760f38c9201a",
   "cards/homemade-bread/card.md": "3e3daa54fa1f4ec78d944e6f44afead70c21e98831b0e47668ef1e39ef538a55",
   "cards/homemade-bread/competitors.json": "bcad4a5eea92e89c6b0acc111f93b68163de8be30a27279819cebd48946177e1",
   "cards/homemade-candy/card.md": "8462e7093521b52d39b27606d5bd94c817e4f843f3cbdbc047d5a3fdd558bcfe",
@@ -1063,8 +1067,8 @@
   "cards/homemade-pantry/competitors.json": "ef2ff26d102207aace9a740b52200b9e7d5f5edecb7434866c7ff32918b98ef9",
   "cards/homemade-snacks/card.md": "fd7d041ca87795760dd20b52d925df29622e0eda1ccf9434cdac43862a2c38ec",
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
-  "cards/homesteading/card.md": "958dac1938578b02f0c775402f8dae59616a1bf3f853b1ec002964a128f6abb3",
-  "cards/homesteading/competitors.json": "2c1eed60d9c799830a74d173769631808b3c1adb14ede6c791135853a8a52242",
+  "cards/homesteading/card.md": "e9ce719d0f2fcb6a0ae0a0a2cd7125962e77e315100a1d1f06485bbdf075d91b",
+  "cards/homesteading/competitors.json": "acca08d8498407730f1d785337b30a628674d34535678628fdd66935b8a0f174",
   "cards/household-cybersecurity/card.md": "0ba46d4464eaf2bf257a5827a47f1ec40103514d725d4ef1e3ff369fbaf07143",
   "cards/household-cybersecurity/competitors.json": "3862adf7a77c24dc6e05a1df406e7f2bae6e5e85b6ae646877a218a788594051",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
@@ -1283,8 +1287,8 @@
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
   "cards/will-listen/competitors.json": "dbe0a04d107cbc80fe8535fa8da45398da296b3fc193bf6960208a0407936ca8",
-  "cards/woodworking/card.md": "6220b0336e51a9dcee9f1ae7509212304cb57aa854446fe233308410b15cf19b",
-  "cards/woodworking/competitors.json": "e4a882daa6ed030b2398d72f2aa5fb4549dce3bc43b39ec7c13a57fc323b0271",
+  "cards/woodworking/card.md": "455689834014bf43a36b50ddae2a206c5b1a670e955f2983b9818a9f1b7e954b",
+  "cards/woodworking/competitors.json": "b5ef09ee825bb31dea47e064b52afc33f537f1a2caa848fe88d70e166a0ceab1",
   "cards/writing-empowered/card.md": "8ff92012b3f01a7fc1f21c7baf29466f190877e72b9ec1abab950c69eddc77dd",
   "cards/writing-empowered/competitors.json": "849dda93d997b9dace6674a215aa200344101b86d5458638cfea8e0fe45cd5d2",
   "cards/younger-forever/card.md": "2f4cd6a4438667c23a3bb531612b153748e70c51d791509a97da94eb08908e5b",
@@ -1297,57 +1301,33 @@
  },
  "queue": [
   {
-   "slug": "excel",
-   "keyword": "excel",
-   "position": 1,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "homesteading",
-   "keyword": "homesteading",
-   "position": 2,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "woodworking",
-   "keyword": "woodworking",
-   "position": 3,
-   "eta_date": "2026-11-30"
-  },
-  {
-   "slug": "home-repair",
-   "keyword": "home repair",
-   "position": 4,
-   "eta_date": "2026-11-30"
-  },
-  {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-11-30"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 7,
-   "eta_date": "2026-12-01"
+   "position": 3,
+   "eta_date": "2026-11-30"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-01"
   }
  ],
  "budget": {
   "date": "2026-11-30",
-  "used": 107,
+  "used": 162,
   "limit": 240
  }
 }
