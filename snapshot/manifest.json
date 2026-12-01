@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-01T02:41:42Z",
+ "generated_at": "2026-12-01T02:59:02Z",
  "topics": 93,
- "cards": 212,
+ "cards": 216,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 48,
- "elapsed_seconds": 682,
+ "requests": 117,
+ "elapsed_seconds": 1722,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 3,
-   "requests": 48,
-   "seconds": 682
+   "words": 7,
+   "requests": 117,
+   "seconds": 1722
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "exam-prep",
   "ai-actually",
-  "cybersecurity-skills"
+  "cybersecurity-skills",
+  "fearless-problem-solvers",
+  "kindle-unlimited",
+  "risk-register",
+  "arduino-ide"
  ],
  "stopped": null,
  "card_index": {
@@ -103,6 +107,10 @@
   "appalachian-trail": {
    "keyword": "appalachian trail",
    "fetched_at": "2026-10-31"
+  },
+  "arduino-ide": {
+   "keyword": "arduino ide",
+   "fetched_at": "2026-12-01"
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
@@ -296,6 +304,10 @@
    "keyword": "fandom playbook",
    "fetched_at": "2026-11-17"
   },
+  "fearless-problem-solvers": {
+   "keyword": "fearless problem-solvers",
+   "fetched_at": "2026-12-01"
+  },
   "financial-resiliency": {
    "keyword": "financial resiliency",
    "fetched_at": "2026-11-19"
@@ -471,6 +483,10 @@
   "kindle-app": {
    "keyword": "kindle app",
    "fetched_at": "2026-11-28"
+  },
+  "kindle-unlimited": {
+   "keyword": "kindle unlimited",
+   "fetched_at": "2026-12-01"
   },
   "lead-anyway": {
    "keyword": "lead anyway",
@@ -679,6 +695,10 @@
   "right-numbers": {
    "keyword": "right numbers",
    "fetched_at": "2026-10-26"
+  },
+  "risk-register": {
+   "keyword": "risk register",
+   "fetched_at": "2026-12-01"
   },
   "road-trip": {
    "keyword": "road trip",
@@ -918,6 +938,8 @@
   "cards/anxiety-relief/competitors.json": "845e8a44c32764733d8875b16bf1128a737c4a1ddca36c07a2832432a4ceecfe",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
+  "cards/arduino-ide/card.md": "f9daa82277e9bfdb9bf89bebcad50e30b323124fd978082edb2efa4fec500f5b",
+  "cards/arduino-ide/competitors.json": "8288a2a0e7173e87e019a98d0c7bddb8bd4ca1397e40ce9d232669ff67de4304",
   "cards/artificial-intelligence/card.md": "0e7184ac3bba110513449c6fb95dca2b1555091a309a0357c83b36a0b733d06f",
   "cards/artificial-intelligence/competitors.json": "bc46e20074ce5da66850f7fb89a3004c622c025099be1e6df2a6b87b41ba6b8f",
   "cards/ati-teas/card.md": "256f9b4b921e5a5896e373fa9060cc31ac72f4fd0505035c06d228cd98ab7e8c",
@@ -1014,6 +1036,8 @@
   "cards/excel/competitors.json": "5a59a235333944780e8bbeb79390c48fff3b27157cb1af83cf16869de071c656",
   "cards/fandom-playbook/card.md": "11f23c3bad7a79a1c312f21f02505ec2b25837694627b3e828e6ad96531cfa2e",
   "cards/fandom-playbook/competitors.json": "56b105e61f93e74497b433e6bc64a345feb0a6c8de776a7bf50b30989abc5e37",
+  "cards/fearless-problem-solvers/card.md": "73a72472b379862af9970a54716ef4b8db6cd6d002b40150ce7f38688a33e962",
+  "cards/fearless-problem-solvers/competitors.json": "5e1a688b815438458284ed95055a19b4766fef115051a92bb7cfcd2f067bc7b9",
   "cards/financial-resiliency/card.md": "14d3b344359e29d6a779b92e82c83f8022575d584304b0b75f5d486896d15994",
   "cards/financial-resiliency/competitors.json": "2ff1741b862485ca5ed4b486f1b58fb0ee94833cd98c1d5f6787ae6af1683782",
   "cards/fingerprinting-empire/card.md": "04c1dfc29c670513692a30dbe2e97767b2a2bdb0e67296309a422898b2eb79c3",
@@ -1102,6 +1126,8 @@
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
   "cards/kindle-app/card.md": "91a9009d3a71a829be230d4aea1f3752ba21f0d82583880bfcfefc7989ce32cc",
   "cards/kindle-app/competitors.json": "e51167a875baa091d95843059a5215b1231fcd63c96115f2687af902b424d8d8",
+  "cards/kindle-unlimited/card.md": "5d3c4182aaebe5bbbe387e5c156ce00f838633a2c799359d2091d50ce1ec6e4d",
+  "cards/kindle-unlimited/competitors.json": "ea17b92cfb75b0049a07a1a24864078ff700a2e80cbd2a08f7ffed7ff29d6404",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
   "cards/lead-anyway/competitors.json": "3e45784708543d6dff143737cfd225527ed11805e3b61d0b8f5cf4f8c02f7b8d",
   "cards/leading-former/card.md": "2cd028deb7cfb40c72dd20f6aeef8d29353af449fdec9f220544fb5183ddaf89",
@@ -1206,6 +1232,8 @@
   "cards/right-broke/competitors.json": "9212ec2962d43ab2c8ea30a5b473788994a1bab590ff729076c8a8ba0e87fee4",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
+  "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
+  "cards/risk-register/competitors.json": "3218c9c1423d12945de585a219c91ef47c637304d2730abc72a038f09ee95a59",
   "cards/road-trip/card.md": "495889467cc8bf4876b88fbda162812177128ae3efba6262a47f87cc34b36cd2",
   "cards/road-trip/competitors.json": "1ae1241bf211718a4ceff268ba48acaa9f8d93d669f1cc8d9b66c7c0cce4f786",
   "cards/ruined-earth/card.md": "a6a5a303c4829ec4e4e8510a785286213c29d7f622ff95309d88331a92229d97",
@@ -1310,165 +1338,141 @@
  },
  "queue": [
   {
-   "slug": "fearless-problem-solvers",
-   "keyword": "fearless problem-solvers",
-   "position": 1,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "kindle-unlimited",
-   "keyword": "kindle unlimited",
-   "position": 2,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "risk-register",
-   "keyword": "risk register",
-   "position": 3,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "arduino-ide",
-   "keyword": "arduino ide",
-   "position": 4,
-   "eta_date": "2026-12-01"
-  },
-  {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-01"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-01"
   },
   {
    "slug": "certified-fraud",
    "keyword": "certified fraud",
-   "position": 7,
-   "eta_date": "2026-12-02"
+   "position": 3,
+   "eta_date": "2026-12-01"
   },
   {
    "slug": "eduprotocol-field",
    "keyword": "eduprotocol field",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "official-companion",
    "keyword": "official companion",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "redemption-problem",
    "keyword": "redemption problem",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "empowered-projector",
    "keyword": "empowered projector",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "retirees-repatriados",
    "keyword": "retirees repatriados",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "health-recoded",
    "keyword": "health recoded",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "lsat-logical",
    "keyword": "lsat logical",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "fandom-playbook",
    "keyword": "fandom playbook",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "technician-class",
    "keyword": "technician class",
-   "position": 18,
-   "eta_date": "2026-12-03"
+   "position": 14,
+   "eta_date": "2026-12-02"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "younger-forever",
    "keyword": "younger forever",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
   "date": "2026-12-01",
-  "used": 93,
+  "used": 162,
   "limit": 240
  }
 }
