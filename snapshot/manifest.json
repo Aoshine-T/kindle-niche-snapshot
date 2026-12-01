@@ -1,7 +1,7 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-11-30T03:29:19Z",
- "topics": 95,
+ "generated_at": "2026-12-01T02:08:11Z",
+ "topics": 93,
  "cards": 209,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
@@ -9,12 +9,12 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 225,
- "elapsed_seconds": 3553,
+ "requests": 45,
+ "elapsed_seconds": 471,
  "steps": {
   "topics": {
    "requests": 45,
-   "seconds": 470
+   "seconds": 471
   },
   "deep": {
    "words": 16,
@@ -25,24 +25,7 @@
    "seeds": 34
   }
  },
- "new_cards": [
-  "ged-study",
-  "ai-for-beginners",
-  "budgeting",
-  "credit-repair",
-  "retirement-planning",
-  "etsy-selling",
-  "youtube-channel",
-  "self-publishing",
-  "excel",
-  "homesteading",
-  "woodworking",
-  "home-repair",
-  "dog-training",
-  "watercolor-painting",
-  "crochet",
-  "genealogy"
- ],
+ "new_cards": [],
  "stopped": null,
  "card_index": {
   "academic-talk": {
@@ -1301,12 +1284,187 @@
   "cards/youtube-channel/competitors.json": "8789ba9fae66e6ff71b4b12172cfeb7d925f03ed7ac1cce8a3dcd376840df311",
   "cards/youtube-millionaire/card.md": "22d672d8f9adc57574a27c6e41d5ba30c1d4e6bfc42e68dd3694b8f7a3a2d4bb",
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
-  "topics.json": "f122a0e0a0239fe714cb58767297e905dcf8ec32c072975f4eceaf4d40e6fdfb"
+  "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "exam-prep",
+   "keyword": "exam prep",
+   "position": 1,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "ai-actually",
+   "keyword": "ai actually",
+   "position": 2,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "cybersecurity-skills",
+   "keyword": "cybersecurity skills",
+   "position": 3,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "fearless-problem-solvers",
+   "keyword": "fearless problem-solvers",
+   "position": 4,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "kindle-unlimited",
+   "keyword": "kindle unlimited",
+   "position": 5,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "risk-register",
+   "keyword": "risk register",
+   "position": 6,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "arduino-ide",
+   "keyword": "arduino ide",
+   "position": 7,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "question-pool",
+   "keyword": "question pool",
+   "position": 8,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "mindset-shifts",
+   "keyword": "mindset shifts",
+   "position": 9,
+   "eta_date": "2026-12-01"
+  },
+  {
+   "slug": "certified-fraud",
+   "keyword": "certified fraud",
+   "position": 10,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "eduprotocol-field",
+   "keyword": "eduprotocol field",
+   "position": 11,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "official-companion",
+   "keyword": "official companion",
+   "position": 12,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "redemption-problem",
+   "keyword": "redemption problem",
+   "position": 13,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "empowered-projector",
+   "keyword": "empowered projector",
+   "position": 14,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "retirees-repatriados",
+   "keyword": "retirees repatriados",
+   "position": 15,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "lonely-planet",
+   "keyword": "lonely planet",
+   "position": 16,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "health-recoded",
+   "keyword": "health recoded",
+   "position": 17,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "lsat-logical",
+   "keyword": "lsat logical",
+   "position": 18,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "fandom-playbook",
+   "keyword": "fandom playbook",
+   "position": 19,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "agentic-ai",
+   "keyword": "agentic ai",
+   "position": 20,
+   "eta_date": "2026-12-02"
+  },
+  {
+   "slug": "technician-class",
+   "keyword": "technician class",
+   "position": 21,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "dry-mix",
+   "keyword": "dry mix",
+   "position": 22,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "ati-teas",
+   "keyword": "ati teas",
+   "position": 23,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "adams-time",
+   "keyword": "adams time",
+   "position": 24,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "lymphatic-flow",
+   "keyword": "lymphatic flow",
+   "position": 25,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "younger-forever",
+   "keyword": "younger forever",
+   "position": 26,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "inner-creativity",
+   "keyword": "inner creativity",
+   "position": 27,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "household-cybersecurity",
+   "keyword": "household cybersecurity",
+   "position": 28,
+   "eta_date": "2026-12-03"
+  },
+  {
+   "slug": "off-grid",
+   "keyword": "off grid",
+   "position": 29,
+   "eta_date": "2026-12-03"
+  }
+ ],
  "budget": {
-  "date": "2026-11-30",
-  "used": 225,
+  "date": "2026-12-01",
+  "used": 45,
   "limit": 240
  }
 }
