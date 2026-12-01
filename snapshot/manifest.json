@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-01T02:59:02Z",
+ "generated_at": "2026-12-01T03:14:36Z",
  "topics": 93,
- "cards": 216,
+ "cards": 220,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 117,
- "elapsed_seconds": 1722,
+ "requests": 177,
+ "elapsed_seconds": 2656,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 7,
-   "requests": 117,
-   "seconds": 1722
+   "words": 11,
+   "requests": 177,
+   "seconds": 2656
   },
   "seeds": {
    "seeds": 34
@@ -32,9 +32,16 @@
   "fearless-problem-solvers",
   "kindle-unlimited",
   "risk-register",
-  "arduino-ide"
+  "arduino-ide",
+  "question-pool",
+  "mindset-shifts",
+  "certified-fraud",
+  "eduprotocol-field"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "official companion"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -176,6 +183,10 @@
    "keyword": "center stage",
    "fetched_at": "2026-10-27"
   },
+  "certified-fraud": {
+   "keyword": "certified fraud",
+   "fetched_at": "2026-12-01"
+  },
   "chatgpt-for-beginners": {
    "keyword": "chatgpt for beginners",
    "fetched_at": "2026-11-29"
@@ -267,6 +278,10 @@
   "dry-mix": {
    "keyword": "dry mix",
    "fetched_at": "2026-11-03"
+  },
+  "eduprotocol-field": {
+   "keyword": "eduprotocol field",
+   "fetched_at": "2026-12-01"
   },
   "electrical-engineering": {
    "keyword": "electrical engineering",
@@ -564,6 +579,10 @@
    "keyword": "middle east",
    "fetched_at": "2026-10-21"
   },
+  "mindset-shifts": {
+   "keyword": "mindset shifts",
+   "fetched_at": "2026-12-01"
+  },
   "multiplier-mindset": {
    "keyword": "multiplier mindset",
    "fetched_at": "2026-11-09"
@@ -667,6 +686,10 @@
   "querying-literary": {
    "keyword": "querying literary",
    "fetched_at": "2026-10-30"
+  },
+  "question-pool": {
+   "keyword": "question pool",
+   "fetched_at": "2026-12-01"
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
@@ -972,6 +995,8 @@
   "cards/care-scripts/competitors.json": "00f66807763c68aff5d464194461c26a48fc3b53da91c244f0aa7ab9f986e985",
   "cards/center-stage/card.md": "3a920319950e7a2a29620cb35dd32467ed99ec0ffdcf45ba7f4471aa11546015",
   "cards/center-stage/competitors.json": "5160c65aa5ff806890f09ad47e25a8f806070b556fb3276f083c30bcf961bb45",
+  "cards/certified-fraud/card.md": "0b6b6a5d1cff8caca15d32ab264dd55470fb21f5d99060aeee77f97a90f496b6",
+  "cards/certified-fraud/competitors.json": "4f7ccebe9a3da9abdd7beeb2bfe30ba6ee8a7abdb37f449c311f2c553761903f",
   "cards/chatgpt-for-beginners/card.md": "58cd878ec1c25ab76854608afccd109ebf8f3b4707b47146f3b20acb28fc0856",
   "cards/chatgpt-for-beginners/competitors.json": "02f0c2671a9ab3f13b2784086fe6d4b5fc06ec71a82f3bb0d2a4225c2a3cb27c",
   "cards/christian-high/card.md": "6b6dd783b8a972d4ea7d78825d17835e3a123c5bae7a0eeff559975d66c250f0",
@@ -1018,6 +1043,8 @@
   "cards/draw-realistic/competitors.json": "9faf61958d07a36af1874d3506b1e0d979dd7413ae5d2513a680bad424a1e06d",
   "cards/dry-mix/card.md": "533951e3d45075d227d1c577b5eeb923c733340ab9956cc482df7cc36fd58b9e",
   "cards/dry-mix/competitors.json": "afb03601d45b6ea3cee6d9a0171a7ee39ee06c466f27427e89cc6c8faf2c6601",
+  "cards/eduprotocol-field/card.md": "a1759dbd333db3e8ed5f5f69b956c871c247fc135ed91238b5976b234eb4d391",
+  "cards/eduprotocol-field/competitors.json": "690a275e7058266f03550d944157879948bb5e7145c5e611f31139301a72693d",
   "cards/electrical-engineering/card.md": "366b8065fa23845aa70d3daba272cab31ae1c837249250537f84e312fccbcfd2",
   "cards/electrical-engineering/competitors.json": "30f2437bf0305dd7e0168d4c87631b7f1e9c8042fabf2659e5d6578084343fc5",
   "cards/emergency-preparedness/card.md": "4dbde09507637542ec47085cc871216bf8ff5e888de3ac1e39409a072cfbe8b0",
@@ -1166,6 +1193,8 @@
   "cards/mental-health/competitors.json": "9e8ff1471e9dfda00147fb390c338d9ae29ffcb8a4fc54f50eb766ac18d01d52",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
+  "cards/mindset-shifts/card.md": "b7dd6154cc8360b1966a4ce58d5b8861086fac6c264f62570c760a4c76853f0c",
+  "cards/mindset-shifts/competitors.json": "f4e9334f4279cdcaafe62ea1545bf0f719c1ca594b2a0f896d9d562dfa936769",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
   "cards/multiplier-mindset/competitors.json": "7411f6c8445ef93ebd00b22cfdb7d3248dda45ef978517a8e16c8ad546d1d77b",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
@@ -1218,6 +1247,8 @@
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
+  "cards/question-pool/card.md": "ce252e754d5b80fa01bbba324fe96134aea2fc3287eb62445631692216a50e95",
+  "cards/question-pool/competitors.json": "a895e8a995410fc3875e2414586a3a4d38e93346a7c1a4465da9f4a83416bb20",
   "cards/real-estate-investing/card.md": "598f98a361fcc90e045ef2f4896dc0cc180d4fc4d639ee561de493410f820f3d",
   "cards/real-estate-investing/competitors.json": "71a949996deaf1623a7383f0bfa7c1d4d0665f818aedaf6b7b877eb5f87e6e7a",
   "cards/relieve-stress/card.md": "e6c593038ee53ccadd19e3655cc1ac66c8bfbf887043e7c076bda0564d5d00b4",
@@ -1338,141 +1369,117 @@
  },
  "queue": [
   {
-   "slug": "question-pool",
-   "keyword": "question pool",
-   "position": 1,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "mindset-shifts",
-   "keyword": "mindset shifts",
-   "position": 2,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "certified-fraud",
-   "keyword": "certified fraud",
-   "position": 3,
-   "eta_date": "2026-12-01"
-  },
-  {
-   "slug": "eduprotocol-field",
-   "keyword": "eduprotocol field",
-   "position": 4,
-   "eta_date": "2026-12-02"
-  },
-  {
    "slug": "official-companion",
    "keyword": "official companion",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "redemption-problem",
    "keyword": "redemption problem",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "empowered-projector",
    "keyword": "empowered projector",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "retirees-repatriados",
    "keyword": "retirees repatriados",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "health-recoded",
    "keyword": "health recoded",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "lsat-logical",
    "keyword": "lsat logical",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "fandom-playbook",
    "keyword": "fandom playbook",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "technician-class",
    "keyword": "technician class",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 15,
-   "eta_date": "2026-12-03"
+   "position": 11,
+   "eta_date": "2026-12-02"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "younger-forever",
    "keyword": "younger forever",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
   "date": "2026-12-01",
-  "used": 162,
+  "used": 222,
   "limit": 240
  }
 }
