@@ -1,0 +1,220 @@
+[
+ {
+  "asin": "B0HQP2RNWS",
+  "title": "Make AI Actually Work: The Complete Guide to Getting Better Results from Any AI Model",
+  "bsr": 103765,
+  "rating": null,
+  "price": 2.99,
+  "pub_date": "2026-11-06",
+  "pages": 515,
+  "publisher": null,
+  "cats": [
+   [
+    7,
+    "Computer Literacy"
+   ],
+   [
+    10,
+    "Computers & Technology Teaching & Reference"
+   ],
+   [
+    34,
+    "Generative AI"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "A practical gift for anyone who has started using AI and wants better results from it, at home or at work. Most people use AI the way they first used a search engine: type a question, take the answer, and hope. This book teaches the rest. How these models really work, and why they sound sure when they are wrong. How to check an answer before you rely on it. How to brief a model so the first result is usable. What context and tokens are, and how to spend less to get more. Then it puts all of that to work, in 36 chapters across seven parts: Revision and everyday life, including job hunting A whole trade worked through, using a machine shop: inspection sheets, maintenance logs, quoting, customer emails, scheduling and procedures Claude Code: letting an AI read and change files on your computer, and keeping that safe How agents are really built, with a capstone project that builds an outcome grader A twelve-week plan and a glossary A workbook as a PDF, with the link in the book It works with ChatGPT, Claude, Gemini or any large language model. No coding needed until the chapters that say so. Written with artificial intelligence tools, under the direction of the author, a non-developer business owner who claims no qualification in the subject. Not affiliated with or endorsed by Anthropic, OpenAI, Google or any AI company. Product names belong to their owners. Correct as of November 2026.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceuKFAgLNC7xJPA0d9La-kRg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:non"
+ },
+ {
+  "asin": "B0H9JVS2CQ",
+  "title": "How AI Actually Works: A Plain-English Guide to Large Language Models (LLMs) (The Practica",
+  "bsr": 534415,
+  "rating": 5.0,
+  "price": 7.99,
+  "pub_date": "2026-07-19",
+  "pages": 369,
+  "publisher": null,
+  "cats": [
+   [
+    92,
+    "Neural Networks"
+   ],
+   [
+    213,
+    "Computer Neural Networks"
+   ],
+   [
+    462,
+    "Generative AI (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 16,
+  "description": "Master the core concepts of Large Language Models—without drowning in complex math or dense academic jargon. The artificial intelligence landscape is evolving at a breakneck pace. For developers, tech practitioners, and managers, understanding Large Language Models is no longer optional—it is a critical career skill. But most resources force you to choose between superficial hype and impenetrable mathematical equations. Written by an AI expert and U.S. patent holder on AI (Patent number: 11443227), How AI Actually Works delivers a zero-fluff, visual-first introduction built on 100+ finely curated diagrams that grow your conceptual intuition from the ground up. Inside this concise field guide, you will discover: The Core Architecture — how the Transformer block actually processes language using attention. The Tokenization Engine — how words become numerical vectors and data streams. Advanced Prompt Engineering — practical structural frameworks for reliable model outputs. RAG & Workflow Systems — how Retrieval-Augmented Generation connects internal corporate data to AI engines. The Open-Source Landscape — a clear decision-path checklist for closed APIs vs. local, open-weight models. Ethics & Guardrails — managing bias, jailbreaks, data privacy, and systemic safety. Whether you are a software engineer preparing to write your first AI integration, a product manager scoping an intelligent tool, or a tech enthusiast wanting to demystify the black box, this book gives you the foundation. Over 100+ finely curated illustrations to make the concepts easy to understand . Do leave a feedback as also what else you want in this book. Stop guessing how AI works—start seeing it. PRAISE FOR HOW AI ACTUALLY WORKS “This is an exceptionally well-designed beginner’s book. The visual pedagog"
+ },
+ {
+  "asin": "B0HMNR5TNN",
+  "title": "AI, Actually: A Friendly, Hype-Free Guide to Using AI in Everyday Life",
+  "bsr": null,
+  "rating": 5.0,
+  "price": 2.99,
+  "pub_date": "2026-10-11",
+  "pages": 106,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Tired of the AI hype? This book is for the other 90% of life. Every conversation about AI seems to be either breathless hype (\"AI is transforming EVERYTHING!\") or doom (\"the robots are coming for your job\"). Meanwhile, you're standing in front of the fridge at 6:15 on a Tuesday wondering what to make for dinner — and nobody in either camp seems interested in that problem. AI, Actually is the friendly, hype-free guide to using AI for real, everyday life. No neural networks, no jargon, no prompt-engineering courses. Just a practical companion that shows you how a free AI assistant ( ChatGPT, Claude, or Gemini ) can plan dinners, draft letters, plan weekend trips, help with homework, and answer the questions you're slightly embarrassed to ask. Each short chapter includes Try This boxes — tiny prompts you can use tonight, on your phone, with zero experience. Two minutes is all it takes for your first win. You can't break anything. You don't need to learn anything. You just need to know how to ask — and this book shows you how.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstancee85i-awAFS29yaR3Naaw8A')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desk"
+ },
+ {
+  "asin": "B0HKYJ5MHW",
+  "title": "AI - Actually Important",
+  "bsr": null,
+  "rating": null,
+  "price": 0.99,
+  "pub_date": "2026-08-14",
+  "pages": 247,
+  "publisher": "BlueRose Publishers",
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "AI - Actually Important is a leadership handbook for the age we are actually living in. Written as a journey rather than a lecture, it explores how leaders can grow alongside artificial intelligence rather than fear it - using AI as a mirror for self-awareness, a tool for better mentoring, and a catalyst for human connection. Grounded in real stories, honest reflection, and practical questions at the close of each chapter, this book challenges you to lead with intention, adapt with curiosity, and inspire with authenticity in a world that will not slow down for anyone.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstance0SbWqO4dQoO-YbW9dsPxXg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margi"
+ },
+ {
+  "asin": "B0HDRMNZ25",
+  "title": "How AI Actually Works: A Visual Guide to Machine Learning, Language Models, and Their Limi",
+  "bsr": 713259,
+  "rating": 4.4,
+  "price": 12.97,
+  "pub_date": "2026-08-11",
+  "pages": 156,
+  "publisher": null,
+  "cats": [
+   [
+    150,
+    "Neural Networks"
+   ],
+   [
+    227,
+    "Computer Neural Networks"
+   ],
+   [
+    711,
+    "Generative AI"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Everyone is using AI. Almost no one can say how it works. You read about these systems every day. You use them. But when someone asks what a model is actually doing when it answers a question, the honest reply is usually a shrug — and it is very hard to tell which claims about AI are real. How AI Actually Works is the book that fixes that. In clear language and 51 original diagrams — no mathematics, no code — it builds the mental model you have been missing, from the ground up. What you will understand by the end What training really does to a pile of numbers, and why \"learning\" is the right word How meaning becomes geometry — and why that is the idea everything else rests on Why attention was the breakthrough that changed the field, explained in pictures How a prompt actually becomes an answer, step by step Why images, speech and text turned out to be one problem What reasoning models and AI agents are — and what they are not Why these systems make things up, and why the failures are predictable What we still genuinely do not know Honest about the limits. Most books about AI either sell you a revolution or wave the hard parts away. This one has whole chapters on failure, evaluation and open questions, because a mental model that cannot explain what goes wrong is not a mental model. Built to last. Products are examples here, never the structure. The ideas explained in these pages will still be the right ideas when today's tools have been replaced. For readers who want the real answer — the curious, professionals whose work is being reshaped by AI, students, and anyone who wants to hand a colleague one book and have them actually get it. 24 chapters. 10 parts. 51 diagrams. A full glossary. No prerequisites.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-"
+ },
+ {
+  "asin": "B0HRSPBNK3",
+  "title": "How Does AI Actually Work?: Machine Learning, Neural Networks and Why AI Gets Things Wrong",
+  "bsr": 1068369,
+  "rating": null,
+  "price": 4.99,
+  "pub_date": "2026-11-15",
+  "pages": 76,
+  "publisher": null,
+  "cats": [
+   [
+    291,
+    "Neural Networks"
+   ],
+   [
+    570,
+    "Computer Neural Networks"
+   ],
+   [
+    701,
+    "Two-Hour Computers & Technology Short Reads"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "How does a computer learn to recognise a face, translate a sentence or beat a champion at Go? Artificial intelligence is in your phone, your inbox and increasingly in decisions about your life, yet few people know how it works. This book explains the ideas behind modern AI in plain words, without maths or code. It is written for complete beginners: every technical term is explained where it first appears, and the chapters are short. Inside, you will learn: What machine learning is, and how a system learns from examples instead of rules How neural networks and deep learning work, in everyday language Why AI systems fail: biased data, shortcuts, brittleness and made-up answers Who builds and pays for AI, what the EU rules say, and what experts still argue about No programming or maths is needed, and one simple example, a machine that sorts apples from pears, carries you through the key ideas. Each chapter ends with an In plain words summary box, and a glossary at the back collects every key term. Key claims carry endnotes with sources, and the facts were last checked in November 2026. The book also covers what experts still disagree about, so you can tell solid science from hype. Start understanding how AI works today.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstance49-uMcp2e_6QKOAlb_p3BA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;m"
+ },
+ {
+  "asin": "B0H49VN4MQ",
+  "title": "How AI Actually Learns: A Plain-English Guide to Machine Learning Without the Math Panic (",
+  "bsr": 484063,
+  "rating": 4.8,
+  "price": 2.99,
+  "pub_date": "2026-09-07",
+  "pages": 74,
+  "publisher": null,
+  "cats": [
+   [
+    36,
+    "Technical Project Management"
+   ],
+   [
+    93,
+    "Technical Project Management (Books)"
+   ],
+   [
+    193,
+    "Two-Hour Computers & Technology Short Reads"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Written for absolutely anyone curious about AI — a high schooler trying to understand the technology shaping their future, a retired professional who wants to finally know what everyone's talking about, a parent who wants to explain AI to their kids in a way that actually makes sense, a non-technical manager who needs to keep up without learning to code, or an engineering student who wants the intuition before the equations. No background in math, statistics, or programming is assumed anywhere in this book. It's especially useful if you: Use AI tools at work and want to understand what's actually happening under the hood Are starting a data science or machine learning path and want the intuition before the equations Want to critically evaluate the AI-powered decisions companies make about you Tried other machine learning books and gave up somewhere around the third equation This is Book One in a series that goes on to explain neural networks with the same plain-English approach — but it stands completely on its own, and it's the right place to start even if neural networks are what brought you here. If you've ever wanted to understand AI without becoming an engineer first, this book was written for you.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_5\"]', '#CardInstancecr6_BEkNiwe4dvNK0nfHQg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_5',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4p"
+ },
+ {
+  "asin": "B0HKNMJ6B3",
+  "title": "How AI Actually Thinks: A Plain-English Guide to Neural Networks Without the Maths Panic (",
+  "bsr": 1196545,
+  "rating": 4.8,
+  "price": 2.99,
+  "pub_date": "2026-09-22",
+  "pages": 71,
+  "publisher": null,
+  "cats": [
+   [
+    343,
+    "Neural Networks"
+   ],
+   [
+    654,
+    "Computer Neural Networks"
+   ],
+   [
+    816,
+    "Two-Hour Computers & Technology Short Reads"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Neural networks power everything from your phone's face unlock to the AI chatbots everyone's talking about — so why does \"how they actually work\" still feel like a locked room? Most explanations of neural networks assume you already speak the language of calculus and linear algebra before you're allowed to understand the ideas underneath them. That's backwards. The ideas themselves — weighing evidence, learning from mistakes, adjusting a little at a time — are things you already understand intuitively. They just usually get buried under notation before anyone lets you see that. How AI Actually Thinks strips all of that away. Instead of formulas, you get real people in real situations: a doorman sizing up who to let into a club, a hiker feeling his way down a foggy mountainside, a factory manager tracing a defect back through an assembly line. By the time you meet the technical term for each idea, you'll already understand it — because you met it first as something human and familiar. Inside, you'll finally understand: What a single artificial neuron actually does, and why it's genuinely simple once you see it clearly How stacking neurons into layers lets a network build understanding in stages, from raw pixels to a finished decision Why activation functions exist at all, and what would go wrong without them How a network measures exactly how wrong its own guess was, and uses that number to improve Gradient descent, explained as what it really is: feeling your way downhill, one small step at a time Backpropagation — the single most intimidating idea in machine learning, and the one this book is built to make genuinely click Why learning rate, batch size, and training length all matter more than you'd expect, and what happens when you get them wrong How to recognise overf"
+ },
+ {
+  "asin": "B0HRHLH3D1",
+  "title": "AI That Actually Helps: 12 Practical AI Workflows for Freelancers and Small Business Owner",
+  "bsr": null,
+  "rating": 4.8,
+  "price": 1.5,
+  "pub_date": "2026-11-12",
+  "pages": 108,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "You've tried ChatGPT . It wrote something bland, or worse, something confidently wrong. So you went back to doing everything yourself. AI That Actually Helps is a practical manual for freelancers and small business owners who want time back, not hype. Instead of hundreds of generic prompts, it gives you 12 complete workflows for the jobs that eat your week: replying to enquiries, writing quotes, following up leads, creating social posts, reusing content, handling tricky emails, building FAQs, summarizing meetings, writing procedures, organizing research, onboarding clients and winning back past customers. Every workflow includes: - Clear steps to set it up - A complete, ready-to-copy prompt - A realistic example with sample output - The common mistakes, and what to check before you hit send - Simple ways to measure whether it's working You'll also learn how to write instructions AI can follow, stop it inventing facts, protect your customers' data and avoid the mistakes that have landed businesses in trouble. A 7-day challenge, a readiness checklist and a prompt library help you put three workflows to work this week. No technical skills needed. The workflows work with any major AI assistant, including free versions.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstance2kxeRCLqVemZ9EjVBzwH4w')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;mar"
+ },
+ {
+  "asin": "B0FVV2S6HT",
+  "title": "AI - Actually Interesting",
+  "bsr": null,
+  "rating": null,
+  "price": 2.99,
+  "pub_date": "2025-10-11",
+  "pages": 82,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "One Agent Walks Into a Company... …and absolutely flips the script. Forget what you’ve heard about AI being scary, confusing, or years away. In AI: Actually Interesting , Conner Fryoux (real-life product leader, AI troublemaker, and ex-college kicker) serves up the most practical, entertaining, and no-nonsense guide to deploying AI agents inside real businesses — without turning your org into a science fair. This isn’t a manifesto about the future. It’s a playbook for what to do next Monday . You’ll learn: Why your first AI agent should do something boring (but wildly valuable) How to measure success without falling for vanity metrics What makes an AI \"team\" work (hint: it’s not naming your bot Botty McBotface) The difference between chaos and orchestration — and how to scale without slipping into madness How to build an “Agentic Layer” that quietly transforms your sales, marketing, and operations while everyone else is still writing vision decks And yes — it's actually funny. Perfect for tech leaders, ambitious managers, or anyone trying to modernize their business without losing their mind, this book feels more like a fast lunch with a friend who’s been there, done that, and still has receipts from the chatbot that went rogue at 2am. Read this book if you’ve ever thought: “I want to use AI, but I don’t want to break everything.” “What the heck is orchestration?” “Could a bot do this part of my job... please?” Whether you’re piloting your first AI agent or scaling an agentic empire, AI: Actually Interesting gives you the structure, language, and boldness to do it right — with less chaos and a lot more clarity. Short chapters, easy to understand, actionable, and a bit humorous. So yeah. One agent walks into a company. By the time you're done reading, it walks out a lege"
+ }
+]
