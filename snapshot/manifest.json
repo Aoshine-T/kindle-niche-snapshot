@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-02T02:58:34Z",
+ "generated_at": "2026-12-02T03:13:41Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 113,
- "elapsed_seconds": 1687,
+ "requests": 170,
+ "elapsed_seconds": 2593,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 7,
-   "requests": 113,
-   "seconds": 1687
+   "words": 11,
+   "requests": 170,
+   "seconds": 2593
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "retirees-repatriados",
   "lonely-planet",
   "health-recoded",
-  "lsat-logical"
+  "lsat-logical",
+  "fandom-playbook",
+  "agentic-ai",
+  "technician-class",
+  "dry-mix"
  ],
  "stopped": null,
  "card_index": {
@@ -62,7 +66,7 @@
   },
   "agentic-ai": {
    "keyword": "agentic ai",
-   "fetched_at": "2026-11-12"
+   "fetched_at": "2026-12-02"
   },
   "ai-actually": {
    "keyword": "ai actually",
@@ -270,7 +274,7 @@
   },
   "dry-mix": {
    "keyword": "dry mix",
-   "fetched_at": "2026-11-03"
+   "fetched_at": "2026-12-02"
   },
   "eduprotocol-field": {
    "keyword": "eduprotocol field",
@@ -314,7 +318,7 @@
   },
   "fandom-playbook": {
    "keyword": "fandom playbook",
-   "fetched_at": "2026-11-17"
+   "fetched_at": "2026-12-02"
   },
   "fearless-problem-solvers": {
    "keyword": "fearless problem-solvers",
@@ -850,7 +854,7 @@
   },
   "technician-class": {
    "keyword": "technician class",
-   "fetched_at": "2026-11-18"
+   "fetched_at": "2026-12-02"
   },
   "terminal-atc": {
    "keyword": "terminal atc",
@@ -950,8 +954,8 @@
   "cards/affordable-retirement/competitors.json": "b8e13a5e1f4dc707c4a6b709d694b48f1637e5321247c9d6f14cb57bfcc76c4a",
   "cards/agent-operator/card.md": "28c342def492846d6d59a57136f7074588ef2ff5ef62e470e1d623d08c6445b1",
   "cards/agent-operator/competitors.json": "a9ea581682f15b45c3fc8e293d45bcb856d1188124d59bdeac19be9ba2fdbd14",
-  "cards/agentic-ai/card.md": "88f8bbaef0a54c61a308e16afd28db7a2d863ccbae4e1fe0bf704fc1d6cb7946",
-  "cards/agentic-ai/competitors.json": "d0884e88dae20cf5ff8cfdb7a75a176de608e04bd64cc0cc52b7d23386358460",
+  "cards/agentic-ai/card.md": "6f34d0d30f427cfaeba02a1c95e2710bd86bc88416e2e8c57731e81611027730",
+  "cards/agentic-ai/competitors.json": "f187a88cc1c8e94e9eefcb19693fc19e0315379a241b508d3a2e24c3ead6f14f",
   "cards/ai-actually/card.md": "d6b6ba31894ecb756bf7b06064caa4a37657cb2a57ca7ebba8065ede23898fb2",
   "cards/ai-actually/competitors.json": "4fd87f9b7bc2e672fd1ffd792bffcfd41cd98fe6059421c773b2738ea0ca61ed",
   "cards/ai-agent/card.md": "ef4d3156960b77f0013dff6c4f0a66f7379615a139add0494680b11b2d778070",
@@ -1054,8 +1058,8 @@
   "cards/draw-faces/competitors.json": "0ae3a3480e6d83cf4575ff4cb971df5bc1d03fcdc8a33eb3a13f127dd42187fa",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
   "cards/draw-realistic/competitors.json": "9faf61958d07a36af1874d3506b1e0d979dd7413ae5d2513a680bad424a1e06d",
-  "cards/dry-mix/card.md": "533951e3d45075d227d1c577b5eeb923c733340ab9956cc482df7cc36fd58b9e",
-  "cards/dry-mix/competitors.json": "afb03601d45b6ea3cee6d9a0171a7ee39ee06c466f27427e89cc6c8faf2c6601",
+  "cards/dry-mix/card.md": "568a86cc593b4aa855becb3a43bc22eb83b350527dbb561447e0967a698d6cd2",
+  "cards/dry-mix/competitors.json": "6581dcbb593ae170c72b6063f6153019052dfc13acb1f1c726d27c4b7b5bc283",
   "cards/eduprotocol-field/card.md": "a1759dbd333db3e8ed5f5f69b956c871c247fc135ed91238b5976b234eb4d391",
   "cards/eduprotocol-field/competitors.json": "690a275e7058266f03550d944157879948bb5e7145c5e611f31139301a72693d",
   "cards/electrical-engineering/card.md": "366b8065fa23845aa70d3daba272cab31ae1c837249250537f84e312fccbcfd2",
@@ -1076,8 +1080,8 @@
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "9b6dd4c0db42ddd3ca9c836a23486d1ab2133828eee87390f11c5e9bf5915aff",
   "cards/excel/competitors.json": "5a59a235333944780e8bbeb79390c48fff3b27157cb1af83cf16869de071c656",
-  "cards/fandom-playbook/card.md": "11f23c3bad7a79a1c312f21f02505ec2b25837694627b3e828e6ad96531cfa2e",
-  "cards/fandom-playbook/competitors.json": "56b105e61f93e74497b433e6bc64a345feb0a6c8de776a7bf50b30989abc5e37",
+  "cards/fandom-playbook/card.md": "ac757586c692d21651eebba57aba33170dbb9ce099b6629e1c2acf55c6048c1f",
+  "cards/fandom-playbook/competitors.json": "16bf4e50dbc460f5d27fce6cf76e457ae7c39501d7601a96ac77ff99d95e36d3",
   "cards/fearless-problem-solvers/card.md": "73a72472b379862af9970a54716ef4b8db6cd6d002b40150ce7f38688a33e962",
   "cards/fearless-problem-solvers/competitors.json": "5e1a688b815438458284ed95055a19b4766fef115051a92bb7cfcd2f067bc7b9",
   "cards/financial-resiliency/card.md": "14d3b344359e29d6a779b92e82c83f8022575d584304b0b75f5d486896d15994",
@@ -1344,8 +1348,8 @@
   "cards/survival-projects/competitors.json": "94878544e572f8203a57e0dfcffe0674262ca562874a393e1e3da2b44cda68fd",
   "cards/sweet-hockey/card.md": "6c6225c881d3d229f9c99acb6eac48c3bb3ca577c4acefda46d10d796b761891",
   "cards/sweet-hockey/competitors.json": "f1898383b70ffc170e5eb6fbfc961ae6d97712e7329c8dd3a3175d93679834bb",
-  "cards/technician-class/card.md": "a0cef555891550f01790bbe565806fb1af2fe39814ed0f61163c3496d8f0b922",
-  "cards/technician-class/competitors.json": "819ea9ccb0a73a1726394f1f15a801cccba95972d97a843ca08e0c6154ad62cf",
+  "cards/technician-class/card.md": "1f9d4519e15e18a08d6d551aebce56c3dccee416c064114d08dc31dc3e77f8db",
+  "cards/technician-class/competitors.json": "aed05fd1b5ebf3ef5852e74ade6b6bb17bdd117bc53a5210db5e9242691e88b9",
   "cards/terminal-atc/card.md": "371e64807c1ea55566e82aa1dcf8c708d4851f40c41b4e30b4ec1563db79387e",
   "cards/terminal-atc/competitors.json": "0deef10bab9ddff9cb08e1d8e63ca79cc02f06e2258711f93db1f97034967de8",
   "cards/test-free-law/card.md": "1c193160c663f660e51d11656bf959070fb61d142901444527dbea10f728ae2b",
@@ -1392,75 +1396,51 @@
  },
  "queue": [
   {
-   "slug": "fandom-playbook",
-   "keyword": "fandom playbook",
-   "position": 1,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "agentic-ai",
-   "keyword": "agentic ai",
-   "position": 2,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "technician-class",
-   "keyword": "technician class",
-   "position": 3,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "dry-mix",
-   "keyword": "dry mix",
-   "position": 4,
-   "eta_date": "2026-12-02"
-  },
-  {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 6,
-   "eta_date": "2026-12-03"
+   "position": 2,
+   "eta_date": "2026-12-02"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 7,
-   "eta_date": "2026-12-03"
+   "position": 3,
+   "eta_date": "2026-12-02"
   },
   {
    "slug": "younger-forever",
    "keyword": "younger forever",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
   "date": "2026-12-02",
-  "used": 113,
+  "used": 170,
   "limit": 240
  }
 }
