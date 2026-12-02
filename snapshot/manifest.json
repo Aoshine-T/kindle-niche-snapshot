@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-02T03:13:41Z",
+ "generated_at": "2026-12-02T03:25:34Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 170,
- "elapsed_seconds": 2593,
+ "requests": 217,
+ "elapsed_seconds": 3306,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 11,
-   "requests": 170,
-   "seconds": 2593
+   "words": 14,
+   "requests": 217,
+   "seconds": 3306
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,15 @@
   "fandom-playbook",
   "agentic-ai",
   "technician-class",
-  "dry-mix"
+  "dry-mix",
+  "ati-teas",
+  "adams-time",
+  "lymphatic-flow"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "younger forever"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -50,7 +56,7 @@
   },
   "adams-time": {
    "keyword": "adams time",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-02"
   },
   "adult-ccrn": {
    "keyword": "adult ccrn",
@@ -122,7 +128,7 @@
   },
   "ati-teas": {
    "keyword": "ati teas",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-02"
   },
   "autodesk-fusion": {
    "keyword": "autodesk fusion",
@@ -554,7 +560,7 @@
   },
   "lymphatic-flow": {
    "keyword": "lymphatic flow",
-   "fetched_at": "2026-11-04"
+   "fetched_at": "2026-12-02"
   },
   "make-ahead-dry": {
    "keyword": "make-ahead dry",
@@ -946,8 +952,8 @@
   "cards/academic-talk/competitors.json": "20bd57aed50a0e407a89d17e693b7dbd884ebec761a479b9e0cff067bbbfebdd",
   "cards/actually-matters/card.md": "60cbff69ccab641242a2688baa1679dff1a606e27d3aa030a5f2bf7437bd75d1",
   "cards/actually-matters/competitors.json": "f9e1e40572fd3ae8e8b24c9d96e4eb58266a8b9c8509f1f558a81d7e6da74154",
-  "cards/adams-time/card.md": "9b75004ecd6a3abc358406f27d614ca184682b7a59daff30f5621048049d80a6",
-  "cards/adams-time/competitors.json": "3da0d0f6cbdcba9e476dcc4e329551e7e00da186c0a1212db40e91408758d884",
+  "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
+  "cards/adams-time/competitors.json": "2cb88e72a04ba866f81d597124205afd09c36c19424d84906ea8f9eac19bc35b",
   "cards/adult-ccrn/card.md": "dda9157fd0c4d5d28fdba4c35caa173ee93352e42ebb8a4c933a80614e075d61",
   "cards/adult-ccrn/competitors.json": "674414ce17c36d6a7304389bf963184e218fc79da44e5738db33a0799f4248ae",
   "cards/affordable-retirement/card.md": "57bf4819295c0fd99c60b0cbc02daa8b6227ab0b996ced59615c0c9052a69a2c",
@@ -982,8 +988,8 @@
   "cards/arduino-ide/competitors.json": "8288a2a0e7173e87e019a98d0c7bddb8bd4ca1397e40ce9d232669ff67de4304",
   "cards/artificial-intelligence/card.md": "0e7184ac3bba110513449c6fb95dca2b1555091a309a0357c83b36a0b733d06f",
   "cards/artificial-intelligence/competitors.json": "bc46e20074ce5da66850f7fb89a3004c622c025099be1e6df2a6b87b41ba6b8f",
-  "cards/ati-teas/card.md": "256f9b4b921e5a5896e373fa9060cc31ac72f4fd0505035c06d228cd98ab7e8c",
-  "cards/ati-teas/competitors.json": "b91c9d7b0f66229d54ffdc8ff285bd555530265e8a7d3e1f67f2defc6ac15750",
+  "cards/ati-teas/card.md": "967d20b1987e032191ef3b20491ad60c196bffae0ec9fa28141d74647c485335",
+  "cards/ati-teas/competitors.json": "8fa5c6982ec9090f6a3e111ee8f6f78eaa00d075af7ebc5b6e5684bd398c9cd2",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
   "cards/bambu-studio/card.md": "edb663c1a9a59aabf4ac34a79c35a5cad793434a76664fba9cc8c94a4995ca41",
@@ -1198,8 +1204,8 @@
   "cards/lsat-logical/competitors.json": "a249c87cc3eac4672a63c37e396073dd851010f554ca8563f605e577975f951f",
   "cards/lsat-prep/card.md": "c13a26b896e0a10862681bc85f29625d08b37eb3caf7d01af09d2f2303e77ea3",
   "cards/lsat-prep/competitors.json": "49139cfd0299f393eaf850fad03a3e2f0e6dad75b46ad157ead44f6a703e94e8",
-  "cards/lymphatic-flow/card.md": "d1140a4563aec4cab39f34279ecec0b2855e1c4fdb1bd737ed6690bbf453a092",
-  "cards/lymphatic-flow/competitors.json": "d44bfe92e71283c46eaf8f4750253814cac21541480e697b9e6be55f4aee7c00",
+  "cards/lymphatic-flow/card.md": "59435dc239fe0c45a2ea5ff66054b26eedef5feb4f075d60681e863e09378413",
+  "cards/lymphatic-flow/competitors.json": "397da81fd9505886901ff41fcbb455360a2c2424bde32579390f7319b9334f25",
   "cards/make-ahead-dry/card.md": "0f5faff4b4355004047755eea6be5a2654a821dd0050dfd7e61baaa371ab3716",
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
   "cards/mature-bass/card.md": "17fc4d512e9fe83eb94f5323ae38798310497fe3e1a71ac890fead2c8ba3993e",
@@ -1396,51 +1402,33 @@
  },
  "queue": [
   {
-   "slug": "ati-teas",
-   "keyword": "ati teas",
-   "position": 1,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "adams-time",
-   "keyword": "adams time",
-   "position": 2,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "lymphatic-flow",
-   "keyword": "lymphatic flow",
-   "position": 3,
-   "eta_date": "2026-12-02"
-  },
-  {
    "slug": "younger-forever",
    "keyword": "younger forever",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
   "date": "2026-12-02",
-  "used": 170,
+  "used": 217,
   "limit": 240
  }
 }
