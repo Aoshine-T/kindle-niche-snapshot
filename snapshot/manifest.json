@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-02T02:43:13Z",
+ "generated_at": "2026-12-02T02:58:34Z",
  "topics": 93,
- "cards": 223,
+ "cards": 225,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 54,
- "elapsed_seconds": 765,
+ "requests": 113,
+ "elapsed_seconds": 1687,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 3,
-   "requests": 54,
-   "seconds": 765
+   "words": 7,
+   "requests": 113,
+   "seconds": 1687
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "official-companion",
   "redemption-problem",
-  "empowered-projector"
+  "empowered-projector",
+  "retirees-repatriados",
+  "lonely-planet",
+  "health-recoded",
+  "lsat-logical"
  ],
  "stopped": null,
  "card_index": {
@@ -402,7 +406,7 @@
   },
   "health-recoded": {
    "keyword": "health recoded",
-   "fetched_at": "2026-11-20"
+   "fetched_at": "2026-12-02"
   },
   "hidden-tuition": {
    "keyword": "hidden tuition",
@@ -528,13 +532,17 @@
    "keyword": "less useful",
    "fetched_at": "2026-11-27"
   },
+  "lonely-planet": {
+   "keyword": "lonely planet",
+   "fetched_at": "2026-12-02"
+  },
   "long-term-survival": {
    "keyword": "long-term survival",
    "fetched_at": "2026-11-05"
   },
   "lsat-logical": {
    "keyword": "lsat logical",
-   "fetched_at": "2026-11-21"
+   "fetched_at": "2026-12-02"
   },
   "lsat-prep": {
    "keyword": "lsat prep",
@@ -703,6 +711,10 @@
   "restaurant-favorites": {
    "keyword": "restaurant favorites",
    "fetched_at": "2026-11-09"
+  },
+  "retirees-repatriados": {
+   "keyword": "retirees repatriados",
+   "fetched_at": "2026-12-02"
   },
   "retirement-planning": {
    "keyword": "retirement planning",
@@ -1110,8 +1122,8 @@
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
   "cards/happy-place/competitors.json": "46ceafd696e6b994db73d1ade85232db3c31d0e77cb56cd717ac25a37b2cf749",
-  "cards/health-recoded/card.md": "765e5d55a13ee8b99336617066cd54f1a38858d557cadbb82aa9ba6fbf7ced47",
-  "cards/health-recoded/competitors.json": "f3ad2159d71e5483d1cab66ecb3d80cb34e60f5a7c8d6d7e11042866a4e1a984",
+  "cards/health-recoded/card.md": "347d5c36911eb7a6b90f4ca7e20ef7125be47af257267844c549a9cfffc4cbbb",
+  "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
   "cards/hidden-tuition/card.md": "2a16fe859d276890d5f40479d33de6701753b327fd84cf2089d7db7dcc2a1b9e",
   "cards/hidden-tuition/competitors.json": "bf834faf719964a8384bb4701081ddfb4be8ff51a450b01836ccc3922b9a1254",
   "cards/hindenburg-disaster/card.md": "c19d08c1732a4c1ec6ef7ac61d5084e38d344e35c7102073a58fca4fcb026043",
@@ -1174,10 +1186,12 @@
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
   "cards/less-useful/card.md": "fc12f3ba7afe8fa3dc68aa4fde63f53528e4624728ec2b3c9d69717e4dac225f",
   "cards/less-useful/competitors.json": "785dbdf77709a8ff1e1c43bf5ed47f829e765ad41a15f664863137216329fc2e",
+  "cards/lonely-planet/card.md": "20bc677e33777f07690e24f4ceaca929ab750004a16df60c8bdd81d5307d9404",
+  "cards/lonely-planet/competitors.json": "71de837925745bf30c26a1460fa25f5b107f2d4108276a261902cb5b93697eb7",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
-  "cards/lsat-logical/card.md": "50a75192d424a40faa0d03cb2e98008687c001470b3d6f9aee00aed81f96b709",
-  "cards/lsat-logical/competitors.json": "01df1f467c0a1bbbfed2b3fbc821deeeff7a46fd12f2c69999c81551b11641a8",
+  "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
+  "cards/lsat-logical/competitors.json": "a249c87cc3eac4672a63c37e396073dd851010f554ca8563f605e577975f951f",
   "cards/lsat-prep/card.md": "c13a26b896e0a10862681bc85f29625d08b37eb3caf7d01af09d2f2303e77ea3",
   "cards/lsat-prep/competitors.json": "49139cfd0299f393eaf850fad03a3e2f0e6dad75b46ad157ead44f6a703e94e8",
   "cards/lymphatic-flow/card.md": "d1140a4563aec4cab39f34279ecec0b2855e1c4fdb1bd737ed6690bbf453a092",
@@ -1262,6 +1276,8 @@
   "cards/relieve-stress/competitors.json": "73add4649ceac5b30626f9e6041e18602f1589a10c66dccee3d627850b3ee806",
   "cards/restaurant-favorites/card.md": "154ab00814bbdd99b711010ebe4d838b9ec0843e077d96c538f7cf877dbcd3df",
   "cards/restaurant-favorites/competitors.json": "83ff22548ce3699561284395f44311e00939d3e8470fb1d6ada9865ae5afc622",
+  "cards/retirees-repatriados/card.md": "36ea3e66b34da85a88334af75aa60ea44a05ab43d3e40e452ee2680adfff92fb",
+  "cards/retirees-repatriados/competitors.json": "8c7e0c3d1def5ddc90110c007ee37bfede266c20aec51bf5ea19cf4aa844f547",
   "cards/retirement-planning/card.md": "53c784bd64a67695e87986419c30fd312e781ccffe13c2be686e623ba8c1c648",
   "cards/retirement-planning/competitors.json": "fa2da6b600f15af8e92da3e633979f4c6b30692b281ae244152ed1ef8cb556d6",
   "cards/rick-steves/card.md": "cfbf958647df664f2823d01b93b51b03345e797e61cc5fbbdb58d339b0ad1e4e",
@@ -1376,99 +1392,75 @@
  },
  "queue": [
   {
-   "slug": "retirees-repatriados",
-   "keyword": "retirees repatriados",
-   "position": 1,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "lonely-planet",
-   "keyword": "lonely planet",
-   "position": 2,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "health-recoded",
-   "keyword": "health recoded",
-   "position": 3,
-   "eta_date": "2026-12-02"
-  },
-  {
-   "slug": "lsat-logical",
-   "keyword": "lsat logical",
-   "position": 4,
-   "eta_date": "2026-12-02"
-  },
-  {
    "slug": "fandom-playbook",
    "keyword": "fandom playbook",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "technician-class",
    "keyword": "technician class",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-02"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 9,
-   "eta_date": "2026-12-03"
+   "position": 5,
+   "eta_date": "2026-12-02"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "younger-forever",
    "keyword": "younger forever",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
   "date": "2026-12-02",
-  "used": 54,
+  "used": 113,
   "limit": 240
  }
 }
