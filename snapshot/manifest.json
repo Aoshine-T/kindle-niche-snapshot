@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-02T03:25:34Z",
+ "generated_at": "2026-12-03T02:44:57Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,42 +9,30 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 217,
- "elapsed_seconds": 3306,
+ "requests": 54,
+ "elapsed_seconds": 888,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 14,
-   "requests": 217,
-   "seconds": 3306
+   "words": 5,
+   "requests": 54,
+   "seconds": 888
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "official-companion",
-  "redemption-problem",
-  "empowered-projector",
-  "retirees-repatriados",
-  "lonely-planet",
-  "health-recoded",
-  "lsat-logical",
-  "fandom-playbook",
-  "agentic-ai",
-  "technician-class",
-  "dry-mix",
-  "ati-teas",
-  "adams-time",
-  "lymphatic-flow"
+  "comptia-security",
+  "ham-radio",
+  "younger-forever",
+  "inner-creativity",
+  "nursing-mnemonic"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "younger forever"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -236,7 +224,7 @@
   },
   "comptia-security": {
    "keyword": "comptia security",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-03"
   },
   "conflict-resolution": {
    "keyword": "conflict resolution",
@@ -404,7 +392,7 @@
   },
   "ham-radio": {
    "keyword": "ham radio",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-03"
   },
   "hands-on-projects": {
    "keyword": "hands-on projects",
@@ -480,7 +468,7 @@
   },
   "inner-creativity": {
    "keyword": "inner creativity",
-   "fetched_at": "2026-11-21"
+   "fetched_at": "2026-12-03"
   },
   "interaction-count": {
    "keyword": "interaction count",
@@ -612,7 +600,7 @@
   },
   "nursing-mnemonic": {
    "keyword": "nursing mnemonic",
-   "fetched_at": "2026-11-26"
+   "fetched_at": "2026-12-03"
   },
   "off-grid": {
    "keyword": "off grid",
@@ -936,7 +924,7 @@
   },
   "younger-forever": {
    "keyword": "younger forever",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-03"
   },
   "youtube-channel": {
    "keyword": "youtube channel",
@@ -1042,8 +1030,8 @@
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
   "cards/comptia-linux/competitors.json": "d9e44a9786896f33f29f7c66a4edbe1956e57dba0d9bedab648a3fa4bdcf0192",
-  "cards/comptia-security/card.md": "7fca74c10f4c1708d4914c6793a298e71f2f339285318814eee34f5979640468",
-  "cards/comptia-security/competitors.json": "705720d13c24dfddb88117249780745ed4f923f93ca2601120640aca0e81c400",
+  "cards/comptia-security/card.md": "4f5c01be2e4dcd2f868506dad1605dd7c1fb7de1a188c0eea0fa087190202dd4",
+  "cards/comptia-security/competitors.json": "67391bcbce7714243fdaf5c1ade11f39accdc801a653b1b79d85f252864a743a",
   "cards/conflict-resolution/card.md": "690f90fb24f0c1e91f374b14bc8d70ff45daafa50078e1681de555a405cb35ec",
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
@@ -1126,8 +1114,8 @@
   "cards/gta-vi/competitors.json": "b929486807ec9f41134d5fb10f0b6aac306175015b9e4f87e7ee6a0035b51bd9",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
-  "cards/ham-radio/card.md": "cf66d635c7f646704cc562ae0074450d7f56501c3407ce2c16ca719d83ed56c8",
-  "cards/ham-radio/competitors.json": "ef29fb626a0fbf70b9b6b61ab7913e1f6f099cf0ab090e9d0e11d71d5e955d5f",
+  "cards/ham-radio/card.md": "0172e9fd4c0fedf435b9d46663d268deb6a8e5a5b8a67749a87c88ddf5aab275",
+  "cards/ham-radio/competitors.json": "a7add0446e313ff67fff9976a1f03ddad685510f9258c10fe24ce4ad60976111",
   "cards/hands-on-projects/card.md": "2907f02539caefca39c534819a7cb7dd86827f3289897683fde9e5590e176122",
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
@@ -1164,8 +1152,8 @@
   "cards/in-demand-chief/competitors.json": "29bf61ab1bf6b5cbb919ea952c5de2b56c09843ad19019223208afc3d72fee7f",
   "cards/independence-self-reliance/card.md": "e27efe55f0ee8c6dab2929e8f7e513faad00dad58ad58c692ad37424e2e1f15a",
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
-  "cards/inner-creativity/card.md": "9e4af85b379e1270c1277b230e71bf47151da7938d6a8ecbd46b35ae1b49dbad",
-  "cards/inner-creativity/competitors.json": "bc093e5829f6a79ad7c738a75c351fa6c7233747d37e42163c4a4bf7267934ae",
+  "cards/inner-creativity/card.md": "90952bd5d5bd7417ae10223403e65cd54a4c1fb008810aa6b0878d3a2ca7238b",
+  "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
   "cards/interaction-count/card.md": "5a35fb5ab8f903a3fe39f3b558d6b0edc4dd96d62745225c890c4d46fb1f891a",
   "cards/interaction-count/competitors.json": "95db0dbf70bbc01323a2c45162df01721b6858bf3e89c0612f2008a788236560",
   "cards/intermittent-fasting/card.md": "4cc9d968447794098eb83587aa0e49ab89037e7f42bfa9cdad0c8b9fb01be983",
@@ -1230,8 +1218,8 @@
   "cards/neurodivergent-adults/competitors.json": "a203e6791b2eae60b44e9b74ca046c59f86224565888228a07b89895a1d9b819",
   "cards/north-america/card.md": "bd25b7384b73af1fc58dbc170511653f2155d100f2a7722c076e7493e7774dae",
   "cards/north-america/competitors.json": "414e69436cf3285d493e8ed0f70567afac2512c75495413007f70bf0a52c8321",
-  "cards/nursing-mnemonic/card.md": "fe31cdca52707dc63eb74625fe31c46f374eab63341affc7c0d3e5f25956109c",
-  "cards/nursing-mnemonic/competitors.json": "cdad55ea92407c8fea2ea6d9b8594652d71d7ccd75a38dc349a546eced3c187f",
+  "cards/nursing-mnemonic/card.md": "06076632af005b4a2abe20380382a5b904be9177e45624bfea445f90fa238621",
+  "cards/nursing-mnemonic/competitors.json": "5ef8ce453298d7410f2c024b6a41bc21381341ad0b668fd9ed71732670108a21",
   "cards/off-grid-meshtastic/card.md": "4628beb7b4730484417063121b03eb65b17d35d02511a16e453cb58dee140024",
   "cards/off-grid-meshtastic/competitors.json": "a3e632c40ebf8df2f520757a0ba2fc1e4b9ae99cb005305700e8cce5b4a9c07e",
   "cards/off-grid-survival/card.md": "f57e70c283f131ce693fcccff5ef6e17ab541254ad513c256a0e5946406f665e",
@@ -1392,8 +1380,8 @@
   "cards/woodworking/competitors.json": "b5ef09ee825bb31dea47e064b52afc33f537f1a2caa848fe88d70e166a0ceab1",
   "cards/writing-empowered/card.md": "8ff92012b3f01a7fc1f21c7baf29466f190877e72b9ec1abab950c69eddc77dd",
   "cards/writing-empowered/competitors.json": "849dda93d997b9dace6674a215aa200344101b86d5458638cfea8e0fe45cd5d2",
-  "cards/younger-forever/card.md": "2f4cd6a4438667c23a3bb531612b153748e70c51d791509a97da94eb08908e5b",
-  "cards/younger-forever/competitors.json": "50795dae1d04f06f778c8ac6356ed02433b201b8f2e954c7683028a7de1a5a29",
+  "cards/younger-forever/card.md": "5b8b277cdde11e15c081d1a4d139a8b8abe20607538ed16b49f1a842960f944e",
+  "cards/younger-forever/competitors.json": "1e9aa9d36834c4bfbede6c88573e78e027f5296b8d6a724375c15680cd026e6d",
   "cards/youtube-channel/card.md": "f18c52c3935fa8722e0dc101588b121c2bf847995818260fd863a73fe552d879",
   "cards/youtube-channel/competitors.json": "8789ba9fae66e6ff71b4b12172cfeb7d925f03ed7ac1cce8a3dcd376840df311",
   "cards/youtube-millionaire/card.md": "22d672d8f9adc57574a27c6e41d5ba30c1d4e6bfc42e68dd3694b8f7a3a2d4bb",
@@ -1402,33 +1390,21 @@
  },
  "queue": [
   {
-   "slug": "younger-forever",
-   "keyword": "younger forever",
-   "position": 1,
-   "eta_date": "2026-12-03"
-  },
-  {
-   "slug": "inner-creativity",
-   "keyword": "inner creativity",
-   "position": 2,
-   "eta_date": "2026-12-03"
-  },
-  {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 3,
+   "position": 1,
    "eta_date": "2026-12-03"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 4,
+   "position": 2,
    "eta_date": "2026-12-03"
   }
  ],
  "budget": {
-  "date": "2026-12-02",
-  "used": 217,
+  "date": "2026-12-03",
+  "used": 54,
   "limit": 240
  }
 }
