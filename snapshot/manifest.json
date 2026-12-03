@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-03T02:44:57Z",
+ "generated_at": "2026-12-03T02:53:33Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 54,
- "elapsed_seconds": 888,
+ "requests": 88,
+ "elapsed_seconds": 1404,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 5,
-   "requests": 54,
-   "seconds": 888
+   "words": 7,
+   "requests": 88,
+   "seconds": 1404
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,9 @@
   "ham-radio",
   "younger-forever",
   "inner-creativity",
-  "nursing-mnemonic"
+  "nursing-mnemonic",
+  "household-cybersecurity",
+  "off-grid"
  ],
  "stopped": null,
  "card_index": {
@@ -448,7 +450,7 @@
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
-   "fetched_at": "2026-11-13"
+   "fetched_at": "2026-12-03"
   },
   "human-body": {
    "keyword": "human body",
@@ -604,7 +606,7 @@
   },
   "off-grid": {
    "keyword": "off grid",
-   "fetched_at": "2026-11-20"
+   "fetched_at": "2026-12-03"
   },
   "off-grid-meshtastic": {
    "keyword": "off-grid meshtastic",
@@ -1142,8 +1144,8 @@
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
   "cards/homesteading/card.md": "e9ce719d0f2fcb6a0ae0a0a2cd7125962e77e315100a1d1f06485bbdf075d91b",
   "cards/homesteading/competitors.json": "acca08d8498407730f1d785337b30a628674d34535678628fdd66935b8a0f174",
-  "cards/household-cybersecurity/card.md": "0ba46d4464eaf2bf257a5827a47f1ec40103514d725d4ef1e3ff369fbaf07143",
-  "cards/household-cybersecurity/competitors.json": "3862adf7a77c24dc6e05a1df406e7f2bae6e5e85b6ae646877a218a788594051",
+  "cards/household-cybersecurity/card.md": "ecb744e19634b770ddeee5d785b6381a83221cf0b026ad602ac280ebe330511b",
+  "cards/household-cybersecurity/competitors.json": "8b7f219670ee0422a763f17abef89110c4b5d15e98b6d3b2b423445b08652f74",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
@@ -1224,8 +1226,8 @@
   "cards/off-grid-meshtastic/competitors.json": "a3e632c40ebf8df2f520757a0ba2fc1e4b9ae99cb005305700e8cce5b4a9c07e",
   "cards/off-grid-survival/card.md": "f57e70c283f131ce693fcccff5ef6e17ab541254ad513c256a0e5946406f665e",
   "cards/off-grid-survival/competitors.json": "92be2aefcec18c40514196e2b301277d342edfc976ddb0ac73ca17ccd8b5cdd8",
-  "cards/off-grid/card.md": "54b7d19b73d128844b90ef122ce4dd93e0917a13bb6cc2586f90dc42e71d6f41",
-  "cards/off-grid/competitors.json": "feb6e9abba4520419d991fc5987b55183bd4e2ddbd430a367e6e7d56b653ceb5",
+  "cards/off-grid/card.md": "de5d4e3f37a68d1f0485bcc792ba45657af2b8c12c5eebd7e72a2a05678e070a",
+  "cards/off-grid/competitors.json": "d40a40c19e6f8531abe726c5172f3f6e58d74b628b9e4dbb7ec3f4dd773ce8fd",
   "cards/official-companion/card.md": "fafd10588be3e2f877d9b1228f342944289f888930a87d68656b6f1338d40d5c",
   "cards/official-companion/competitors.json": "de9c7ad65a865f41d39381390be46c9e49b336161788b81f73b340cd404e1455",
   "cards/online-safety/card.md": "b07598045f1ccf51f48d61370152ae74f56726ed31b8fdc761240bc4bffe2df8",
@@ -1388,23 +1390,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [
-  {
-   "slug": "household-cybersecurity",
-   "keyword": "household cybersecurity",
-   "position": 1,
-   "eta_date": "2026-12-03"
-  },
-  {
-   "slug": "off-grid",
-   "keyword": "off grid",
-   "position": 2,
-   "eta_date": "2026-12-03"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-03",
-  "used": 54,
+  "used": 88,
   "limit": 240
  }
 }

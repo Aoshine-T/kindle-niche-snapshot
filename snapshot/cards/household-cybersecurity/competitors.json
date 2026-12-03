@@ -2,8 +2,8 @@
  {
   "asin": "B0HL9NYZDH",
   "title": "Household Cybersecurity: A CPA’s Guide to Protecting Your Accounts and Personal Informatio",
-  "bsr": 44884,
-  "rating": 4.9,
+  "bsr": 45471,
+  "rating": 4.8,
   "price": 9.99,
   "pub_date": "2026-09-28",
   "pages": 151,
@@ -14,28 +14,41 @@
     "Encryption"
    ],
    [
-    2,
+    4,
     "Online Safety & Piracy"
    ],
    [
-    2,
-    "Web Encryption"
+    6,
+    "Information Management"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 43,
-  "description": "Cybercrime is exploding. According to the FBI, Americans lost more than $20 billion to cybercrime in 2025. In 2015, it was just over $1 billion. A near 20-fold increase in just a decade. And there’s no sign that the growth is slowing down, as the tools available to criminals get more and more powerful each year. Most books about cybersecurity are written for an audience of IT professionals. This one isn't. This book is written for individuals and families who want to keep themselves and their loved ones safe. This book focuses on the small number of policies that make the biggest difference, in the same way a good financial plan focuses on a few decisions that matter, not hundreds that don't. In this book, you'll learn: Why passkeys and physical security keys are the biggest security upgrade most households haven't made yet. How to choose and safely use a password manager (and why \"just remember your passwords\" quietly stopped working years ago). The account settings, device habits, and network policies that actually reduce risk (and the ones that don't). How to build a personal household security checklist, so good habits don't get abandoned. What to do if the worst happens: a clear, step-by-step response plan. How to help aging parents or other vulnerable loved ones, as well as a research finding that may surprise you about when to start. Nobody is 100% fraud-proof. This book won't promise otherwise. But the person who accepts that, and puts a few smart layers of protection in place, is far safer than the person who's simply confident it won't happen to them.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceslo0s4VdkhgUeXVJ_F8FcQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb"
+  "reviews_n": 63,
+  "description": "Cybercrime is exploding. According to the FBI, Americans lost more than $20 billion to cybercrime in 2025. In 2015, it was just over $1 billion. A near 20-fold increase in just a decade. And there’s no sign that the growth is slowing down, as the tools available to criminals get more and more powerful each year. Most books about cybersecurity are written for an audience of IT professionals. This one isn't. This book is written for individuals and families who want to keep themselves and their loved ones safe. This book focuses on the small number of policies that make the biggest difference, in the same way a good financial plan focuses on a few decisions that matter, not hundreds that don't. In this book, you'll learn: Why passkeys and physical security keys are the biggest security upgrade most households haven't made yet. How to choose and safely use a password manager (and why \"just remember your passwords\" quietly stopped working years ago). The account settings, device habits, and network policies that actually reduce risk (and the ones that don't). How to build a personal household security checklist, so good habits don't get abandoned. What to do if the worst happens: a clear, step-by-step response plan. How to help aging parents or other vulnerable loved ones, as well as a research finding that may surprise you about when to start. Nobody is 100% fraud-proof. This book won't promise otherwise. But the person who accepts that, and puts a few smart layers of protection in place, is far safer than the person who's simply confident it won't happen to them.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceNhRJtbsupmSaejjKEiJQ_g')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb"
  },
  {
   "asin": "B0HQYKRX11",
   "title": "Household Cybersecurity version One: Protect your family, devices, and your privacy everyd",
-  "bsr": null,
+  "bsr": 763292,
   "rating": null,
   "price": 5.99,
   "pub_date": "2026-11-09",
   "pages": 174,
   "publisher": null,
-  "cats": [],
+  "cats": [
+   [
+    70,
+    "Computerized Home & Entertainment"
+   ],
+   [
+    84,
+    "Interactive & Multimedia Technology"
+   ],
+   [
+    23588,
+    "Computers & Technology (Books)"
+   ]
+  ],
   "free_promo": false,
   "reviews_n": null,
   "description": "Protect Your Family, Finances, and Digital Life from Today's Cyber Threats Cybercrime is no longer just a problem for businesses and governments. Every household connected to the internet is a potential target. From phishing emails and fraudulent text messages to social engineering attacks, identity theft, deepfakes, and AI-generated scams, cybercriminals are using increasingly sophisticated tactics to exploit trust and steal personal information. In Household Cybersecurity: Get Protected from Social Engineering and AI Scams , cybersecurity professional and educator Adebayo B. Cole shares practical, easy-to-understand strategies that help individuals and families stay safe in an increasingly connected world. Drawing on decades of experience in information technology, cybersecurity, and training, he translates complex security concepts into real-world guidance anyone can follow. Inside this book, you'll learn how to: ✔ Recognize and avoid phishing, smishing, vishing, and social engineering attacks ✔ Identify AI-powered scams, deepfakes, and voice-cloning fraud ✔ Create strong passwords and use Multi-Factor Authentication effectively ✔ Protect children, seniors, and vulnerable family members online ✔ Secure smartphones, home Wi-Fi networks, and smart home devices ✔ Safeguard your finances from identity theft and online fraud ✔ Respond quickly and effectively if you become the victim of a scam ✔ Build a cybersecurity-aware culture within your household [Manuscript Word] Written for both technical and non-technical readers, this practical guide provides real-world examples, actionable checklists, and proven cybersecurity habits that can be implemented immediately. Whether you're a parent, student, professional, retiree, or anyone who uses the internet, this book will empowe"
@@ -43,7 +56,7 @@
  {
   "asin": "B0F1MPLJG4",
   "title": "Cybersecurity for Beginners: 10+ Easy Ways to Hack Proof your Digital Life, Protect Your P",
-  "bsr": 193095,
+  "bsr": 228096,
   "rating": 4.7,
   "price": 0.99,
   "pub_date": "2025-03-16",
@@ -55,7 +68,7 @@
     "Encryption"
    ],
    [
-    11,
+    10,
     "Viruses & Malware"
    ],
    [
@@ -70,7 +83,7 @@
  {
   "asin": "B09BK9J9NF",
   "title": "CYBERSECURITY BASICS: CYBER ATTACKS, NETWORK SECURITY, AND THREAT PREVENTION",
-  "bsr": 928757,
+  "bsr": 1996603,
   "rating": 4.7,
   "price": 6.99,
   "pub_date": "2021-07-29",
@@ -78,26 +91,26 @@
   "publisher": null,
   "cats": [
    [
-    99,
+    291,
     "Viruses & Malware"
    ],
    [
-    189,
+    399,
     "Computer Viruses"
    ],
    [
-    215,
+    668,
     "Online Safety & Piracy"
    ]
   ],
   "free_promo": false,
   "reviews_n": 16,
-  "description": "Are you confident in your safety in cyberspace? Take this chance to learn about cybersecurity, because the criminals hiding behind the screen are ready to strike—and you won’t see them coming! If you have felt exposed online, then this book is for you. In this book, I take you on a journey and show you how you are exposed in the cyberworld. Together, we will learn about the fundamentals of cybersecurity and discover the tools that hackers use to invade your privacy, steal your information, and hold you at ransom. In this book, you will learn how hackers use malicious software to monitor your activity online and exploit vulnerabilities to gain unwanted access to your computers. This book is meant for the ordinary person who wants to know how they can protect themselves online. By using examples of: People who have been victims of phishing attacks, People who have been victims of ransomware attacks, and People who have recovered from cyber attacks you will learn about the measures you can take to protect yourself online. Specifically, we discuss how to be safe when browsing the internet, how to protect your data from unauthorized access and modification, as well as how to keep your networks secure. It doesn’t matter if you are a teenager, a working parent, a business person, or a senior citizen. Everyone is at risk, but anyone can be cyber secure. Finally, in this book you will learn how to be cyber-resilient and recover from cyberattacks. You have the power to protect yourself, so grab the chance now and begin your journey toward cybersecurity.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstancepAiZUWhBwwChgE33p8D8yA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amaz"
+  "description": "Are you confident in your safety in cyberspace? Take this chance to learn about cybersecurity, because the criminals hiding behind the screen are ready to strike—and you won’t see them coming! If you have felt exposed online, then this book is for you. In this book, I take you on a journey and show you how you are exposed in the cyberworld. Together, we will learn about the fundamentals of cybersecurity and discover the tools that hackers use to invade your privacy, steal your information, and hold you at ransom. In this book, you will learn how hackers use malicious software to monitor your activity online and exploit vulnerabilities to gain unwanted access to your computers. This book is meant for the ordinary person who wants to know how they can protect themselves online. By using examples of: People who have been victims of phishing attacks, People who have been victims of ransomware attacks, and People who have recovered from cyber attacks you will learn about the measures you can take to protect yourself online. Specifically, we discuss how to be safe when browsing the internet, how to protect your data from unauthorized access and modification, as well as how to keep your networks secure. It doesn’t matter if you are a teenager, a working parent, a business person, or a senior citizen. Everyone is at risk, but anyone can be cyber secure. Finally, in this book you will learn how to be cyber-resilient and recover from cyberattacks. You have the power to protect yourself, so grab the chance now and begin your journey toward cybersecurity.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceXLuX6K4W2HJGLVrHMFeKoA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amaz"
  },
  {
   "asin": "B0G49TK86T",
   "title": "CYBERSECURITY FOR BEGINNERS MADE EASY: Protect Your Data, Privacy, and Devices - A Complet",
-  "bsr": 1353062,
+  "bsr": 999227,
   "rating": 4.6,
   "price": 0.99,
   "pub_date": "2025-11-27",
@@ -105,15 +118,15 @@
   "publisher": null,
   "cats": [
    [
-    196,
+    145,
     "Internet & Networking"
    ],
    [
-    294,
+    217,
     "Internet & Networking Computer Hardware"
    ],
    [
-    550,
+    379,
     "Computer Networks, Protocols & APIs"
    ]
   ],
@@ -122,96 +135,90 @@
   "description": "In a world where every click can open a door to danger, understanding cybersecurity is no longer optional — it’s essential. Whether you want to safeguard your personal data, protect your family online, or explore a future career in security, this guide is designed to walk you through the digital landscape with clarity and confidence. Worried about online threats? Unsure where to start with cybersecurity? Looking for a guide that explains everything without overwhelming jargon? You’re not alone. Every day, thousands of cybersecurity incidents target individuals, businesses, and everyday devices. The good news? You can protect yourself — and it’s far simpler than you think. This book breaks down complex concepts into practical, beginner-friendly steps so you can build real security skills from the ground up. Inside this guide, you will discover: Clear, easy-to-understand foundational cybersecurity concepts to build a solid knowledge base How hackers exploit human behavior — and the simple techniques you can use to stop them in their tracks The 10 most effective ways to avoid scams on social media without giving up the online activities you enjoy How to create strong, safe passwords for all your accounts without forgetting them Essential browser, smartphone, and social media security settings to strengthen your defenses in minutes Valuable insights into cybersecurity careers, including practical guidance on certifications, job roles, and market demand A concise crash course on the ethical and legal aspects of cybersecurity How to help your organization build a culture of security and stay ahead of emerging risks A look into the future: AI, cyber trends, and the evolving threat landscape Even if you don’t consider yourself \"tech-savvy,\" you’ll be amazed by how quickly you c"
  },
  {
-  "asin": "B0HGS4TJ1Z",
-  "title": "Cybersecurity for Beginners: Protect Your Accounts, Devices, Data,Privacy from Online Thre",
-  "bsr": null,
-  "rating": 4.7,
-  "price": 5.99,
-  "pub_date": "2026-08-27",
-  "pages": 155,
-  "publisher": null,
-  "cats": [],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Every day, people use phones, computers, tablets, websites, apps, email, social media, and online services to communicate, shop, learn, work, store important information, and stay connected. But with this convenience comes a growing number of risks that can be difficult to recognize. Fake messages can look completely genuine, suspicious links can appear harmless, and dishonest people can use clever tricks to persuade you to reveal information you intended to keep private. A stolen password can give someone access to more than one account, while an unsafe download can create problems for an entire device. Even ordinary habits, such as using the same password everywhere, ignoring software updates, connecting to unfamiliar networks, or sharing too much information online, can create opportunities for unwanted access. The problem is that many people assume they are safe simply because they have never experienced a serious online incident. Others believe that staying protected requires advanced technical knowledge, expensive software, or complicated computer skills. In reality, many risks can be reduced by understanding common warning signs and developing simple, consistent habits. The challenge is knowing what to look for, what actions to take, and how to respond calmly when something seems suspicious. Cybersecurity for Beginners provides a practical and easy-to-understand guide for building stronger digital safety habits. Instead of overwhelming you with complicated technical language, this book explains important concepts in a clear and beginner-friendly way. You will learn how everyday threats work, why certain situations are risky, and what simple steps can help you make safer decisions. From creating stronger passwords and protecting accounts to recognizing suspicious "
- },
- {
-  "asin": "B0FQ5Y2H8X",
-  "title": "Decrypting Cybersecurity: A Guide for Beginners and Beyond",
-  "bsr": 582877,
-  "rating": 4.7,
-  "price": 0.99,
-  "pub_date": "2025-09-08",
-  "pages": 126,
+  "asin": "B0HJP1XKNS",
+  "title": "Cybersecurity for Beginners: A Practical Guide to Protecting Your Devices, Accounts, Priva",
+  "bsr": 1766136,
+  "rating": 3.0,
+  "price": 7.67,
+  "pub_date": "2026-09-13",
+  "pages": 374,
   "publisher": null,
   "cats": [
    [
-    388,
-    "Security & Encryption"
+    245,
+    "Viruses & Malware"
    ],
    [
-    952,
-    "Tech Culture & Computer Literacy"
+    408,
+    "Computer Viruses"
    ],
    [
-    1769,
-    "Computer Science"
+    564,
+    "Online Safety & Piracy"
    ]
   ],
   "free_promo": false,
   "reviews_n": null,
-  "description": "In an age where our lives are increasingly connected to the digital world, cybersecurity is no longer a niche topic. Decrypting Cybersecurity: A Guide for Beginners and Beyond is designed to be your guide through the complex, ever-evolving landscape of digital security. Whether you are a student taking your first steps into technology, a working professional curious about online safety, or someone seeking to strengthen your organization's defences, this book is tailored for you. This book serves as both an entry point and a roadmap. It introduces core principles such as data protection, network security, and endpoint defence, while gradually expanding into topics like threat intelligence, vulnerability management, governance frameworks, and incident response. Each chapter balances conceptual clarity with real-world applicability, ensuring that readers not only learn the \"what\" but also the \"why\" and \"how\" behind cybersecurity practices. You don’t need to be a tech expert to benefit from this book. You just need curiosity, a willingness to learn, and the desire to stay safe in an increasingly digital world. Written for students, IT professionals, business leaders, and anyone committed to building a resilient digital presence, this book avoids unnecessary jargon while maintaining technical accuracy.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstance28NQVeo7Lj1hgJ5NE76KWQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none"
- },
- {
-  "asin": "B0H8R6JVHH",
-  "title": "Cybersecurity Essentials: A Practical Guide to Digital Safety, Online Privacy, Network Sec",
-  "bsr": 3766374,
-  "rating": 5.0,
-  "price": 2.99,
-  "pub_date": "2026-07-14",
-  "pages": 191,
-  "publisher": null,
-  "cats": [
-   [
-    1364647,
-    "Nonfiction"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "The central focus is a glowing digital shield containing a subtle padlock icon, symbolizing protection and trust. Surround the shield with abstract network lines, binary code, circuit-board patterns, and holographic data streams to represent cybersecurity and digital defense.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancebGiJjY_MhKfM_Q5EBUu0Hw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_0',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_label__2ydKL{margin-bottom:5px}._tell-amazon-desktop_style_alert_type__34m2d{display:none}._tell-amazon-desktop_style_tell_amazon_freeform_text__"
+  "description": "Protect your digital life without needing to become a cybersecurity expert. Every day, your devices, online accounts, personal information, Wi-Fi networks, and financial activities are exposed to risks such as phishing, scams, malware, ransomware, identity theft, account takeovers, and data breaches. The good news is that effective cybersecurity does not require advanced technical knowledge. Cybersecurity for Beginners: A Practical Guide to Protecting Your Devices, Accounts, Privacy, Networks, and Data provides a clear, practical introduction to the security habits and protections that matter most in everyday life. Written for beginners and non-technical readers, this book explains cybersecurity in straightforward language and shows you how to reduce risk step by step. You will learn how to secure computers, smartphones, and tablets; create stronger passwords; use password managers, multi-factor authentication, security keys, and passkeys; recognize phishing and social-engineering attacks; protect your privacy; secure home Wi-Fi; use public networks more safely; protect important files and backups; and respond effectively when something goes wrong. You will also discover how modern scams use urgency, impersonation, fake websites, QR codes, AI-generated voices, fraudulent investment offers, and compromised accounts to manipulate victims and how independent verification can help you avoid them. Inside this practical guide, you will learn how to: Protect computers, smartphones, tablets, and connected devices Create strong, unique passwords and use password managers safely Strengthen important accounts with MFA, security keys, and passkeys Recognize phishing emails, scam texts, fake websites, and social-engineering tactics Protect your privacy, personal information, and dig"
  },
  {
   "asin": "B0G6Z7TDSZ",
   "title": "Cybersecurity Made Simple: Protect Yourself from Hackers, Scams, Malware & Digital Threats",
-  "bsr": 2762394,
-  "rating": 4.4,
+  "bsr": 972225,
+  "rating": 5.0,
   "price": 3.69,
   "pub_date": "2025-12-15",
   "pages": 208,
   "publisher": null,
   "cats": [
    [
-    453,
+    112,
     "Viruses & Malware"
    ],
    [
-    688,
+    215,
     "Computer Viruses"
    ],
    [
-    1039,
+    261,
     "Online Safety & Piracy"
    ]
   ],
   "free_promo": false,
   "reviews_n": null,
-  "description": "Are you one click away from being hacked? Every day, millions of ordinary people lose money, data, and privacy to cybercriminals — not because they were careless, but because nobody ever taught them how to stay safe online. Cybersecurity Made Simple breaks down complex security concepts into clear, easy-to-understand language designed for beginners and non-technical readers. No jargon. No fear tactics. Just real-world awareness and practical protection. Inside this book, you'll learn: How hackers think and how attacks actually happen The most common online scams and how to spot them instantly How to secure smartphones, computers, Wi-Fi, and online accounts Safe password habits, 2FA, and account protection explained simply How to avoid phishing emails, fake calls, and social engineering tricks Practical steps to stay safe while shopping, banking, and using social media Everyday cyber hygiene habits that dramatically reduce your risk Whether you're a student, professional, parent, freelancer, or everyday internet user, this guide will give you the confidence to recognize danger and make safer decisions online. Cybersecurity isn't about fear — it's about awareness, habits, and smart choices. By the end of this book, protecting your digital life will feel as natural as locking your door before leaving home.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstancexEsO06j7_T1gtD9G7iJt3w')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-whit"
+  "description": "Are you one click away from being hacked? Every day, millions of ordinary people lose money, data, and privacy to cybercriminals — not because they were careless, but because nobody ever taught them how to stay safe online. Cybersecurity Made Simple breaks down complex security concepts into clear, easy-to-understand language designed for beginners and non-technical readers. No jargon. No fear tactics. Just real-world awareness and practical protection. Inside this book, you'll learn: How hackers think and how attacks actually happen The most common online scams and how to spot them instantly How to secure smartphones, computers, Wi-Fi, and online accounts Safe password habits, 2FA, and account protection explained simply How to avoid phishing emails, fake calls, and social engineering tricks Practical steps to stay safe while shopping, banking, and using social media Everyday cyber hygiene habits that dramatically reduce your risk Whether you're a student, professional, parent, freelancer, or everyday internet user, this guide will give you the confidence to recognize danger and make safer decisions online. Cybersecurity isn't about fear — it's about awareness, habits, and smart choices. By the end of this book, protecting your digital life will feel as natural as locking your door before leaving home.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceq9s2KEg-yDF4SZwXB4mHnw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-whit"
+ },
+ {
+  "asin": "B07C9HN4NT",
+  "title": "Cybersecurity: The Ultimate Beginners Guide To Learn And Understand Cybersecurity Measures",
+  "bsr": 5655554,
+  "rating": 3.7,
+  "price": 2.99,
+  "pub_date": "2018-03-27",
+  "pages": 44,
+  "publisher": null,
+  "cats": [
+   [
+    1557,
+    "Encryption"
+   ],
+   [
+    2590,
+    "Web Encryption"
+   ],
+   [
+    2715,
+    "Online Safety & Piracy"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 22,
+  "description": "★ ★ Buy the Paperback version of this book, and get the Kindle eBOOK version for FREE ★ ★ Each week it seems that some major corporation or another is having serious issues thanks to the leaks of some malicious hacker. Hearing stories like this can make it seem difficult, if not impossible for individuals and smaller organizations to ensure their own cybersecurity to keep their own information private; after all, if the big guys can’t manage, then it can be hard to see the point. This defeatist attitude is just what the criminals want, however, and the truth of the matter is there is plenty you can do to improve your cybersecurity, right now. If you like the sound of that, then The Ultimate Beginners Guide to Learn and Understand Cybersecurity Measures Effectively is the book you have been waiting for. While everyone knows that they need to exhibit some level of caution when interacting with the online world, with the bounds of technology changing all the time, this can be easier said than done. Luckily, this is where this book comes in to discuss the types of cybersecurity you should care about and how to put them to use for you in a way that is proven to be effective in both the short and the long-term. So, what are you waiting for? Take control of your technological future and buy this book today. Inside you will find Easy ways to identify potential security threats at a glance. Top cyber threats and how to stop them in their tracks. Ways to put the world’s crippling shortage of cybersecurity professional to work for you. Tips for ensuring your personal cybersecurity is up to snuff. Special considerations to keep in mind when keeping your smart devices secure. And more…  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardIns"
  },
  {
   "asin": "B0DV3HTB1C",
   "title": "Cybersecurity Essentials: A Comprehensive Guide to Personal Cybersecurity, Scams, Hacking,",
-  "bsr": 1851036,
+  "bsr": 1903492,
   "rating": 4.6,
   "price": 9.99,
   "pub_date": "2025-01-25",
@@ -219,20 +226,47 @@
   "publisher": null,
   "cats": [
    [
-    611,
+    627,
     "Online Safety & Piracy"
    ],
    [
-    1025,
+    1035,
     "Computer Hacking"
    ],
    [
-    1414,
+    1502,
     "Privacy & Online Safety"
    ]
   ],
   "free_promo": false,
   "reviews_n": 42,
   "description": "Are you truly safe online? Learn how to protect yourself from scams, hacks, and cybercrime in today’s digital world. With cyber threats growing more sophisticated every day, Cybersecurity Essentials delivers a clear, beginner-friendly guide to understanding online risks and defending against them. Whether you're curious about hacking, concerned about digital privacy, or want to keep your loved ones safe from cybercrime, this book gives you the tools and confidence to take control of your cybersecurity. What you'll discover inside: ✅ How to recognize and avoid phishing attacks, scams, and identity theft. ✅ Proven strategies for protecting your personal data and securing your devices. ✅ Tools to defend against hackers, malware, and vulnerabilities in your digital life. ✅ Online safety tips tailored for seniors and other vulnerable users. ✅ An inside look at the dark web—what it is, how it works, and how to stay away from its dangers. ✅ Practical, up-to-date methods to stay one step ahead of modern cybercriminal tactics. Written by cybersecurity expert Sebastian Fairfax , who began his journey in the 1990s exploring hacking communities, this essential guide combines real-world insights with practical steps to help anyone—from complete beginners to tech-savvy readers become more secure online. Who is this book for? 🔐 Everyday users looking to protect their privacy and data. 🔐 Students and beginners eager to understand cybersecurity fundamentals. 🔐 Parents, seniors, and families who want to browse the web safely. 🔐 Anyone curious about hacking, the dark web, and the evolving digital landscape. Take action now -don’t wait to become a victim. With the right knowledge, you don’t need to live in fear of cybercrime. Cybersecurity Essentials gives you everything you need to feel s"
+ },
+ {
+  "asin": "B0DZL5JZC1",
+  "title": "Cybersecurity for Beginners: How to Protect Your Data, Devices, and Digital Identity: A St",
+  "bsr": 3866920,
+  "rating": 4.7,
+  "price": 2.99,
+  "pub_date": "2025-03-05",
+  "pages": 180,
+  "publisher": null,
+  "cats": [
+   [
+    956,
+    "Encryption"
+   ],
+   [
+    1591,
+    "Web Encryption"
+   ],
+   [
+    1684,
+    "Online Safety & Piracy"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "In today's world, where almost everything is done online, your personal data and digital identity are constantly at risk. With cyber threats evolving at an alarming rate, it's more crucial than ever to learn how to protect yourself. Cybersecurity for Beginners: How to Protect Your Data, Devices, and Digital Identity is your essential step-by-step guide to mastering online security and ensuring that your digital life stays safe and secure. This book is designed for those who are just starting their journey into the world of cybersecurity. Whether you’re managing sensitive information for your personal life or safeguarding your business, you'll discover clear and practical advice that anyone can follow. From learning how to create strong passwords and setting up two-factor authentication, to understanding the basics of malware and phishing attacks, this guide covers everything you need to know to defend yourself against cyber threats. Packed with easy-to-understand explanations, real-world examples, and actionable steps, Cybersecurity for Beginners empowers you to: Understand the latest threats and how they can compromise your privacy. Safeguard your devices and online accounts with simple, effective practices. Implement powerful password management strategies. Recognize phishing scams and how to avoid them. Protect your sensitive information on social media and in emails. Secure your Wi-Fi network and stay safe on public networks. Take proactive steps to secure your data, devices, and identity. Don’t wait until it’s too late! Start protecting your digital life today, and gain peace of mind knowing you have the tools and knowledge to stay secure online.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancenPExZDbSrSudk6Buh"
  }
 ]
