@@ -2,7 +2,7 @@
  {
   "asin": "B0FPKRYLXT",
   "title": "America Obscura: An Explorer's Guide to the Hidden Wonders of the United States",
-  "bsr": 19991,
+  "bsr": 54720,
   "rating": 4.5,
   "price": 14.99,
   "pub_date": "2026-11-10",
@@ -10,26 +10,26 @@
   "publisher": "Ten Speed Press",
   "cats": [
    [
-    1,
+    2,
     "US Travel Guides"
    ],
    [
-    3,
+    17,
     "U.S. Regional Travel"
    ],
    [
-    6,
+    24,
     "United States History (Books)"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 25,
-  "description": "NATIONAL BESTSELLER • America Obscura , the follow-up to the #1 New York Times bestseller Atlas Obscura , is a road trip into the hidden heart of America—a love letter to the strange, fantastic, and beautiful corners of the United States. America Obscura takes readers on a journey that stretches from shore to shore, in search of the country’s folk rituals and roadside museums, its outsider artists and eccentric prophets, its forgotten dreamers and improbable visionaries who help shape the landscape every day. Equal parts travel companion and cultural almanac, this is the definitive field guide to America’s hidden marvels. Start in Alaska, where the whimsical 185-foot “Dr. Seuss House” stacks story upon story into the clouds, and watch the moon-driven bore tide of Turnagain Arm roll in like a liquid wall for sub-arctic surfers. Head south to Colorado to visit the Frozen Dead Guy Days Festival, and then drift across the Great Plains to tour the world’s largest collection of marbles in Nebraska. In New York, meet a ghostly white deer herd that roams a decommissioned nuclear weapons repository, and in Arizona, dine at a pizza shop that also hosts concerts on a 6,000-pipe Wurlitzer organ. With hundreds of breathtaking photographs, maps, and sample road trips, America Obscura is a vividly illustrated cabinet of curiosities from the award-winning chroniclers of the world’s hidden wonders. Pack your bags and prepare to be delighted and disoriented, pulled out of the familiar, and dropped into the astonishing as you become re-enchanted with this endlessly curious and surprising country.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancehIq4fpVurQFyfNhQUaGWOQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_"
+  "reviews_n": 29,
+  "description": "NATIONAL BESTSELLER • America Obscura , the follow-up to the #1 New York Times bestseller Atlas Obscura , is a road trip into the hidden heart of America—a love letter to the strange, fantastic, and beautiful corners of the United States. America Obscura takes readers on a journey that stretches from shore to shore, in search of the country’s folk rituals and roadside museums, its outsider artists and eccentric prophets, its forgotten dreamers and improbable visionaries who help shape the landscape every day. Equal parts travel companion and cultural almanac, this is the definitive field guide to America’s hidden marvels. Start in Alaska, where the whimsical 185-foot “Dr. Seuss House” stacks story upon story into the clouds, and watch the moon-driven bore tide of Turnagain Arm roll in like a liquid wall for sub-arctic surfers. Head south to Colorado to visit the Frozen Dead Guy Days Festival, and then drift across the Great Plains to tour the world’s largest collection of marbles in Nebraska. In New York, meet a ghostly white deer herd that roams a decommissioned nuclear weapons repository, and in Arizona, dine at a pizza shop that also hosts concerts on a 6,000-pipe Wurlitzer organ. With hundreds of breathtaking photographs, maps, and sample road trips, America Obscura is a vividly illustrated cabinet of curiosities from the award-winning chroniclers of the world’s hidden wonders. Pack your bags and prepare to be delighted and disoriented, pulled out of the familiar, and dropped into the astonishing as you become re-enchanted with this endlessly curious and surprising country.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancePXT-Eq1dAFw3TyfOQId-ZQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_"
  },
  {
   "asin": "B07NMPWY5X",
   "title": "Atlas Obscura, 2nd Edition: An Explorer's Guide to the World's Hidden Wonders",
-  "bsr": 63674,
+  "bsr": 74595,
   "rating": 4.8,
   "price": 18.99,
   "pub_date": "2019-10-15",
@@ -45,80 +45,126 @@
     "Turkmenistan Travel Guides"
    ],
    [
-    3,
-    "Antarctica Travel Guides"
+    2,
+    "Atlases (Books)"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 2444,
+  "reviews_n": 2445,
   "description": "The bestselling book that celebrates wonder all around the world and in our backyards, now in an updated second edition with more than 120 brand-new destinations to explore, new city guides, and a full-color gatefold map. “A wanderlust-whetting cabinet of curiosities on paper.” — The New York Times Inspiring equal parts wonder and wanderlust, Atlas Obscura is a phenomenon of a travel book that shot to the top of bestseller lists when it was first published and changed the way we think about the world, expanding our sense of how strange and marvelous it really is. This second edition takes readers to even more curious and unusual destinations and includes two very special features: twelve city guides, covering Berlin, Budapest, Buenos Aires, Cairo, London, Los Angeles, Mexico City, Moscow, New York City, Paris, Shanghai, and Tokyo. Plus a foldout map with a dream itinerary for the ultimate around-the-world road trip. More a cabinet of curiosities than traditional guidebook, Atlas Obscura revels in the unexpected, the overlooked, the bizarre, and the mysterious. Here are natural wonders, like the dazzling glowworm caves in New Zealand, or a baobob tree in South Africa so large it has a pub inside where 15 people can sit and drink comfortably. Architectural marvels, including the M. C. Escher–like stepwells in India. Mind-boggling events, like the Baby-Jumping Festival in Spain—and no, it’s not the babies doing the jumping, but masked men dressed as devils who vault over rows of squirming infants. Every page gets to the very core of why humans want to travel in the first place: to be delighted and disoriented, uprooted from the familiar and amazed by the new. With its compelling descriptions, hundreds of photographs, surprising charts, maps for every region of the world, a"
  },
  {
   "asin": "B0CR93BBF1",
   "title": "Atlas Obscura: Wild Life: An Explorer's Guide to the World's Living Wonders",
-  "bsr": 23471,
+  "bsr": 77235,
   "rating": 4.8,
-  "price": 3.99,
+  "price": 18.99,
   "pub_date": "2024-09-17",
   "pages": 464,
   "publisher": "Workman Publishing Company",
   "cats": [
    [
-    5,
+    17,
     "Curiosities & Wonders"
    ],
    [
-    7,
+    22,
     "Adventure Travel"
    ],
    [
-    12,
+    38,
     "Biological Science of Animals"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 316,
-  "description": "From the bestselling authors of Atlas Obscura and Gastro Obscura comes a nature book like no other—a dazzling, over-the-top collection of the world's most extraordinary wild species that takes you to all seven continents and beyond. It's more than a field guide–it's an adventure. * National Bestseller * Named a Best New Book by BookRiot, New York Post and more * Named a Best White Elephant Gift Under $30 by Taste of Home. From the curious minds of Atlas Obscura, authors of #1 New York Times bestselling Atlas Obscura and Gastro Obscura , comes an unputdownable celebration of the world's living wonders. Learn how dung beetles navigate by the stars, and trees communicate through their roots. Meet one of the strongest animals in the world: the puny peacock mantis shrimp. Pay your respects to a 44,000 year old shrub, float along flying rivers, and explore a garbage dump overseen by endangered storks. Examine old examples of bird song notation written on sheet music. Also, first person interviews: hear from a honey hunter and his avian partners, a scientist working to find the world's only ocean-dwelling insects, and an offshore radio DJ who is at the heart of the local fishing community. Featuring over 500 extraordinary plants, animals, and natural phenomena, with illustrations and photos on every page, the book takes readers around the globe—from Antarctic deserts to lush jungles, and into the deepest fathoms of the ocean and the hearts of our densest cities. Teeming with detail and wildly entertaining, Wild Life reinvigorates our sense of wonder, awe and amazement about the incredible creatures we share our planet with.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstance0dkqT33CR2k2PLzP_2qnPQ')('mark', 'bb')} if(window.ue"
+  "reviews_n": 317,
+  "description": "From the bestselling authors of Atlas Obscura and Gastro Obscura comes a nature book like no other—a dazzling, over-the-top collection of the world's most extraordinary wild species that takes you to all seven continents and beyond. It's more than a field guide–it's an adventure. * National Bestseller * Named a Best New Book by BookRiot, New York Post and more * Named a Best White Elephant Gift Under $30 by Taste of Home. From the curious minds of Atlas Obscura, authors of #1 New York Times bestselling Atlas Obscura and Gastro Obscura , comes an unputdownable celebration of the world's living wonders. Learn how dung beetles navigate by the stars, and trees communicate through their roots. Meet one of the strongest animals in the world: the puny peacock mantis shrimp. Pay your respects to a 44,000 year old shrub, float along flying rivers, and explore a garbage dump overseen by endangered storks. Examine old examples of bird song notation written on sheet music. Also, first person interviews: hear from a honey hunter and his avian partners, a scientist working to find the world's only ocean-dwelling insects, and an offshore radio DJ who is at the heart of the local fishing community. Featuring over 500 extraordinary plants, animals, and natural phenomena, with illustrations and photos on every page, the book takes readers around the globe—from Antarctic deserts to lush jungles, and into the deepest fathoms of the ocean and the hearts of our densest cities. Teeming with detail and wildly entertaining, Wild Life reinvigorates our sense of wonder, awe and amazement about the incredible creatures we share our planet with.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstancei64pALKWys2QvCFkjmZSbg')('mark', 'bb')} if(window.ue"
  },
  {
-  "asin": "B0H1YL6MWC",
-  "title": "The Midnight Curse (Terra Obscura Book 3)",
-  "bsr": null,
-  "rating": null,
-  "price": 4.99,
-  "pub_date": "2026-05-15",
-  "pages": 146,
+  "asin": "B0FBT5BF9V",
+  "title": "Restoration Obscura's Field Guide to the Night: Uncovering the History Hidden in the Darkn",
+  "bsr": 2385283,
+  "rating": 4.6,
+  "price": 6.99,
+  "pub_date": "2025-06-04",
+  "pages": 370,
   "publisher": null,
-  "cats": [],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Every Friday at midnight, something crosses the fields of Boa Esperança farm. Three people have seen it. Three people are dead. When anthropologist Ana Cavalcante arrives at the remote colonial estate deep in the Brazilian cerrado, she expects superstition. She finds silence — the kind that entire towns practice together, the kind with a shape and a history. The local priest keeps an archive he has never opened for anyone. The nearest city doesn't talk about the Drummond family. And Helena Drummond, the estate's last heir, hired Ana before the next Friday comes. What begins as a folklore investigation becomes an excavation of buried violence. The legend of the Brazil's Headless Mule, a specter of fire and dread rooted in centuries of rural terror — did not arise from nothing. Someone built it. Someone is using it. And the three cardiac deaths that the police filed as natural causes are anything but. Ana has learned, across two cases, that rational explanations and the inexplicable are not opposites. They coexist. They feed each other. In Goiás, she will find the most complete version of that truth yet — a 19th-century archive that documents real murders, a living man who knows exactly what he is doing, and a 1847 parish record describing something that crossed these same fields long before any Drummond ever arrived. She confirms the rational explanation on a Thursday. She goes to the fields on Friday anyway. She remembers everything. That is the worst part. The Midnight Curse is the third book in the Terra Obscura series — Brazilian Gothic Horror rooted in authentic folklore, atmospheric rural settings, and the growing conviction of one scientist that some things resist every category she was trained to use. For readers of Mexican Gothic , Mexican Gothic , The House in "
- },
- {
-  "asin": "B08LQ35DKQ",
-  "title": "Unseeing Empire: Photography, Representation, South Asian America (a Camera Obscura book)",
-  "bsr": null,
-  "rating": 4.5,
-  "price": 31.2,
-  "pub_date": "2020-10-26",
-  "pages": 288,
-  "publisher": "Duke University Press Books",
   "cats": [
    [
-    726,
-    "Photography Criticism & Essays (Books)"
+    2362,
+    "Conservation"
    ],
    [
-    1061,
-    "Asian American Studies"
+    7026,
+    "Environmentalism"
    ],
    [
-    86706,
-    "World History (Books)"
+    11770,
+    "Nature & Ecology"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 25,
-  "description": "In Unseeing Empire Bakirathi Mani examines how empire continues to haunt South Asian American visual cultures. Weaving close readings of fine art together with archival research and ethnographic fieldwork at museums and galleries across South Asia and North America, Mani outlines the visual and affective relationships between South Asian diasporic artists, their photographic work, and their viewers. She notes that the desire for South Asian Americans to see visual representations of themselves is rooted in the use of photography as a form of colonial documentation and surveillance. She examines fine art photography by South Asian diasporic artists who employ aesthetic strategies such as duplication and alteration that run counter to viewers' demands for greater visibility. These works fail to deliver on viewers' desires to see themselves, producing instead feelings of alienation, estrangement, and loss. These feelings, Mani contends, allow viewers to question their own visibility as South Asian Americans in U.S. public culture and to reflect on their desires to be represented.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstanceYZboMth4aonbhjtQ9OZZ-A')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__"
+  "reviews_n": 5,
+  "description": "Restoration Obscura’s Field Guide to the Night Uncovering the History Hidden in Darkness What if night wasn’t just something we endure, but something that shaped us? From the creator of the Restoration Obscura podcast and website, this is not your typical field guide. It doesn’t chart trails or list constellations. Instead, it uncovers the forgotten history and enduring cultural power of darkness itself. Historian and photographer John Bulmer takes readers on a journey through the shadows, exploring wartime blackouts, Cold War watchposts, ancestral fears, lost stars, and the unseen labor that keeps the world turning while it sleeps. Restoration Obscura’s Field Guide to the Night reveals what we have buried beneath the glow of modern life, and what still survives when the lights go out. Blending narrative history, folklore, cultural analysis, and science, Bulmer shows how darkness has shaped human behavior, belief, and resilience across time. From ancient myths and childhood warnings to surveillance towers and vanishing constellations, night emerges not as emptiness, but as a force that shaped our stories, our choices, and our survival. Spanning topics from lighthouse keepers and numbers stations to auroras, power outages, and the rise of artificial light, this book also confronts the growing impact of light pollution. It explores how the spread of artificial light has changed our relationship with nature and obscured the deeper meanings once found in darkness. This is part historical investigation, part cultural reflection. A field guide not to the stars above, but to what happens when we remember what it means to live without constant illumination. Whether you are a historian, a skywatcher, or someone who still feels wonder in the dark, this book invites you to redisco"
+ },
+ {
+  "asin": "B0HQ5RMH9W",
+  "title": "Ida ao inferno e volta (O fulgor do jade) (Portuguese Edition)",
+  "bsr": null,
+  "rating": 4.5,
+  "price": 3.49,
+  "pub_date": "2026-12-02",
+  "pages": 85,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": 29,
+  "description": "Esta não é apenas uma história de amor... No México que crescia entre a modernidade, a repressão política e preconceitos arraigados, Nicté, uma jovem e bela mulher indígena, foge de um destino que não escolheu e conhece Fernando, um homem perdido, excessivo e contraditório, tão vulnerável quanto violento, tão apaixonado quanto autodestrutivo. Entre eles surge um vínculo intenso, incômodo e profundamente humano, arrasado pelo desejo, pelo medo, pela desigualdade e pela violência, em uma cidade que se aproxima de um de seus episódios mais sombrios: o 2 de outubro de 1968, em Tlatelolco . O erotismo, longe de ser uma fuga, torna-se um terreno perigoso... entre amor visceral, sexo, discriminação, traição e morte, este romance se aprofunda na coisificação do corpo feminino, no racismo cotidiano e normalizado, na brutalidade do poder e na fragilidade do amor em tempos de caos e terror. Com uma prosa crua e direta, sem adornos pretensiosos e desnecessários, Ida ao inferno e volta mistura erotismo explícito literário, romance obscuro, ficção histórica e crítica social para narrar uma história em que ninguém sai ileso, em que cada escolha tem um preço. Porque, às vezes, o inferno não está embaixo, mas em volta... Aviso : contém cenas sexuais explícitas, violência e temas sensíveis. Leitura exclusiva para adultos.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstancedcOgaP32_iMI-AyOB3P5bA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-whi"
+ },
+ {
+  "asin": "B0D9HKVRGM",
+  "title": "Atlas Obscura, 2nd Edition: An Explorer's Guide to the World's Hidden Wonders",
+  "bsr": null,
+  "rating": 4.8,
+  "price": null,
+  "pub_date": "2025-03-25",
+  "pages": null,
+  "publisher": "Workman Publishing Company",
+  "cats": [
+   [
+    2,
+    "Atlases (Books)"
+   ],
+   [
+    6,
+    "General Travel Reference"
+   ],
+   [
+    15,
+    "Adventure Travel (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 2445,
+  "description": "Discover wonder. “A wanderlust-whetting cabinet of curiosities on paper.”— New York Times Inspiring equal parts wonder and wanderlust, Atlas Obscura is a phenomenon of a travel book that shot to the top of bestseller lists when it was first published and changed the way we think about the world, expanding our sense of how strange and marvelous it really is. This second edition takes readers to even more curious and unusual destinations, with more than 100 new places and two very special features: twelve city guides, covering Berlin, Budapest, Buenos Aires, Cairo, London, Los Angeles, Mexico City, Moscow, New York City, Paris, Shanghai, and Tokyo. Plus a foldout map with a dream itinerary for the ultimate around-the-world road trip. More a cabinet of curiosities than traditional guidebook, Atlas Obscura revels in the unexpected, the overlooked, the bizarre, and the mysterious. Here are natural wonders, like the dazzling glowworm caves in New Zealand, or a baobob tree in South Africa so large it has a pub inside where 15 people can sit and drink comfortably. Architectural marvels, including the M. C. Escher–like stepwells in India. Mind-boggling events, like the Baby-Jumping Festival in Spain—and no, it’s not the babies doing the jumping, but masked men dressed as devils who vault over rows of squirming infants. Every page gets to the very core of why humans want to travel in the first place: to be delighted and disoriented, uprooted from the familiar and amazed by the new. With its compelling descriptions and maps for every region of the world, to new city guides, it is a book you can open anywhere and be transported. But proceed with caution: It’s almost impossible not to turn to the next entry, and the next, and the next.  if(window.mix_csa){window.mix_csa('[cel_widget"
+ },
+ {
+  "asin": "B0HT4K4YDQ",
+  "title": "In Obscura The ABCs Part II",
+  "bsr": null,
+  "rating": null,
+  "price": 16.95,
+  "pub_date": "2026-11-25",
+  "pages": 240,
+  "publisher": null,
+  "cats": [
+   [
+    795,
+    "US Presidents"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Book Description Like Rome, In Obscura II is the place where all roads lead. At its center looms CIA headquarters, where Theroux spent more than two decades. With its open highways and secret shortcuts, In Obscura II connects readers to targeting operations against a high-profile Iranian, to the perils of National Geographic fieldwork in Egypt, counterintelligence intrigues and diplomatic parties in the haunted wood of Washington DC, and a back to a literary childhood in Boston (\"A is for Art\"). This outwardly simple alphabet book resembles George Perec's Life: A User's Manual in the way its seemingly unrelated chapters (\"K is for Kennedys,\" \"O is for Operations,\" \"W is for Washington Lobbyists\") connect through puzzles and allusions, thus weaving a covert layer of hidden stories underneath. They reveal the world of intelligence links to American academia, the financial and chemical ties between Greek shipping profits, CIA operations, and the Robert F. Kennedy assassination, and what cable TV documentaries get wrong about espionage. The secrets unfold in the bright humorous style of In Obscura I: Adventures in the World of Intelligence described by critics as \"wonderful,\" \"blunt and bracing,\" and praised for its \"good cheer and utter lack of grandiosity.\"  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceKsqt1POhiiB_ruCHHiSusQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-col"
  }
 ]

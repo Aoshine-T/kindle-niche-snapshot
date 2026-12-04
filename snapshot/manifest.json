@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-04T02:44:23Z",
+ "generated_at": "2026-12-04T02:46:59Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 52,
- "elapsed_seconds": 839,
+ "requests": 60,
+ "elapsed_seconds": 995,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 5,
-   "requests": 52,
-   "seconds": 839
+   "words": 6,
+   "requests": 60,
+   "seconds": 995
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,8 @@
   "right-broke",
   "ai-agents",
   "ai-industry",
-  "less-useful"
+  "less-useful",
+  "america-obscura"
  ],
  "stopped": null,
  "card_index": {
@@ -96,7 +97,7 @@
   },
   "america-obscura": {
    "keyword": "america obscura",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
@@ -966,8 +967,8 @@
   "cards/ai-side-hustles/competitors.json": "73e2a4d9937a12c2ab60bcde2c7524c3b9dd29949a6cd12e365a783ab1608df5",
   "cards/air-fryer/card.md": "03d9edc29cca33bfc8c6f2f4e59154e9eae4704541342c193f5bb3abe42800b2",
   "cards/air-fryer/competitors.json": "9cb582098ea6749448c652f765589c8b4c171266913cd2698bb566acbac0864e",
-  "cards/america-obscura/card.md": "e5692849176f3f377a97591623607ec4402450593ab57cc4fb34fd9b43ae2101",
-  "cards/america-obscura/competitors.json": "f3efa286a4108ddffbdd783aca8033c4d455f26f31f0a35efddc969215225e39",
+  "cards/america-obscura/card.md": "b1677a2e062fcf03bf26d25994600a925d2679d3385e3d1eb8e2256734a78eae",
+  "cards/america-obscura/competitors.json": "a114e8f327f2487984231dfaf423289694efa667c7dac5c4277bce29cbb05714",
   "cards/anxiety-relief/card.md": "8af9aeab33147c648bedf83ad95f67f590d2a1e63477dc4072a5846202778138",
   "cards/anxiety-relief/competitors.json": "845e8a44c32764733d8875b16bf1128a737c4a1ddca36c07a2832432a4ceecfe",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
@@ -1388,17 +1389,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [
-  {
-   "slug": "america-obscura",
-   "keyword": "america obscura",
-   "position": 1,
-   "eta_date": "2026-12-04"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-04",
-  "used": 52,
+  "used": 60,
   "limit": 240
  }
 }
