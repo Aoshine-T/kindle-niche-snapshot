@@ -16,22 +16,89 @@
  {
   "asin": "B0FNBWRTRH",
   "title": "Manufacturing AI: Building the Data Foundation for the Next Industrial Revolution",
-  "bsr": null,
+  "bsr": 891455,
   "rating": 5.0,
-  "price": null,
-  "pub_date": null,
-  "pages": null,
+  "price": 9.99,
+  "pub_date": "2025-08-21",
+  "pages": 306,
   "publisher": null,
-  "cats": null,
-  "free_promo": null,
+  "cats": [
+   [
+    111,
+    "Manufacturing Engineering"
+   ],
+   [
+    139,
+    "Robotic Engineering"
+   ],
+   [
+    207,
+    "Industrial Manufacturing"
+   ]
+  ],
+  "free_promo": false,
   "reviews_n": 6,
-  "description": "Turn Manufacturing Data into a Scalable Competitive Advantage Factories create massive amounts of data from IoT sensors, MES, SCADA, quality systems, supply chain, maintenance, and others. Yet most organizations can’t turn it into decisions fast enough. The result is reactive firefighting and AI pilots that stall. The Unified Manufacturing Data Architecture (UMDA) is a practical framework built for industry, not adapted from IT. It shows you how to handle real-time streams, integrate legacy systems, enforce security, and scale AI across sites. What you’ll learn Design Common Data Models (CDMs) that unify complex, multi-system data Use edge federation for low-latency, on-site decisions Build a Unified Data Layer (UDL) that powers analytics and LLMs Apply data contracts for quality, security, and compliance Deploy Edge Intelligence Hubs and agentic AI/LLM routing Connect digital threads/twins to real-time operations Potential outcomes when UMDA is implemented well Identify failure patterns earlier and plan maintenance proactively Catch quality drift in real time and reduce scrap/rework Synchronize planning with live constraints for fewer schedule breaks Shorten time-to-value by standardizing data and integrations Share proven improvements across sites with less friction Who it’s for: Plant leaders, manufacturing engineers, OT/IT architects, data/AI teams, and executives driving Industry 4.0. Stop drowning in data. Build an AI-ready architecture that anticipates, adapts, and continuously improves by turning information into measurable results.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancenMGI6rYTOv9L5vhGweA4GA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_0',{wb: 1})} ._tell-amazon-"
+  "description": "Turn Manufacturing Data into a Scalable Competitive Advantage Factories create massive amounts of data from IoT sensors, MES, SCADA, quality systems, supply chain, maintenance, and others. Yet most organizations can’t turn it into decisions fast enough. The result is reactive firefighting and AI pilots that stall. The Unified Manufacturing Data Architecture (UMDA) is a practical framework built for industry, not adapted from IT. It shows you how to handle real-time streams, integrate legacy systems, enforce security, and scale AI across sites. What you’ll learn Design Common Data Models (CDMs) that unify complex, multi-system data Use edge federation for low-latency, on-site decisions Build a Unified Data Layer (UDL) that powers analytics and LLMs Apply data contracts for quality, security, and compliance Deploy Edge Intelligence Hubs and agentic AI/LLM routing Connect digital threads/twins to real-time operations Potential outcomes when UMDA is implemented well Identify failure patterns earlier and plan maintenance proactively Catch quality drift in real time and reduce scrap/rework Synchronize planning with live constraints for fewer schedule breaks Shorten time-to-value by standardizing data and integrations Share proven improvements across sites with less friction Who it’s for: Plant leaders, manufacturing engineers, OT/IT architects, data/AI teams, and executives driving Industry 4.0. Stop drowning in data. Build an AI-ready architecture that anticipates, adapts, and continuously improves by turning information into measurable results.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceFNH1iybtvppwEQyu1l-MYA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-"
+ },
+ {
+  "asin": "B0H8892B2R",
+  "title": "Applied AI for Industrial Operations: Generative AI, Digital Twins, BIM, Predictive Mainte",
+  "bsr": 1838322,
+  "rating": 4.6,
+  "price": 2.99,
+  "pub_date": "2026-07-09",
+  "pages": 440,
+  "publisher": null,
+  "cats": [
+   [
+    144,
+    "Industrial Production Engineering"
+   ],
+   [
+    289,
+    "Six Sigma Quality Management"
+   ],
+   [
+    400,
+    "Industrial Production & Management"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "AI is moving from dashboards into job sites, plants, facilities, and capital projects. Applied AI for Industrial Operations is a practical guide for engineering leaders who need to use generative AI in real work: RFPs, vendor proposals, BIM readiness, MEP coordination, digital twins, predictive maintenance, SCADA and IoT reports, Lean Six Sigma bottlenecks, safety, QA/QC, change orders, and executive handover. Written for civil engineers, construction managers, mechanical engineers, maintenance leaders, industrial engineers, plant managers, and operations executives, this book shows how to turn field notes, OEM manuals, sensor data, site constraints, and project disputes into clear decisions and defensible operating documents. Inside, you will learn how to use AI to: Build go/no-go feasibility triage for complex industrial projects. Draft stronger scopes of work, RFPs, vendor questions, and proposal audits. Assess BIM and digital twin readiness before expensive implementation. Translate SCADA, IoT, and maintenance signals into executive risk reports. Improve predictive maintenance, commissioning, QA/QC, safety, and ESG tracking. Use Lean Six Sigma thinking to identify bottlenecks, downtime, waste, and layout constraints. Defend margins with clearer change orders, RACI matrices, RFIs, and handover documents. This is not a programming book. It is a field-focused operating manual for professionals who manage physical systems, vendors, crews, equipment, infrastructure, and risk. If your work sits at the intersection of engineering, operations, construction, manufacturing, maintenance, and executive decision-making, this book gives you a practical AI playbook for becoming the kind of leader modern industrial organizations need: an operations architect.  if(window.mix_csa){wi"
+ },
+ {
+  "asin": "B084TJL5HV",
+  "title": "Industrial AI: Applications with Sustainable Performance (Business and Management)",
+  "bsr": 3015784,
+  "rating": 3.8,
+  "price": 130.06,
+  "pub_date": "2020-02-07",
+  "pages": 186,
+  "publisher": "Springer",
+  "cats": [
+   [
+    658,
+    "Production & Operations"
+   ],
+   [
+    1255,
+    "Business Production & Operations"
+   ],
+   [
+    4370,
+    "General Technology & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 7,
+  "description": "This book introduces Industrial AI in multiple dimensions. Industrial AI is a systematic discipline which focuses on developing, validating and deploying various machine learning algorithms for industrial applications with sustainable performance. Combined with the state-of-the-art sensing, communication and big data analytics platforms, a systematic Industrial AI methodology will allow integration of physical systems with computational models. The concept of Industrial AI is in infancy stage and may encompass the collective use of technologies such as Internet of Things, Cyber-Physical Systems and Big Data Analytics under the Industry 4.0 initiative where embedded computing devices, smart objects and the physical environment interact with each other to reach intended goals. A broad range of Industries including automotive, aerospace, healthcare, semiconductors, energy, transportation, mining, construction, and industrial automation could harness the power of Industrial AI to gain insights into the invisible relationship of the operation conditions and further use that insight to optimize their uptime, productivity and efficiency of their operations. In terms of predictive maintenance, Industrial AI can detect incipient changes in the system and predict the remains useful life and further to optimize maintenance tasks to avoid disruption to operations.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceE8DpNXtmbzyCitWUWB16AA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:va"
  },
  {
   "asin": "B0HJ6SHPQ8",
   "title": "Claude AI for Trading and Investing: A Trader’s Playbook for Claude and Claude Code — Sess",
   "bsr": 101856,
-  "rating": 4.8,
+  "rating": 4.7,
   "price": 7.99,
   "pub_date": "2026-09-08",
   "pages": 261,
@@ -51,118 +118,112 @@
    ]
   ],
   "free_promo": false,
-  "reviews_n": 11,
+  "reviews_n": 15,
   "description": "It’s 8:40 AM. You have fourteen tabs open and twenty minutes to decide on a trade. Four charts. Your broker platform. An economic calendar. A news site you don’t trust. Two videos from last night you never finished. A spreadsheet you meant to update in March. Someone’s Discord, then someone else’s. A blog post about the euro. And a trading journal with eleven entries, the last one from a Tuesday four months ago. You don’t have an information problem. You have no process — and more information has never once built one. Here is the part nobody says out loud. Nothing on that screen knows anything about you. Now add one tab that does. It knows your two instruments. It knows your contract size and your $300 daily loss limit. It knows you add to losers on a Friday afternoon. You drop last month’s trades in, and ninety seconds later there is a table — your result per setup, your win rate, and how wide the error bar around that number really is. Underneath it, something you never asked for: 11 of your 14 worst trades came after 2:00 PM. That is what Claude AI is for a trader. Not a crystal ball. A fast, patient helper that has read everything you have ever written about your own trading, and never once gets bored of it. What you will build: A desk that knows your rules. Instructions, projects, and a rules file, set up once, so you stop retyping your trading plan every morning. A session brief that writes itself while the kettle boils. Four markets, four clocks, fifteen minutes on a Sunday. A chart review that admits what it is not sure about , instead of handing you a horoscope. A sizing check that catches a misplaced decimal before your broker does — futures, forex, crypto and gold, one formula. A trading journal that survives week three and tells you what your edge actually i"
  },
  {
   "asin": "B0HBTYBHQ8",
   "title": "Obsolete: The AI Industry’s Trillion Dollar Race to Replace Us—and How to Stop It",
   "bsr": null,
-  "rating": 4.2,
+  "rating": 4.3,
   "price": 9.99,
   "pub_date": "2026-09-29",
   "pages": 553,
   "publisher": null,
   "cats": [],
   "free_promo": false,
-  "reviews_n": 15,
+  "reviews_n": 18,
   "description": "A FINANCIAL TIMES BEST ECONOMICS BOOK OF 2026 “Brilliant” — Fast Company “One of the smartest thinkers there is on how, exactly, to conceptualize the technology's risks for humanity” — Vox “The very best piece of writing about [AI] . . . the definitive account of the project to replace all valuable human labor with machines.” —Greg Conti, Chronicles of Higher Education Is AI a bubble or humanity’s last invention? An existing harm or an existential threat? Obsolete cuts through the hype and false binaries to answer all the AI questions you have, while raising some you probably aren’t prepared for. The richest companies in history are racing to build a machine that replaces human labor— all of it . And, as this provocative new book insists, the only surefire way they won’t succeed is if we stop them. Many today don’t get further than seeing AI as a boondoggle—a new shiny object for techno-capitalists to sink their cash into as we barrel toward climate disaster. Obsolete takes those concerns seriously, but implores us to keep our eye on the ball: the attempt to render you obsolete . The scale of their project has no real precedent. What we think of as big—the Gilded Age monopolies, the Manhattan Project, the Apollo program—doesn’t even come close to capturing its size. Almost none of us wants this vast transformation to succeed. Yet we’re letting it proceed virtually unabated. Why? Because we don’t know it’s happening, we don’t believe it will work, or we don’t think we can stop it. Obsolete takes on all three. AI expert and journalist Garrison Lovely’s debut is a refreshing reset on an AI debate in which basically everyone is getting some big things wrong. With deep access to top researchers, advocates, and industry insiders, Obsolete offers a new way to think about the t"
  },
  {
-  "asin": "B0H8892B2R",
-  "title": "Applied AI for Industrial Operations: Generative AI, Digital Twins, BIM, Predictive Mainte",
-  "bsr": null,
+  "asin": "B0HCZLZFBY",
+  "title": "AI AND INDUSTRY 4.0 IN MECHATRONICS: Intelligent Systems, Cyber-Physical Architectures, an",
+  "bsr": 368506,
   "rating": null,
-  "price": null,
-  "pub_date": null,
-  "pages": null,
+  "price": 8.0,
+  "pub_date": "2026-08-05",
+  "pages": 179,
   "publisher": null,
-  "cats": null,
-  "free_promo": null,
+  "cats": [
+   [
+    24,
+    "Industrial Technology"
+   ],
+   [
+    100,
+    "Industrial Technology (Books)"
+   ]
+  ],
+  "free_promo": false,
   "reviews_n": null,
-  "description": "AI is moving from dashboards into job sites, plants, facilities, and capital projects. Applied AI for Industrial Operations is a practical guide for engineering leaders who need to use generative AI in real work: RFPs, vendor proposals, BIM readiness, MEP coordination, digital twins, predictive maintenance, SCADA and IoT reports, Lean Six Sigma bottlenecks, safety, QA/QC, change orders, and executive handover. Written for civil engineers, construction managers, mechanical engineers, maintenance leaders, industrial engineers, plant managers, and operations executives, this book shows how to turn field notes, OEM manuals, sensor data, site constraints, and project disputes into clear decisions and defensible operating documents. Inside, you will learn how to use AI to: Build go/no-go feasibility triage for complex industrial projects. Draft stronger scopes of work, RFPs, vendor questions, and proposal audits. Assess BIM and digital twin readiness before expensive implementation. Translate SCADA, IoT, and maintenance signals into executive risk reports. Improve predictive maintenance, commissioning, QA/QC, safety, and ESG tracking. Use Lean Six Sigma thinking to identify bottlenecks, downtime, waste, and layout constraints. Defend margins with clearer change orders, RACI matrices, RFIs, and handover documents. This is not a programming book. It is a field-focused operating manual for professionals who manage physical systems, vendors, crews, equipment, infrastructure, and risk. If your work sits at the intersection of engineering, operations, construction, manufacturing, maintenance, and executive decision-making, this book gives you a practical AI playbook for becoming the kind of leader modern industrial organizations need: an operations architect.  if(window.mix_csa){wi"
+  "description": "The fourth industrial revolution has redrawn the boundaries of what mechanical, electrical, and software engineers are expected to know. A factory floor in the mid-twentieth century relied on hydraulics, relays, and human judgement; a factory floor today relies on networked sensors, embedded intelligence, digital twins, and machine learning models that anticipate failure before it happens. Mechatronics, the discipline born from the marriage of mechanics and electronics, has always been the natural home for this convergence — and Industry 4.0, in turn, has given mechatronics a new vocabulary, a new toolkit, and a new sense of urgency. This book, AI and Industry 4.0 in Mechatronics: Intelligent Systems, Cyber-Physical Architectures, and the Future of Smart Manufacturing, was written to give students, practising engineers, and researchers a single, coherent account of how artificial intelligence and the broader Industry 4.0 movement are reshaping mechatronic design, control, and operation. It is organised to be read cover to cover as a semester-length course, or consulted chapter by chapter as a reference by professionals who need a rigorous but accessible treatment of a specific topic — from smart sensors and industrial IoT architectures to reinforcement-learning-based control, digital twins, predictive maintenance, additive manufacturing, and industrial cybersecurity. Three convictions shaped the writing of this book. First, that AI in mechatronics cannot be taught in the abstract; every algorithm and architecture is presented alongside the physical systems — actuators, sensors, robots, production lines — that it ultimately serves. Second, that engineers need both breadth and depth: breadth to see how sensing, communication, computation, and control fit together as a sys"
  },
  {
   "asin": "B0GDXXMFPL",
   "title": "AI in Manufacturing: A Pragmatic Guide to Industrial Artificial Intelligence (Manufacturin",
-  "bsr": null,
-  "rating": null,
-  "price": null,
-  "pub_date": null,
-  "pages": null,
+  "bsr": 1535556,
+  "rating": 5.0,
+  "price": 8.99,
+  "pub_date": "2026-01-04",
+  "pages": 72,
   "publisher": null,
-  "cats": null,
-  "free_promo": null,
+  "cats": [
+   [
+    205,
+    "Manufacturing Industry"
+   ],
+   [
+    429,
+    "Business Production & Operations"
+   ],
+   [
+    513,
+    "Manufacturing Industry (Books)"
+   ]
+  ],
+  "free_promo": false,
   "reviews_n": null,
-  "description": "Most manufacturing problems are not caused by machines. They are caused by decisions made without visibility. Artificial Intelligence is no longer a future concept. It is already a practical tool — but most factories fail to implement it correctly. Not because of technology. Because of complexity, poor data, and lack of a clear approach. This book shows how AI actually works in real production environments. No hype. No unrealistic promises. No theory without application. Only practical logic from the shop floor. Inside this book, you will learn how to: Identify where AI truly adds value in manufacturing Structure and prepare production data correctly Integrate AI with MES, ERP, and existing systems Implement AI step by step without disrupting operations Avoid the most common mistakes companies make Manage the human side of AI adoption Build stable and scalable intelligent production systems This is not a book written from outside the factory. It is written from inside it. Based on real experience, real constraints, and real decisions. If you are a: Production Manager Planner Engineer Operations Leader This book will help you understand how to move from idea to execution. AI will not replace your production system. But it will expose everything your current system cannot see. Start using it the right way.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstancezoay4lDBZs31JywZQBFyuw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-whi"
+  "description": "Most manufacturing problems are not caused by machines. They are caused by decisions made without visibility. Artificial Intelligence is no longer a future concept. It is already a practical tool — but most factories fail to implement it correctly. Not because of technology. Because of complexity, poor data, and lack of a clear approach. This book shows how AI actually works in real production environments. No hype. No unrealistic promises. No theory without application. Only practical logic from the shop floor. Inside this book, you will learn how to: Identify where AI truly adds value in manufacturing Structure and prepare production data correctly Integrate AI with MES, ERP, and existing systems Implement AI step by step without disrupting operations Avoid the most common mistakes companies make Manage the human side of AI adoption Build stable and scalable intelligent production systems This is not a book written from outside the factory. It is written from inside it. Based on real experience, real constraints, and real decisions. If you are a: Production Manager Planner Engineer Operations Leader This book will help you understand how to move from idea to execution. AI will not replace your production system. But it will expose everything your current system cannot see. Start using it the right way.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstancen9rcMdMs8qkPqOr6tB4UNA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-whi"
+ },
+ {
+  "asin": "B0F59SQ3R8",
+  "title": "Master AI for Beginners: Develop Artificial Intelligence Basics, Understand Machine Learni",
+  "bsr": 50899,
+  "rating": 4.5,
+  "price": 0.99,
+  "pub_date": "2025-04-17",
+  "pages": 120,
+  "publisher": null,
+  "cats": [
+   [
+    2,
+    "Computers & Technology Teaching & Reference"
+   ],
+   [
+    2,
+    "Computer Literacy"
+   ],
+   [
+    2,
+    "Information Technology"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 173,
+  "description": "Master AI fundamentals in just weeks, even if you’ve never written a single line of code! Are you a non-tech professional or student eager to explore the world of AI but feeling overwhelmed by its complexity? Do you want to integrate AI in business processes but find yourself lost in technical jargon? Are you curious about AI's potential applications but concerned about ethical implications? If you answered yes, you're in the right place. Master AI for Beginners is your comprehensive guide to understanding and applying AI, designed specifically for those without a technical background. Imagine unlocking AI's potential to enhance productivity in your business and simplify everyday tasks. This book demystifies AI, making it accessible and practical for everyone. Here's a glimpse of what you'll discover inside: The 7 foundational AI concepts every beginner should know. 5 practical applications of AI in business and daily life that you can implement right away. How to harness machine learning to improve business efficiency without the need for coding. The basics of neural networks explained simply and clearly, so you can understand their importance in AI. Ethical considerations in AI use, including privacy and bias, to ensure responsible implementation. 6 strategies for integrating AI into business processes to boost productivity and innovation. How to identify reliable AI resources and courses for continued learning and growth. The key differences between AI and machine learning and why they matter for your business. 5 future trends in AI that every professional should be aware of to stay ahead. How to use AI tools to save time and resources in your daily workflow. Real-world case studies that demonstrate AI's impact across various industries and roles. Interactive exercis"
  },
  {
   "asin": "B0HP841SFX",
   "title": "AI for Industry",
   "bsr": null,
   "rating": null,
-  "price": null,
-  "pub_date": null,
-  "pages": null,
-  "publisher": null,
-  "cats": null,
-  "free_promo": null,
-  "reviews_n": null,
-  "description": "Unlock the transformative power of Artificial Intelligence in the industrial sector with \"AI for Industry.\" This essential guide dives deep into how AI is revolutionizing manufacturing, logistics, energy, and beyond. Discover practical applications, cutting-edge technologies, and real-world case studies that demonstrate AI's ability to boost efficiency, optimize processes, enhance safety, and drive unprecedented growth. Whether you're a business leader, engineer, or technology enthusiast, this eBook provides the knowledge and insights needed to navigate the AI landscape and harness its potential for your industrial operations. Prepare to embrace the future of industry, powered by intelligent innovation.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_5\"]', '#CardInstancestA3MOd-3qajkZzAHUErDg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_5',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-deskt"
- },
- {
-  "asin": "B0CW1FX4NB",
-  "title": "Leading Lights Navigating Traditional Industries with AI: Real life lessons from building ",
-  "bsr": 1468285,
-  "rating": 4.8,
-  "price": 0.99,
-  "pub_date": "2024-04-15",
-  "pages": 207,
-  "publisher": null,
-  "cats": [
-   [
-    422,
-    "Information Management"
-   ],
-   [
-    1293,
-    "Information Management (Books)"
-   ],
-   [
-    2206,
-    "AI & Semantics"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 18,
-  "description": "What if the most successful AI transformations are happening in traditional industries—and no one's talking about the real strategies behind them? I am sharing the insider playbook for building AI teams that actually deliver results in traditional industries. Real-World AI Implementation Lessons Drawing from hands-on experience leading data science teams across Palo Alto Networks, Thomson Reuters, NHS Kingston Hospital, and Johnson Controls' $139B operation, this practical guide reveals: The Data Strategy That Actually Works How to identify the most valuable data hiding in your existing operations The framework for building data strategies that align with business objectives Why traditional industries have unique data advantages others don't Building AI Teams That Deliver Results How to recruit and retain top data science talent in traditional environments The team composition that prevents common AI project failures Why mixing domain expertise with technical skills creates breakthrough results Communicating AI to Non-Technical Stakeholders The presentation approach that gets executive buy-in consistently How to translate complex AI insights into clear business decisions Techniques for building AI literacy across your organization Leading Through AI Transformation Early warning signs when your AI initiatives aren't working The change management strategies that work in established industries How to balance innovation with operational stability and compliance Real Implementation Insights Lessons from actual AI deployments in manufacturing, healthcare, and automation How to avoid the common pitfalls that derail AI projects The step-by-step approach for scaling AI across traditional operations Perfect for: ✓ Operations executives implementing AI in established companies ✓ D"
- },
- {
-  "asin": "B084TJL5HV",
-  "title": "Industrial AI: Applications with Sustainable Performance (Business and Management)",
-  "bsr": null,
-  "rating": 3.8,
-  "price": null,
-  "pub_date": null,
-  "pages": null,
-  "publisher": null,
-  "cats": null,
-  "free_promo": null,
-  "reviews_n": 7,
-  "description": "This book introduces Industrial AI in multiple dimensions. Industrial AI is a systematic discipline which focuses on developing, validating and deploying various machine learning algorithms for industrial applications with sustainable performance. Combined with the state-of-the-art sensing, communication and big data analytics platforms, a systematic Industrial AI methodology will allow integration of physical systems with computational models. The concept of Industrial AI is in infancy stage and may encompass the collective use of technologies such as Internet of Things, Cyber-Physical Systems and Big Data Analytics under the Industry 4.0 initiative where embedded computing devices, smart objects and the physical environment interact with each other to reach intended goals. A broad range of Industries including automotive, aerospace, healthcare, semiconductors, energy, transportation, mining, construction, and industrial automation could harness the power of Industrial AI to gain insights into the invisible relationship of the operation conditions and further use that insight to optimize their uptime, productivity and efficiency of their operations. In terms of predictive maintenance, Industrial AI can detect incipient changes in the system and predict the remains useful life and further to optimize maintenance tasks to avoid disruption to operations.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstance-c5qw-wihpzk6Cu-M9HCgA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:va"
- },
- {
-  "asin": "B0HKSB8CC2",
-  "title": "AI in Manufacturing & Industry 4.0 (Flagship Edition - Volume 5): Transforming the Factory",
-  "bsr": null,
-  "rating": 5.0,
-  "price": 8.99,
-  "pub_date": "2026-09-23",
-  "pages": 361,
+  "price": 10.0,
+  "pub_date": "2026-10-25",
+  "pages": 135,
   "publisher": null,
   "cats": [],
   "free_promo": false,
-  "reviews_n": 1,
-  "description": "AI in Manufacturing & Industry 4.0 (Flagship Edition - Volume 5) By Dr. KARUNAKARAN Transforming the Factory into an Intelligent, Connected & Resilient Industrial Ecosystem The factory is becoming intelligent. Are you ready for the next industrial transformation? Manufacturing is entering a new era. Artificial intelligence, industrial data, robotics, computer vision, digital twins, automation, connected machines & intelligent supply chains are changing how products are designed, manufactured, inspected, maintained & delivered. But Industry 4.0 is not simply about installing more technology. It is about creating a manufacturing system that can sense, understand, predict, simulate, optimize, act & learn. AI in Manufacturing & Industry 4.0 — Special Edition #5 provides a practical and accessible exploration of this transformation—from the factory floor to the wider industrial ecosystem. Inside, you will explore: • How Industry 4.0 is transforming traditional manufacturing • How AI is becoming an intelligence layer across industrial operations • Industrial data, connectivity & the Industrial Internet of Things • Predictive maintenance and intelligent asset management • AI-powered quality control and computer vision • Digital twins and AI-driven simulation • Robotics, cobots & increasingly autonomous manufacturing • AI-powered process optimization • Intelligent supply chains and logistics • Energy efficiency, sustainability & green manufacturing • The changing manufacturing workforce and human–machine collaboration • Industrial cybersecurity, AI risk & operational resilience • A practical roadmap for moving from pilot projects to an intelligent factory The book also addresses an important question: How can manufacturers adopt these technologies without creating unnecessary c"
+  "reviews_n": null,
+  "description": "Unlock the transformative power of Artificial Intelligence in the industrial sector with \"AI for Industry.\" This essential guide dives deep into how AI is revolutionizing manufacturing, logistics, energy, and beyond. Discover practical applications, cutting-edge technologies, and real-world case studies that demonstrate AI's ability to boost efficiency, optimize processes, enhance safety, and drive unprecedented growth. Whether you're a business leader, engineer, or technology enthusiast, this eBook provides the knowledge and insights needed to navigate the AI landscape and harness its potential for your industrial operations. Prepare to embrace the future of industry, powered by intelligent innovation.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceslIFhaEDHTMUFRTTW3-TYA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-deskt"
  }
 ]

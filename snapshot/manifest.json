@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-03T02:53:33Z",
+ "generated_at": "2026-12-04T02:44:23Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,30 +9,28 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 88,
- "elapsed_seconds": 1404,
+ "requests": 52,
+ "elapsed_seconds": 839,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 7,
-   "requests": 88,
-   "seconds": 1404
+   "words": 5,
+   "requests": 52,
+   "seconds": 839
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "comptia-security",
-  "ham-radio",
-  "younger-forever",
-  "inner-creativity",
-  "nursing-mnemonic",
-  "household-cybersecurity",
-  "off-grid"
+  "practice-tests",
+  "right-broke",
+  "ai-agents",
+  "ai-industry",
+  "less-useful"
  ],
  "stopped": null,
  "card_index": {
@@ -74,7 +72,7 @@
   },
   "ai-agents": {
    "keyword": "ai agents",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "ai-apocalypse": {
    "keyword": "ai apocalypse",
@@ -86,7 +84,7 @@
   },
   "ai-industry": {
    "keyword": "ai industry",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
@@ -530,7 +528,7 @@
   },
   "less-useful": {
    "keyword": "less useful",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "lonely-planet": {
    "keyword": "lonely planet",
@@ -650,7 +648,7 @@
   },
   "practice-tests": {
    "keyword": "practice tests",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "prepper-survival": {
    "keyword": "prepper survival",
@@ -726,7 +724,7 @@
   },
   "right-broke": {
    "keyword": "right broke",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-04"
   },
   "right-numbers": {
    "keyword": "right numbers",
@@ -956,14 +954,14 @@
   "cards/ai-actually/competitors.json": "4fd87f9b7bc2e672fd1ffd792bffcfd41cd98fe6059421c773b2738ea0ca61ed",
   "cards/ai-agent/card.md": "ef4d3156960b77f0013dff6c4f0a66f7379615a139add0494680b11b2d778070",
   "cards/ai-agent/competitors.json": "81e237e65095d4b4440333a3d8b068db70322bee5ad9354e9e3c1079ebac1483",
-  "cards/ai-agents/card.md": "1d7294ab1221a0bfed8ea49200618632662a350a6bb6abaf54239d819dd97f1b",
-  "cards/ai-agents/competitors.json": "acd3f7794612c90979b093349eef3dee313da2eca086c7f3a090a8a7207aaca6",
+  "cards/ai-agents/card.md": "62dfe7fc2d4c4a0e6791dd49547ac60890d882159f37f1348ce26b888711f09c",
+  "cards/ai-agents/competitors.json": "895ec673f500ae8b3d07d50dead60ede0ae83e4135a7adbffacaec52631f72fc",
   "cards/ai-apocalypse/card.md": "ea1f613a732bec7e14760e16ea8e279239e60c1ba69c93902ac4199b6de359c2",
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
   "cards/ai-for-beginners/card.md": "fb1c48f1ff71f078389065ed66d7c2842a449388bf5212e54789f717234117b3",
   "cards/ai-for-beginners/competitors.json": "dd878bace08fd92f41540364c98449200ede097f740644abb53c66842352f675",
-  "cards/ai-industry/card.md": "3317cb6ef43915ff049089469fda256e348ebceafce2337afc8771feb2eccd09",
-  "cards/ai-industry/competitors.json": "73e7a28ba541b85642c08da505879587ead2cef6b719a951175da138381ead36",
+  "cards/ai-industry/card.md": "9d2a6ab8d8813009215cea6c376a0eef9de6ac8e7c78bcfb09a02cd3ef264d6f",
+  "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
   "cards/ai-side-hustles/card.md": "3641cdabea57ce245cf7023f6c524da1157670713c05ebbf518d6c5c19c191a2",
   "cards/ai-side-hustles/competitors.json": "73e2a4d9937a12c2ab60bcde2c7524c3b9dd29949a6cd12e365a783ab1608df5",
   "cards/air-fryer/card.md": "03d9edc29cca33bfc8c6f2f4e59154e9eae4704541342c193f5bb3abe42800b2",
@@ -1184,8 +1182,8 @@
   "cards/learn-hebrew/competitors.json": "117e8965bb83313cdf54ebfd218f0e299f48d2345c8c037ef206518e3ca1d687",
   "cards/less-time/card.md": "3d3cd7f2fba169440550144f7002eef4b0083d523229efe3a92b0150f49ce19d",
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
-  "cards/less-useful/card.md": "fc12f3ba7afe8fa3dc68aa4fde63f53528e4624728ec2b3c9d69717e4dac225f",
-  "cards/less-useful/competitors.json": "785dbdf77709a8ff1e1c43bf5ed47f829e765ad41a15f664863137216329fc2e",
+  "cards/less-useful/card.md": "190e85ad0ddabcf44b936b81e08c733ad4f43f213db856bb300a29c403a4358e",
+  "cards/less-useful/competitors.json": "e02bdf4de5a4bb7511a38bff862a42989bcae9fac092119ae20c6c1d9777aecb",
   "cards/lonely-planet/card.md": "20bc677e33777f07690e24f4ceaca929ab750004a16df60c8bdd81d5307d9404",
   "cards/lonely-planet/competitors.json": "71de837925745bf30c26a1460fa25f5b107f2d4108276a261902cb5b93697eb7",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
@@ -1244,8 +1242,8 @@
   "cards/potty-training/competitors.json": "3bd137b299cda3f15292985d4911d3aab4c5803a2bb0113de601abc38aed13d7",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
   "cards/practice-questions/competitors.json": "c5c798991c8587dcd8eac2b02b39c2b7ad8bd6356e7a1e194bfc92156d1027bb",
-  "cards/practice-tests/card.md": "492788d30791c06328949ab54b2f09b4baf02e853afea6ade3e95f14a42b9c56",
-  "cards/practice-tests/competitors.json": "66199b508a0e2c480a72459422f5d05201aa6849064286507ac48d41c6a70b89",
+  "cards/practice-tests/card.md": "92855c9f25cb270daa0ea046f7148f68e1279404f45f2f592bc1bd23a51cdfb8",
+  "cards/practice-tests/competitors.json": "5850a184a3af61a5757880db401cf72907bddde3b5d492d94ad6d45029c4f913",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
   "cards/prompt-engineering/card.md": "32afc51e5f88cb23e2e16e6e2d663864600bb26e1bd1a64571fbac7baf500821",
@@ -1282,8 +1280,8 @@
   "cards/retirement-planning/competitors.json": "fa2da6b600f15af8e92da3e633979f4c6b30692b281ae244152ed1ef8cb556d6",
   "cards/rick-steves/card.md": "cfbf958647df664f2823d01b93b51b03345e797e61cc5fbbdb58d339b0ad1e4e",
   "cards/rick-steves/competitors.json": "a692999a920a1babc50b9fc9127fbfa6572e2e06e6c3ebd253d224f690b3cff3",
-  "cards/right-broke/card.md": "377e4447b568df595f3da26f4cbddfba714e7b6112f1bf498ba7d4e809aeab06",
-  "cards/right-broke/competitors.json": "9212ec2962d43ab2c8ea30a5b473788994a1bab590ff729076c8a8ba0e87fee4",
+  "cards/right-broke/card.md": "389e177a49c8310bcf3e914f84b0d1db37a13498c8e8e5b44105800e19264544",
+  "cards/right-broke/competitors.json": "a205ff59e4c5f856d5e78b08b49e75d5241ebd8db28b5cfb8c487b1a26572066",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
   "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
@@ -1390,10 +1388,17 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "america-obscura",
+   "keyword": "america obscura",
+   "position": 1,
+   "eta_date": "2026-12-04"
+  }
+ ],
  "budget": {
-  "date": "2026-12-03",
-  "used": 88,
+  "date": "2026-12-04",
+  "used": 52,
   "limit": 240
  }
 }
