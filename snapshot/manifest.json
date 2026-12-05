@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-05T02:43:20Z",
+ "generated_at": "2026-12-05T02:52:33Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 47,
- "elapsed_seconds": 781,
+ "requests": 74,
+ "elapsed_seconds": 1334,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 5,
-   "requests": 47,
-   "seconds": 781
+   "words": 9,
+   "requests": 74,
+   "seconds": 1334
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,11 @@
   "time-management",
   "rick-steves",
   "bambu-studio",
-  "quantum-physics"
+  "quantum-physics",
+  "self-help-author",
+  "mediterranean-diet",
+  "python-programming",
+  "public-speaking"
  ],
  "stopped": null,
  "card_index": {
@@ -568,7 +572,7 @@
   },
   "mediterranean-diet": {
    "keyword": "mediterranean diet",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "mental-health": {
    "keyword": "mental health",
@@ -664,7 +668,7 @@
   },
   "public-speaking": {
    "keyword": "public speaking",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "publishing-faster": {
    "keyword": "publishing faster",
@@ -672,7 +676,7 @@
   },
   "python-programming": {
    "keyword": "python programming",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "quantum-mechanics": {
    "keyword": "quantum mechanics",
@@ -752,7 +756,7 @@
   },
   "self-help-author": {
    "keyword": "self-help author",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "self-publishing": {
    "keyword": "self publishing",
@@ -1202,8 +1206,8 @@
   "cards/meal-prep/competitors.json": "f5c1b471dd6a8046a880788decf0074232ef8524c401c4051acfde89e9bc101b",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
-  "cards/mediterranean-diet/card.md": "5a99920a055e21bb6dcb6ccaaf594f7c0d25923f0a934767529e26ee1b54f74a",
-  "cards/mediterranean-diet/competitors.json": "dc1953a818098fce052f9e47e00f37756b04ade2b2e95068786d69bdf4639d47",
+  "cards/mediterranean-diet/card.md": "b3de05175aa9aaba0d74756343c9d0e3a5eaedd2ceb00af57096eee7458ece31",
+  "cards/mediterranean-diet/competitors.json": "b8180ccdd2150b96c2161c60d650629cfaf6ea5ac59cccaacffbf52845207583",
   "cards/mental-health/card.md": "b785d195083f1c5e28d616cb1f407c6f79cf0f5189ea7e5675eed4973ceb2cf0",
   "cards/mental-health/competitors.json": "9e8ff1471e9dfda00147fb390c338d9ae29ffcb8a4fc54f50eb766ac18d01d52",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
@@ -1250,12 +1254,12 @@
   "cards/prompt-engineering/competitors.json": "1e50f22cef1ed1e9a594502dabc1cf8458a1c163590bc37ed2fe1892518830ea",
   "cards/protect-yourself/card.md": "7b30dafa93e8d9c018acd375cdfba7ddf4c29680bf09e7e8bdb6af4879a3afe9",
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
-  "cards/public-speaking/card.md": "bffc7649b9ac4f4b28519013a4e7d6f7c667dd605d4fe66df9faf9156f78f9c4",
-  "cards/public-speaking/competitors.json": "a38ecd3d4db4e226665e4895bf3fcc5185014b60235719f19a27167e2a9a5ae0",
+  "cards/public-speaking/card.md": "1ce26d5cd3ad2d60dd67d70a034664903d9a47eb875b6f48086c6266baeaa572",
+  "cards/public-speaking/competitors.json": "76cf547b08a970ebf7a1fca34c00a2813fbf6b4a21ff60f3171d2a9e1954cd9e",
   "cards/publishing-faster/card.md": "31b75ba319eaf12950bef7f9dc3be5d0767ab61fc8feada0280eaa05cedc1824",
   "cards/publishing-faster/competitors.json": "918fad5afc8ec7139c4ba8a4fe74b44685f4868560f0d8b0392d894cedbc9e9b",
-  "cards/python-programming/card.md": "35253228f6de8c74f5642bdc708b362e0ed11a02b2c646c5dc71c9d590a4ac1b",
-  "cards/python-programming/competitors.json": "c0900e27d41e88e1bc78dcaf73b1cf878539838c40d84cfb217309a25b912800",
+  "cards/python-programming/card.md": "11608fe59723b7ba582cb200dfa683b7a70c4aa8a742e217d1b02fdd96885e6f",
+  "cards/python-programming/competitors.json": "edef737e80b78104c735923f749fd4c9a945e0518b58ad79f9fe12481ac8c25d",
   "cards/quantum-mechanics/card.md": "8138752961bd6f532162a382152ca6e61fe5c5a81dc82e747a45ab83f7893420",
   "cards/quantum-mechanics/competitors.json": "83b44e9a0a65e1a9ee6a0ff2c30d644ab407974f5c0bd0102dfcbfcabd7f480e",
   "cards/quantum-physics/card.md": "3a173b1cf7605547edd6aa081b33473756bb7938ede46b188e1392bcb9af15d2",
@@ -1294,8 +1298,8 @@
   "cards/safe-haven/competitors.json": "92003ac91cf181f7a4839f8fd632c7922f4bb6307397f38f05c9a91e6b70938d",
   "cards/scaffolding-complex/card.md": "ab2bbd27442734218d8dda732fdde337a84d11cee21f8e4d3a011dcdd274963a",
   "cards/scaffolding-complex/competitors.json": "a7771a1196c4c0a7244bf5762088c07553e563e80a7eb718a2086dd088980e76",
-  "cards/self-help-author/card.md": "3e3bea8d531f506b5e3bde913fb34d21e79132c139093126394ad9c425d25149",
-  "cards/self-help-author/competitors.json": "1530ad39cfb205a60042cdf2eedd0a4b2c5ab4b01c989e62a8300759ebe194c6",
+  "cards/self-help-author/card.md": "ac3045b79c5f24f274e420e2c8cdd9d48f6978c3a93883b459513524c623cd05",
+  "cards/self-help-author/competitors.json": "451e8e75cbb580eff145e9d6f95bc16ab11ad2bf5daf73da429d843dbe03ba01",
   "cards/self-publishing/card.md": "3015a667b37394a98a6dfd46b28a0871c6f0f17c9a754c0a7430a1f2ce339a3f",
   "cards/self-publishing/competitors.json": "b88fa206843a0c4d60d244cb63a9c510ec8b2e8263dd1b05e498df618f1a2cdc",
   "cards/show-up/card.md": "740d6e3afca3f22a280c8d84a446a5044e7d6dc79ac8248f66b87688af087b2d",
@@ -1388,35 +1392,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [
-  {
-   "slug": "self-help-author",
-   "keyword": "self-help author",
-   "position": 1,
-   "eta_date": "2026-12-05"
-  },
-  {
-   "slug": "mediterranean-diet",
-   "keyword": "mediterranean diet",
-   "position": 2,
-   "eta_date": "2026-12-05"
-  },
-  {
-   "slug": "python-programming",
-   "keyword": "python programming",
-   "position": 3,
-   "eta_date": "2026-12-05"
-  },
-  {
-   "slug": "public-speaking",
-   "keyword": "public speaking",
-   "position": 4,
-   "eta_date": "2026-12-05"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-05",
-  "used": 47,
+  "used": 74,
   "limit": 240
  }
 }
