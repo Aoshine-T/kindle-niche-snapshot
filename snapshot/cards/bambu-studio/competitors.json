@@ -2,7 +2,7 @@
  {
   "asin": "B0HKDP6RBG",
   "title": "Bambu Studio Complete User Guide for Beginners: Why Your Screen Never Matches the Tutorial",
-  "bsr": 45478,
+  "bsr": 40124,
   "rating": 4.5,
   "price": 9.99,
   "pub_date": "2026-09-19",
@@ -15,11 +15,11 @@
    ],
    [
     1,
-    "Manufacturing Engineering"
+    "Machinery Engineering"
    ],
    [
-    2,
-    "3D Printing Books"
+    1,
+    "Manufacturing Engineering"
    ]
   ],
   "free_promo": false,
@@ -29,7 +29,7 @@
  {
   "asin": "B0HFKX1FYM",
   "title": "THE COMPLETE BAMBU STUDIO GUIDE FOR BEGINNERS: Easy Step-by-Step Instructions to Slice Mod",
-  "bsr": 264054,
+  "bsr": 239755,
   "rating": 5.0,
   "price": 4.99,
   "pub_date": "2026-08-17",
@@ -37,15 +37,15 @@
   "publisher": null,
   "cats": [
    [
-    15,
+    13,
     "Manufacturing Engineering"
    ],
    [
-    23,
+    31,
     "Craft & Hobby Models"
    ],
    [
-    73,
+    80,
     "3D Printing Books"
    ]
   ],
@@ -56,7 +56,7 @@
  {
   "asin": "B0GMHR9YYS",
   "title": "Bambu Studio Mastery Guide: Beginner’s Blueprint for Perfect 3D Prints",
-  "bsr": 1336922,
+  "bsr": 1613522,
   "rating": 4.5,
   "price": 5.99,
   "pub_date": "2026-02-09",
@@ -64,16 +64,16 @@
   "publisher": null,
   "cats": [
    [
-    289,
+    375,
     "3D Graphic Design"
    ],
    [
-    469,
-    "3D Printing Books"
+    585,
+    "Design & Graphics Software Books"
    ],
    [
-    471,
-    "Design & Graphics Software Books"
+    593,
+    "3D Printing Books"
    ]
   ],
   "free_promo": false,
@@ -83,7 +83,7 @@
  {
   "asin": "B0HFLN87X5",
   "title": "Bambu Studio for Beginners 2026-2027: A Hands-On Guide to Better Slicing, Stronger Prints,",
-  "bsr": 244426,
+  "bsr": 380657,
   "rating": 4.5,
   "price": 12.99,
   "pub_date": "2026-08-17",
@@ -91,15 +91,15 @@
   "publisher": null,
   "cats": [
    [
-    25,
-    "CAD Graphic Design Guides"
-   ],
-   [
-    39,
+    28,
     "3D Printing Books"
    ],
    [
-    59,
+    90,
+    "CAD Graphic Design Guides"
+   ],
+   [
+    119,
     "Computer Graphic Design"
    ]
   ],
@@ -110,61 +110,61 @@
  {
   "asin": "B0GX36QGKJ",
   "title": "Bambu Studio User Guide 2026: The Ultimate Illustrated Step-by-Step Manual for Beginners &",
-  "bsr": 703181,
-  "rating": 4.5,
+  "bsr": 176141,
+  "rating": 5.0,
   "price": 9.99,
   "pub_date": "2026-05-13",
   "pages": 182,
   "publisher": null,
   "cats": [
    [
-    49,
-    "Industrial Design"
-   ],
-   [
-    80,
+    8,
     "Manufacturing Engineering"
    ],
    [
-    186,
+    11,
+    "Industrial Design"
+   ],
+   [
+    42,
     "3D Printing Books"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Stop wasting expensive filament on \"spaghetti prints\" and start achieving first-layer perfection with every single click… Are you struggling with these common roadblocks? Are you frustrated by \"hidden\" advanced settings that the official wiki fails to explain clearly? Do you feel overwhelmed by the complexity of multi-color AMS workflows and purge calculations? Are you tired of community profiles from MakerWorld accidentally overwriting your carefully tuned local calibration? Author Isabelle Webster bridges the gap between hardware speed and software complexity. This guide replaces fragmented online advice with an authoritative, engineered roadmap to mastery , focusing on the \"Trinity of Presets\" and systematic troubleshooting frameworks that ensure repeatable success. Inside this, you will master: The Trinity of Presets: Master the hierarchy of Printer, Filament, and Process settings. First-Layer Perfection: Eliminate warping and bed adhesion failures for good. AMS Optimization: Slash \"printer poop\" and purge waste by up to 30% with manual tuning. MakerWorld Safety: Learn to import models without nuking your custom local profiles. Flow Dynamics Mastery: Precision calibration techniques for cleaner, sharper corners. Adaptive Layer Height: Balance museum-quality detail with rapid print speeds. Modifier Meshes: Gain localized control to strengthen parts exactly where they need it. Production Workflows: Set up high-efficiency batch printing for Etsy shops or labs. Multi-Color Painting: Turn single-part files into vibrant, professional display pieces. The Desk-Side Cheat Sheet: Essential keyboard shortcuts to slice and prepare models 2x faster. While many believe they can learn everything through scattered videos, the time lost searching for specific answers is money and fi"
+ },
+ {
+  "asin": "B0HPGLDR2Y",
+  "title": "A Beginner’s Guide to Bambu Studio: An Illustrated Step-by-Step Guide to Slicing, Filament",
+  "bsr": 519296,
+  "rating": 5.0,
+  "price": 7.99,
+  "pub_date": "2026-10-27",
+  "pages": 373,
+  "publisher": null,
+  "cats": [
+   [
+    103,
+    "3D Graphic Design"
+   ],
+   [
+    200,
+    "Computer Graphic Design"
+   ],
+   [
+    208,
+    "Industrial Engineering"
    ]
   ],
   "free_promo": false,
   "reviews_n": null,
-  "description": "Stop wasting expensive filament on \"spaghetti prints\" and start achieving first-layer perfection with every single click… Are you struggling with these common roadblocks? Are you frustrated by \"hidden\" advanced settings that the official wiki fails to explain clearly? Do you feel overwhelmed by the complexity of multi-color AMS workflows and purge calculations? Are you tired of community profiles from MakerWorld accidentally overwriting your carefully tuned local calibration? Author Isabelle Webster bridges the gap between hardware speed and software complexity. This guide replaces fragmented online advice with an authoritative, engineered roadmap to mastery , focusing on the \"Trinity of Presets\" and systematic troubleshooting frameworks that ensure repeatable success. Inside this, you will master: The Trinity of Presets: Master the hierarchy of Printer, Filament, and Process settings. First-Layer Perfection: Eliminate warping and bed adhesion failures for good. AMS Optimization: Slash \"printer poop\" and purge waste by up to 30% with manual tuning. MakerWorld Safety: Learn to import models without nuking your custom local profiles. Flow Dynamics Mastery: Precision calibration techniques for cleaner, sharper corners. Adaptive Layer Height: Balance museum-quality detail with rapid print speeds. Modifier Meshes: Gain localized control to strengthen parts exactly where they need it. Production Workflows: Set up high-efficiency batch printing for Etsy shops or labs. Multi-Color Painting: Turn single-part files into vibrant, professional display pieces. The Desk-Side Cheat Sheet: Essential keyboard shortcuts to slice and prepare models 2x faster. While many believe they can learn everything through scattered videos, the time lost searching for specific answers is money and fi"
- },
- {
-  "asin": "B0GN8YNNTV",
-  "title": "Bambu Studio Made Simple 2026: A Beginner's Step-by-Step Guide to Mastering Your Bambu Lab",
-  "bsr": 832292,
-  "rating": 3.3,
-  "price": 6.0,
-  "pub_date": "2026-02-13",
-  "pages": 129,
-  "publisher": null,
-  "cats": [
-   [
-    87,
-    "3D Graphic Design"
-   ],
-   [
-    204,
-    "3D Printing Books"
-   ],
-   [
-    221,
-    "Toymaking"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 5,
-  "description": "Unlock the full potential of your Bambu Lab 3D printer with Bambu Studio Made Simple 2026 – the gentle, beginner-friendly guide designed specifically for newcomers who feel a little intimidated by slicing software. Whether you've just unboxed your first A1, P1S, X1C, H2D, or any other Bambu Lab model, or you're upgrading to take advantage of the exciting 2026 updates, this book removes the guesswork and builds your skills one calm, reassuring step at a time. Written in a warm, patient tone, this complete handbook assumes zero prior experience. You'll start with the basics: safely downloading and installing the latest Bambu Studio (version 2.5 and beyond), navigating the clean, intuitive interface, and connecting your printer effortlessly via Wi-Fi or USB. From there, you'll progress logically through loading your first model (starting with fun classics like Benchy), choosing perfect beginner settings for PLA and other easy filaments, enabling smart features like auto-orientation and tree supports, slicing with confidence, previewing every layer to spot potential issues early, and finally sending your print with real-time monitoring. Special attention is given to the powerful new 2026 enhancements that make printing even more enjoyable and reliable: remote AMS drying control for hassle-free filament prep, optimized prime tower strategies for seamless PLA/PETG mixing, ironing on support interfaces for smoother finishes, scale-to-print-volume tools, consistent surface acceleration options, and more granular control over multi-material projects. You'll learn these advanced-yet-accessible features without jargon overload – each explained slowly with practical tips, real-life examples (like printing a custom phone stand or multi-color keychain), and gentle reminders that mist"
+  "description": "Your Bambu Lab printer is ready. Now it’s time to turn your ideas into prints you can be proud of. You’ve opened Bambu Studio, found a model you want to print, and you’re ready to begin. Then you see the settings. Layer height. Infill. Supports. Filament profiles. Build plates. Slicing. Suddenly, a simple print feels much more complicated. If you’ve ever wondered which settings to choose, why a print failed, or how to prepare a model with confidence, this book is for you. A Beginner’s Guide to Bambu Studio takes you through the 3D printing process in clear, manageable steps. From installing the software and setting up your printer to slicing a model and reviewing it before printing, you’ll learn what to do and why each step matters. As your confidence grows, you’ll discover practical ways to work with different filaments, improve your prints, use supports, and explore multicolor printing. Inside this guide, you’ll learn how to: Set up Bambu Studio on Windows or Mac and choose presets that match your printer, nozzle, and filament. Prepare for your first print by importing a model, checking its size and position, slicing it, and reviewing the result. Understand essential slicing settings , including layer height, walls, infill, and print speed. Choose and manage filament profiles while considering material compatibility, preparation, and the correct feed path. Improve first-layer adhesion and identify common causes of lifting and warping. Use normal and tree supports with a better understanding of placement, removal, and surface finish. Explore multicolor printing and AMS workflows , from assigning colors and mapping filament slots to understanding material changes and print waste. Troubleshoot common print problems , including stringing, poor adhesion, and missing detail"
  },
  {
   "asin": "B0HKWWQCPS",
   "title": "Bambu Studio Mastery for Beginners: The Complete 2026 Guide to Slicing, Filament Settings,",
-  "bsr": 493663,
+  "bsr": 867347,
   "rating": 4.5,
   "price": 5.99,
   "pub_date": "2026-09-24",
@@ -172,15 +172,15 @@
   "publisher": null,
   "cats": [
    [
-    27,
+    67,
     "Industrial Design"
    ],
    [
-    138,
+    246,
     "Industrial Design (Books)"
    ],
    [
-    177,
+    398,
     "3D Printing Books"
    ]
   ],
@@ -191,24 +191,24 @@
  {
   "asin": "B0HFNBVSCL",
   "title": "BAMBU STUDIO BEGINNER GUIDE 2026/2027: Complete Practical Handbook for First Time Users - ",
-  "bsr": 944586,
-  "rating": 5.0,
+  "bsr": 767825,
+  "rating": 4.5,
   "price": 9.99,
   "pub_date": "2026-08-18",
   "pages": 759,
   "publisher": null,
   "cats": [
    [
-    114,
-    "Manufacturing Engineering"
+    51,
+    "Industrial Manufacturing"
    ],
    [
-    197,
-    "3D Graphic Design"
-   ],
-   [
-    263,
+    51,
     "3D Printing Books"
+   ],
+   [
+    102,
+    "Manufacturing Engineering"
    ]
   ],
   "free_promo": false,
@@ -216,36 +216,36 @@
   "description": "Learn Bambu Studio Properly, From First Install to Prints You Can Rely On Bambu Studio can do far more than the printer screen lets on, but most people only ever scratch the surface because no single guide explains the whole thing clearly. Maybe you just unboxed your first machine, maybe you've been printing for a while and want to actually understand the settings you've been leaving on default, or maybe you're moving over from another slicer and need to translate what you already know. Wherever you're starting from, this book takes you through Bambu Studio in a clear, logical order — installing and connecting your printer, running your first real print, and understanding every setting well enough to control quality, strength, and print time on purpose. INSIDE THIS BOOK YOU WILL LEARN HOW TO: Install Studio cleanly on Windows, macOS, or Linux, connect any A, P, X, or H series machine, and get it back online yourself when the printer won't appear on your network Run your first print from start to finish with a real object, and learn to read a slice so you spot problems in preview before committing filament to them Understand layer height, walls, infill, and supports well enough to set strength, surface finish, and print time deliberately rather than by default Set up supports that separate cleanly, so parts come off the plate finished instead of scarred Print in multiple colors and materials with the AMS, plan color changes before you paint, and keep bleed and purge waste under control Calibrate flow, pressure advance, and temperature for each new spool using a routine you can repeat for consistent results every time Work through any print failure — stringing, warping, layer shifts, weak walls, first-layer issues — with a visual index that points you to the exact setting"
  },
  {
-  "asin": "B0HPGLDR2Y",
-  "title": "A Beginner’s Guide to Bambu Studio: An Illustrated Step-by-Step Guide to Slicing, Filament",
-  "bsr": 299170,
-  "rating": 5.0,
-  "price": 7.99,
-  "pub_date": "2026-10-27",
-  "pages": 373,
+  "asin": "B0GN8YNNTV",
+  "title": "Bambu Studio Made Simple 2026: A Beginner's Step-by-Step Guide to Mastering Your Bambu Lab",
+  "bsr": 1173609,
+  "rating": 3.3,
+  "price": 6.0,
+  "pub_date": "2026-02-13",
+  "pages": 129,
   "publisher": null,
   "cats": [
    [
-    31,
+    202,
     "3D Graphic Design"
    ],
    [
-    69,
-    "Industrial Engineering"
+    323,
+    "Toymaking"
    ],
    [
-    80,
-    "Computer Graphic Design"
+    399,
+    "3D Printing Books"
    ]
   ],
   "free_promo": false,
-  "reviews_n": null,
-  "description": "Your Bambu Lab printer is ready. Now it’s time to turn your ideas into prints you can be proud of. You’ve opened Bambu Studio, found a model you want to print, and you’re ready to begin. Then you see the settings. Layer height. Infill. Supports. Filament profiles. Build plates. Slicing. Suddenly, a simple print feels much more complicated. If you’ve ever wondered which settings to choose, why a print failed, or how to prepare a model with confidence, this book is for you. A Beginner’s Guide to Bambu Studio takes you through the 3D printing process in clear, manageable steps. From installing the software and setting up your printer to slicing a model and reviewing it before printing, you’ll learn what to do and why each step matters. As your confidence grows, you’ll discover practical ways to work with different filaments, improve your prints, use supports, and explore multicolor printing. Inside this guide, you’ll learn how to: Set up Bambu Studio on Windows or Mac and choose presets that match your printer, nozzle, and filament. Prepare for your first print by importing a model, checking its size and position, slicing it, and reviewing the result. Understand essential slicing settings , including layer height, walls, infill, and print speed. Choose and manage filament profiles while considering material compatibility, preparation, and the correct feed path. Improve first-layer adhesion and identify common causes of lifting and warping. Use normal and tree supports with a better understanding of placement, removal, and surface finish. Explore multicolor printing and AMS workflows , from assigning colors and mapping filament slots to understanding material changes and print waste. Troubleshoot common print problems , including stringing, poor adhesion, and missing detail"
+  "reviews_n": 5,
+  "description": "Unlock the full potential of your Bambu Lab 3D printer with Bambu Studio Made Simple 2026 – the gentle, beginner-friendly guide designed specifically for newcomers who feel a little intimidated by slicing software. Whether you've just unboxed your first A1, P1S, X1C, H2D, or any other Bambu Lab model, or you're upgrading to take advantage of the exciting 2026 updates, this book removes the guesswork and builds your skills one calm, reassuring step at a time. Written in a warm, patient tone, this complete handbook assumes zero prior experience. You'll start with the basics: safely downloading and installing the latest Bambu Studio (version 2.5 and beyond), navigating the clean, intuitive interface, and connecting your printer effortlessly via Wi-Fi or USB. From there, you'll progress logically through loading your first model (starting with fun classics like Benchy), choosing perfect beginner settings for PLA and other easy filaments, enabling smart features like auto-orientation and tree supports, slicing with confidence, previewing every layer to spot potential issues early, and finally sending your print with real-time monitoring. Special attention is given to the powerful new 2026 enhancements that make printing even more enjoyable and reliable: remote AMS drying control for hassle-free filament prep, optimized prime tower strategies for seamless PLA/PETG mixing, ironing on support interfaces for smoother finishes, scale-to-print-volume tools, consistent surface acceleration options, and more granular control over multi-material projects. You'll learn these advanced-yet-accessible features without jargon overload – each explained slowly with practical tips, real-life examples (like printing a custom phone stand or multi-color keychain), and gentle reminders that mist"
  },
  {
   "asin": "B0HK3HTW5Q",
   "title": "Bambu Studio and Bambu Lab P1S Combo: Fix Every Failed Multi-Color Print: A Beginner's Gui",
-  "bsr": 525717,
+  "bsr": 1172054,
   "rating": 5.0,
   "price": 12.99,
   "pub_date": "2026-09-17",
@@ -253,15 +253,15 @@
   "publisher": null,
   "cats": [
    [
-    142,
+    426,
     "Consumer Guides"
    ],
    [
-    189,
+    487,
     "3D Printing Books"
    ],
    [
-    347,
+    760,
     "Craft & Hobby Reference"
    ]
   ],

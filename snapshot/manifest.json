@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-04T02:46:59Z",
+ "generated_at": "2026-12-05T02:43:20Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,29 +9,28 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 60,
- "elapsed_seconds": 995,
+ "requests": 47,
+ "elapsed_seconds": 781,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 6,
-   "requests": 60,
-   "seconds": 995
+   "words": 5,
+   "requests": 47,
+   "seconds": 781
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "practice-tests",
-  "right-broke",
-  "ai-agents",
-  "ai-industry",
-  "less-useful",
-  "america-obscura"
+  "statistics-probability",
+  "time-management",
+  "rick-steves",
+  "bambu-studio",
+  "quantum-physics"
  ],
  "stopped": null,
  "card_index": {
@@ -125,7 +124,7 @@
   },
   "bambu-studio": {
    "keyword": "bambu studio",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "beekeeping": {
    "keyword": "beekeeping",
@@ -681,7 +680,7 @@
   },
   "quantum-physics": {
    "keyword": "quantum physics",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "quebec-french": {
    "keyword": "quebec french",
@@ -721,7 +720,7 @@
   },
   "rick-steves": {
    "keyword": "rick steves",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "right-broke": {
    "keyword": "right broke",
@@ -821,7 +820,7 @@
   },
   "statistics-probability": {
    "keyword": "statistics probability",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "stock-market": {
    "keyword": "stock market",
@@ -865,7 +864,7 @@
   },
   "time-management": {
    "keyword": "time management",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-05"
   },
   "time-traveler": {
    "keyword": "time traveler",
@@ -981,8 +980,8 @@
   "cards/ati-teas/competitors.json": "8fa5c6982ec9090f6a3e111ee8f6f78eaa00d075af7ebc5b6e5684bd398c9cd2",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
-  "cards/bambu-studio/card.md": "edb663c1a9a59aabf4ac34a79c35a5cad793434a76664fba9cc8c94a4995ca41",
-  "cards/bambu-studio/competitors.json": "18e3db6bdde2fc10dac9aa48da0e8345e8138a31539634a747e56c7acb0f5aef",
+  "cards/bambu-studio/card.md": "ea2f54195524ff84ec471a0cd8fb4031cae967df2751764784bfd4854d11c63c",
+  "cards/bambu-studio/competitors.json": "23d2cd85082c5fd62ac18b8c23f0260148ed44e96f51292f18e0718e679f1ace",
   "cards/beekeeping/card.md": "da175876cd64e23dcfdde22a5844f625505a0648820fdd897f57375bd02b342a",
   "cards/beekeeping/competitors.json": "5bb72a35878de68207a24ff52e5367a6cb15abef623ffe7d15495386b1681bb0",
   "cards/beginner-friendly-patterns/card.md": "66fd4cd4deea14dfd11e57994a492cd1c804568078133dd7e86a80867b28aee7",
@@ -1259,8 +1258,8 @@
   "cards/python-programming/competitors.json": "c0900e27d41e88e1bc78dcaf73b1cf878539838c40d84cfb217309a25b912800",
   "cards/quantum-mechanics/card.md": "8138752961bd6f532162a382152ca6e61fe5c5a81dc82e747a45ab83f7893420",
   "cards/quantum-mechanics/competitors.json": "83b44e9a0a65e1a9ee6a0ff2c30d644ab407974f5c0bd0102dfcbfcabd7f480e",
-  "cards/quantum-physics/card.md": "705b8cca738c1a7061322c35f2cbcfdbcf2f76477b9d9e4a29297c89cae509c7",
-  "cards/quantum-physics/competitors.json": "0052fd493f076cf4b6226e15fb0428968d751cd980dcd69ccff715770519a95b",
+  "cards/quantum-physics/card.md": "3a173b1cf7605547edd6aa081b33473756bb7938ede46b188e1392bcb9af15d2",
+  "cards/quantum-physics/competitors.json": "ff420bb944fca1934dd62bd07f2b3281f289f82b6ef14e9f5e07f86fa65112b8",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
@@ -1279,8 +1278,8 @@
   "cards/retirees-repatriados/competitors.json": "8c7e0c3d1def5ddc90110c007ee37bfede266c20aec51bf5ea19cf4aa844f547",
   "cards/retirement-planning/card.md": "53c784bd64a67695e87986419c30fd312e781ccffe13c2be686e623ba8c1c648",
   "cards/retirement-planning/competitors.json": "fa2da6b600f15af8e92da3e633979f4c6b30692b281ae244152ed1ef8cb556d6",
-  "cards/rick-steves/card.md": "cfbf958647df664f2823d01b93b51b03345e797e61cc5fbbdb58d339b0ad1e4e",
-  "cards/rick-steves/competitors.json": "a692999a920a1babc50b9fc9127fbfa6572e2e06e6c3ebd253d224f690b3cff3",
+  "cards/rick-steves/card.md": "2eef2bc3a4a782e60eba230a9c73275c9ba7cbbe017b140833efc57600da2fbe",
+  "cards/rick-steves/competitors.json": "2e45d648ec39786502a2a7fa7bddc93127603e0bb33dc71630eb39a794f5497d",
   "cards/right-broke/card.md": "389e177a49c8310bcf3e914f84b0d1db37a13498c8e8e5b44105800e19264544",
   "cards/right-broke/competitors.json": "a205ff59e4c5f856d5e78b08b49e75d5241ebd8db28b5cfb8c487b1a26572066",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
@@ -1329,8 +1328,8 @@
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
-  "cards/statistics-probability/card.md": "1bddd9bcaf989aae72116857286e806f9a42083e1f03a1275b6b3ab54172dffa",
-  "cards/statistics-probability/competitors.json": "85f5bb0ace2e57793aa470c909333828575f2382a7c71c0638b2f70871c60e97",
+  "cards/statistics-probability/card.md": "0d712744627cb79b6337e12bb425e4ecfb547559eaf3c598273a6b403827db49",
+  "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
   "cards/stock-market/card.md": "f2bbfcd74e088a983859e4b7cb6e68c6005a08d1f772125b88480d75fe8bc0cd",
   "cards/stock-market/competitors.json": "c512182b042595d82f4afd84d7895cf5e0e96d2be18b95981aa64b9205880d03",
   "cards/strength-training-over-50/card.md": "5b6b3a049f24a20826ad2f994b103e8a6be6706dcc5f88ab369c31d2296fdd45",
@@ -1351,8 +1350,8 @@
   "cards/test-free-law/competitors.json": "8134e8948a0ba2b66747ae72822a606117290a926eadb9854d191a56551b64e7",
   "cards/tested-advice/card.md": "1bd120acd2fe1f2ec50c37d14f5f5d65e8ddeda0cfea3c300cbb3f31b0bd2215",
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
-  "cards/time-management/card.md": "185490c3c3e2445fafef683f80d84b8f1e39b245d3706c3a4c0b0034f5b9e7da",
-  "cards/time-management/competitors.json": "dea2a90d886bcecd73d290b470783fbcd50ec81bb93ee45c1eb7eff4b8acf8b7",
+  "cards/time-management/card.md": "79d333b96e60f15956cb1efed74f32f9b17e8d1eacd065f82140161fb096c874",
+  "cards/time-management/competitors.json": "88157ad5f6415a7cf3587fc7a5b25ea2ce5a55e00caa0c753484b9f7280d90f5",
   "cards/time-traveler/card.md": "c185641b82db920f648f4ea5f8934cd52c5d3fb163f2924824482564a7868c25",
   "cards/time-traveler/competitors.json": "6f1d408424c3e0787d33c6006e7d1a6b10f375b29b87d37f1e567d278cb85c27",
   "cards/too-late/card.md": "1e8daa43dd7d8b9faaa523d0d9205b1eda7c9bfdb4c95be5110f6da7ad82eb45",
@@ -1389,10 +1388,35 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "self-help-author",
+   "keyword": "self-help author",
+   "position": 1,
+   "eta_date": "2026-12-05"
+  },
+  {
+   "slug": "mediterranean-diet",
+   "keyword": "mediterranean diet",
+   "position": 2,
+   "eta_date": "2026-12-05"
+  },
+  {
+   "slug": "python-programming",
+   "keyword": "python programming",
+   "position": 3,
+   "eta_date": "2026-12-05"
+  },
+  {
+   "slug": "public-speaking",
+   "keyword": "public speaking",
+   "position": 4,
+   "eta_date": "2026-12-05"
+  }
+ ],
  "budget": {
-  "date": "2026-12-04",
-  "used": 60,
+  "date": "2026-12-05",
+  "used": 47,
   "limit": 240
  }
 }
