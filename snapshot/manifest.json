@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-05T02:52:33Z",
+ "generated_at": "2026-12-06T02:44:44Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,32 +9,27 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 74,
- "elapsed_seconds": 1334,
+ "requests": 58,
+ "elapsed_seconds": 883,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 9,
-   "requests": 74,
-   "seconds": 1334
+   "words": 4,
+   "requests": 58,
+   "seconds": 883
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "statistics-probability",
-  "time-management",
-  "rick-steves",
-  "bambu-studio",
-  "quantum-physics",
-  "self-help-author",
-  "mediterranean-diet",
-  "python-programming",
-  "public-speaking"
+  "stress-less",
+  "passive-income",
+  "side-hustles",
+  "ai-side-hustles"
  ],
  "stopped": null,
  "card_index": {
@@ -92,7 +87,7 @@
   },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "air-fryer": {
    "keyword": "air fryer",
@@ -632,7 +627,7 @@
   },
   "passive-income": {
    "keyword": "passive income",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "patty-lyons": {
    "keyword": "patty lyons",
@@ -768,7 +763,7 @@
   },
   "side-hustles": {
    "keyword": "side hustles",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "sign-language": {
    "keyword": "sign language",
@@ -836,7 +831,7 @@
   },
   "stress-less": {
    "keyword": "stress less",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "survival-project": {
    "keyword": "survival project",
@@ -966,8 +961,8 @@
   "cards/ai-for-beginners/competitors.json": "dd878bace08fd92f41540364c98449200ede097f740644abb53c66842352f675",
   "cards/ai-industry/card.md": "9d2a6ab8d8813009215cea6c376a0eef9de6ac8e7c78bcfb09a02cd3ef264d6f",
   "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
-  "cards/ai-side-hustles/card.md": "3641cdabea57ce245cf7023f6c524da1157670713c05ebbf518d6c5c19c191a2",
-  "cards/ai-side-hustles/competitors.json": "73e2a4d9937a12c2ab60bcde2c7524c3b9dd29949a6cd12e365a783ab1608df5",
+  "cards/ai-side-hustles/card.md": "5236cb3325baecc9b6fc62670a3b87ee497d01fd961ebf39ac8ba09def29a82b",
+  "cards/ai-side-hustles/competitors.json": "6099bddccf121f90ec7298ddb74cbd473c2aaeda1b42c195d7b5813933fe682b",
   "cards/air-fryer/card.md": "03d9edc29cca33bfc8c6f2f4e59154e9eae4704541342c193f5bb3abe42800b2",
   "cards/air-fryer/competitors.json": "9cb582098ea6749448c652f765589c8b4c171266913cd2698bb566acbac0864e",
   "cards/america-obscura/card.md": "b1677a2e062fcf03bf26d25994600a925d2679d3385e3d1eb8e2256734a78eae",
@@ -1236,8 +1231,8 @@
   "cards/online-safety/competitors.json": "e4b66f9dee58858a8e0ece86ded2ea98dd99479532529baf6993f8b4f69d921f",
   "cards/out-loud/card.md": "1dd0caf30412bac6c7f1dc229d5b905ee406f7a1cbe07d161c9ac5def924e87a",
   "cards/out-loud/competitors.json": "f509e1b63f87ca4d3bc54aed3240e48bbb19f729ae159f2f6fa509b06a91a90a",
-  "cards/passive-income/card.md": "86557919cdc35f5d869e00bbd4d39449ccc589d80ee97a05cfb81dfc2e9b189c",
-  "cards/passive-income/competitors.json": "f88a8cdc6a7a733bcf2909a2e4031c6752eb89412803ef1bdafe2f771ac61ff4",
+  "cards/passive-income/card.md": "db69d19d6a9e103c84db4b60cbb14fb1e4e9007c097eb73a6373ce3e71d53176",
+  "cards/passive-income/competitors.json": "81831505501d0cea0d346ae6b774fe148fb9cef76482ec1b0209e8e6bc63c3cf",
   "cards/patty-lyons/card.md": "02bc0d6fefaf6b3df916dd03d6a4111139cbd9a2713b6cf6fbef0c738d72a8b3",
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
@@ -1304,8 +1299,8 @@
   "cards/self-publishing/competitors.json": "b88fa206843a0c4d60d244cb63a9c510ec8b2e8263dd1b05e498df618f1a2cdc",
   "cards/show-up/card.md": "740d6e3afca3f22a280c8d84a446a5044e7d6dc79ac8248f66b87688af087b2d",
   "cards/show-up/competitors.json": "4e9ef07e0c74238e462fccb565213de62a29458c2b5cbbed59a1e650f4cc6d6a",
-  "cards/side-hustles/card.md": "32038fa81ca080495b9a475cc7d6154cd6d316930e15eed1d3c0726123a14747",
-  "cards/side-hustles/competitors.json": "1c2a582071857d6bb999c8a799283bb8f262ca5521a94fca24e0964979b35fcb",
+  "cards/side-hustles/card.md": "37a7e016a428f1683825aad407f2884bf0c4bc2d46dd0111a14f0b87d14e1692",
+  "cards/side-hustles/competitors.json": "805c3873498169668e506c642da9e2d0ffdb4b80654f16e47b146872c444e26e",
   "cards/sign-language/card.md": "e97b0dfd555f276492c405e7a94857d7f1f95c7a69ccab0afa5240e42f68ff0d",
   "cards/sign-language/competitors.json": "212a79adeac2b372949ee8fbbccfb9902d4e748b8a156125a84319e45469a7c1",
   "cards/silicon-valley/card.md": "ff1bfb1ebd077cdf282f85cbc77b295802a05feb698d31770e0e0a3168697ffb",
@@ -1338,8 +1333,8 @@
   "cards/stock-market/competitors.json": "c512182b042595d82f4afd84d7895cf5e0e96d2be18b95981aa64b9205880d03",
   "cards/strength-training-over-50/card.md": "5b6b3a049f24a20826ad2f994b103e8a6be6706dcc5f88ab369c31d2296fdd45",
   "cards/strength-training-over-50/competitors.json": "ded3d6da3d84dea132195df56ff3fec9f52568e381f07dc4eb025b17a3db9451",
-  "cards/stress-less/card.md": "540049c2d2ebbb7e3b5ae5064752f2372c5b21f89f9449dc82db29882cd41c21",
-  "cards/stress-less/competitors.json": "392c73bf1e44e8c53b88571df10278ab47dbf9ac6d123557f0234f8da5b6103d",
+  "cards/stress-less/card.md": "680c3f91a10e9c3a9e63cd5e465639ce6fd70952ea28a50f4715cc84bddde7d5",
+  "cards/stress-less/competitors.json": "3c498793ed099581079dc7538d15f4a470602eb8402e47c1286466f98e3efcd0",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
   "cards/survival-project/competitors.json": "6fc4a19c7b5d49cd22bfe42bd53e493a8e0a72da0125fd45f4774ed2884eba06",
   "cards/survival-projects/card.md": "659515d79065bba0621016679bb421d7e12302385481cf6f405f70666e3fecc1",
@@ -1392,10 +1387,89 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "9d22c9c382dab838aaf46b655a1b231ec5b80d0240864137c55c34719e935f41"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "chatgpt-for-beginners",
+   "keyword": "chatgpt for beginners",
+   "position": 1,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "real-estate-investing",
+   "keyword": "real estate investing",
+   "position": 2,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "stock-market",
+   "keyword": "stock market",
+   "position": 3,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "anxiety-relief",
+   "keyword": "anxiety relief",
+   "position": 4,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "sleep-better",
+   "keyword": "sleep better",
+   "position": 5,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "intermittent-fasting",
+   "keyword": "intermittent fasting",
+   "position": 6,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "strength-training-over-50",
+   "keyword": "strength training over 50",
+   "position": 7,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "meal-prep",
+   "keyword": "meal prep",
+   "position": 8,
+   "eta_date": "2026-12-06"
+  },
+  {
+   "slug": "air-fryer",
+   "keyword": "air fryer",
+   "position": 9,
+   "eta_date": "2026-12-07"
+  },
+  {
+   "slug": "sourdough",
+   "keyword": "sourdough",
+   "position": 10,
+   "eta_date": "2026-12-07"
+  },
+  {
+   "slug": "canning-and-preserving",
+   "keyword": "canning and preserving",
+   "position": 11,
+   "eta_date": "2026-12-07"
+  },
+  {
+   "slug": "vegetable-gardening",
+   "keyword": "vegetable gardening",
+   "position": 12,
+   "eta_date": "2026-12-07"
+  },
+  {
+   "slug": "beekeeping",
+   "keyword": "beekeeping",
+   "position": 13,
+   "eta_date": "2026-12-07"
+  }
+ ],
  "budget": {
-  "date": "2026-12-05",
-  "used": 74,
+  "date": "2026-12-06",
+  "used": 58,
   "limit": 240
  }
 }
