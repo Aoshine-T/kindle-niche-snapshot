@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-06T02:59:16Z",
+ "generated_at": "2026-12-06T03:14:41Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 113,
- "elapsed_seconds": 1754,
+ "requests": 171,
+ "elapsed_seconds": 2679,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 8,
-   "requests": 113,
-   "seconds": 1754
+   "words": 12,
+   "requests": 171,
+   "seconds": 2679
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "chatgpt-for-beginners",
   "real-estate-investing",
   "stock-market",
-  "anxiety-relief"
+  "anxiety-relief",
+  "sleep-better",
+  "intermittent-fasting",
+  "strength-training-over-50",
+  "meal-prep"
  ],
  "stopped": null,
  "card_index": {
@@ -479,7 +483,7 @@
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "international-bestselling": {
    "keyword": "international bestselling",
@@ -563,7 +567,7 @@
   },
   "meal-prep": {
    "keyword": "meal prep",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "medicinal-herbs": {
    "keyword": "medicinal herbs",
@@ -783,7 +787,7 @@
   },
   "sleep-better": {
    "keyword": "sleep better",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "small-changes": {
    "keyword": "small changes",
@@ -831,7 +835,7 @@
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "stress-less": {
    "keyword": "stress less",
@@ -1159,8 +1163,8 @@
   "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
   "cards/interaction-count/card.md": "5a35fb5ab8f903a3fe39f3b558d6b0edc4dd96d62745225c890c4d46fb1f891a",
   "cards/interaction-count/competitors.json": "95db0dbf70bbc01323a2c45162df01721b6858bf3e89c0612f2008a788236560",
-  "cards/intermittent-fasting/card.md": "4cc9d968447794098eb83587aa0e49ab89037e7f42bfa9cdad0c8b9fb01be983",
-  "cards/intermittent-fasting/competitors.json": "6a01ebf39262756b228a49ec497507f8f2a7fc444f8269333e11470dff255434",
+  "cards/intermittent-fasting/card.md": "3796d19a0642df1243ca2204f78348aadaaa22b4e5f82ab880205efc1a8dcc9b",
+  "cards/intermittent-fasting/competitors.json": "1503558eb1f9868158e19e966dfa1a33e08f3b1e237f0e7779716f35a2b846a3",
   "cards/international-bestselling/card.md": "c55d26c185283f7f776bef6fb1c16fc4ae839149aa179f297032cc5a8a8c5f46",
   "cards/international-bestselling/competitors.json": "d173f026119d8b55f392d8e5d06a03eebee39b203bb563fde5b9b209e3259372",
   "cards/invisible-wounds/card.md": "80ee20f89c2056caf6fcd9db7de39d03b734a9fee8117d69457d9a1980e8acd0",
@@ -1201,8 +1205,8 @@
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
   "cards/mature-bass/card.md": "17fc4d512e9fe83eb94f5323ae38798310497fe3e1a71ac890fead2c8ba3993e",
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
-  "cards/meal-prep/card.md": "10eafdcc8469b185f2d20fd4e09c33423c71d286fd68c86e47f282a111fc1370",
-  "cards/meal-prep/competitors.json": "f5c1b471dd6a8046a880788decf0074232ef8524c401c4051acfde89e9bc101b",
+  "cards/meal-prep/card.md": "437c0832b07cb55a7d4cb343d7de16ffa37dbf50a0133c1c3addc58b52f7a88e",
+  "cards/meal-prep/competitors.json": "4fb8030a15a89682349188e3a48a1a23e1c01845fc806377798fac44b2f1ecd5",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "b3de05175aa9aaba0d74756343c9d0e3a5eaedd2ceb00af57096eee7458ece31",
@@ -1311,8 +1315,8 @@
   "cards/silicon-valley/competitors.json": "94e48fcb10cd6408260cf3f2ae6314c7a681a2f876f0bd11b76d20f063d4f96e",
   "cards/size-organization/card.md": "64d51bbfc73cbae007c410756537304ad878806f2cde6d8894dabcd298e19e96",
   "cards/size-organization/competitors.json": "7a4f020d00aca08e83287ff9f8e0c3a11ea6d8b69c5170a31a9461f8fa4a7c66",
-  "cards/sleep-better/card.md": "15c0485b1d93e3837a54bb4b73cd092f49bb542ff28a15d0ec2406679a17a405",
-  "cards/sleep-better/competitors.json": "c6f5e7caebd224bfe533a827deeba8a325b8bd6b817f3cc92ec458571a088a78",
+  "cards/sleep-better/card.md": "5a9387bf3471c6b2a50db606529f739cf2d6b753313f57e6c71acf83c78ca7e8",
+  "cards/sleep-better/competitors.json": "c1a4856baa4594554ad4387af129ce78e247fc1cc9b242daa700a26faab7ce7c",
   "cards/small-changes/card.md": "e429fc737fa98af3e549e696f86025eb664b2227b037d0642b168629445a3324",
   "cards/small-changes/competitors.json": "09f75f23901b0351bd1c905e20c9741761abbfdf7756a57be29d75d6b2cfb770",
   "cards/small-engine/card.md": "8dbd68d2973aabc712b26b6cb64e7651c62ac18eeff20c35fabdd39192b6ccdc",
@@ -1335,8 +1339,8 @@
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
   "cards/stock-market/card.md": "483426b469867a8639dfcadf5206ad63bc69e4ee645ef5b04a3d143729856455",
   "cards/stock-market/competitors.json": "70cbb0b522dcc51e5f54003617271ad3b53d768c438f767ec981e00a912dbf6d",
-  "cards/strength-training-over-50/card.md": "5b6b3a049f24a20826ad2f994b103e8a6be6706dcc5f88ab369c31d2296fdd45",
-  "cards/strength-training-over-50/competitors.json": "ded3d6da3d84dea132195df56ff3fec9f52568e381f07dc4eb025b17a3db9451",
+  "cards/strength-training-over-50/card.md": "d467c64e4fb7e58bdbc3801e5b7a05734a178d286ef81fc589eab25aff6343df",
+  "cards/strength-training-over-50/competitors.json": "ab663da905f15ea43e40d81b7b534c9c06fce19d9b132a21b3dc04b6bf2b3dc2",
   "cards/stress-less/card.md": "680c3f91a10e9c3a9e63cd5e465639ce6fd70952ea28a50f4715cc84bddde7d5",
   "cards/stress-less/competitors.json": "3c498793ed099581079dc7538d15f4a470602eb8402e47c1286466f98e3efcd0",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
@@ -1393,63 +1397,39 @@
  },
  "queue": [
   {
-   "slug": "sleep-better",
-   "keyword": "sleep better",
-   "position": 1,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "intermittent-fasting",
-   "keyword": "intermittent fasting",
-   "position": 2,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "strength-training-over-50",
-   "keyword": "strength training over 50",
-   "position": 3,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "meal-prep",
-   "keyword": "meal prep",
-   "position": 4,
-   "eta_date": "2026-12-06"
-  },
-  {
    "slug": "air-fryer",
    "keyword": "air fryer",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-06"
   },
   {
    "slug": "sourdough",
    "keyword": "sourdough",
-   "position": 6,
-   "eta_date": "2026-12-07"
+   "position": 2,
+   "eta_date": "2026-12-06"
   },
   {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 7,
-   "eta_date": "2026-12-07"
+   "position": 3,
+   "eta_date": "2026-12-06"
   },
   {
    "slug": "vegetable-gardening",
    "keyword": "vegetable gardening",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-07"
   },
   {
    "slug": "beekeeping",
    "keyword": "beekeeping",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-07"
   }
  ],
  "budget": {
   "date": "2026-12-06",
-  "used": 113,
+  "used": 171,
   "limit": 240
  }
 }
