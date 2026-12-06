@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-06T02:44:44Z",
+ "generated_at": "2026-12-06T02:59:16Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 58,
- "elapsed_seconds": 883,
+ "requests": 113,
+ "elapsed_seconds": 1754,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 4,
-   "requests": 58,
-   "seconds": 883
+   "words": 8,
+   "requests": 113,
+   "seconds": 1754
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "stress-less",
   "passive-income",
   "side-hustles",
-  "ai-side-hustles"
+  "ai-side-hustles",
+  "chatgpt-for-beginners",
+  "real-estate-investing",
+  "stock-market",
+  "anxiety-relief"
  ],
  "stopped": null,
  "card_index": {
@@ -99,7 +103,7 @@
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "appalachian-trail": {
    "keyword": "appalachian trail",
@@ -179,7 +183,7 @@
   },
   "chatgpt-for-beginners": {
    "keyword": "chatgpt for beginners",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "christian-high": {
    "keyword": "christian high",
@@ -695,7 +699,7 @@
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "redemption-problem": {
    "keyword": "redemption problem",
@@ -823,7 +827,7 @@
   },
   "stock-market": {
    "keyword": "stock market",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-06"
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
@@ -967,8 +971,8 @@
   "cards/air-fryer/competitors.json": "9cb582098ea6749448c652f765589c8b4c171266913cd2698bb566acbac0864e",
   "cards/america-obscura/card.md": "b1677a2e062fcf03bf26d25994600a925d2679d3385e3d1eb8e2256734a78eae",
   "cards/america-obscura/competitors.json": "a114e8f327f2487984231dfaf423289694efa667c7dac5c4277bce29cbb05714",
-  "cards/anxiety-relief/card.md": "8af9aeab33147c648bedf83ad95f67f590d2a1e63477dc4072a5846202778138",
-  "cards/anxiety-relief/competitors.json": "845e8a44c32764733d8875b16bf1128a737c4a1ddca36c07a2832432a4ceecfe",
+  "cards/anxiety-relief/card.md": "b1742b6805cecae97f23925b9c562ef3d39a2c6c09412e9be890f32d0c7c59e8",
+  "cards/anxiety-relief/competitors.json": "18e443701cbbc214fb4d9304632f5491580d64567ee5c934da9e4b1873d8c4ae",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
   "cards/arduino-ide/card.md": "f9daa82277e9bfdb9bf89bebcad50e30b323124fd978082edb2efa4fec500f5b",
@@ -1007,8 +1011,8 @@
   "cards/center-stage/competitors.json": "5160c65aa5ff806890f09ad47e25a8f806070b556fb3276f083c30bcf961bb45",
   "cards/certified-fraud/card.md": "0b6b6a5d1cff8caca15d32ab264dd55470fb21f5d99060aeee77f97a90f496b6",
   "cards/certified-fraud/competitors.json": "4f7ccebe9a3da9abdd7beeb2bfe30ba6ee8a7abdb37f449c311f2c553761903f",
-  "cards/chatgpt-for-beginners/card.md": "58cd878ec1c25ab76854608afccd109ebf8f3b4707b47146f3b20acb28fc0856",
-  "cards/chatgpt-for-beginners/competitors.json": "02f0c2671a9ab3f13b2784086fe6d4b5fc06ec71a82f3bb0d2a4225c2a3cb27c",
+  "cards/chatgpt-for-beginners/card.md": "6f099bb6e6f243a0f0dc87029aa9446c7ef3593a6191d70a5b90d3dff2ba0b21",
+  "cards/chatgpt-for-beginners/competitors.json": "57647bad468437826a880e1d8d5f654dd759b367547c31e219c962bec3ee7bd6",
   "cards/christian-high/card.md": "6b6dd783b8a972d4ea7d78825d17835e3a123c5bae7a0eeff559975d66c250f0",
   "cards/christian-high/competitors.json": "a91a196167c8d81bc6c7594856288d7ce903200f6db307e2c4a1bc3b8aa72e11",
   "cards/christmas-ornaments/card.md": "630bbe49e9155dde41b49123a6fe9db412f90882e4e8a62bb2869cf4612e4c51",
@@ -1265,8 +1269,8 @@
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
   "cards/question-pool/card.md": "ce252e754d5b80fa01bbba324fe96134aea2fc3287eb62445631692216a50e95",
   "cards/question-pool/competitors.json": "a895e8a995410fc3875e2414586a3a4d38e93346a7c1a4465da9f4a83416bb20",
-  "cards/real-estate-investing/card.md": "598f98a361fcc90e045ef2f4896dc0cc180d4fc4d639ee561de493410f820f3d",
-  "cards/real-estate-investing/competitors.json": "71a949996deaf1623a7383f0bfa7c1d4d0665f818aedaf6b7b877eb5f87e6e7a",
+  "cards/real-estate-investing/card.md": "4d71e9328d278dc50417c243d50e538a0be19f74f11da1e6b4eab08531fff867",
+  "cards/real-estate-investing/competitors.json": "524f569911439cba5b7bf0972118b3c35945a6ecca9ac703439cf00a5c154deb",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
   "cards/redemption-problem/competitors.json": "49f3fb145a0ff2a256c1e88cc44de4453e55c03bb8cbd3459df804490ceb79e2",
   "cards/relieve-stress/card.md": "e6c593038ee53ccadd19e3655cc1ac66c8bfbf887043e7c076bda0564d5d00b4",
@@ -1329,8 +1333,8 @@
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
   "cards/statistics-probability/card.md": "0d712744627cb79b6337e12bb425e4ecfb547559eaf3c598273a6b403827db49",
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
-  "cards/stock-market/card.md": "f2bbfcd74e088a983859e4b7cb6e68c6005a08d1f772125b88480d75fe8bc0cd",
-  "cards/stock-market/competitors.json": "c512182b042595d82f4afd84d7895cf5e0e96d2be18b95981aa64b9205880d03",
+  "cards/stock-market/card.md": "483426b469867a8639dfcadf5206ad63bc69e4ee645ef5b04a3d143729856455",
+  "cards/stock-market/competitors.json": "70cbb0b522dcc51e5f54003617271ad3b53d768c438f767ec981e00a912dbf6d",
   "cards/strength-training-over-50/card.md": "5b6b3a049f24a20826ad2f994b103e8a6be6706dcc5f88ab369c31d2296fdd45",
   "cards/strength-training-over-50/competitors.json": "ded3d6da3d84dea132195df56ff3fec9f52568e381f07dc4eb025b17a3db9451",
   "cards/stress-less/card.md": "680c3f91a10e9c3a9e63cd5e465639ce6fd70952ea28a50f4715cc84bddde7d5",
@@ -1389,87 +1393,63 @@
  },
  "queue": [
   {
-   "slug": "chatgpt-for-beginners",
-   "keyword": "chatgpt for beginners",
-   "position": 1,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "real-estate-investing",
-   "keyword": "real estate investing",
-   "position": 2,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "stock-market",
-   "keyword": "stock market",
-   "position": 3,
-   "eta_date": "2026-12-06"
-  },
-  {
-   "slug": "anxiety-relief",
-   "keyword": "anxiety relief",
-   "position": 4,
-   "eta_date": "2026-12-06"
-  },
-  {
    "slug": "sleep-better",
    "keyword": "sleep better",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-06"
   },
   {
    "slug": "intermittent-fasting",
    "keyword": "intermittent fasting",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-06"
   },
   {
    "slug": "strength-training-over-50",
    "keyword": "strength training over 50",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-06"
   },
   {
    "slug": "meal-prep",
    "keyword": "meal prep",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-06"
   },
   {
    "slug": "air-fryer",
    "keyword": "air fryer",
-   "position": 9,
-   "eta_date": "2026-12-07"
+   "position": 5,
+   "eta_date": "2026-12-06"
   },
   {
    "slug": "sourdough",
    "keyword": "sourdough",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-07"
   },
   {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-07"
   },
   {
    "slug": "vegetable-gardening",
    "keyword": "vegetable gardening",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-07"
   },
   {
    "slug": "beekeeping",
    "keyword": "beekeeping",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-07"
   }
  ],
  "budget": {
   "date": "2026-12-06",
-  "used": 58,
+  "used": 113,
   "limit": 240
  }
 }
