@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-07T03:13:56Z",
+ "generated_at": "2026-12-07T03:29:09Z",
  "topics": 93,
  "cards": 225,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 172,
- "elapsed_seconds": 2617,
+ "requests": 229,
+ "elapsed_seconds": 3529,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 471
   },
   "deep": {
-   "words": 11,
-   "requests": 172,
-   "seconds": 2617
+   "words": 15,
+   "requests": 229,
+   "seconds": 3529
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,16 @@
   "self-publishing",
   "excel",
   "vegetable-gardening",
-  "beekeeping"
+  "beekeeping",
+  "homesteading",
+  "woodworking",
+  "home-repair",
+  "dog-training"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "watercolor painting"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -262,7 +269,7 @@
   },
   "dog-training": {
    "keyword": "dog training",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   "draw-faces": {
    "keyword": "draw faces",
@@ -426,7 +433,7 @@
   },
   "home-repair": {
    "keyword": "home repair",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   "homemade-bread": {
    "keyword": "homemade bread",
@@ -450,7 +457,7 @@
   },
   "homesteading": {
    "keyword": "homesteading",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
@@ -922,7 +929,7 @@
   },
   "woodworking": {
    "keyword": "woodworking",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-07"
   },
   "writing-empowered": {
    "keyword": "writing empowered",
@@ -1052,8 +1059,8 @@
   "cards/diy-atmospheric/competitors.json": "44bcde02bb85a5eeec19adf46e45b18b5c00e5062ee01b535f04ce91149a7015",
   "cards/diy-projects/card.md": "a2014d90227d9ce277ce20e070b56e2636b3ba013636a4b11274f5cab842a540",
   "cards/diy-projects/competitors.json": "37b9dedeb1bae41f641197d30f25dad158cf043a284381d612c3307e62378255",
-  "cards/dog-training/card.md": "fc0aa202d0541d270daace7a7fe0d48e22770e65adb7e3b7afd10f0e47c303ce",
-  "cards/dog-training/competitors.json": "3bb471418707a5df475bc7d096156ad05677917311af6f2da538ef54560a7b9a",
+  "cards/dog-training/card.md": "2b326d789b9dd75e55914332c3ba62f07c7d406d6473824e76f14a92b5c67d24",
+  "cards/dog-training/competitors.json": "4746027bf70b33f6f914e8374a87aebdb5702e4169baf5bbd5e367c8bee08e37",
   "cards/draw-faces/card.md": "02369da2a7571ed691a910884b6e3a28781dea5a68bc3f51f9f6a50a00058c6d",
   "cards/draw-faces/competitors.json": "0ae3a3480e6d83cf4575ff4cb971df5bc1d03fcdc8a33eb3a13f127dd42187fa",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
@@ -1134,8 +1141,8 @@
   "cards/hindenburg-disaster/competitors.json": "b4aab18e6be9785aef531ceae3db787ae28995695ddbdc99f20afe7e9e697492",
   "cards/historic-cemeteries/card.md": "7cf8a96a84b32c3799a51907a84bf29d1b06d7b10fcb584e7311d1325c378d78",
   "cards/historic-cemeteries/competitors.json": "5feb05963710bed19a43aaf6af48d27a379f2d893688ec176977584ede6df002",
-  "cards/home-repair/card.md": "33ea2d98f3e921956dc06dc805909cd4b33e4f4c4ee3d22231c1b67eb98e8e08",
-  "cards/home-repair/competitors.json": "a8952e34ee2b0d44e6384568e5c67cfb890181fa8757b54f94fd760f38c9201a",
+  "cards/home-repair/card.md": "b4d7af7e4f8b0d664c77a3f8bf72d458e4c739757ee8a76dcbc0df82aecd071d",
+  "cards/home-repair/competitors.json": "08a4e9856c3aa0a8482285932166bd95976187a5cfc9f792daad3d544cb34777",
   "cards/homemade-bread/card.md": "3e3daa54fa1f4ec78d944e6f44afead70c21e98831b0e47668ef1e39ef538a55",
   "cards/homemade-bread/competitors.json": "bcad4a5eea92e89c6b0acc111f93b68163de8be30a27279819cebd48946177e1",
   "cards/homemade-candy/card.md": "8462e7093521b52d39b27606d5bd94c817e4f843f3cbdbc047d5a3fdd558bcfe",
@@ -1146,8 +1153,8 @@
   "cards/homemade-pantry/competitors.json": "ef2ff26d102207aace9a740b52200b9e7d5f5edecb7434866c7ff32918b98ef9",
   "cards/homemade-snacks/card.md": "fd7d041ca87795760dd20b52d925df29622e0eda1ccf9434cdac43862a2c38ec",
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
-  "cards/homesteading/card.md": "e9ce719d0f2fcb6a0ae0a0a2cd7125962e77e315100a1d1f06485bbdf075d91b",
-  "cards/homesteading/competitors.json": "acca08d8498407730f1d785337b30a628674d34535678628fdd66935b8a0f174",
+  "cards/homesteading/card.md": "f71972dd6599a656ecda5dcbcd9919809fc95987ee27d756c5c325720b8d23ff",
+  "cards/homesteading/competitors.json": "0429b576cbbe9f298c1aab93696aae9b7ce8957c717e76b66784ca013a0610dd",
   "cards/household-cybersecurity/card.md": "ecb744e19634b770ddeee5d785b6381a83221cf0b026ad602ac280ebe330511b",
   "cards/household-cybersecurity/competitors.json": "8b7f219670ee0422a763f17abef89110c4b5d15e98b6d3b2b423445b08652f74",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
@@ -1382,8 +1389,8 @@
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
   "cards/will-listen/competitors.json": "dbe0a04d107cbc80fe8535fa8da45398da296b3fc193bf6960208a0407936ca8",
-  "cards/woodworking/card.md": "455689834014bf43a36b50ddae2a206c5b1a670e955f2983b9818a9f1b7e954b",
-  "cards/woodworking/competitors.json": "b5ef09ee825bb31dea47e064b52afc33f537f1a2caa848fe88d70e166a0ceab1",
+  "cards/woodworking/card.md": "6f011873eb6f4790b0c55b25f71fd792bdf8baf395bc88bf3929147d326748f4",
+  "cards/woodworking/competitors.json": "bc67d3d9d399bb1d7dc30ef90c4efe3582139579cdde8020db6479fb905eba04",
   "cards/writing-empowered/card.md": "8ff92012b3f01a7fc1f21c7baf29466f190877e72b9ec1abab950c69eddc77dd",
   "cards/writing-empowered/competitors.json": "849dda93d997b9dace6674a215aa200344101b86d5458638cfea8e0fe45cd5d2",
   "cards/younger-forever/card.md": "5b8b277cdde11e15c081d1a4d139a8b8abe20607538ed16b49f1a842960f944e",
@@ -1396,51 +1403,27 @@
  },
  "queue": [
   {
-   "slug": "homesteading",
-   "keyword": "homesteading",
-   "position": 1,
-   "eta_date": "2026-12-07"
-  },
-  {
-   "slug": "woodworking",
-   "keyword": "woodworking",
-   "position": 2,
-   "eta_date": "2026-12-07"
-  },
-  {
-   "slug": "home-repair",
-   "keyword": "home repair",
-   "position": 3,
-   "eta_date": "2026-12-07"
-  },
-  {
-   "slug": "dog-training",
-   "keyword": "dog training",
-   "position": 4,
-   "eta_date": "2026-12-08"
-  },
-  {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-08"
   }
  ],
  "budget": {
   "date": "2026-12-07",
-  "used": 172,
+  "used": 229,
   "limit": 240
  }
 }
