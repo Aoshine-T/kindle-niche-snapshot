@@ -2,7 +2,7 @@
  {
   "asin": "B0H2SQ9RDK",
   "title": "The Excel Complete Course: From the Very Basics to Advanced Features, Formulas, Functions,",
-  "bsr": 80260,
+  "bsr": 76424,
   "rating": 4.8,
   "price": 12.99,
   "pub_date": "2026-05-24",
@@ -18,7 +18,7 @@
     "Spreadsheet Books"
    ],
    [
-    12,
+    8,
     "Business Software"
    ]
   ],
@@ -29,88 +29,34 @@
  {
   "asin": "B0BL7QGDYD",
   "title": "Excel: The Absolute Beginner's Guide to Maximizing Your Excel Experience for Maximum Produ",
-  "bsr": 372494,
+  "bsr": 113797,
   "rating": 4.3,
   "price": 9.99,
   "pub_date": "2022-11-02",
-  "pages": 303,
+  "pages": 330,
   "publisher": null,
   "cats": [
    [
-    19,
+    1,
     "Mathematical & Statistical"
    ],
    [
-    57,
-    "Management Information Systems"
-   ],
-   [
-    64,
+    10,
     "Mathematical & Statistical Software"
+   ],
+   [
+    11,
+    "Management Information Systems"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 1226,
-  "description": "Ready to Transform Your Excel Skills? 🌟 EXCLUSIVE BONUSES AWAIT : 7 Hours of Video Tutorials + 5 Ebooks + 200 Templates! 🌟 \" Excel 2026 \" is your gateway to advanced Excel capabilities. Dive into transformative content brimming with key functions, formulas, shortcuts, and beyond. Prepare for an unparalleled Excel adventure, bolstered by phenomenal bonuses: ✅ BONUS 1 : Supercharge Your Work with 200+ Ready-to-Use Templates ✅ BONUS 2 : Unlock Formula Mastery with the \"500 Excel Formulas\" Ebook ✅ BONUS 3 : Streamline Efficiency with \"Productivity Hacks for Office Workers\" Ebook ✅ BONUS 4 : Fortify Professional Communications with \"The Art of Communication in the Workplace\" Ebook ✅ BONUS 5 : Navigate Remote Work with Ease through \"Remote Work: Tips and Best Practices\" Ebook ✅ BONUS 6 : Elevate Your Data Skills with \"Automation and Scripting in Excel: Integrating Data Analysis and AI\" Ebook 📚 PLUS A SUPER BONUS : Begin your Excel educational journey with three tailor-made Video Courses for all skill levels: - Beginner Course : Solidify your Excel basics. - Intermediate Course : Explore Excel's intricate features. - Advanced Course : Command Excel's full spectrum of functionalities. Excel Skills: Your Professional Edge Excel prowess is a staple across myriad industries. Given that around 80% of roles necessitate Excel proficiency, sharpening your skills can boost your employability by as much as 20%. \"Excel 2026\" aligns seamlessly with your aspirations, steering you towards career progression and unmatched opportunities. No matter your current proficiency - a newbie, a veteran, or an Excel enthusiast - \"Excel 2026\" is crafted just for you. Distinctive Features of This Book : 📘 Holistic Learning Journey : Navigate through 13 exhaustive chapters, each sculpted to inch you close"
- },
- {
-  "asin": "B0DTP84Y85",
-  "title": "Mastering Excel VBA Programming: A Hands-On Guide to Automating Excel and Building Custom ",
-  "bsr": 203130,
-  "rating": 4.4,
-  "price": 0.99,
-  "pub_date": "2025-01-22",
-  "pages": 648,
-  "publisher": null,
-  "cats": [
-   [
-    1,
-    "Visual Basic Programming (Books)"
-   ],
-   [
-    1,
-    "Visual Basic Programming"
-   ],
-   [
-    2,
-    "Microsoft VBA"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 31,
-  "description": "Leverage the full power of Excel automation! This guide will provide you with all the information you need to automate any task in Excel and save time and effort. Learn how to extend Excel's functionality with VBA to create solutions not possible with the standard features. Mastering Excel VBA Programming takes you step-by-step from beginner to expert in Excel VBA. This book starts with the basics, so you don't need prior programming experience to begin creating powerful solutions for your data with Excel VBA today. If you already have some experience with this popular application, this book will enhance your knowledge and experience. Practical examples for hands-on learning Mastering Excel VBA Programming is a practical guide, and it comes with several practice labs and downloadable solution files that enable you to follow the examples in the book hands-on. Screenshots illustrate the concepts, features, and tasks covered. This book covers Excel 2024 and the latest version of Excel for Microsoft 365 (2025 update). With this book, you will: Quickly use Excel macros to automate repetitive tasks. Master Excel VBA essentials like variables, arrays, decision structures, and looping constructs. Use debugging tools to eliminate even the most difficult-to-find errors. Learn efficient techniques for handling unexpected errors and providing users with clear custom messages. Understand the Excel objects hierarchy and how to access and use Excel objects in code to perform actions. Programmatically create and manipulate workbooks and worksheets, including working with their Event procedures. Use the Range object to access worksheet cells and ranges to work with data and worksheet formulas. Create sophisticated custom dialog boxes and data entry forms with UserForms. Access and use e"
- },
- {
-  "asin": "B0HPYT5KJH",
-  "title": "Excel Made Easy with AI: Formulas, Pivot Tables & Accounting Reports, Step by Step",
-  "bsr": 1252388,
-  "rating": 4.3,
-  "price": 2.99,
-  "pub_date": "2026-10-31",
-  "pages": 66,
-  "publisher": null,
-  "cats": [
-   [
-    157,
-    "Spreadsheets"
-   ],
-   [
-    244,
-    "Financial Accounting"
-   ],
-   [
-    416,
-    "Spreadsheet Books"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Spend less time fighting Excel and more time getting results. Excel Made Easy with AI shows you how to use an AI assistant as your personal Excel expert. Instead of memorising formula syntax, you learn to describe your data and your goal clearly. The AI writes the formula, explains it step by step, and helps you fix errors in seconds. Written by an accounts professional for people who use Excel at work every day, this practical guide covers: Lookup formulas: VLOOKUP, HLOOKUP, INDEX/MATCH and XLOOKUP Pivot tables built step by step, with the exact clicks Everyday formulas: SUMIFS, COUNTIFS, IF, IFS, text cleaning and dates Accounting formulas: VAT, commissions, receivables aging, bank reconciliation, loans and depreciation Small data vs big data: dynamic arrays, Excel Tables and Power Query Three real projects: a commission tracker, an aging report and a bank reconciliation A simple prompt method (D-C-G-V-F) and a ready-to-use prompt library How to check AI answers so your numbers are always right Every chapter ends with a hands-on assignment that uses the same practice dataset, followed by a Final Project that brings everything together into a complete monthly report. A full Answer Key lets you check every result. Ideal for accountants, bookkeepers, admin and finance staff, sales coordinators, small business owners and students.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceZE3g3WX9Nc0zHmm84TaqQA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-"
+  "reviews_n": 1231,
+  "description": "Ready to Transform Your Excel Skills? Discover Why “Excel 2027” Is the Best-Selling Excel Guide! 🌟 EXCLUSIVE BONUSES AWAIT: 200+ Templates and 6 Ebooks (Including Everyday Excel with Copilot) — PLUS A SUPER BONUS: 7 Hours of Excel Video Tutorials! “Excel 2027” is your gateway to advanced Excel skills. Discover key functions, formulas, and shortcuts, plus a dedicated chapter on using Copilot in Excel. Put what you learn into practice with these exclusive bonuses: ✅ BONUS 1 : Supercharge your work with 200+ ready-to-use templates ✅ BONUS 2: Everyday Excel with Copilot + Practice Workbook ✅ BONUS 3: Master essential formulas with “500 Excel Formulas” ✅ BONUS 4: Simplify everyday tasks with “Productivity Hacks for Office Workers” ✅ BONUS 5: Strengthen your communication skills with “The Art of Communication in the Workplace” ✅ BONUS 6: Stay organized and connected with “Remote Work: Tips and Best Practices” ✅ BONUS 7: Build your data skills with “Automation and Scripting in Excel: Integrating Data Analysis and AI” 📚 PLUS A SUPER BONUS: Build your Excel skills with three video courses, from beginner to advanced. - Beginner Course: Build a solid foundation in Excel. - Intermediate Course : Put Excel’s functions and features to work. - Advanced Course: Use advanced Excel tools to tackle more complex tasks. Excel Skills: Your Professional Edge Excel proficiency is valuable across many industries. Whether you’re preparing a budget, tracking sales, or presenting a report, stronger Excel skills can help you work more efficiently and explain what the numbers mean. “Excel 2027” helps you build those skills and put them to use as you advance in your career. No matter your current proficiency - a newbie, a veteran, or an Excel enthusiast, “Excel 2027” is crafted just for you. Distinct"
  },
  {
   "asin": "B0GL911BT4",
   "title": "Strategic Excel Mastery: Step-by-Step Projects, Templates, and Advanced Excel Skills, Incl",
-  "bsr": 763950,
+  "bsr": 1059355,
   "rating": 5.0,
   "price": 4.99,
   "pub_date": "2026-02-03",
@@ -118,15 +64,15 @@
   "publisher": null,
   "cats": [
    [
-    65,
-    "Spreadsheets"
-   ],
-   [
-    87,
+    122,
     "Microsoft Programming"
    ],
    [
-    141,
+    131,
+    "Spreadsheets"
+   ],
+   [
+    218,
     "Microsoft Office Guides"
    ]
   ],
@@ -135,9 +81,36 @@
   "description": "Turn messy, stressful spreadsheets into clear, reliable reports your boss actually trusts. Do you spend way too much time fixing broken formulas and “mystery” spreadsheets instead of doing real analysis? Do you feel uncomfortable with XLOOKUP, PivotTables, and dashboards—even though you know they’re the key to your next promotion? Do you wish you had one practical, step-by-step Excel guide you could rely on at work instead of random YouTube tips? If you work in Excel almost every day but still feel stuck at the “intermediate plateau,” you’re not alone. Most self-taught professionals know the basics but freeze when a complex file lands in their inbox or a manager asks for “just one more view of the numbers by region, product, and month.” Strategic Excel Mastery was written to bridge exactly that gap: it gives you a clear path from comfortable basics to confident advanced user , using real-world projects, proven workflows, and clean examples that match what you actually see on screen. Here’s what’s inside this practical guide: You will learn: • How to clean and structure messy exports so your data is analysis-ready—using tables, validation, text tools, and smart layout choices that don’t fall apart next month. • How to use XLOOKUP, VLOOKUP, INDEX/MATCH, IF/IFS, SUMIFS, and COUNTIFS in realistic business scenarios like pricing, commissions, KPI rollups, and aging schedules. • How to build PivotTables and charts without panic , then turn them into simple, one-page dashboards your stakeholders can scan in seconds. • How to design summary tabs and KPI sheets that stay linked, maintainable, and easy to update each period instead of fragile copy-paste monsters. • How to save hours each week with keyboard shortcuts, Autofill, Flash Fill, named ranges, templates, and reusable “st"
  },
  {
+  "asin": "B0HPYT5KJH",
+  "title": "Excel Made Easy with AI: Formulas, Pivot Tables & Accounting Reports, Step by Step",
+  "bsr": 1551147,
+  "rating": 4.8,
+  "price": 2.99,
+  "pub_date": "2026-10-31",
+  "pages": 66,
+  "publisher": null,
+  "cats": [
+   [
+    224,
+    "Spreadsheets"
+   ],
+   [
+    347,
+    "Financial Accounting"
+   ],
+   [
+    538,
+    "Spreadsheet Books"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Spend less time fighting Excel and more time getting results. Excel Made Easy with AI shows you how to use an AI assistant as your personal Excel expert. Instead of memorising formula syntax, you learn to describe your data and your goal clearly. The AI writes the formula, explains it step by step, and helps you fix errors in seconds. Written by an accounts professional for people who use Excel at work every day, this practical guide covers: Lookup formulas: VLOOKUP, HLOOKUP, INDEX/MATCH and XLOOKUP Pivot tables built step by step, with the exact clicks Everyday formulas: SUMIFS, COUNTIFS, IF, IFS, text cleaning and dates Accounting formulas: VAT, commissions, receivables aging, bank reconciliation, loans and depreciation Small data vs big data: dynamic arrays, Excel Tables and Power Query Three real projects: a commission tracker, an aging report and a bank reconciliation A simple prompt method (D-C-G-V-F) and a ready-to-use prompt library How to check AI answers so your numbers are always right Every chapter ends with a hands-on assignment that uses the same practice dataset, followed by a Final Project that brings everything together into a complete monthly report. A full Answer Key lets you check every result. Ideal for accountants, bookkeepers, admin and finance staff, sales coordinators, small business owners and students.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstancetoRGceuXw1Z5atmmAH5fYw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-"
+ },
+ {
   "asin": "B0DW97ZG76",
   "title": "Ultimate Microsoft Excel Formula & Function Reference Guide: 500+ Practical Tips for Begin",
-  "bsr": 202503,
+  "bsr": 174793,
   "rating": 4.5,
   "price": 6.99,
   "pub_date": "2025-03-01",
@@ -145,16 +118,16 @@
   "publisher": null,
   "cats": [
    [
-    7,
+    6,
     "Spreadsheets"
    ],
    [
-    12,
+    8,
     "Microsoft Excel Guides"
    ],
    [
-    13,
-    "Computer Networks, Protocols & APIs"
+    10,
+    "Spreadsheet Books"
    ]
   ],
   "free_promo": false,
@@ -162,9 +135,36 @@
   "description": "Master Excel Formulas & Functions with Ease! Struggling with Excel formulas? Looking for a quick, practical reference to boost your productivity? 📘 The Ultimate Microsoft Excel Formula & Function Reference Guide is your go-to resource for learning, applying, and mastering over 500 Excel functions —from the essentials like SUM, AVERAGE, VLOOKUP and IF to advanced formulas like XLOOKUP, INDEX, MATCH, and dynamic arrays . What’s Inside? ✅ One-Page Per Formula: Concise explanations, real-world examples, and troubleshooting tips. ✅ Cheat Sheets & Downloadable Workbooks: Quick-reference guides to streamline your workflow. ✅ VLOOKUP, IF, INDEX, MATCH & More: Master the formulas you use every day. ✅ AI-Powered Assistance: Learn how to use ChatGPT for smarter formula creation and troubleshooting. ✅ For Beginners & Experts Alike: A structured, easy-to-use reference for Excel users at any level. Why You Need This Book ✔ Save Time & Work Smarter – Stop struggling with complex formulas and find quick, clear answers. ✔ Increase Productivity – Automate calculations, analyze data faster, and streamline reporting. ✔ Boost Career Skills – Mastering Excel is a game-changer in business, finance, data analysis, and beyond. ✔ Quickly Find What You Need – Alphabetical and Formula Category indexes for easy navigation. Whether you’re an analyst, student, business professional, or Excel enthusiast , this book will help you unlock Excel’s full potential —so you can work smarter, not harder. 🔹 Includes downloadable workbooks for hands-on learning! 🔹 Includes step-by-step guide for getting started using ChatGPT! 🔹 Includes popular keyboard shortcuts cheat sheet for PC and Apple users! 👉 Get your copy today and start mastering Excel formulas with confidence!  if(window.mix_csa){window.mix_csa('[cel_"
  },
  {
+  "asin": "B0CGXXYK3H",
+  "title": "The Microsoft Office 365 Bible: The Most Updated and Complete Guide to Excel, Word, PowerP",
+  "bsr": 41917,
+  "rating": 4.4,
+  "price": 9.99,
+  "pub_date": "2023-08-28",
+  "pages": 1317,
+  "publisher": "James Holler Teaching Group",
+  "cats": [
+   [
+    1,
+    "Spreadsheets"
+   ],
+   [
+    1,
+    "Desktop Application Suites"
+   ],
+   [
+    1,
+    "Software Suite Books"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 3857,
+  "description": "⭐ This bundle includes 4 FREE BONUS EBOOKS! Find out how to download them inside the book. ⭐ NOW! Stop wasting time trying to figure out Microsoft 365 on your own. Learn how to use its most important apps and features with clear, visual guidance (UPDATED 2027 + COPILOT) If you use a PC for work, school, or everyday tasks, knowing how to use Microsoft's main programs can save you time and help you get more done. Many people use only a small part of what these programs can do. They struggle with tasks in Excel, Word, PowerPoint, OneNote, OneDrive, Outlook, Teams, Access, Designer, SharePoint and Forms , spending hours on work that could be much simpler. For this reason, I created this in-depth 11-in-1 guide to help you understand these useful Microsoft programs, even if you're new to them. Updated for 2027, it also introduces Microsoft Copilot and practical ways to use its AI features alongside the apps you rely on. The book includes real, updated screenshots and visual, step-by-step tutorials so you can follow along and see what to do. Here is what's inside: ➡️ BOOK #1: EXCEL ➡️ BOOK #2: WORD ➡️ BOOK #3: POWERPOINT ➡️ BOOK #4: ONENOTE ➡️ BOOK #5: ONEDRIVE ➡️ BOOK #6: OUTLOOK ➡️ BOOK #7: TEAMS ➡️ BOOK #8: ACCESS ➡️ BOOK #9: DESIGNER ➡️ BOOK #10: SHAREPOINT ➡️ BOOK #11: FORMS This guide covers 11 useful Microsoft programs and helps you understand: ✅ The ins and outs of each program ✅ How to learn the fundamentals and use the main functions effectively ✅ Shortcuts, tips, and visual tutorials to help you work faster ✅ Which program to use for different tasks ✅ Useful features you may have overlooked ✅ How to follow real, updated screenshots through common tasks BONUS: Get 4 additional ebooks with this 11-in-1 bundle: 🆓 BONUS EBOOK 1: How to Build the Perfect Office at Home 🆓"
+ },
+ {
   "asin": "B0HRPNT7ND",
   "title": "Excel & AI Mastery: The Complete 30-Day Guide to Mastering Excel, Artificial Intelligence,",
-  "bsr": 904751,
+  "bsr": 1465090,
   "rating": 1.0,
   "price": 9.99,
   "pub_date": "2026-11-14",
@@ -172,15 +172,15 @@
   "publisher": null,
   "cats": [
    [
-    86,
+    197,
     "Spreadsheets"
    ],
    [
-    264,
+    491,
     "Spreadsheet Books"
    ],
    [
-    392,
+    816,
     "Business Software"
    ]
   ],
@@ -189,52 +189,52 @@
   "description": "Transform the way you work with Excel. Unlock the power of AI. Build practical skills that matter in today's workplace. What if you could go from opening a blank spreadsheet to building professional dashboards, analyzing business data, and automating everyday tasks — one step at a time? Excel & AI Mastery is a comprehensive, hands-on learning program designed for beginners, office professionals, students, freelancers, and business owners who want to work smarter with Microsoft Excel and artificial intelligence. Inside this book, you will learn how to: Master essential Excel formulas and functions. Organize, clean, and analyze business data. Use XLOOKUP, PivotTables, and Power Query. Create professional dashboards and visual reports. Generate, troubleshoot, and improve formulas with AI. Streamline repetitive workplace tasks. Build practical tools for budgeting, inventory, sales, and project management. Verify AI-generated results and avoid common spreadsheet errors. More than a guide — a complete hands-on learning experience. 30-day structured learning program 6 comprehensive learning modules 24 step-by-step lessons 20 additional build-from-scratch Excel projects 123 practical AI prompts 49 original educational illustrations 114 instructional tables Practical exercises, formula examples, and validation checks No additional workbook downloads. No paid AI subscription required. All practice data, formulas, project instructions, and expected results are included directly in the book. Simply open Excel and start building your own professional toolkit. Whether you are developing new career skills, improving your productivity, or learning to use AI confidently at work, this book gives you a structured path from spreadsheet fundamentals to practical business applications. Stop "
  },
  {
-  "asin": "B09M8W2C1L",
-  "title": "Excel for Beginners: Learn the Excel Skills You Actually Use at Work, One Real Task a Day ",
-  "bsr": 344188,
-  "rating": 4.3,
-  "price": 9.99,
-  "pub_date": "2021-11-19",
-  "pages": 219,
+  "asin": "B0HQ4LB96J",
+  "title": "Excel for Beginners: The Ultimate Step-by-Step Course and Workbook: Go from Zero to Pro wi",
+  "bsr": 330383,
+  "rating": 4.8,
+  "price": 7.99,
+  "pub_date": "2026-11-24",
+  "pages": 534,
   "publisher": null,
   "cats": [
    [
-    12,
-    "Database Management Systems"
+    18,
+    "Spreadsheet Books"
    ],
    [
-    19,
+    20,
     "Spreadsheets"
    ],
    [
-    34,
-    "Spreadsheet Books"
+    99,
+    "Certification, Training & Reference"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 995,
-  "description": "2027 EDITION - Completely Revised! Open any work spreadsheet and handle it on your own, calmly: just 7 days, one small step at a time. You watched a tutorial, tried a few random formulas, and still freeze when a spreadsheet lands in your inbox. You're scared of breaking the file. One typo could throw off the report before the meeting, and you'd rather not ask a colleague again. I get it. It isn't you: you've been learning without a method. That's why I created the Task Ladder method : as a computer engineer with 26 years of Excel, I've used this step-by-step approach hundreds of times with absolute beginners . One mini project a day: a real work task, each one building on the last, until you can handle your own spreadsheets without asking anyone. Let's climb the Task Ladder together: Day 1, lose the fear: use the Ribbon, Name Box and Formula Bar to read and edit a file you were sent. Day 2, trust your data: use AutoFill and manage rows, columns and sheets to clean up a client list. Day 3, answer your boss fast: use Sort and Filter to find the right unpaid invoices among 60 rows. Day 4, keep errors out: use Data Validation and drop-down lists for a sheet that only accepts valid entries. Day 5, stop doing math by hand: let SUM, IF, SUMIF and COUNTIF handle totals and checks, and use VLOOKUP and XLOOKUP to pull data from another list. Day 6, make sense of the numbers: turn 120 rows into an Excel Table and a PivotTable, and read the whole picture at a glance. Day 7, show your results: build a clear chart for your next meeting and use Conditional Formatting to make the numbers that matter stand out. Every day comes with a practice file and a finished sheet to check your work, with 200+ screenshots across the book to guide you. Plus 3 bonuses: Video course: see Excel in actio"
+  "reviews_n": 25,
+  "description": "GO FROM ZERO TO EXCEL PRO—THE EASY, STEP-BY-STEP WAY. Stop staring at blank worksheets and guessing which formula to use. In Excel for Beginners , you’ll build a practical project that grows with your skills—from your first spreadsheet to an interactive budget dashboard. Along the way, you’ll learn to answer questions like “Which category accounts for most of my spending?” and “How has that changed since last month?” No experience required. Open Excel and follow along. Start by entering and organizing your data. As your workbook grows, you’ll write formulas, create charts, and use PivotTables to explore the numbers. Each lesson gives you something to build and a result you can check. WHAT YOU’LL LEARN: Set up a worksheet that’s easy to read, update, and share Use IF to flag spending over budget, SUMIF to total expenses by category, and COUNTIF to count entries that meet a condition Look up information with XLOOKUP, VLOOKUP, and INDEX/MATCH Sort and filter messy data, use validation to prevent entry errors, and highlight patterns with conditional formatting Build charts, PivotTables, and PivotCharts to compare categories and spot trends Save time on repetitive tasks with shortcuts, macros, and basic automation PRACTICE WITH THE BOOK OPEN AND EXCEL BESIDE YOU Try each exercise in a practice workbook, then compare your work with the completed example. When you get stuck, use the troubleshooting tips to find the mistake or watch a companion tutorial to see the steps on screen. YOUR COMPLETE COURSE AND WORKBOOK INCLUDES: 300+ pages of step-by-step instruction and guided practice 28 companion video tutorials 500+ Excel templates to explore and adapt 5 bonus ebooks Downloadable practice workbooks and completed examples A complete interactive budget dashboard project Open the b"
  },
  {
   "asin": "B0HPYS258T",
   "title": "From Beginner to Confident Excel User: A Practical Guide to Learning Excel Step by Step (O",
-  "bsr": 1090310,
-  "rating": 4.7,
+  "bsr": 1503609,
+  "rating": 4.8,
   "price": 0.99,
   "pub_date": "2026-10-31",
   "pages": 143,
   "publisher": null,
   "cats": [
    [
-    13,
+    26,
     "Software Calculators"
    ],
    [
-    128,
+    210,
     "Spreadsheets"
    ],
    [
-    329,
+    464,
     "Spreadsheet Books"
    ]
   ],
@@ -243,30 +243,30 @@
   "description": "FROM BEGINNER TO CONFIDENT EXCEL USER Learn Microsoft Excel Step by Step with Practical Examples, Essential Formulas, Real-World Projects, and a 30-Day Study Plan Want to learn Microsoft Excel but feel overwhelmed by formulas and spreadsheets? You don't need to be a computer expert. With clear explanations and practical exercises, you can learn Excel step by step and build the confidence to use it in everyday life, studying, and work. From Beginner to Confident Excel User is a beginner-friendly guide that helps you develop essential spreadsheet skills without unnecessary complexity. 📘 WHAT YOU'LL LEARN ✔ Master the Basics: Understand workbooks, worksheets, cells, rows, columns, and the Excel interface. ✔ Organize Your Data: Enter, edit, copy, and format information efficiently. ✔ Use Essential Formulas: Perform calculations and work with SUM, AVERAGE, MIN, MAX, and COUNT. ✔ Understand Cell References: Learn relative, absolute, and mixed references. ✔ Calculate Percentages and Discounts: Apply Excel to prices, markups, and everyday calculations. ✔ Use Logical Formulas: Understand the IF function and evaluate conditions. ✔ Sort and Filter Data: Organize lists and find information quickly. ✔ Format Spreadsheets: Use conditional formatting and data validation. ✔ Create Charts: Turn numbers into clear visual representations. ✔ Find Information Automatically: Explore lookup functions to retrieve data. ✔ Work with Dates and Times: Handle common date and time calculations. ✔ Fix Common Errors: Identify problems and troubleshoot formulas. ✔ Print and Export to PDF: Prepare spreadsheets for sharing and printing. 💻 LEARN THROUGH PRACTICAL PROJECTS Put your knowledge into practice with complete projects. Create a Household Budget: Organize income and expenses, calculate balances, a"
  },
  {
-  "asin": "B0HQ4LB96J",
-  "title": "Excel for Beginners: The Ultimate Step-by-Step Course and Workbook: Go from Zero to Pro wi",
-  "bsr": 508099,
-  "rating": 4.8,
-  "price": 7.99,
-  "pub_date": "2026-11-24",
-  "pages": 534,
-  "publisher": null,
+  "asin": "B0F2JPRJKJ",
+  "title": "Microsoft Excel 365 Bible",
+  "bsr": 687432,
+  "rating": 4.6,
+  "price": 33.0,
+  "pub_date": "2025-03-25",
+  "pages": 1028,
+  "publisher": "Wiley",
   "cats": [
    [
-    21,
+    5,
+    "Software Suite Books"
+   ],
+   [
+    6,
+    "Microsoft Excel Guides"
+   ],
+   [
+    6,
     "Spreadsheet Books"
-   ],
-   [
-    35,
-    "Spreadsheets"
-   ],
-   [
-    204,
-    "Certification, Training & Reference"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 21,
-  "description": "GO FROM ZERO TO EXCEL PRO—THE EASY, STEP-BY-STEP WAY. Stop staring at blank worksheets and guessing which formula to use. In Excel for Beginners , you’ll build a practical project that grows with your skills—from your first spreadsheet to an interactive budget dashboard. Along the way, you’ll learn to answer questions like “Which category accounts for most of my spending?” and “How has that changed since last month?” No experience required. Open Excel and follow along. Start by entering and organizing your data. As your workbook grows, you’ll write formulas, create charts, and use PivotTables to explore the numbers. Each lesson gives you something to build and a result you can check. WHAT YOU’LL LEARN: Set up a worksheet that’s easy to read, update, and share Use IF to flag spending over budget, SUMIF to total expenses by category, and COUNTIF to count entries that meet a condition Look up information with XLOOKUP, VLOOKUP, and INDEX/MATCH Sort and filter messy data, use validation to prevent entry errors, and highlight patterns with conditional formatting Build charts, PivotTables, and PivotCharts to compare categories and spot trends Save time on repetitive tasks with shortcuts, macros, and basic automation PRACTICE WITH THE BOOK OPEN AND EXCEL BESIDE YOU Try each exercise in a practice workbook, then compare your work with the completed example. When you get stuck, use the troubleshooting tips to find the mistake or watch a companion tutorial to see the steps on screen. YOUR COMPLETE COURSE AND WORKBOOK INCLUDES: 300+ pages of step-by-step instruction and guided practice 28 companion video tutorials 500+ Excel templates to explore and adapt 5 bonus ebooks Downloadable practice workbooks and completed examples A complete interactive budget dashboard project Open the b"
+  "reviews_n": 118,
+  "description": "Your complete guide to Excel 365, written for newbies all the way to seasoned professionals Neatly organised and written using accessible language, Microsoft Excel 365 Bible contains everything that readers need to know to get up and running quickly with Excel. Covering the numerous updates to Excel 365 since the previous edition was published in 2022, this Second Edition contains many useful examples and tips and tricks that cover all essential aspects of Excel—from the basics, such as navigating the user interface, to more advanced topics, such as creating visualisations and crafting custom functions. Written by an accomplished team of authors with decades of Excel and business intelligence experience, this book explores topics including: Entering and editing worksheet data, with information on data types, formulas, dates, times and other cell contents Building formulas with Excel table objects, correcting common formula errors and using formula variables Working with data series, changing basic chart elements and making use of chart customization Loading data from other sources, performing common transformations and applying conditional logic Microsoft Excel 365 Bible earns a well-deserved spot on the bookshelves of all professionals and individuals seeking to get the most out of Excel 365, from beginners with limited knowledge of the software all the way to advanced users with years of experience under their belts.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceIhsldvK8rT-ukJ1C6PXM2w')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);di"
  }
 ]
