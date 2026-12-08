@@ -1,35 +1,15 @@
 {
- "fetched_at": "2026-12-01 02:08",
+ "fetched_at": "2026-12-08 02:08",
  "books": 1350,
  "topics": [
   {
-   "topic": "artificial intelligence",
-   "heat": 16,
-   "books": 8,
-   "on_hot_new_releases": 3,
-   "on_best_sellers": 7,
-   "best_rank": 13,
-   "median_reviews": 422,
-   "howto": false,
-   "categories": [
-    "Computers & Technology",
-    "Education & Teaching"
-   ],
-   "examples": [
-    "The Reverse Centaur's Guide to Life After AI: How to Think About Artif",
-    "2084 and the AI Revolution, Updated and Expanded Edition: How Artifici",
-    "Rebooting the Machines: A New Human Vision for Artificial Intelligence"
-   ],
-   "source": "list"
-  },
-  {
    "topic": "artificial superintelligence",
-   "heat": 14,
+   "heat": 12,
    "books": 2,
    "on_hot_new_releases": 2,
-   "on_best_sellers": 1,
+   "on_best_sellers": 2,
    "best_rank": 1,
-   "median_reviews": 484,
+   "median_reviews": 557,
    "howto": false,
    "categories": [
     "Computers & Technology"
@@ -41,49 +21,214 @@
    "source": "list"
   },
   {
-   "topic": "practice tests",
-   "heat": 9,
-   "books": 2,
-   "on_hot_new_releases": 2,
-   "on_best_sellers": 0,
-   "best_rank": 5,
-   "median_reviews": 5,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "HSPT Strategies and Practice, Third Edition: Prep Book with 4 Practice",
-    "GED STUDY GUIDE 2026-2027 ALL SUBJECTS: Complete study guide for Math,"
-   ],
-   "source": "list"
-  },
-  {
    "topic": "comptia security",
    "heat": 9,
    "books": 2,
    "on_hot_new_releases": 2,
    "on_best_sellers": 0,
    "best_rank": 8,
-   "median_reviews": 21,
+   "median_reviews": 26,
    "howto": true,
    "categories": [
     "Education & Teaching"
    ],
    "examples": [
-    "CompTIA® Security+® SY0-801 Certification Guide: Build essential cyber",
-    "CompTIA Security+ Get Certified Get Ahead: SY0-801 Study Guide"
+    "CompTIA Security+ Get Certified Get Ahead: SY0-801 Study Guide",
+    "CompTIA® Security+® SY0-801 Certification Guide: Build essential cyber"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "ham radio",
+   "heat": 7,
+   "books": 3,
+   "on_hot_new_releases": 2,
+   "on_best_sellers": 1,
+   "best_rank": 12,
+   "median_reviews": 44,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "The Ham Radio Prep Technician Class License Manual (2026 - 2030) (Ham ",
+    "ARRL Ham Radio License Manual 6th Edition – Complete Study Guide with ",
+    "The No-Jargon Ham Radio Technician Guide: A Step-by-Step Path for Comp"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "guided copywork",
+   "heat": 7,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 1,
+   "best_rank": 2,
+   "median_reviews": null,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "The 30-Day Fiction Workbook: A Guided Copywork Journal for Writers"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "rick steves",
+   "heat": 6,
+   "books": 2,
+   "on_hot_new_releases": 2,
+   "on_best_sellers": 0,
+   "best_rank": 15,
+   "median_reviews": null,
+   "howto": true,
+   "categories": [
+    "Travel"
+   ],
+   "examples": [
+    "Rick Steves Scandinavia (Rick Steves Travel Guide)",
+    "Rick Steves Budapest (Rick Steves Travel Guide)"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "stress less",
+   "heat": 6,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 8,
+   "median_reviews": 606,
+   "howto": true,
+   "categories": [
+    "Business & Money"
+   ],
+   "examples": [
+    "How to Be Good at Life: Simple Systems to Achieve More and Stress Less"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "academic talk",
+   "heat": 6,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 10,
+   "median_reviews": null,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "How to Give a Good Academic Talk (Skills for Scholars)"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "draft survival",
+   "heat": 6,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 9,
+   "median_reviews": 1,
+   "howto": true,
+   "categories": [
+    "Reference"
+   ],
+   "examples": [
+    "First Draft Survival Guide: Practical Steps from a Working Screenwrite"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "artificial intelligence",
+   "heat": 5,
+   "books": 5,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 5,
+   "best_rank": 23,
+   "median_reviews": 681,
+   "howto": true,
+   "categories": [
+    "Computers & Technology",
+    "Engineering & Transportation"
+   ],
+   "examples": [
+    "The Reverse Centaur's Guide to Life After AI: How to Think About Artif",
+    "The Mathematics of Artificial Intelligence Agents: A Readable Guide to",
+    "The AI Workshop: The Complete Beginner's Guide to AI: Your A-Z Guide t"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "quantum physics",
+   "heat": 5,
+   "books": 3,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 2,
+   "best_rank": 18,
+   "median_reviews": 852,
+   "howto": false,
+   "categories": [
+    "Computers & Technology",
+    "Science & Math"
+   ],
+   "examples": [
+    "The Simulation Hypothesis: An MIT Computer Scientist Shows Why AI, Qua",
+    "Beyond Weird: Why Everything You Thought You Knew about Quantum Physic",
+    "Quantum Physics for Beginners: Quantum Mechanics Made Simple: Wave-Par"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "civil war",
+   "heat": 5,
+   "books": 2,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 2,
+   "best_rank": 26,
+   "median_reviews": 416,
+   "howto": false,
+   "categories": [
+    "Nonfiction",
+    "Engineering & Transportation"
+   ],
+   "examples": [
+    "Sultana: Surviving the Civil War, Prison, and the Worst Maritime Disas",
+    "The Rush: California Gold, the Civil War, and the Making of the Modern"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "serial killer",
+   "heat": 5,
+   "books": 2,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 2,
+   "best_rank": 21,
+   "median_reviews": 316,
+   "howto": false,
+   "categories": [
+    "Nonfiction",
+    "Reference"
+   ],
+   "examples": [
+    "The Ultimate Serial Killer Trivia Book: A Collection Of Fascinating Fa",
+    "Ordinary Wife: The true story of America’s forgotten serial killer"
    ],
    "source": "list"
   },
   {
    "topic": "christmas tree",
-   "heat": 8,
+   "heat": 5,
    "books": 2,
-   "on_hot_new_releases": 2,
+   "on_hot_new_releases": 1,
    "on_best_sellers": 2,
-   "best_rank": 19,
-   "median_reviews": 67,
+   "best_rank": 29,
+   "median_reviews": 72,
    "howto": false,
    "categories": [
     "Crafts, Hobbies & Home"
@@ -95,261 +240,103 @@
    "source": "list"
   },
   {
-   "topic": "bestselling author",
-   "heat": 7,
-   "books": 3,
-   "on_hot_new_releases": 2,
+   "topic": "claude ai",
+   "heat": 4,
+   "books": 2,
+   "on_hot_new_releases": 1,
    "on_best_sellers": 1,
-   "best_rank": 14,
-   "median_reviews": 156,
+   "best_rank": 27,
+   "median_reviews": 176,
+   "howto": true,
+   "categories": [
+    "Computers & Technology"
+   ],
+   "examples": [
+    "The Claude AI Bible: The Complete and Easy-to-Follow Guide to Masterin",
+    "Claude AI from Zero to Pro: The Complete Guide to Chat, Prompt Enginee"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "wall street",
+   "heat": 4,
+   "books": 2,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 1,
+   "best_rank": 22,
+   "median_reviews": 6234,
    "howto": false,
    "categories": [
-    "Cookbooks, Food & Wine",
+    "Business & Money"
+   ],
+   "examples": [
+    "1929: Inside the Greatest Crash in Wall Street History--and How It Sha",
+    "Money to Burn: The Unvarnished Truth About Leon Black, Apollo, and the"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "lonely planet",
+   "heat": 4,
+   "books": 2,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 1,
+   "best_rank": 20,
+   "median_reviews": 90,
+   "howto": true,
+   "categories": [
     "Travel"
    ],
    "examples": [
-    "The Cookie Bible: The Ultimate Cookie Cookbook, from the Bestselling A",
-    "Michael Palin in the Philippines: The incredible new book from the bes",
-    "Co-Existence: The Next Phase of AI - From the Bestselling Author of Co"
+    "Lonely Planet Japan (Travel Guide)",
+    "Lonely Planet India (Travel Guide)"
    ],
    "source": "list"
   },
   {
-   "topic": "stress less",
-   "heat": 7,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 9,
-   "median_reviews": 556,
-   "howto": true,
-   "categories": [
-    "Business & Money"
-   ],
-   "examples": [
-    "How to Be Good at Life: Simple Systems to Achieve More and Stress Less"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "health recoded",
-   "heat": 7,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 5,
-   "median_reviews": 16,
-   "howto": true,
-   "categories": [
-    "Business & Money",
-    "Science & Math"
-   ],
-   "examples": [
-    "Health Recoded: Your Guide to Intelligent Healthcare"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "exam prep",
-   "heat": 6,
-   "books": 2,
-   "on_hot_new_releases": 2,
-   "on_best_sellers": 0,
-   "best_rank": 18,
-   "median_reviews": 8,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "ATI TEAS — 7th Edition · 2026–2027 Exam Prep: Complete Study Guide for",
-    "Certified Fraud Examiner (CFE) Study Guide 2026–2027: Current 3-Sectio"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "ai actually",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 7,
-   "median_reviews": null,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "Make AI Actually Work: The Complete Guide to Getting Better Results fr"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "right broke",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 6,
-   "median_reviews": 15,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "Diversity is not Our Strength: How the Left and Right Broke Multicultu"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "lsat logical",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 10,
-   "median_reviews": 40,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "LSAT Logical Reasoning: A Complete Guide to Arguments, Flaws, Assumpti"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "fandom playbook",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 4,
-   "median_reviews": 11,
-   "howto": true,
-   "categories": [
-    "Business & Money"
-   ],
-   "examples": [
-    "The Fandom Playbook: How to Create Passionate Fans in a World of Onlin"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "cybersecurity skills",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 8,
-   "median_reviews": 21,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "CompTIA® Security+® SY0-801 Certification Guide: Build essential cyber"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "statistics probability",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 9,
-   "median_reviews": null,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "Statistics & Probability for Beginners: A Complete Step-by-Step Self-S"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "fearless problem-solvers",
-   "heat": 6,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 4,
-   "median_reviews": 7,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "Choose, Fail, Grow: How to Build Fearless Problem-Solvers Who Think Cr"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "agentic ai",
-   "heat": 5,
-   "books": 3,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 2,
-   "best_rank": 30,
-   "median_reviews": 342,
-   "howto": true,
-   "categories": [
-    "Engineering & Transportation"
-   ],
-   "examples": [
-    "The All in One Agentic AI Bible: The Practical 7 Step Guide To Buildin",
-    "The Agentic AI Bible: The Complete and Up-to-Date Guide to Design, Dev",
-    "When Machines Act: The Promise and Peril of Navigating Our Agentic AI "
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "data empire",
-   "heat": 5,
+   "topic": "sign language",
+   "heat": 4,
    "books": 2,
    "on_hot_new_releases": 1,
    "on_best_sellers": 1,
-   "best_rank": 10,
-   "median_reviews": 23,
-   "howto": false,
+   "best_rank": 15,
+   "median_reviews": 26,
+   "howto": true,
    "categories": [
-    "Computers & Technology",
-    "Engineering & Transportation"
+    "Reference"
    ],
    "examples": [
-    "Data Empire: The Power of Information to Organize, Control, and Domina",
-    "Hyperscale: The Ambition and Excess of Big Tech's Data Empires"
+    "The Kids' Guide to Sign Language (Kids' Guides)",
+    "American Sign Language for Kids: Learn 150+ Essential ASL Signs, Build"
    ],
    "source": "list"
   },
   {
-   "topic": "skill levels",
-   "heat": 5,
+   "topic": "technician class",
+   "heat": 4,
    "books": 2,
    "on_hot_new_releases": 1,
-   "on_best_sellers": 2,
-   "best_rank": 30,
-   "median_reviews": 11,
-   "howto": false,
+   "on_best_sellers": 1,
+   "best_rank": 12,
+   "median_reviews": 61,
+   "howto": true,
    "categories": [
-    "Crafts, Hobbies & Home"
+    "Education & Teaching"
    ],
    "examples": [
-    "CrossStitch Christmas 2027: 60 Festive Designs for All Skill Levels, H",
-    "Amigurumi Critters: 25 Imaginative Crochet Designs for All Skill Level"
+    "The Ham Radio Prep Technician Class License Manual (2026 - 2030) (Ham ",
+    "ARRL Ham Radio License Manual 6th Edition – Complete Study Guide with "
    ],
    "source": "list"
   },
   {
    "topic": "christmas crochet",
-   "heat": 5,
+   "heat": 4,
    "books": 2,
    "on_hot_new_releases": 1,
-   "on_best_sellers": 2,
+   "on_best_sellers": 1,
    "best_rank": 27,
-   "median_reviews": 85,
+   "median_reviews": 70,
    "howto": false,
    "categories": [
     "Crafts, Hobbies & Home"
@@ -361,133 +348,91 @@
    "source": "list"
   },
   {
-   "topic": "ai age",
+   "topic": "machine intelligence",
    "heat": 4,
    "books": 2,
    "on_hot_new_releases": 1,
    "on_best_sellers": 1,
    "best_rank": 24,
-   "median_reviews": 816,
+   "median_reviews": 557,
    "howto": false,
    "categories": [
     "Computers & Technology",
     "Engineering & Transportation"
    ],
    "examples": [
-    "Human Edge in the AI Age: Eight Timeless Mantras For Success",
-    "The Great Reorientation: Tech-Surfing with Human Agency in the AI Age"
+    "The Mathematics of Machine Intelligence: The Shared Mathematics of Bra",
+    "Deep Thinking: Where Machine Intelligence Ends and Human Creativity Be"
    ],
    "source": "list"
   },
   {
-   "topic": "ai agents",
+   "topic": "taking charge",
    "heat": 4,
-   "books": 2,
+   "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 1,
-   "best_rank": 25,
-   "median_reviews": 63,
+   "best_rank": 12,
+   "median_reviews": 19,
    "howto": true,
    "categories": [
-    "Computers & Technology",
-    "Engineering & Transportation"
+    "Health, Fitness & Dieting"
    ],
    "examples": [
-    "An Illustrated Guide to AI Agents: Concepts and Code for Building Agen",
-    "The All in One Agentic AI Bible: The Practical 7 Step Guide To Buildin"
+    "On Your Own Terms: Taking Charge of Aging in Place (TheSeniorTechie Gu"
    ],
    "source": "list"
   },
   {
-   "topic": "ham radio",
+   "topic": "household cybersecurity",
    "heat": 4,
-   "books": 2,
+   "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 1,
-   "best_rank": 17,
-   "median_reviews": 55,
+   "best_rank": 18,
+   "median_reviews": 65,
    "howto": true,
    "categories": [
-    "Education & Teaching",
-    "Engineering & Transportation"
+    "Computers & Technology"
    ],
    "examples": [
-    "ARRL Ham Radio License Manual 6th Edition – Complete Study Guide with ",
-    "The Ham Radio Prep Technician Class License Manual (2026 - 2030) (Ham "
+    "Household Cybersecurity: A CPA’s Guide to Protecting Your Accounts and"
    ],
    "source": "list"
   },
   {
-   "topic": "kindle unlimited",
-   "heat": 4,
+   "topic": "comfort food",
+   "heat": 3,
    "books": 2,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 30,
-   "median_reviews": 9,
-   "howto": true,
-   "categories": [
-    "Computers & Technology",
-    "Education & Teaching"
-   ],
-   "examples": [
-    "HOW TO GIFT A KINDLE UNLIMITED SUBSCRIPTION: 2026 COMPLETE GUIDE: Step",
-    "How To Gift Kindle Unlimited Subscripion: 2026 Complete Guide: Step-by"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "technician class",
-   "heat": 4,
-   "books": 2,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 17,
-   "median_reviews": 55,
-   "howto": true,
-   "categories": [
-    "Education & Teaching",
-    "Engineering & Transportation"
-   ],
-   "examples": [
-    "ARRL Ham Radio License Manual 6th Edition – Complete Study Guide with ",
-    "The Ham Radio Prep Technician Class License Manual (2026 - 2030) (Ham "
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "plant-based recipes",
-   "heat": 4,
-   "books": 2,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 21,
-   "median_reviews": 331,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 5,
+   "median_reviews": 113,
    "howto": false,
    "categories": [
     "Cookbooks, Food & Wine"
    ],
    "examples": [
-    "The Vegan Asian Kitchen: 100+ Plant-Based Recipes Inspired by Malaysia",
-    "PlantYou Quickies: 140+ Nourishing Plant-Based Recipes for Busy People"
+    "Comfort Food: Recipes for Classic Dishes & More (Williams-Sonoma)",
+    "The Big Book of Casseroles: 250 Recipes for Serious Comfort Food"
    ],
    "source": "list"
   },
   {
-   "topic": "risk register",
-   "heat": 4,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 1,
-   "best_rank": 26,
-   "median_reviews": null,
+   "topic": "potty training",
+   "heat": 3,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 10,
+   "median_reviews": 1156,
    "howto": true,
    "categories": [
-    "Business & Money",
-    "Computers & Technology"
+    "Education & Teaching"
    ],
    "examples": [
-    "Show Me Your Risk Register: ISO/IEC 27001 from the First Meeting to th"
+    "The Poo Poo Book: A Book for Children to Enjoy and Learn about Toilet ",
+    "How To Wipe Your Butt Book: A Simple, Step By Step Potty Training Soci"
    ],
    "source": "list"
   },
@@ -497,8 +442,8 @@
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
-   "best_rank": 5,
-   "median_reviews": 8031,
+   "best_rank": 10,
+   "median_reviews": 8051,
    "howto": false,
    "categories": [
     "Business & Money",
@@ -512,106 +457,104 @@
    "seed": true
   },
   {
-   "topic": "mysterious death",
-   "heat": 3,
-   "books": 2,
-   "on_hot_new_releases": 0,
-   "on_best_sellers": 2,
-   "best_rank": 4,
-   "median_reviews": 9065,
-   "howto": false,
-   "categories": [
-    "Parenting & Relationships",
-    "Engineering & Transportation"
-   ],
-   "examples": [
-    "London Falling: A Mysterious Death in a Gilded City and a Family's Sea",
-    "Lost: Amelia Earhart's Three Mysterious Deaths and One Extraordinary L"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "dry mix",
+   "topic": "far aim",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 26,
-   "median_reviews": 56,
-   "howto": true,
-   "categories": [
-    "Cookbooks, Food & Wine"
-   ],
-   "examples": [
-    "The Essential Dry Mix Pantry Cookbook: Easy, Budget-Friendly Make-Ahea"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "ati teas",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 18,
-   "median_reviews": 11,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "ATI TEAS — 7th Edition · 2026–2027 Exam Prep: Complete Study Guide for"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "ged study",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 16,
-   "median_reviews": 8,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "GED STUDY GUIDE 2026-2027 ALL SUBJECTS: Complete study guide for Math,"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "adams time",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 24,
-   "median_reviews": 33,
-   "howto": true,
-   "categories": [
-    "Education & Teaching"
-   ],
-   "examples": [
-    "Adams Time Chart Made Simple: Adam's Synchronological Chart or Map of "
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "ai industry",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 27,
-   "median_reviews": 15,
+   "best_rank": 29,
+   "median_reviews": 93,
    "howto": true,
    "categories": [
     "Engineering & Transportation"
    ],
    "examples": [
-    "Obsolete: The AI Industry’s Trillion Dollar Race to Replace Us—and How"
+    "FAR/AIM 2027: The New Guide to FAA Regulations – MOSAIC Light-Sport, B"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "show up",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 17,
+   "median_reviews": 7,
+   "howto": true,
+   "categories": [
+    "Reference"
+   ],
+   "examples": [
+    "Guesting: How to Show Up, Win Over Your Host, and Make the Most of Any"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "ptcb exam",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 29,
+   "median_reviews": 10,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "PTCB Exam Cram Guide: Quick Review, Cheat Sheets & Last-Minute Prep fo"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "asl pocket",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 22,
+   "median_reviews": 54,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "ASL Pocket Dictionary: 500 Essential Signs Explained Through the 5 Cor"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "draw faces",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 29,
+   "median_reviews": 66,
+   "howto": true,
+   "categories": [
+    "Arts & Photography"
+   ],
+   "examples": [
+    "Draw It in Stages: 30 Progressive Lessons for Adults Who Think They Ca"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "nick eagle",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 13,
+   "median_reviews": 4,
+   "howto": true,
+   "categories": [
+    "Health, Fitness & Dieting"
+   ],
+   "examples": [
+    "Nick Eagle's Sacred Guide: Healing: Understanding Disease, Remedies, F"
    ],
    "source": "list"
   },
@@ -621,7 +564,7 @@
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 20,
+   "best_rank": 24,
    "median_reviews": 12,
    "howto": true,
    "categories": [
@@ -629,6 +572,23 @@
    ],
    "examples": [
     "HANDBOOK OF ESP32: A Step-by-Step Guide to ESP32 Programming with Ardu"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "brain hacks",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 20,
+   "median_reviews": 15,
+   "howto": true,
+   "categories": [
+    "Health, Fitness & Dieting"
+   ],
+   "examples": [
+    "101 Brain Hacks for Better Sleep: Simple Science-Backed Ways to Fall A"
    ],
    "source": "list"
   },
@@ -650,19 +610,19 @@
    "source": "list"
   },
   {
-   "topic": "rick steves",
+   "topic": "right broke",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 25,
-   "median_reviews": null,
+   "best_rank": 18,
+   "median_reviews": 25,
    "howto": true,
    "categories": [
-    "Travel"
+    "Education & Teaching"
    ],
    "examples": [
-    "Rick Steves Scandinavia (Rick Steves Travel Guide)"
+    "Diversity is not Our Strength: How the Left and Right Broke Multicultu"
    ],
    "source": "list"
   },
@@ -672,8 +632,8 @@
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 15,
-   "median_reviews": 29,
+   "best_rank": 17,
+   "median_reviews": 31,
    "howto": true,
    "categories": [
     "Engineering & Transportation"
@@ -684,12 +644,29 @@
    "source": "list"
   },
   {
+   "topic": "off-grid mesh",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 28,
+   "median_reviews": 20,
+   "howto": true,
+   "categories": [
+    "Computers & Technology"
+   ],
+   "examples": [
+    "MeshCore : A Comprehensive Guide to Off-Grid Mesh Communication, Secon"
+   ],
+   "source": "list"
+  },
+  {
    "topic": "question pool",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 17,
+   "best_rank": 12,
    "median_reviews": null,
    "howto": true,
    "categories": [
@@ -701,19 +678,36 @@
    "source": "list"
   },
   {
-   "topic": "lymphatic flow",
+   "topic": "borrow library",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 29,
+   "best_rank": 24,
    "median_reviews": null,
    "howto": true,
    "categories": [
-    "Health, Fitness & Dieting"
+    "Education & Teaching"
    ],
    "examples": [
-    "The Lymphatic Flow Method: The Step-by-Step System to Reduce Inflammat"
+    "How to Borrow Library Books on Kindle: Step-by-Step Libby Setup for U."
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "investing mind",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 30,
+   "median_reviews": 9,
+   "howto": true,
+   "categories": [
+    "Business & Money"
+   ],
+   "examples": [
+    "The Investing Mind: A Guide to the Principles and Processes of Success"
    ],
    "source": "list"
   },
@@ -723,8 +717,8 @@
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 29,
-   "median_reviews": 21,
+   "best_rank": 30,
+   "median_reviews": 23,
    "howto": true,
    "categories": [
     "Arts & Photography"
@@ -740,8 +734,8 @@
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 13,
-   "median_reviews": 28,
+   "best_rank": 16,
+   "median_reviews": 42,
    "howto": true,
    "categories": [
     "Travel"
@@ -752,87 +746,53 @@
    "source": "list"
   },
   {
-   "topic": "certified fraud",
+   "topic": "hidden switches",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 19,
-   "median_reviews": 5,
+   "best_rank": 24,
+   "median_reviews": 31,
    "howto": true,
    "categories": [
-    "Education & Teaching"
+    "Science & Math"
    ],
    "examples": [
-    "Certified Fraud Examiner (CFE) Study Guide 2026–2027: Current 3-Sectio"
+    "9 Hidden Switches: Where Suffering Ends and Peace Begins: A Complete B"
    ],
    "source": "list"
   },
   {
-   "topic": "quantum physics",
+   "topic": "in-demand chief",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 19,
-   "median_reviews": 10,
+   "best_rank": 23,
+   "median_reviews": 165,
    "howto": true,
    "categories": [
     "Engineering & Transportation"
    ],
    "examples": [
-    "Quantum Physics for Beginners: Quantum Mechanics Made Simple: Wave-Par"
+    "The CAIO Bible: The Complete Guide to Becoming an In-Demand Chief AI O"
    ],
    "source": "list"
   },
   {
-   "topic": "younger forever",
+   "topic": "actually matters",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 17,
-   "median_reviews": 53,
-   "howto": true,
-   "categories": [
-    "Health, Fitness & Dieting"
-   ],
-   "examples": [
-    "Younger Forever: A SuperAger’s Guide to Life After 50"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "inner creativity",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 25,
-   "median_reviews": 2,
-   "howto": true,
-   "categories": [
-    "Reference"
-   ],
-   "examples": [
-    "Blasting Through Blocks: An Artist's Way Guide to Unleashing Your Inne"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "nursing mnemonic",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 27,
-   "median_reviews": 8,
+   "best_rank": 21,
+   "median_reviews": 28,
    "howto": true,
    "categories": [
     "Education & Teaching"
    ],
    "examples": [
-    "The Ultimate Nursing Mnemonic Handbook: 300+ Memory Tricks for Nursing"
+    "The No-Jargon Ham Radio Technician Guide: A Step-by-Step Path for Comp"
    ],
    "source": "list"
   },
@@ -842,7 +802,7 @@
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 29,
+   "best_rank": 13,
    "median_reviews": 14,
    "howto": true,
    "categories": [
@@ -854,7 +814,92 @@
    "source": "list"
   },
   {
-   "topic": "eduprotocol field",
+   "topic": "etymologist field",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 24,
+   "median_reviews": 6,
+   "howto": true,
+   "categories": [
+    "Reference"
+   ],
+   "examples": [
+    "Into the Words: An Etymologist's Field Guide to Plants, Animals, and N"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "interaction count",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 21,
+   "median_reviews": 148,
+   "howto": true,
+   "categories": [
+    "Business & Money"
+   ],
+   "examples": [
+    "Conversation: How to Connect with Anyone & Make Every Interaction Coun"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "quantum mechanics",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 22,
+   "median_reviews": 13,
+   "howto": true,
+   "categories": [
+    "Engineering & Transportation"
+   ],
+   "examples": [
+    "Quantum Physics for Beginners: Quantum Mechanics Made Simple: Wave-Par"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "mediterranean diet",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 19,
+   "median_reviews": 84,
+   "howto": true,
+   "categories": [
+    "Cookbooks, Food & Wine"
+   ],
+   "examples": [
+    "Mediterranean Diet For Beginners: 100 Easy, Delicious Recipes & a Simp"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "prompt engineering",
+   "heat": 3,
+   "books": 1,
+   "on_hot_new_releases": 1,
+   "on_best_sellers": 0,
+   "best_rank": 27,
+   "median_reviews": 8,
+   "howto": true,
+   "categories": [
+    "Computers & Technology"
+   ],
+   "examples": [
+    "Claude AI from Zero to Pro: The Complete Guide to Chat, Prompt Enginee"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "isometrics anywhere",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
@@ -866,109 +911,58 @@
     "Education & Teaching"
    ],
    "examples": [
-    "The EduProtocol Field Guide Science Edition: 12+ Lesson Frames for Mid"
+    "Isometrics Anywhere: The Pocket Guide for Men Over 40: 40 Isometric Ex"
    ],
    "source": "list"
   },
   {
-   "topic": "mediterranean diet",
+   "topic": "cybersecurity skills",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 29,
-   "median_reviews": 71,
-   "howto": true,
-   "categories": [
-    "Cookbooks, Food & Wine"
-   ],
-   "examples": [
-    "Mediterranean Diet For Beginners: 100 Easy, Delicious Recipes & a Simp"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "official companion",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 25,
-   "median_reviews": 3,
-   "howto": true,
-   "categories": [
-    "Business & Money"
-   ],
-   "examples": [
-    "The Simple Path to Wealth Workbook: Official Companion to the New York"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "redemption problem",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 30,
-   "median_reviews": null,
+   "best_rank": 19,
+   "median_reviews": 26,
    "howto": true,
    "categories": [
     "Education & Teaching"
    ],
    "examples": [
-    "How To Gift Kindle Unlimited Subscripion: 2026 Complete Guide: Step-by"
+    "CompTIA® Security+® SY0-801 Certification Guide: Build essential cyber"
    ],
    "source": "list"
   },
   {
-   "topic": "empowered projector",
+   "topic": "orienting intelligence",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 28,
-   "median_reviews": null,
+   "best_rank": 14,
+   "median_reviews": 7,
    "howto": true,
    "categories": [
-    "Self-Help"
+    "Education & Teaching"
    ],
    "examples": [
-    "The Empowered Projector Guidebook for 2027 and Beyond: Embody Your Vit"
+    "Orienting Intelligence™: Why Capable People Fall Short in the Moment t"
    ],
    "source": "list"
   },
   {
-   "topic": "retirees repatriados",
+   "topic": "emergency-proof off-grid",
    "heat": 3,
    "books": 1,
    "on_hot_new_releases": 1,
    "on_best_sellers": 0,
-   "best_rank": 30,
-   "median_reviews": 2,
+   "best_rank": 25,
+   "median_reviews": 85,
    "howto": true,
    "categories": [
-    "Travel"
+    "Engineering & Transportation"
    ],
    "examples": [
-    "Moving to El Salvador: The Complete Guide for Families, Retirees & Rep"
-   ],
-   "source": "list"
-  },
-  {
-   "topic": "household cybersecurity",
-   "heat": 3,
-   "books": 1,
-   "on_hot_new_releases": 1,
-   "on_best_sellers": 0,
-   "best_rank": 27,
-   "median_reviews": 62,
-   "howto": true,
-   "categories": [
-    "Computers & Technology"
-   ],
-   "examples": [
-    "Household Cybersecurity: A CPA’s Guide to Protecting Your Accounts and"
+    "The Emergency-Proof Off-Grid Survival Bible: [22-in-1] 450 Step-by-Ste"
    ],
    "source": "list"
   },
@@ -978,8 +972,8 @@
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
-   "best_rank": 11,
-   "median_reviews": 530,
+   "best_rank": 29,
+   "median_reviews": 539,
    "howto": true,
    "categories": [
     "Engineering & Transportation"
@@ -991,94 +985,185 @@
    "source": "list"
   },
   {
-   "topic": "road trip",
+   "topic": "epic quest",
    "heat": 2,
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
-   "best_rank": 18,
-   "median_reviews": 1516,
+   "best_rank": 30,
+   "median_reviews": 2655,
    "howto": false,
    "categories": [
-    "Travel"
+    "Engineering & Transportation"
    ],
    "examples": [
-    "This Land is Your Land: A Road Trip Through U.S. History",
-    "Road Trip to the Riviera: A BRAND NEW charming story of old flames and"
+    "The Arsenal Of Democracy: FDR, Detroit, and an Epic Quest to Arm an Am",
+    "The Prize: The Epic Quest for Oil, Money & Power"
    ],
    "source": "list"
   },
   {
-   "topic": "lonely planet",
+   "topic": "award winner",
    "heat": 2,
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
-   "best_rank": 60,
-   "median_reviews": 348,
-   "howto": true,
+   "best_rank": 27,
+   "median_reviews": 12852,
+   "howto": false,
    "categories": [
-    "Travel"
+    "Health, Fitness & Dieting",
+    "Reference"
    ],
    "examples": [
-    "Lonely Planet Japan (Travel Guide)",
-    "Lonely Planet's Where to Go When (Travel Guide)"
+    "Just Kids: A National Book Award Winner",
+    "Island of the Blue Dolphins: A Newbery Award Winner—A Gripping Tale of"
    ],
    "source": "list"
   },
   {
-   "topic": "passive income",
-   "heat": 2,
-   "books": 2,
-   "on_hot_new_releases": 0,
-   "on_best_sellers": 2,
-   "best_rank": 60,
-   "median_reviews": 361,
-   "howto": false,
-   "categories": [
-    "Computers & Technology"
-   ],
-   "examples": [
-    "The ChatGPT-5 Millionaire: The Complete 5 in 1 Collection - Master AI ",
-    "Build Passive Income with AI – No Code? No Budget? No Problem!: Join t"
-   ],
-   "source": "list",
-   "seed": true
-  },
-  {
-   "topic": "silicon valley",
+   "topic": "ideas simply",
    "heat": 2,
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
    "best_rank": 22,
-   "median_reviews": 17536,
+   "median_reviews": 778,
+   "howto": false,
+   "categories": [
+    "Reference",
+    "Science & Math"
+   ],
+   "examples": [
+    "The Religions Book: Big Ideas Simply Explained (DK Big Ideas)",
+    "The Technology Book: Big Ideas Simply Explained (DK Big Ideas)"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "mental health",
+   "heat": 2,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 51,
+   "median_reviews": 7645,
+   "howto": true,
+   "categories": [
+    "Business & Money",
+    "Self-Help"
+   ],
+   "examples": [
+    "ADHD for Smart Ass Women: How to Fall in Love with Your Neurodivergent",
+    "Why Has Nobody Told Me This Before?: An International Bestselling Guid"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "kindle library",
+   "heat": 2,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 61,
+   "median_reviews": 296,
+   "howto": true,
+   "categories": [
+    "Education & Teaching"
+   ],
+   "examples": [
+    "How to Delete Books from My Kindle Library: A Complete and Easy Guide ",
+    "How to Share Your Kindle Library with Family: Set Up Amazon Household "
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "southern living",
+   "heat": 2,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 60,
+   "median_reviews": 514,
+   "howto": false,
+   "categories": [
+    "Crafts, Hobbies & Home"
+   ],
+   "examples": [
+    "Christmas with Southern Living 2022",
+    "2020 Christmas with Southern Living: Inspired Ideas for Holiday Cookin"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "christmas cookie",
+   "heat": 2,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 28,
+   "median_reviews": 283,
+   "howto": true,
+   "categories": [
+    "Cookbooks, Food & Wine"
+   ],
+   "examples": [
+    "Very Merry Cookie Party: How to Plan and Host a Christmas Cookie Excha",
+    "The Christmas Cookie Cookbook: Over 100 Recipes to Celebrate the Seaso"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "international bestseller",
+   "heat": 2,
+   "books": 2,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 2,
+   "best_rank": 21,
+   "median_reviews": 7507,
    "howto": false,
    "categories": [
     "Business & Money"
    ],
    "examples": [
-    "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
-    "The Nerd Reich: Silicon Valley Fascism and the War on Democracy"
+    "The Art of Thinking Clearly: The International Bestseller That Improve",
+    "Thinking in Systems: International Bestseller"
    ],
    "source": "list"
   },
   {
-   "topic": "thomas jefferson",
+   "topic": "international bestselling",
    "heat": 2,
    "books": 2,
    "on_hot_new_releases": 0,
    "on_best_sellers": 2,
-   "best_rank": 67,
-   "median_reviews": 3977,
-   "howto": false,
+   "best_rank": 28,
+   "median_reviews": 24785,
+   "howto": true,
    "categories": [
-    "Sports & Outdoors",
+    "Self-Help",
     "Nonfiction"
    ],
    "examples": [
-    "Undaunted Courage: Meriwether Lewis, Thomas Jefferson and the Opening ",
-    "What Kind of Nation: Thomas Jefferson, John Marshall, and the Epic Str"
+    "Why Has Nobody Told Me This Before?: An International Bestselling Guid",
+    "The Getaway (Diary of a Wimpy Kid #12): A holiday vacation gone hilari"
+   ],
+   "source": "list"
+  },
+  {
+   "topic": "crochet patterns",
+   "heat": 1,
+   "books": 1,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 1,
+   "best_rank": 53,
+   "median_reviews": 66,
+   "howto": false,
+   "categories": [
+    "Crafts, Hobbies & Home"
+   ],
+   "examples": [
+    "Quick Crochet for Craft Fairs & Markets: 20 Fast-Selling Crochet Patte"
    ],
    "source": "list"
   },
@@ -1097,6 +1182,19 @@
   },
   {
    "topic": "ai side hustles",
+   "heat": null,
+   "books": 0,
+   "on_hot_new_releases": 0,
+   "on_best_sellers": 0,
+   "best_rank": null,
+   "median_reviews": null,
+   "howto": true,
+   "categories": [],
+   "examples": [],
+   "source": "seed"
+  },
+  {
+   "topic": "passive income",
    "heat": null,
    "books": 0,
    "on_hot_new_releases": 0,
