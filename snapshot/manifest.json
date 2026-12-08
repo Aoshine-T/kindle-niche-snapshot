@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-08T02:41:39Z",
+ "generated_at": "2026-12-08T02:57:49Z",
  "topics": 99,
- "cards": 228,
+ "cards": 232,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 49,
- "elapsed_seconds": 683,
+ "requests": 112,
+ "elapsed_seconds": 1653,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 3,
-   "requests": 49,
-   "seconds": 683
+   "words": 7,
+   "requests": 112,
+   "seconds": 1653
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "guided-copywork",
   "draft-survival",
-  "taking-charge"
+  "taking-charge",
+  "far-aim",
+  "ptcb-exam",
+  "asl-pocket",
+  "nick-eagle"
  ],
  "stopped": null,
  "card_index": {
@@ -111,6 +115,10 @@
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
    "fetched_at": "2026-11-29"
+  },
+  "asl-pocket": {
+   "keyword": "asl pocket",
+   "fetched_at": "2026-12-08"
   },
   "ati-teas": {
    "keyword": "ati teas",
@@ -315,6 +323,10 @@
   "fandom-playbook": {
    "keyword": "fandom playbook",
    "fetched_at": "2026-12-02"
+  },
+  "far-aim": {
+   "keyword": "far aim",
+   "fetched_at": "2026-12-08"
   },
   "fearless-problem-solvers": {
    "keyword": "fearless problem-solvers",
@@ -600,6 +612,10 @@
    "keyword": "neurodivergent adults",
    "fetched_at": "2026-11-26"
   },
+  "nick-eagle": {
+   "keyword": "nick eagle",
+   "fetched_at": "2026-12-08"
+  },
   "north-america": {
    "keyword": "north america",
    "fetched_at": "2026-10-31"
@@ -667,6 +683,10 @@
   "protect-yourself": {
    "keyword": "protect yourself",
    "fetched_at": "2026-10-27"
+  },
+  "ptcb-exam": {
+   "keyword": "ptcb exam",
+   "fetched_at": "2026-12-08"
   },
   "public-speaking": {
    "keyword": "public speaking",
@@ -986,6 +1006,8 @@
   "cards/arduino-ide/competitors.json": "8288a2a0e7173e87e019a98d0c7bddb8bd4ca1397e40ce9d232669ff67de4304",
   "cards/artificial-intelligence/card.md": "0e7184ac3bba110513449c6fb95dca2b1555091a309a0357c83b36a0b733d06f",
   "cards/artificial-intelligence/competitors.json": "bc46e20074ce5da66850f7fb89a3004c622c025099be1e6df2a6b87b41ba6b8f",
+  "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
+  "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
   "cards/ati-teas/card.md": "967d20b1987e032191ef3b20491ad60c196bffae0ec9fa28141d74647c485335",
   "cards/ati-teas/competitors.json": "8fa5c6982ec9090f6a3e111ee8f6f78eaa00d075af7ebc5b6e5684bd398c9cd2",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
@@ -1088,6 +1110,8 @@
   "cards/excel/competitors.json": "1b6a52b2b8f91a521d05afe52876bdc183bf7420ec15268cbf3c62bbdf9dcd63",
   "cards/fandom-playbook/card.md": "ac757586c692d21651eebba57aba33170dbb9ce099b6629e1c2acf55c6048c1f",
   "cards/fandom-playbook/competitors.json": "16bf4e50dbc460f5d27fce6cf76e457ae7c39501d7601a96ac77ff99d95e36d3",
+  "cards/far-aim/card.md": "d351cbc1f515dbbe422199c773158b9f6ae7af9b37f1a94db0376df7317db311",
+  "cards/far-aim/competitors.json": "14dd57930a4b08bbbf3d319bff25bb75e534bb4d77617b751a3b6440c860e216",
   "cards/fearless-problem-solvers/card.md": "73a72472b379862af9970a54716ef4b8db6cd6d002b40150ce7f38688a33e962",
   "cards/fearless-problem-solvers/competitors.json": "5e1a688b815438458284ed95055a19b4766fef115051a92bb7cfcd2f067bc7b9",
   "cards/financial-resiliency/card.md": "14d3b344359e29d6a779b92e82c83f8022575d584304b0b75f5d486896d15994",
@@ -1230,6 +1254,8 @@
   "cards/navy-seal/competitors.json": "b52b323620732a8394d26e40ae6c4154bca06fbb10d6d332ee8ffe0f07c0f739",
   "cards/neurodivergent-adults/card.md": "3ff522f5aee78d1ea6b7034c4366c4cf0c99f65194a5b0476b9da45abf17fa90",
   "cards/neurodivergent-adults/competitors.json": "a203e6791b2eae60b44e9b74ca046c59f86224565888228a07b89895a1d9b819",
+  "cards/nick-eagle/card.md": "9835dce8caaa2ffe05b5600aca186a16d97cbc912c40baedc624d0c21fa244ab",
+  "cards/nick-eagle/competitors.json": "cd744b35bd486d28e59e5fbc1133703dac990b21cf7f95832ab244a06ce77a6e",
   "cards/north-america/card.md": "bd25b7384b73af1fc58dbc170511653f2155d100f2a7722c076e7493e7774dae",
   "cards/north-america/competitors.json": "414e69436cf3285d493e8ed0f70567afac2512c75495413007f70bf0a52c8321",
   "cards/nursing-mnemonic/card.md": "06076632af005b4a2abe20380382a5b904be9177e45624bfea445f90fa238621",
@@ -1264,6 +1290,8 @@
   "cards/prompt-engineering/competitors.json": "1e50f22cef1ed1e9a594502dabc1cf8458a1c163590bc37ed2fe1892518830ea",
   "cards/protect-yourself/card.md": "7b30dafa93e8d9c018acd375cdfba7ddf4c29680bf09e7e8bdb6af4879a3afe9",
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
+  "cards/ptcb-exam/card.md": "179f8d6b9f3b3403cd004e0d1d8b5215f278058e1d8ad3b2d1c58a71cfaa16b1",
+  "cards/ptcb-exam/competitors.json": "3308d0414f1a474f82a61c8a8fb6cc43f251cae3e10bb528a60c29767dfd457f",
   "cards/public-speaking/card.md": "1ce26d5cd3ad2d60dd67d70a034664903d9a47eb875b6f48086c6266baeaa572",
   "cards/public-speaking/competitors.json": "76cf547b08a970ebf7a1fca34c00a2813fbf6b4a21ff60f3171d2a9e1954cd9e",
   "cards/publishing-faster/card.md": "31b75ba319eaf12950bef7f9dc3be5d0767ab61fc8feada0280eaa05cedc1824",
@@ -1406,225 +1434,201 @@
  },
  "queue": [
   {
-   "slug": "far-aim",
-   "keyword": "far aim",
-   "position": 1,
-   "eta_date": "2026-12-08"
-  },
-  {
-   "slug": "ptcb-exam",
-   "keyword": "ptcb exam",
-   "position": 2,
-   "eta_date": "2026-12-08"
-  },
-  {
-   "slug": "asl-pocket",
-   "keyword": "asl pocket",
-   "position": 3,
-   "eta_date": "2026-12-08"
-  },
-  {
-   "slug": "nick-eagle",
-   "keyword": "nick eagle",
-   "position": 4,
-   "eta_date": "2026-12-08"
-  },
-  {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "off-grid-mesh",
    "keyword": "off-grid mesh",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "borrow-library",
    "keyword": "borrow library",
-   "position": 7,
-   "eta_date": "2026-12-09"
+   "position": 3,
+   "eta_date": "2026-12-08"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "isometrics-anywhere",
    "keyword": "isometrics anywhere",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "orienting-intelligence",
    "keyword": "orienting intelligence",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "christmas-cookie",
    "keyword": "christmas cookie",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 18,
-   "eta_date": "2026-12-10"
+   "position": 14,
+   "eta_date": "2026-12-09"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "show-up",
    "keyword": "show up",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 29,
-   "eta_date": "2026-12-11"
+   "position": 25,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 30,
+   "position": 26,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 31,
+   "position": 27,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 32,
+   "position": 28,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 33,
+   "position": 29,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 34,
+   "position": 30,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 35,
+   "position": 31,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 36,
+   "position": 32,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-08",
-  "used": 94,
+  "used": 157,
   "limit": 240
  }
 }
