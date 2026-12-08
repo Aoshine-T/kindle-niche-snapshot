@@ -1,31 +1,35 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-08T02:08:12Z",
+ "generated_at": "2026-12-08T02:41:39Z",
  "topics": 99,
- "cards": 225,
+ "cards": 228,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 476,
+ "requests": 49,
+ "elapsed_seconds": 683,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 15,
-   "requests": 229,
-   "seconds": 3529
+   "words": 3,
+   "requests": 49,
+   "seconds": 683
   },
   "seeds": {
    "seeds": 34
   }
  },
- "new_cards": [],
+ "new_cards": [
+  "guided-copywork",
+  "draft-survival",
+  "taking-charge"
+ ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
@@ -252,6 +256,10 @@
    "keyword": "dog training",
    "fetched_at": "2026-12-07"
   },
+  "draft-survival": {
+   "keyword": "draft survival",
+   "fetched_at": "2026-12-08"
+  },
   "draw-faces": {
    "keyword": "draw faces",
    "fetched_at": "2026-11-25"
@@ -379,6 +387,10 @@
   "gta-vi": {
    "keyword": "gta vi",
    "fetched_at": "2026-11-24"
+  },
+  "guided-copywork": {
+   "keyword": "guided copywork",
+   "fetched_at": "2026-12-08"
   },
   "guided-devotional": {
    "keyword": "guided devotional",
@@ -840,6 +852,10 @@
    "keyword": "sweet hockey",
    "fetched_at": "2026-10-23"
   },
+  "taking-charge": {
+   "keyword": "taking charge",
+   "fetched_at": "2026-12-08"
+  },
   "technician-class": {
    "keyword": "technician class",
    "fetched_at": "2026-12-02"
@@ -1042,6 +1058,8 @@
   "cards/diy-projects/competitors.json": "37b9dedeb1bae41f641197d30f25dad158cf043a284381d612c3307e62378255",
   "cards/dog-training/card.md": "2b326d789b9dd75e55914332c3ba62f07c7d406d6473824e76f14a92b5c67d24",
   "cards/dog-training/competitors.json": "4746027bf70b33f6f914e8374a87aebdb5702e4169baf5bbd5e367c8bee08e37",
+  "cards/draft-survival/card.md": "912f47b1b6bd6cbde97390a8f395322acc40a836e1fa23a3201a682142a40ec8",
+  "cards/draft-survival/competitors.json": "881eb0e79b390d614dcb299fdb92bc87252aa271a2a0a6996b014831756c84ce",
   "cards/draw-faces/card.md": "02369da2a7571ed691a910884b6e3a28781dea5a68bc3f51f9f6a50a00058c6d",
   "cards/draw-faces/competitors.json": "0ae3a3480e6d83cf4575ff4cb971df5bc1d03fcdc8a33eb3a13f127dd42187fa",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
@@ -1106,6 +1124,8 @@
   "cards/grok-bot/competitors.json": "0113aa4971b21aff28305d2867c080364078f90815856c2d65aa5ad0fadb1b9d",
   "cards/gta-vi/card.md": "669784e8a84460108aab935f0d9d9386a713d06dcc091fa076817a4fd2c27fe7",
   "cards/gta-vi/competitors.json": "b929486807ec9f41134d5fb10f0b6aac306175015b9e4f87e7ee6a0035b51bd9",
+  "cards/guided-copywork/card.md": "5adf0941d21bec45bf3f3a0043241d7c5e5d1fc25157e233a390547bca499a9f",
+  "cards/guided-copywork/competitors.json": "b02d8facf01f7db0afe3d6319ca0e98651d27553c99da6c1ae6a308d65386841",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
   "cards/ham-radio/card.md": "0172e9fd4c0fedf435b9d46663d268deb6a8e5a5b8a67749a87c88ddf5aab275",
@@ -1336,6 +1356,8 @@
   "cards/survival-projects/competitors.json": "94878544e572f8203a57e0dfcffe0674262ca562874a393e1e3da2b44cda68fd",
   "cards/sweet-hockey/card.md": "6c6225c881d3d229f9c99acb6eac48c3bb3ca577c4acefda46d10d796b761891",
   "cards/sweet-hockey/competitors.json": "f1898383b70ffc170e5eb6fbfc961ae6d97712e7329c8dd3a3175d93679834bb",
+  "cards/taking-charge/card.md": "42c8bc1606c280829e238398c4be51a54beffd4878c1556eae3f2c73b12b7649",
+  "cards/taking-charge/competitors.json": "cd31f8991f9e844e8e51cebf2f1d47fa41196bf3e6acbe98d3ebcd136a2572bf",
   "cards/technician-class/card.md": "1f9d4519e15e18a08d6d551aebce56c3dccee416c064114d08dc31dc3e77f8db",
   "cards/technician-class/competitors.json": "aed05fd1b5ebf3ef5852e74ade6b6bb17bdd117bc53a5210db5e9242691e88b9",
   "cards/terminal-atc/card.md": "371e64807c1ea55566e82aa1dcf8c708d4851f40c41b4e30b4ec1563db79387e",
@@ -1384,243 +1406,225 @@
  },
  "queue": [
   {
-   "slug": "guided-copywork",
-   "keyword": "guided copywork",
-   "position": 1,
-   "eta_date": "2026-12-08"
-  },
-  {
-   "slug": "draft-survival",
-   "keyword": "draft survival",
-   "position": 2,
-   "eta_date": "2026-12-08"
-  },
-  {
-   "slug": "taking-charge",
-   "keyword": "taking charge",
-   "position": 3,
-   "eta_date": "2026-12-08"
-  },
-  {
    "slug": "far-aim",
    "keyword": "far aim",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "ptcb-exam",
    "keyword": "ptcb exam",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "asl-pocket",
    "keyword": "asl pocket",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "nick-eagle",
    "keyword": "nick eagle",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "off-grid-mesh",
    "keyword": "off-grid mesh",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-08"
   },
   {
    "slug": "borrow-library",
    "keyword": "borrow library",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "isometrics-anywhere",
    "keyword": "isometrics anywhere",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "orienting-intelligence",
    "keyword": "orienting intelligence",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "christmas-cookie",
    "keyword": "christmas cookie",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "show-up",
    "keyword": "show up",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 24,
+   "position": 21,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 25,
+   "position": 22,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 26,
+   "position": 23,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 27,
+   "position": 24,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 28,
+   "position": 25,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 29,
+   "position": 26,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 30,
+   "position": 27,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 31,
+   "position": 28,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 32,
+   "position": 29,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 33,
+   "position": 30,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 34,
+   "position": 31,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 35,
+   "position": 32,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 36,
+   "position": 33,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 37,
+   "position": 34,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 38,
+   "position": 35,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 39,
+   "position": 36,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-08",
-  "used": 45,
+  "used": 94,
   "limit": 240
  }
 }
