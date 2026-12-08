@@ -1,0 +1,229 @@
+[
+ {
+  "asin": "B0HSNPN7HN",
+  "title": "The Off-Grid Mesh Messaging Handbook: How to Send Texts Without Cell Service Using LoRa Me",
+  "bsr": null,
+  "rating": 4.0,
+  "price": 0.0,
+  "pub_date": "2026-11-23",
+  "pages": 61,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Reference Engineering"
+   ],
+   [
+    1,
+    "Engineering Reference"
+   ]
+  ],
+  "free_promo": true,
+  "reviews_n": 1,
+  "description": "No towers. No internet. Still connected. Low-cost LoRa mesh radios let you send text messages and share locations for miles without cell service or internet. Hikers, campers, preppers, event organizers and whole communities are building their own networks. The Off-Grid Mesh Messaging Handbook explains in plain English how mesh messaging works, which devices to choose, how to get real range and how to use it safely, privately and legally. Inside you will learn: How LoRa radio and mesh networks work , hop by hop Choosing devices , regions and frequencies Antennas, height and line of sight for real-world range Channels, encryption and privacy settings Node roles , network etiquette and avoiding congestion Solar nodes, sensors and location sharing Uses : hiking, camping, events, neighborhoods, farms and emergency preparedness Troubleshooting and growing a community mesh Designed to be practical: clear diagrams, checklists, a node inventory and range test logs. The perfect gift for outdoor adventurers, preppers and tech tinkerers. Order your copy today and stay connected anywhere.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceANlCqYLcxOr8PgaeCE9bAg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3"
+ },
+ {
+  "asin": "B0HQFX1WHM",
+  "title": "MeshCore : A Comprehensive Guide to Off-Grid Mesh Communication, Second Edition, Revised f",
+  "bsr": 42628,
+  "rating": 4.6,
+  "price": 7.77,
+  "pub_date": "2026-11-05",
+  "pages": 115,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Data Transmission Systems"
+   ],
+   [
+    2,
+    "Wireless Computer Networks"
+   ],
+   [
+    3,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 20,
+  "description": "Updated December 4, 2026 Build an off-grid messaging network you understand and can maintain. MeshCore lets compatible radios exchange short messages without cellular service or an internet connection. Getting reliable results takes more than buying a pair of devices. You need the right firmware, matching radio settings, useful antenna placement, and a clear understanding of how messages reach their destination. MeshCore: A Comprehensive Guide to Off-Grid Mesh Communication, Second Edition, Revised for 2027 takes you from your first radio setup to planning, securing, and troubleshooting a practical network. Inside, you’ll learn how to: • Choose compatible hardware and distinguish phone-connected companions from standalone messengers. • Install firmware, connect your devices, configure radio settings, and send your first messages. • Understand direct communication, repeater paths, room servers, and supported off-grid Companion Repeat Mode. • Set up private channels and understand what encryption does and does not protect. • Improve coverage through antenna selection, placement, and realistic field testing. • Explore supported Bluetooth and Wi-Fi connections, Companion CLI, remote administration, and firmware updates. • Troubleshoot pairing problems, missed messages, GPS issues, and battery drain. • Plan communication procedures for outdoor activities, neighborhood networks, and emergency preparedness. • Explore sensor projects, MQTT, Home Assistant, and custom gateways. This revised edition includes expanded hardware coverage, updated firmware guidance, clearer routing explanations, and practical emergency message templates. Written for beginners, radio hobbyists, outdoor users, and community network builders, this guide combines accessible explanations with intermediate"
+ },
+ {
+  "asin": "B0HRCJ56QQ",
+  "title": "The Complete Meshtastic Handbook: Build, Configure, Secure, and Deploy LoRa Mesh Networks ",
+  "bsr": 2095038,
+  "rating": 3.0,
+  "price": 8.99,
+  "pub_date": "2026-11-11",
+  "pages": 497,
+  "publisher": null,
+  "cats": [
+   [
+    130,
+    "Wireless Computer Networks"
+   ],
+   [
+    374,
+    "LANs (Books)"
+   ],
+   [
+    501,
+    "Radio & Wireless Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "THE COMPLETE MESHTASTIC HANDBOOK What happens when cellular networks disappear, internet access becomes unavailable, or you need to communicate beyond the reach of conventional infrastructure? Discover how to build and operate your own off-grid communication network with The Complete Meshtastic Handbook , a comprehensive, practical guide to Meshtastic, LoRa radio technology, and decentralized mesh networking. Whether you are a complete beginner, electronics enthusiast, amateur radio hobbyist, homelab builder, outdoor adventurer, or emergency preparedness planner, this handbook takes you from understanding wireless communication fundamentals to configuring, securing, expanding, and maintaining functional Meshtastic networks. WHAT YOU WILL LEARN INSIDE: Meshtastic and Off-Grid Communication: Understand how decentralized LoRa mesh networks operate without requiring cellular service or an internet connection for local communication. LoRa Radio Technology: Explore radio frequencies, wavelengths, bandwidth, spreading factors, coding rates, signal strength, and the principles behind wireless transmission. Hardware Selection and Configuration: Choose compatible Meshtastic devices, antennas, and accessories, install firmware, connect applications, and configure your first radio nodes. Channels, Messaging, and GPS Tracking: Configure communication channels, exchange messages, manage devices, share location information, and understand position-sharing controls. Advanced Mesh Networking: Understand device roles, routing, packet forwarding, hop limits, and network architecture to build more effective mesh deployments. Range and Network Reliability: Learn antenna placement, radio propagation, coverage testing, signal measurements, and practical techniques for evaluating wireless comm"
+ },
+ {
+  "asin": "B0HP6XS8LX",
+  "title": "MeshCore Off-Grid Networks: Repeaters, Room Servers, and LoRa Coverage: Flash Companion an",
+  "bsr": null,
+  "rating": null,
+  "price": 12.99,
+  "pub_date": "2026-10-24",
+  "pages": 639,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Build, configure, and manage reliable off-grid MeshCore networks with practical LoRa communication, repeaters, room servers, and Python automation. Want to send messages without cellular coverage or internet access, extend your radio range, and connect your MeshCore devices to useful automation tools? Setting up a LoRa mesh network involves more than flashing firmware. Radio configuration, routing, antenna placement, device compatibility, and message delivery all affect how well your network performs. MeshCore Off-Grid Networks: Repeaters, Room Servers, and LoRa Coverage takes you from your first connected devices to multi-hop networks, automated messaging, and production maintenance. With practical explanations, configuration examples, and troubleshooting procedures, you'll understand how MeshCore works and how to apply it to real communication projects. What You'll Learn: Build your first MeshCore network: Select compatible LoRa hardware, flash Companion firmware, configure radio presets, and establish Bluetooth, USB serial, and TCP connections. Deploy and manage repeaters: Extend communication coverage, configure flood routing and directed paths, manage forwarding limits, and diagnose broken routes. Set up room servers: Configure shared messaging, access permissions, message retrieval, and temporary history for users who reconnect later. Improve LoRa coverage: Calculate link budgets, evaluate RSSI and SNR, select antennas, reduce feedline losses, and measure packet delivery performance. Design battery and solar-powered nodes: Estimate energy consumption, plan power reserves, and understand radio airtime and duty-cycle constraints. Master meshcore-cli: Discover devices, manage contacts and channels, send direct messages, inspect acknowledgments, and perform repeater d"
+ },
+ {
+  "asin": "B0FP2SKMZV",
+  "title": "Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication: Second Edition (Off-Grid",
+  "bsr": 34821,
+  "rating": 4.3,
+  "price": 7.77,
+  "pub_date": "2025-08-28",
+  "pages": 136,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Wireless Computer Networks"
+   ],
+   [
+    2,
+    "Mountaineering"
+   ],
+   [
+    2,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 146,
+  "description": "Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication Second Edition Updated December 4, 2026 Stay connected when cell service disappears. This authoritative guide shows you how to turn inexpensive LoRa radios into a decentralized, long-range, private messaging and location network. No towers. No Wi-Fi. No subscriptions. Whether you are preparing for emergencies, coordinating outdoor adventures, running events, or exploring off-grid technology, this book teaches you how to build a resilient mesh that works when everything else fails. Fully updated for the second edition, this book reflects major changes to Meshtastic firmware, security, routing behavior, and device capabilities. What you will learn inside • Set up a secure private mesh in minutes with a clear Quick Start • Choose the right hardware, including LILYGO, Heltec, RAK WisBlock, and Seeed devices • Tune range, speed, hop limits, antennas, batteries, and solar power • Use Client, Client_Mute, Router, Repeater, and Tracker roles correctly • Protect messages with AES-256 channels and end-to-end encrypted direct messages • Integrate with MQTT, Home Assistant, Node-RED, and mapping tools • Apply real-world lessons from outdoor use, events, and emergency response Perfect for Outdoor enthusiasts, families, preparedness groups, event teams, educators, and makers who need reliable communication without relying on infrastructure. Inside you will find setup flows, hardware checklists, role playbooks, power planning guidance, security best practices, and integration recipes you can reuse immediately. When the grid fails, your network should not. Build communications you control that are reliable, private, and ready when it counts. Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication, Second Edition "
+ },
+ {
+  "asin": "B0GYD4V3RJ",
+  "title": "Off-Grid LoRa Mesh Networking: The Unofficial Field Guide to Meshtastic: Step-by-Step Setu",
+  "bsr": null,
+  "rating": 4.0,
+  "price": 3.99,
+  "pub_date": "2026-12-02",
+  "pages": 63,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": 2,
+  "description": "When Cell Towers Go Dark, Your Off-Grid Mesh Stays Alive. Hurricanes, wildfires, regional grid blackouts, overcrowded events, and remote backcountry valleys all prove the same hard truth: when cellular infrastructure fails, a $1,200 smartphone becomes useless. Off-Grid LoRa Mesh Networking is your hype-free, richly illustrated 2027 engineering field manual for building resilient, license-free, long-range text and GPS communication networks—with zero cell service, zero amateur radio exams, and zero monthly subscription fees . Inside This Illustrated Field Guide, You Will Master: 2026–2027 Hardware Buyer's Matrix: Clear side-by-side comparison of RAK WisBlock 4631 (nRF52840), Seeed SenseCAP T1000-E, Heltec LoRa 32 V3 & T114, LilyGO T-Deck, and T-Beam Supreme—plus real-world battery endurance charts. Zero-to-Signal in 15 Minutes: Step-by-step Web Flasher instructions, Bluetooth pairing, regional ISM band tables (US 915 MHz, EU/UK 868 MHz, ANZ), and essential first-day security settings. Antennas, Line of Sight & Fresnel Zones: Why factory stubby antennas kill your range, how to pick tuned 3–5.8 dBi whips and fiberglass omnis, and how to calculate real RF link budgets. 365-Day Weatherproof Solar Relay Blueprint: Complete $95–$130 Bill of Materials, IP67 enclosure & breather-vent assembly, sub-zero battery physics, and over-the-air Remote Administration. AES-256 Encryption & Operational Security (OPSEC): Build a hybrid Public + Private family channel layout, verify PKI Direct Messages, and fuzz public GPS coordinates. Emergency Family PACE Plans & ATAK Integration: Printable Family Comms Cards, 3-3-3 check-in protocols, CLI automation commands, and offline tactical mapping playbooks. Independent Publication Notice: Meshtastic® is a registered trademark of Meshtastic LLC. Thi"
+ },
+ {
+  "asin": "B0H8XW563K",
+  "title": "The Off-Grid Mesh Network Handbook Text Without Cell Towers: A Beginner’s Guide to Buildin",
+  "bsr": null,
+  "rating": null,
+  "price": 9.99,
+  "pub_date": "2026-12-01",
+  "pages": 354,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "No Cell Service? No Problem. Text Your Family Anyway. When the cell towers go down, your phone becomes a paperweight. Storms, outages, wildfires, and remote trails all have the same result: no bars, no internet, no way to reach the people who matter. The Off-Grid Mesh Network Handbook shows complete beginners how to build a low-cost LoRa radio network that sends text messages with no cell towers, no internet, no accounts, and no monthly bills . You don't need a radio license, an engineering background, or any experience. If you can install an app and follow a checklist, you can do this. Send Your First Message in One Afternoon Chapter 1 puts working radios in your hands right away. You'll unbox your devices, attach the antenna safely, flash the firmware, pair your phone, and send a real message between two nodes. After that, the book explains how and why it works. What You'll Learn How Meshtastic and LoRa work in plain English, with an honest comparison of Meshtastic, MeshCore, and other platforms How to choose the right hardware, with budget kits at $50, $100, and $250 and tips for spotting counterfeits Why the antenna matters more than the radio, and how to get the most range from yours Step-by-step configuration, including region settings, node roles, and firmware updates How to create private encrypted channels for family, friends, or your team, and share them with a QR code How to protect your privacy and stay legal, with frequency and power rules for the US, Canada, EU/UK, and Australia How to extend your range with smart node placement, repeaters, and free coverage-prediction tools How to build solar-powered, weatherproof nodes that run on their own A proven troubleshooting method, with a flowchart for the most common problems Five Complete Projects, Start to Fin"
+ },
+ {
+  "asin": "B0HSHLBPXP",
+  "title": "Off-Grid Meshtastic for SHTF: A Pragmatic Guide to Meshtastic",
+  "bsr": 850451,
+  "rating": 4.9,
+  "price": 6.8,
+  "pub_date": "2026-12-24",
+  "pages": null,
+  "publisher": "Off-Grid Media OY",
+  "cats": [
+   [
+    84,
+    "Wireless Computer Networks"
+   ],
+   [
+    164,
+    "Radio & Wireless Engineering"
+   ],
+   [
+    292,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Using Meshtastic for grid-down emergency communications makes sense, but choosing the right equipment and building or joining a mesh network that actually works takes practical skills and experience. A useful place to start is figuring out who you need to reach, where they are likely to be, and whether you can reliably exchange messages with them when cellular service and the internet are down. This handbook is written for people in the preparedness community who want a working off-grid messaging system rather than another theoretical discussion. It begins with what Meshtastic can do when the grid is down: short text messages, position sharing, and basic status updates that can be relayed by other nodes without depending on cellular or internet service. It then walks through the different types of devices and how to match one to the job you actually need done. That includes standalone units you can use without a phone, compact nodes for everyday carry and tracking, and hardware suited to providing coverage or supporting the network. The book covers setting up the device you have chosen and getting reliable performance from the mesh. Drawing on real-world work with Finland’s Meshtastic network, it looks at the practical problems that appear once people start using the system. These include interference that can overwhelm inexpensive radios, why the default modem settings are not always the best choice, how hop limits and other parameters need to fit local conditions, and straightforward steps that improve reliability. It also addresses contributing your own node so the network serves more than just your own traffic, plus accessories, gateways, and powering fixed or temporary nodes independently, including solar or wind options for longer off-grid use. The goal is to shor"
+ },
+ {
+  "asin": "B0GYT8DRNY",
+  "title": "MESHCORE FOR ABSOLUTE BEGINNERS: Build Private Off-Grid LoRa Networks Without Internet or ",
+  "bsr": 160107,
+  "rating": 5.0,
+  "price": 8.99,
+  "pub_date": "2026-04-28",
+  "pages": 202,
+  "publisher": null,
+  "cats": [
+   [
+    4,
+    "Computer Hardware Embedded Systems"
+   ],
+   [
+    5,
+    "Wireless Computer Networks"
+   ],
+   [
+    6,
+    "Microprocessors & System Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "What happens when the cell towers go down and the internet disappears? For most people, the answer is silence. No calls. No texts. No way to reach the people they care about. This book exists because silence in a crisis is not acceptable. MeshCore for Absolute Beginners is the complete, step-by-step guide to building your own private, encrypted, off-grid communication network using MeshCore and LoRa radio technology. No cell towers. No internet. No subscription. No technical background required. Built on affordable hardware that costs less than a dinner out, MeshCore lets you send messages and share GPS locations across kilometers of terrain. When one path fails, the network finds another. When the grid goes down, your network stays up. Inside, you will learn: What MeshCore is and why it is the fastest-growing off-grid communication platform available today Which hardware to buy and how to avoid the mistakes that waste time and money How to flash firmware, configure your first node, and send your first off-grid message How to build multi-node networks with encryption, channels, and GPS tracking How to power nodes with batteries and solar for months of unattended operation Real-world deployment projects for emergency networks, hiking groups, rural communities, and working farms How to troubleshoot and optimize every common failure quickly and systematically This book is for you if: You want communication that works when infrastructure fails You hike, camp, or travel beyond cell coverage You are building an emergency preparedness plan You believe your private communications belong to you You do not need an engineering degree. You do not need a radio license. You need this book and a thirty-dollar device. The grid will fail again. The question is whether you will be ready."
+ },
+ {
+  "asin": "B0H1DQ6RF2",
+  "title": "Meshtastic for Beginners: Build Your Own Off-Grid Mesh Network for Hiking, Emergency Comms",
+  "bsr": 2505413,
+  "rating": 5.0,
+  "price": 9.99,
+  "pub_date": "2026-05-11",
+  "pages": 156,
+  "publisher": null,
+  "cats": [
+   [
+    306,
+    "Wireless Computer Networks"
+   ],
+   [
+    1325,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    2609,
+    "Electrical & Electronics"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Meshtastic turns inexpensive LoRa radio modules into a self-healing mesh network — no cell towers, no internet, no subscription fees. Meshtastic for Beginners covers hardware selection, firmware flashing, channel configuration, LoRa radio principles, home base nodes, and MQTT integration  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstancey0x76B7D-HJzjgMH509Jng')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_label__2ydKL{margin-bottom:5px}._tell-amazon-desktop_style_alert_type__34m2d{display:none}._tell-amazon-desktop_style_tell_amazon_fre"
+ }
+]
