@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-09T02:57:12Z",
+ "generated_at": "2026-12-09T03:11:49Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 106,
- "elapsed_seconds": 1603,
+ "requests": 161,
+ "elapsed_seconds": 2480,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 7,
-   "requests": 106,
-   "seconds": 1603
+   "words": 11,
+   "requests": 161,
+   "seconds": 2480
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "emergency-proof-off-grid",
   "kindle-library",
   "christmas-cookie",
-  "academic-talk"
+  "academic-talk",
+  "artificial-intelligence",
+  "claude-ai",
+  "lonely-planet",
+  "sign-language"
  ],
  "stopped": null,
  "card_index": {
@@ -114,7 +118,7 @@
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
-   "fetched_at": "2026-11-29"
+   "fetched_at": "2026-12-09"
   },
   "asl-pocket": {
    "keyword": "asl pocket",
@@ -218,7 +222,7 @@
   },
   "claude-ai": {
    "keyword": "claude ai",
-   "fetched_at": "2026-10-27"
+   "fetched_at": "2026-12-09"
   },
   "clear-explanations": {
    "keyword": "clear explanations",
@@ -582,7 +586,7 @@
   },
   "lonely-planet": {
    "keyword": "lonely planet",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-09"
   },
   "long-term-survival": {
    "keyword": "long-term survival",
@@ -834,7 +838,7 @@
   },
   "sign-language": {
    "keyword": "sign language",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-09"
   },
   "silicon-valley": {
    "keyword": "silicon valley",
@@ -1044,8 +1048,8 @@
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
   "cards/arduino-ide/card.md": "f9daa82277e9bfdb9bf89bebcad50e30b323124fd978082edb2efa4fec500f5b",
   "cards/arduino-ide/competitors.json": "8288a2a0e7173e87e019a98d0c7bddb8bd4ca1397e40ce9d232669ff67de4304",
-  "cards/artificial-intelligence/card.md": "0e7184ac3bba110513449c6fb95dca2b1555091a309a0357c83b36a0b733d06f",
-  "cards/artificial-intelligence/competitors.json": "bc46e20074ce5da66850f7fb89a3004c622c025099be1e6df2a6b87b41ba6b8f",
+  "cards/artificial-intelligence/card.md": "2d637cfb91c2867af354e4233cbea0a32cea6a18eeab5c24509feae9cb497a23",
+  "cards/artificial-intelligence/competitors.json": "4da19e9289bd35c996236b2d4de7c244b07fa5dbf5f62c190addfc0b5c1c912c",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
   "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
   "cards/ati-teas/card.md": "967d20b1987e032191ef3b20491ad60c196bffae0ec9fa28141d74647c485335",
@@ -1096,8 +1100,8 @@
   "cards/civilian-field/competitors.json": "db933d73f5d15d2cbd6d8818b466638cb0c21222472690effd40e627855a508b",
   "cards/class-act/card.md": "1fdbf4ce30db28d34cd143d325d47db45dba23de3482a030db2acea90908d0a4",
   "cards/class-act/competitors.json": "76f1bddce56f51645d3ea268a2659f0d00a249765f5e3f1d85a52c8884c9fb6c",
-  "cards/claude-ai/card.md": "b12c7bfc80de55da33c53dc7c78ac7e14e4fa07b27246c74e8e6bdb519a99eb3",
-  "cards/claude-ai/competitors.json": "1c3281901839423b55dd3ee954b32f691be39c04e871c62841a25d47d9c7b592",
+  "cards/claude-ai/card.md": "11821655d850db2b199b0f99c0b256a3b05485b9fe95698ea031393fe2513e8c",
+  "cards/claude-ai/competitors.json": "2d724aa9da7a7a4ac38c085449fc51a0a8203c135fc7695fb89a62c882bb07b0",
   "cards/clear-explanations/card.md": "50b8d29d5530854a47c21f5a21327382ddc196317c0c09194bd9425507349d52",
   "cards/clear-explanations/competitors.json": "d4ab2697389c64d469d93248fad72a4d7754a65adff20c036f83bc47366344e1",
   "cards/coach-resistance/card.md": "6a7cd7fafd65fd8c6ebcbf46ce0a60496bb4648e402a0caf193bb502050a85a2",
@@ -1278,8 +1282,8 @@
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
   "cards/less-useful/card.md": "190e85ad0ddabcf44b936b81e08c733ad4f43f213db856bb300a29c403a4358e",
   "cards/less-useful/competitors.json": "e02bdf4de5a4bb7511a38bff862a42989bcae9fac092119ae20c6c1d9777aecb",
-  "cards/lonely-planet/card.md": "20bc677e33777f07690e24f4ceaca929ab750004a16df60c8bdd81d5307d9404",
-  "cards/lonely-planet/competitors.json": "71de837925745bf30c26a1460fa25f5b107f2d4108276a261902cb5b93697eb7",
+  "cards/lonely-planet/card.md": "39d373db896cf54d5e3e77c57a01b74e8928c7638512510cb2684251d93eab39",
+  "cards/lonely-planet/competitors.json": "936ae90bc516e215bb8d8c131cc9e3f29acdec5af7c52b3df3ebad92b7e43009",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
@@ -1404,8 +1408,8 @@
   "cards/show-up/competitors.json": "4e9ef07e0c74238e462fccb565213de62a29458c2b5cbbed59a1e650f4cc6d6a",
   "cards/side-hustles/card.md": "37a7e016a428f1683825aad407f2884bf0c4bc2d46dd0111a14f0b87d14e1692",
   "cards/side-hustles/competitors.json": "805c3873498169668e506c642da9e2d0ffdb4b80654f16e47b146872c444e26e",
-  "cards/sign-language/card.md": "e97b0dfd555f276492c405e7a94857d7f1f95c7a69ccab0afa5240e42f68ff0d",
-  "cards/sign-language/competitors.json": "212a79adeac2b372949ee8fbbccfb9902d4e748b8a156125a84319e45469a7c1",
+  "cards/sign-language/card.md": "a815a3d7ae6234c66e31eff627a361aa2362dca1b43c462f52fc8460971ca841",
+  "cards/sign-language/competitors.json": "a3815fffd86d8971a72f73ecb887aa03754eeeeed8ce490c745be2f59ffa5394",
   "cards/silicon-valley/card.md": "ff1bfb1ebd077cdf282f85cbc77b295802a05feb698d31770e0e0a3168697ffb",
   "cards/silicon-valley/competitors.json": "94e48fcb10cd6408260cf3f2ae6314c7a681a2f876f0bd11b76d20f063d4f96e",
   "cards/size-organization/card.md": "64d51bbfc73cbae007c410756537304ad878806f2cde6d8894dabcd298e19e96",
@@ -1494,147 +1498,123 @@
  },
  "queue": [
   {
-   "slug": "artificial-intelligence",
-   "keyword": "artificial intelligence",
-   "position": 1,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "claude-ai",
-   "keyword": "claude ai",
-   "position": 2,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "lonely-planet",
-   "keyword": "lonely planet",
-   "position": 3,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "sign-language",
-   "keyword": "sign language",
-   "position": 4,
-   "eta_date": "2026-12-09"
-  },
-  {
    "slug": "technician-class",
    "keyword": "technician class",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "show-up",
    "keyword": "show up",
-   "position": 7,
-   "eta_date": "2026-12-10"
+   "position": 3,
+   "eta_date": "2026-12-09"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 18,
-   "eta_date": "2026-12-11"
+   "position": 14,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-09",
-  "used": 106,
+  "used": 161,
   "limit": 240
  }
 }
