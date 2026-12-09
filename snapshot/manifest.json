@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-09T02:44:25Z",
+ "generated_at": "2026-12-09T02:57:12Z",
  "topics": 99,
- "cards": 240,
+ "cards": 242,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 56,
- "elapsed_seconds": 836,
+ "requests": 106,
+ "elapsed_seconds": 1603,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 4,
-   "requests": 56,
-   "seconds": 836
+   "words": 7,
+   "requests": 106,
+   "seconds": 1603
   },
   "seeds": {
    "seeds": 34
@@ -29,13 +29,16 @@
   "hidden-switches",
   "isometrics-anywhere",
   "orienting-intelligence",
-  "emergency-proof-off-grid"
+  "emergency-proof-off-grid",
+  "kindle-library",
+  "christmas-cookie",
+  "academic-talk"
  ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-09"
   },
   "actually-matters": {
    "keyword": "actually matters",
@@ -196,6 +199,10 @@
   "christian-high": {
    "keyword": "christian high",
    "fetched_at": "2026-11-25"
+  },
+  "christmas-cookie": {
+   "keyword": "christmas cookie",
+   "fetched_at": "2026-12-09"
   },
   "christmas-ornaments": {
    "keyword": "christmas ornaments",
@@ -532,6 +539,10 @@
   "kindle-app": {
    "keyword": "kindle app",
    "fetched_at": "2026-11-28"
+  },
+  "kindle-library": {
+   "keyword": "kindle library",
+   "fetched_at": "2026-12-09"
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
@@ -995,8 +1006,8 @@
   }
  },
  "files": {
-  "cards/academic-talk/card.md": "cabb6850bed1cc7a8cb7d04b1726de93b1a738694fcff19b247f55ec70193a34",
-  "cards/academic-talk/competitors.json": "20bd57aed50a0e407a89d17e693b7dbd884ebec761a479b9e0cff067bbbfebdd",
+  "cards/academic-talk/card.md": "cb3c339dea890fc3247808c24d8a2b5c3357b89df273383eaea7b424dcda4ae1",
+  "cards/academic-talk/competitors.json": "582e64836af2fc04916633190a1d4209b3840d4ce3c075caeb00178b960d7a13",
   "cards/actually-matters/card.md": "60cbff69ccab641242a2688baa1679dff1a606e27d3aa030a5f2bf7437bd75d1",
   "cards/actually-matters/competitors.json": "f9e1e40572fd3ae8e8b24c9d96e4eb58266a8b9c8509f1f558a81d7e6da74154",
   "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
@@ -1077,6 +1088,8 @@
   "cards/chatgpt-for-beginners/competitors.json": "57647bad468437826a880e1d8d5f654dd759b367547c31e219c962bec3ee7bd6",
   "cards/christian-high/card.md": "6b6dd783b8a972d4ea7d78825d17835e3a123c5bae7a0eeff559975d66c250f0",
   "cards/christian-high/competitors.json": "a91a196167c8d81bc6c7594856288d7ce903200f6db307e2c4a1bc3b8aa72e11",
+  "cards/christmas-cookie/card.md": "9fb8b6ef82c29d900945a0f7fa08e12fe7ec7639ebe32719ebf61c97d00fc99f",
+  "cards/christmas-cookie/competitors.json": "19e81b0bfd78796d8d4ba224171e85a730c701ded32d862aa87c98cf1a451ec7",
   "cards/christmas-ornaments/card.md": "630bbe49e9155dde41b49123a6fe9db412f90882e4e8a62bb2869cf4612e4c51",
   "cards/christmas-ornaments/competitors.json": "594973385909103c3e23d776f0fbcdb1578ef6ef64392b0fb2628d8892834c72",
   "cards/civilian-field/card.md": "c2bc68b60687f431ec6b21ed8d2803f40989b5ef9de5bcc6286c095a5561c796",
@@ -1245,6 +1258,8 @@
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
   "cards/kindle-app/card.md": "91a9009d3a71a829be230d4aea1f3752ba21f0d82583880bfcfefc7989ce32cc",
   "cards/kindle-app/competitors.json": "e51167a875baa091d95843059a5215b1231fcd63c96115f2687af902b424d8d8",
+  "cards/kindle-library/card.md": "7eccf6cd19f92001f244965412dc6c70779e42c78ad7a1749afb62dc0e6a4bff",
+  "cards/kindle-library/competitors.json": "f5e9e27c1cac817a3e5b800fdefd1c684fe2a573379871ebd0b96b9eb14e08bf",
   "cards/kindle-unlimited/card.md": "5d3c4182aaebe5bbbe387e5c156ce00f838633a2c799359d2091d50ce1ec6e4d",
   "cards/kindle-unlimited/competitors.json": "ea17b92cfb75b0049a07a1a24864078ff700a2e80cbd2a08f7ffed7ff29d6404",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
@@ -1479,165 +1494,147 @@
  },
  "queue": [
   {
-   "slug": "kindle-library",
-   "keyword": "kindle library",
-   "position": 1,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "christmas-cookie",
-   "keyword": "christmas cookie",
-   "position": 2,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "academic-talk",
-   "keyword": "academic talk",
-   "position": 3,
-   "eta_date": "2026-12-09"
-  },
-  {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "technician-class",
    "keyword": "technician class",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 9,
-   "eta_date": "2026-12-10"
+   "position": 6,
+   "eta_date": "2026-12-09"
   },
   {
    "slug": "show-up",
    "keyword": "show up",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 20,
-   "eta_date": "2026-12-11"
+   "position": 17,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 24,
+   "position": 21,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 25,
+   "position": 22,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 26,
+   "position": 23,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-09",
-  "used": 56,
+  "used": 106,
   "limit": 240
  }
 }
