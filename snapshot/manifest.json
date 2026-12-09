@@ -1,47 +1,37 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-08T03:14:21Z",
+ "generated_at": "2026-12-09T02:44:25Z",
  "topics": 99,
- "cards": 236,
+ "cards": 240,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 176,
- "elapsed_seconds": 2646,
+ "requests": 56,
+ "elapsed_seconds": 836,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 11,
-   "requests": 176,
-   "seconds": 2646
+   "words": 4,
+   "requests": 56,
+   "seconds": 836
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "guided-copywork",
-  "draft-survival",
-  "taking-charge",
-  "far-aim",
-  "ptcb-exam",
-  "asl-pocket",
-  "nick-eagle",
-  "brain-hacks",
-  "off-grid-mesh",
-  "borrow-library",
-  "investing-mind"
+  "hidden-switches",
+  "isometrics-anywhere",
+  "orienting-intelligence",
+  "emergency-proof-off-grid"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "hidden switches"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -307,6 +297,10 @@
    "keyword": "emergency preparedness",
    "fetched_at": "2026-11-27"
   },
+  "emergency-proof-off-grid": {
+   "keyword": "emergency-proof off-grid",
+   "fetched_at": "2026-12-09"
+  },
   "empowered-projector": {
    "keyword": "empowered projector",
    "fetched_at": "2026-12-02"
@@ -439,6 +433,10 @@
    "keyword": "health recoded",
    "fetched_at": "2026-12-02"
   },
+  "hidden-switches": {
+   "keyword": "hidden switches",
+   "fetched_at": "2026-12-09"
+  },
   "hidden-tuition": {
    "keyword": "hidden tuition",
    "fetched_at": "2026-10-26"
@@ -522,6 +520,10 @@
   "invisible-wounds": {
    "keyword": "invisible wounds",
    "fetched_at": "2026-11-18"
+  },
+  "isometrics-anywhere": {
+   "keyword": "isometrics anywhere",
+   "fetched_at": "2026-12-09"
   },
   "just-add-water-mason": {
    "keyword": "just-add-water mason",
@@ -666,6 +668,10 @@
   "online-safety": {
    "keyword": "online safety",
    "fetched_at": "2026-11-04"
+  },
+  "orienting-intelligence": {
+   "keyword": "orienting intelligence",
+   "fetched_at": "2026-12-09"
   },
   "out-loud": {
    "keyword": "out loud",
@@ -1121,6 +1127,8 @@
   "cards/electrical-engineering/competitors.json": "30f2437bf0305dd7e0168d4c87631b7f1e9c8042fabf2659e5d6578084343fc5",
   "cards/emergency-preparedness/card.md": "4dbde09507637542ec47085cc871216bf8ff5e888de3ac1e39409a072cfbe8b0",
   "cards/emergency-preparedness/competitors.json": "fc3ec5c2836a22d658cd7d6e907ffccad5848e299c7eb963dc643be21c2169f9",
+  "cards/emergency-proof-off-grid/card.md": "7e09b5a11ef7460684cf2df6cc9bd0b74c8bb359a40a639006c0ebedc1db8c9f",
+  "cards/emergency-proof-off-grid/competitors.json": "d8b2051a828e0fa9f39ea0a973574ea09aeec1b70371e3ddc33da4fd28251b4c",
   "cards/empowered-projector/card.md": "608a6909492f2e65eaf048b94396b54fba1dd927779b5b2a9979dda3dafeef70",
   "cards/empowered-projector/competitors.json": "0528a4841df6a66497d25631a8796128f14638ca29f428a08279463c0542bbfd",
   "cards/english-grammar/card.md": "025c36abb2fac5ffcac7e6abb11f4fb30919897a5dd4312a1f86fe7b61418190",
@@ -1187,6 +1195,8 @@
   "cards/happy-place/competitors.json": "46ceafd696e6b994db73d1ade85232db3c31d0e77cb56cd717ac25a37b2cf749",
   "cards/health-recoded/card.md": "347d5c36911eb7a6b90f4ca7e20ef7125be47af257267844c549a9cfffc4cbbb",
   "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
+  "cards/hidden-switches/card.md": "0e07fd7ff77c8391542be0461c0b3614ad8a7a1d990756983919405d9dcac211",
+  "cards/hidden-switches/competitors.json": "c9b3a8e6121980308b2742a67ff098e5c66dcee244cd6bea295e799b34897030",
   "cards/hidden-tuition/card.md": "2a16fe859d276890d5f40479d33de6701753b327fd84cf2089d7db7dcc2a1b9e",
   "cards/hidden-tuition/competitors.json": "bf834faf719964a8384bb4701081ddfb4be8ff51a450b01836ccc3922b9a1254",
   "cards/hindenburg-disaster/card.md": "c19d08c1732a4c1ec6ef7ac61d5084e38d344e35c7102073a58fca4fcb026043",
@@ -1229,6 +1239,8 @@
   "cards/investing-mind/competitors.json": "eb68f428f3bcef54da10ef3b153394cd74a5c0f565fe4dcaf9739caa52aa422e",
   "cards/invisible-wounds/card.md": "80ee20f89c2056caf6fcd9db7de39d03b734a9fee8117d69457d9a1980e8acd0",
   "cards/invisible-wounds/competitors.json": "f6f04a1919e515623196cb9ab6004030a61906d9f36d02448bc8967c89e7610a",
+  "cards/isometrics-anywhere/card.md": "a29642377cdb675632eb3caf6d710691a720b9c0006108c5f5a820b7846dcf70",
+  "cards/isometrics-anywhere/competitors.json": "e4a2eb6b650860ef359ae65e6b2cba3535241f255323c1af17c7ef55aa0a7930",
   "cards/just-add-water-mason/card.md": "1ee51c7ba22a9edf9e7375744e073eb861fc77b5d8230e00e45276235b61c8b4",
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
   "cards/kindle-app/card.md": "91a9009d3a71a829be230d4aea1f3752ba21f0d82583880bfcfefc7989ce32cc",
@@ -1301,6 +1313,8 @@
   "cards/official-companion/competitors.json": "de9c7ad65a865f41d39381390be46c9e49b336161788b81f73b340cd404e1455",
   "cards/online-safety/card.md": "b07598045f1ccf51f48d61370152ae74f56726ed31b8fdc761240bc4bffe2df8",
   "cards/online-safety/competitors.json": "e4b66f9dee58858a8e0ece86ded2ea98dd99479532529baf6993f8b4f69d921f",
+  "cards/orienting-intelligence/card.md": "878a2c025930d99d1b4fcaa7665bfbacc11e3e57ca6035d2deba98b14d0bf9c4",
+  "cards/orienting-intelligence/competitors.json": "86debcb04f23f70a5305faccca904c9f93d75435e9ca4e18af225c20a0af5a70",
   "cards/out-loud/card.md": "1dd0caf30412bac6c7f1dc229d5b905ee406f7a1cbe07d161c9ac5def924e87a",
   "cards/out-loud/competitors.json": "f509e1b63f87ca4d3bc54aed3240e48bbb19f729ae159f2f6fa509b06a91a90a",
   "cards/passive-income/card.md": "db69d19d6a9e103c84db4b60cbb14fb1e4e9007c097eb73a6373ce3e71d53176",
@@ -1465,177 +1479,165 @@
  },
  "queue": [
   {
-   "slug": "hidden-switches",
-   "keyword": "hidden switches",
-   "position": 1,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "isometrics-anywhere",
-   "keyword": "isometrics anywhere",
-   "position": 2,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "orienting-intelligence",
-   "keyword": "orienting intelligence",
-   "position": 3,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "emergency-proof-off-grid",
-   "keyword": "emergency-proof off-grid",
-   "position": 4,
-   "eta_date": "2026-12-09"
-  },
-  {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "christmas-cookie",
    "keyword": "christmas cookie",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 9,
+   "position": 5,
+   "eta_date": "2026-12-09"
+  },
+  {
+   "slug": "lonely-planet",
+   "keyword": "lonely planet",
+   "position": 6,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 10,
+   "position": 7,
+   "eta_date": "2026-12-09"
+  },
+  {
+   "slug": "technician-class",
+   "keyword": "technician class",
+   "position": 8,
    "eta_date": "2026-12-09"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 11,
-   "eta_date": "2026-12-09"
+   "position": 9,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "show-up",
    "keyword": "show up",
-   "position": 12,
+   "position": 10,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 13,
+   "position": 11,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 14,
+   "position": 12,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 15,
+   "position": 13,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 16,
+   "position": 14,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 17,
+   "position": 15,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 18,
+   "position": 16,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 19,
+   "position": 17,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 20,
+   "position": 18,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 21,
+   "position": 19,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 22,
-   "eta_date": "2026-12-10"
+   "position": 20,
+   "eta_date": "2026-12-11"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 23,
+   "position": 21,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 24,
+   "position": 22,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 25,
+   "position": 23,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 26,
+   "position": 24,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 27,
+   "position": 25,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 28,
+   "position": 26,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
-  "date": "2026-12-08",
-  "used": 221,
+  "date": "2026-12-09",
+  "used": 56,
   "limit": 240
  }
 }
