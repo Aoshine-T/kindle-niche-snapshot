@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-09T03:11:49Z",
+ "generated_at": "2026-12-09T03:28:13Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 161,
- "elapsed_seconds": 2480,
+ "requests": 225,
+ "elapsed_seconds": 3465,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 11,
-   "requests": 161,
-   "seconds": 2480
+   "words": 15,
+   "requests": 225,
+   "seconds": 3465
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,16 @@
   "artificial-intelligence",
   "claude-ai",
   "lonely-planet",
-  "sign-language"
+  "sign-language",
+  "technician-class",
+  "potty-training",
+  "show-up",
+  "draw-faces"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "arduino ide"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -286,7 +293,7 @@
   },
   "draw-faces": {
    "keyword": "draw faces",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-09"
   },
   "draw-realistic": {
    "keyword": "draw realistic",
@@ -706,7 +713,7 @@
   },
   "potty-training": {
    "keyword": "potty training",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-09"
   },
   "practice-questions": {
    "keyword": "practice questions",
@@ -830,7 +837,7 @@
   },
   "show-up": {
    "keyword": "show up",
-   "fetched_at": "2026-11-27"
+   "fetched_at": "2026-12-09"
   },
   "side-hustles": {
    "keyword": "side hustles",
@@ -922,7 +929,7 @@
   },
   "technician-class": {
    "keyword": "technician class",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-09"
   },
   "terminal-atc": {
    "keyword": "terminal atc",
@@ -1132,8 +1139,8 @@
   "cards/dog-training/competitors.json": "4746027bf70b33f6f914e8374a87aebdb5702e4169baf5bbd5e367c8bee08e37",
   "cards/draft-survival/card.md": "912f47b1b6bd6cbde97390a8f395322acc40a836e1fa23a3201a682142a40ec8",
   "cards/draft-survival/competitors.json": "881eb0e79b390d614dcb299fdb92bc87252aa271a2a0a6996b014831756c84ce",
-  "cards/draw-faces/card.md": "02369da2a7571ed691a910884b6e3a28781dea5a68bc3f51f9f6a50a00058c6d",
-  "cards/draw-faces/competitors.json": "0ae3a3480e6d83cf4575ff4cb971df5bc1d03fcdc8a33eb3a13f127dd42187fa",
+  "cards/draw-faces/card.md": "e803394ce68f43e9af7001adea156b43d92145bfb438bda34e89b373ce43d0d1",
+  "cards/draw-faces/competitors.json": "075c76cd6b2f508fd7333f87f2d1bbafd306841417cad6a3f322e200627d45f2",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
   "cards/draw-realistic/competitors.json": "9faf61958d07a36af1874d3506b1e0d979dd7413ae5d2513a680bad424a1e06d",
   "cards/dry-mix/card.md": "568a86cc593b4aa855becb3a43bc22eb83b350527dbb561447e0967a698d6cd2",
@@ -1342,8 +1349,8 @@
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
   "cards/peak-performance/competitors.json": "5b3ffd3eed0e216138a061e49e3eefdefe6299c582493e0233a34f10299e47b8",
-  "cards/potty-training/card.md": "e823e2c83b1534dc04a6f4703e68ca0c6c638fc6da3e3c770dcf33cccdeb8448",
-  "cards/potty-training/competitors.json": "3bd137b299cda3f15292985d4911d3aab4c5803a2bb0113de601abc38aed13d7",
+  "cards/potty-training/card.md": "1ef1de9d4619ca03bb53568e26cecb501427e4486c44a951af73a3ab2da78a78",
+  "cards/potty-training/competitors.json": "779f3179ab1880e816cbfcc8fe3055344648b7f5d6c96c30848287930a3e13fa",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
   "cards/practice-questions/competitors.json": "c5c798991c8587dcd8eac2b02b39c2b7ad8bd6356e7a1e194bfc92156d1027bb",
   "cards/practice-tests/card.md": "92855c9f25cb270daa0ea046f7148f68e1279404f45f2f592bc1bd23a51cdfb8",
@@ -1404,8 +1411,8 @@
   "cards/self-help-author/competitors.json": "451e8e75cbb580eff145e9d6f95bc16ab11ad2bf5daf73da429d843dbe03ba01",
   "cards/self-publishing/card.md": "7161181c3eb4f4abc50ebb7d12a8cfa12b8caca6300e6c7436feadafb7fb6e91",
   "cards/self-publishing/competitors.json": "0cac655c71c72f16ae42ab0a426b4074da527ec7063323f0c763ba4b02c7ecb3",
-  "cards/show-up/card.md": "740d6e3afca3f22a280c8d84a446a5044e7d6dc79ac8248f66b87688af087b2d",
-  "cards/show-up/competitors.json": "4e9ef07e0c74238e462fccb565213de62a29458c2b5cbbed59a1e650f4cc6d6a",
+  "cards/show-up/card.md": "e3fa6a5b260694d136420fe9caa460b84a085444de50302f9e8ddd1065a79942",
+  "cards/show-up/competitors.json": "f3620898562da23256112e0ad3a86ddfa5b11bfea8b7abef0275b25845181eab",
   "cards/side-hustles/card.md": "37a7e016a428f1683825aad407f2884bf0c4bc2d46dd0111a14f0b87d14e1692",
   "cards/side-hustles/competitors.json": "805c3873498169668e506c642da9e2d0ffdb4b80654f16e47b146872c444e26e",
   "cards/sign-language/card.md": "a815a3d7ae6234c66e31eff627a361aa2362dca1b43c462f52fc8460971ca841",
@@ -1450,8 +1457,8 @@
   "cards/sweet-hockey/competitors.json": "f1898383b70ffc170e5eb6fbfc961ae6d97712e7329c8dd3a3175d93679834bb",
   "cards/taking-charge/card.md": "42c8bc1606c280829e238398c4be51a54beffd4878c1556eae3f2c73b12b7649",
   "cards/taking-charge/competitors.json": "cd31f8991f9e844e8e51cebf2f1d47fa41196bf3e6acbe98d3ebcd136a2572bf",
-  "cards/technician-class/card.md": "1f9d4519e15e18a08d6d551aebce56c3dccee416c064114d08dc31dc3e77f8db",
-  "cards/technician-class/competitors.json": "aed05fd1b5ebf3ef5852e74ade6b6bb17bdd117bc53a5210db5e9242691e88b9",
+  "cards/technician-class/card.md": "9f92d475e428d8b2d4878a49550c51448ec945ac5c20b8ef63ba432d279a5423",
+  "cards/technician-class/competitors.json": "a69fb47861107c65166ebc3284260b3e9091112e21965f3bfcec16153e1d77e6",
   "cards/terminal-atc/card.md": "371e64807c1ea55566e82aa1dcf8c708d4851f40c41b4e30b4ec1563db79387e",
   "cards/terminal-atc/competitors.json": "0deef10bab9ddff9cb08e1d8e63ca79cc02f06e2258711f93db1f97034967de8",
   "cards/test-free-law/card.md": "1c193160c663f660e51d11656bf959070fb61d142901444527dbea10f728ae2b",
@@ -1498,123 +1505,99 @@
  },
  "queue": [
   {
-   "slug": "technician-class",
-   "keyword": "technician class",
-   "position": 1,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "potty-training",
-   "keyword": "potty training",
-   "position": 2,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "show-up",
-   "keyword": "show up",
-   "position": 3,
-   "eta_date": "2026-12-09"
-  },
-  {
-   "slug": "draw-faces",
-   "keyword": "draw faces",
-   "position": 4,
-   "eta_date": "2026-12-10"
-  },
-  {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 15,
-   "eta_date": "2026-12-11"
+   "position": 11,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-09",
-  "used": 161,
+  "used": 225,
   "limit": 240
  }
 }
