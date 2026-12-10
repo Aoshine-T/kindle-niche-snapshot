@@ -2,7 +2,7 @@
  {
   "asin": "B0CGTHPPXV",
   "title": "CompTIA Security+ Get Certified Get Ahead: SY0-701 Study Guide",
-  "bsr": 80590,
+  "bsr": 70405,
   "rating": 4.6,
   "price": 9.99,
   "pub_date": "2023-10-31",
@@ -14,49 +14,22 @@
     "Certification, Training & Reference"
    ],
    [
-    7,
+    5,
     "Security Certifications"
    ],
    [
-    115,
+    92,
     "Computer Science"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 507,
+  "reviews_n": 508,
   "description": "Your complete resource for passing the Security+ exam on the first try. The CompTIA Security+ Get Certified Get Ahead Study Guide series has helped thousands of readers pass the exam on their first attempt. This book covers all of the SY0-701 objectives and includes the same elements readers raved about in the previous versions. Each of the eleven chapters presents topics in an easy-to-understand manner and includes real-world examples of security principles in action. The authors use many of the same analogies and explanations that they honed in the classroom that have helped thousands of students master the Security+ content. With this book, you’ll understand the important and relevant security topics for the Security+ exam without being overloaded with unnecessary details. Additionally, each chapter includes a comprehensive Exam Topic Review section to help you focus on what’s important. Over 300 realistic practice test questions with in-depth explanations will help you test your comprehension and readiness for the exam. The study guide includes a 50-question pre-test, practice test questions at the end of every chapter, as well as a full 90-question practice exam. Each question includes a detailed explanation, helping you understand why the correct answers are correct and why the incorrect answers are wrong. Using these resources, you’ll be ready to take and pass the exam the first time you take it. If you plan to pursue any of the advanced security certifications, this guide will also help you lay a solid foundation of security knowledge. Learn this material, and you’ll be a step ahead for other exams. This SY0-701 study guide is for any IT or security professional interested in advancing in their field and a must-read for anyone striving to master the basics of IT"
- },
- {
-  "asin": "B0CMNSPNVH",
-  "title": "CompTIA Security+ Study Guide with over 500 Practice Test Questions: Exam SY0-701 (Sybex S",
-  "bsr": 197138,
-  "rating": 4.7,
-  "price": 33.0,
-  "pub_date": "2023-11-03",
-  "pages": 704,
-  "publisher": "Sybex",
-  "cats": [
-   [
-    4,
-    "CompTIA Certification Guides"
-   ],
-   [
-    8,
-    "Security Certifications"
-   ],
-   [
-    13,
-    "Computer Network Security"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 374,
-  "description": "Master key exam objectives and crucial cybersecurity concepts for the CompTIA Security+ SY0-701 exam, along with an online test bank with hundreds of practice questions and flashcards In the newly revised ninth edition of CompTIA Security+ Study Guide: Exam SY0-701 , veteran cybersecurity professionals and educators Mike Chapple and David Seidl deliver easy-to-follow coverage of the security fundamentals tested by the challenging CompTIA SY0-701 exam. You’ll explore general security concepts, threats, vulnerabilities, mitigations, security architecture and operations, as well as security program management and oversight. You’ll get access to the information you need to start a new career—or advance an existing one—in cybersecurity, with efficient and accurate content. You’ll also find: Practice exams that get you ready to succeed on your first try at the real thing and help you conquer test anxiety Hundreds of review questions that gauge your readiness for the certification exam and help you retain and remember key concepts Complimentary access to the online Sybex learning environment, complete with hundreds of additional practice questions and flashcards, and a glossary of key terms, all supported by Wiley's support agents who are available 24x7 via email or live chat to assist with access and login questions Perfect for everyone planning to take the CompTIA SY0-701 exam, as well as those aiming to secure a higher-level certification like the CASP+, CISSP, or CISA, this study guide will also earn a place on the bookshelves of anyone who’s ever wondered if IT security is right for them. It’s a must-read reference!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_5\"]', '#CardInstancepmDf7iEp2_dtO_emzePD9g')('mark', 'bb')} if(window.uet){"
  },
  {
   "asin": "B0HHMFX8V2",
   "title": "CompTIA® Security+® SY0-801 Certification Guide: Build essential cybersecurity skills and ",
-  "bsr": 104261,
+  "bsr": 105410,
   "rating": 4.7,
   "price": 28.49,
   "pub_date": "2026-09-16",
@@ -64,11 +37,11 @@
   "publisher": "Packt Publishing",
   "cats": [
    [
-    1,
+    3,
     "CompTIA Certification Guides"
    ],
    [
-    2,
+    4,
     "Security Certifications"
    ],
    [
@@ -77,13 +50,40 @@
    ]
   ],
   "free_promo": false,
-  "reviews_n": 22,
+  "reviews_n": 27,
   "description": "MASTER THE NEW COMPTIA SECURITY+ SY0-801 EXAM The Security+ exam is changing. Make sure your study material has changed with it. The new CompTIA Security+ SY0-801 exam launches on November 17, 2026 , introducing 184 new topics . Relying on older study materials could leave critical gaps in your exam preparation. Written by international bestselling author and experienced CompTIA certification trainer Ian Neil , the fourth edition of the CompTIA Security+ Certification Guide is built specifically for the new exam. EVERYTHING YOU NEED TO PREPARE 100% coverage of the SY0-801 exam objectives, including all 184 new topics 27 focused chapters , each dedicated to an exam objective Exam objectives mapped to your learning for structured preparation 500+ multiple-choice practice questions to reinforce your knowledge Detailed explanations for correct and incorrect answers , so you understand the reasoning behind every choice 3 full-length mock exams to assess your exam readiness End-of-chapter questions and summaries to consolidate learning Interactive flashcards, key acronyms, and exam tips for effective revision Practical, real-world cybersecurity scenarios to connect theory with application Exclusive 12% discount on your CompTIA Security+ exam voucher What You Will Learn: Don't Just Memorize Security, Understand It Ian Neil breaks complex concepts into clear, easy-to-understand explanations , helping you build practical cybersecurity knowledge rather than simply memorize definitions. From essential security principles to the latest SecAI threats and defenses , you'll learn how to: Apply Zero Trust and least privilege to strengthen security controls and protect critical systems Protect sensitive data using modern cryptography and encryption techniques Identify threat actors, att"
+ },
+ {
+  "asin": "B0CMNSPNVH",
+  "title": "CompTIA Security+ Study Guide with over 500 Practice Test Questions: Exam SY0-701 (Sybex S",
+  "bsr": 517467,
+  "rating": 4.7,
+  "price": 33.0,
+  "pub_date": "2023-11-03",
+  "pages": 704,
+  "publisher": "Sybex",
+  "cats": [
+   [
+    6,
+    "CompTIA Certification Guides"
+   ],
+   [
+    9,
+    "Security Certifications"
+   ],
+   [
+    17,
+    "Computer Network Security"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 375,
+  "description": "Master key exam objectives and crucial cybersecurity concepts for the CompTIA Security+ SY0-701 exam, along with an online test bank with hundreds of practice questions and flashcards In the newly revised ninth edition of CompTIA Security+ Study Guide: Exam SY0-701 , veteran cybersecurity professionals and educators Mike Chapple and David Seidl deliver easy-to-follow coverage of the security fundamentals tested by the challenging CompTIA SY0-701 exam. You’ll explore general security concepts, threats, vulnerabilities, mitigations, security architecture and operations, as well as security program management and oversight. You’ll get access to the information you need to start a new career—or advance an existing one—in cybersecurity, with efficient and accurate content. You’ll also find: Practice exams that get you ready to succeed on your first try at the real thing and help you conquer test anxiety Hundreds of review questions that gauge your readiness for the certification exam and help you retain and remember key concepts Complimentary access to the online Sybex learning environment, complete with hundreds of additional practice questions and flashcards, and a glossary of key terms, all supported by Wiley's support agents who are available 24x7 via email or live chat to assist with access and login questions Perfect for everyone planning to take the CompTIA SY0-701 exam, as well as those aiming to secure a higher-level certification like the CASP+, CISSP, or CISA, this study guide will also earn a place on the bookshelves of anyone who’s ever wondered if IT security is right for them. It’s a must-read reference!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_5\"]', '#CardInstancedkmJWjQANo-m8UHGAyfZgg')('mark', 'bb')} if(window.uet){"
  },
  {
   "asin": "B0FJTDCQN7",
   "title": "CompTIA Security+ SY0-701 Study Guide: The All in One Manual to Prepare for the Certificat",
-  "bsr": 96448,
+  "bsr": 77675,
   "rating": 4.6,
   "price": 20.99,
   "pub_date": "2025-07-23",
@@ -91,15 +91,15 @@
   "publisher": null,
   "cats": [
    [
-    6,
+    4,
     "Certification, Training & Reference"
    ],
    [
-    12,
+    13,
     "Security Certifications"
    ],
    [
-    112,
+    83,
     "Computers & Technology"
    ]
   ],
@@ -110,7 +110,7 @@
  {
   "asin": "B0CPSXKWDJ",
   "title": "CompTIA® Security+® SY0-701 Certification Guide: Master cybersecurity fundamentals and pas",
-  "bsr": 192621,
+  "bsr": 271340,
   "rating": 4.7,
   "price": 13.29,
   "pub_date": "2024-01-19",
@@ -122,103 +122,22 @@
     "CompTIA Certification Guides"
    ],
    [
-    13,
+    15,
     "Security Certifications"
    ],
    [
-    17,
-    "Network Security"
+    26,
+    "Computer Network Security"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 918,
+  "reviews_n": 921,
   "description": "100% coverage of the latest CompTIA Security+ SY0-701 exam objectives ensures you study what you need to pass Unlocks access to an interactive online platform featuring over 500 practice test questions, 100 flashcards, and 200 key acronyms to enhance your Security+ exam preparation Key Features Gain certified security knowledge from Ian Neil, a world-class CompTIA certification trainer Build a strong foundation in cybersecurity and gain hands-on skills for a successful career Assess your CompTIA Security+ exam readiness with 3 mock exams to pass confidently on your first try Benefit from an exclusive 12% Security+ exam discount voucher included with this book Book Description Building on the success of its international bestselling predecessor, this third edition of the CompTIA Security+ SY0-701 Certification Guide serves as your one-stop resource for Security+ exam preparation. Written by cybersecurity expert Ian Neil, this comprehensive guide helps you unlock the intricacies of cybersecurity and understand the technology behind the CompTIA Security+ SY0-701 certification, ensuring you approach the exam with confidence and pass on your first attempt. By exploring security in detail, this book introduces essential principles, controls, and best practices. The chapters are meticulously designed to provide 100% coverage of the CompTIA Security+ SY0-701 exam objectives, ensuring you have the most up-to-date and relevant study material. By mastering cybersecurity fundamentals, you’ll acquire the knowledge and skills to identify and mitigate threats, manage vulnerabilities, and safeguard enterprise infrastructure. Additionally, the book grants lifetime access to web-based exam prep tools, including 3 full-length mock exams, flashcards, acronyms, along with a 12% Security+ ex"
- },
- {
-  "asin": "B0CRXKH3SB",
-  "title": "CompTIA Security+ SY0-701 Last Minute Cram",
-  "bsr": 224817,
-  "rating": 4.8,
-  "price": 9.99,
-  "pub_date": "2024-01-08",
-  "pages": 85,
-  "publisher": null,
-  "cats": [
-   [
-    28,
-    "Two-Hour Computers & Technology Short Reads"
-   ],
-   [
-    34,
-    "Certification, Training & Reference"
-   ],
-   [
-    107,
-    "Computer & Technology Certification Guides"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 68,
-  "description": "Pass your CompTIA Security+ SY0-701 with this quick review guide that summarizes all of the exam objectives in just a few sentences. It will also provide you with a list of all the acronyms on the exam and an explanation of each.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstancel6eij5R772jW8glKDIiraQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_label__2ydKL{margin-bottom:5px}._tell-amazon-desktop_style_alert_type__34m2d{display:none}._tell-amazon-desktop_style_tell_amazon_freeform_text__DOb62{margin:10px 0}._tell-amazon-desktop_style"
- },
- {
-  "asin": "B0HNPV7KV8",
-  "title": "CompTIA Security+ SY0-801 Study Guide: Exam-Focused V8 Reference with AI Threats, Exam Tra",
-  "bsr": 281779,
-  "rating": 4.2,
-  "price": 12.99,
-  "pub_date": "2026-10-20",
-  "pages": 678,
-  "publisher": null,
-  "cats": [
-   [
-    35,
-    "Security Certifications"
-   ],
-   [
-    56,
-    "Certification, Training & Reference"
-   ],
-   [
-    92,
-    "Security & Encryption"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 27,
-  "description": "Walk into the SY0-801 exam having already sat it the hard way. Security+ is the certification that moves you from general IT into security work. The new SY0-801 exam does not reward memorized definitions. It hands you a scenario, four options that all sound right, and a clock. This study guide teaches every objective, then makes you prove it twice: on the page, and on a timed exam built like the real one. What you will learn General Security Concepts: security controls, the CIA triad, zero trust, change management and cryptography, and how they drive real decisions. Threats, Vulnerabilities, and Attacks: threat actors, vectors, indicators of malicious activity, and the new AI objective: prompt injection, poisoning, model manipulation and jailbreaking. Security Architecture: cloud, on-premises and hybrid models, protecting data, resilience and recovery. Security Operations: hardening, vulnerability management, monitoring, identity and access, automation and incident response. The largest domain on the exam, and the longest part of the book. Security Program Management and Oversight: governance, risk, third parties, compliance, audits and security awareness. Inside the book 27 chapters, one for every SY0-801 objective. 216 scenario questions where every answer choice is explained: why the right one wins and why each wrong one loses. Answers start on a new page, so you commit before you check. Exam Trap boxes flag the confusions the exam is built on, a What Changed table maps SY0-701 to SY0-801, and the back of the book gives you acronyms, ports and protocols, an objective-to-page map and an index. The Online Training Suite: practice under real pressure Included with your copy, built for SY0-801 from the first question to the last. Timed exam simulator: 90 questions in 90 "
- },
- {
-  "asin": "B0FBKQC837",
-  "title": "CompTIA Security+ SY0-701: The Concise Study Guide: High-Impact Summary Notes for Rapid Ex",
-  "bsr": 1392681,
-  "rating": 5.0,
-  "price": 2.99,
-  "pub_date": "2026-04-02",
-  "pages": 212,
-  "publisher": null,
-  "cats": [
-   [
-    750,
-    "Security Certifications"
-   ],
-   [
-    870,
-    "Certification, Training & Reference"
-   ],
-   [
-    1432,
-    "Security & Encryption"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Are you overwhelmed by 600-page Security+ textbooks? Do you need a focused, high-density summary to get you through the final stretch of your SY0-701 studies? CompTIA Security+ SY0-701: The Concise Study Guide is designed for one purpose: to help you pass the exam by stripping away the fluff and focusing on the core objectives. At 212 pages, this is the ultimate \"last-minute\" resource for the busy student or professional. Inside these notes, you’ll find: • Rapid-Fire Definitions: Every key term from the SY0-701 objectives explained in simple, easy-to-memorize English. • High-Impact Bullet Points: No long paragraphs. Just the facts you need. • The \"Gap\" Method: Identify quickly what you know and what you need to review. • Exam Day Success Secrets: Practical tips on how to handle the clock and \"trap\" answers. Covering All Five Domains: General Security Concepts Threats, Vulnerabilities, and Mitigations Security Architecture Security Operations Security Program Management Don't walk into the testing center without a final review. Get your copy today and secure your certification!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceDrZKoZkkjwKBVDBSH9BTyA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__"
  },
  {
   "asin": "B0DFCB4Y1J",
   "title": "CompTIA Security+ Exam: Your Comprehensive Guide to Mastering Cybersecurity and Passing th",
-  "bsr": 975982,
+  "bsr": 563182,
   "rating": 5.0,
   "price": 0.99,
   "pub_date": "2024-08-26",
@@ -226,15 +145,15 @@
   "publisher": null,
   "cats": [
    [
-    654,
+    331,
     "Computer Network Administration"
    ],
    [
-    836,
+    389,
     "Computer Networks, Protocols & APIs (Books)"
    ],
    [
-    995,
+    405,
     "Computer Networking"
    ]
   ],
@@ -243,30 +162,111 @@
   "description": "Unlock Your Path to Success in Cybersecurity and Conquer the CompTIA Security+ Exam on Your First Try! Concerned about the daunting challenge of the CompTIA Security+ Exam and the time needed for effective preparation? Are you a tech enthusiast on the quest to master the world of cybersecurity? Eager to soar in your IT career but struggling with complex cybersecurity concepts and their real-world applications? Your comprehensive solution is here! Introducing \"CompTIA Security+ Exam: Your Definitive Guide to Acing the Exam and Launching Your Cybersecurity Career,\" a transformative resource meticulously designed to address your specific needs. Here's a sneak peek of what you'll effortlessly learn and master with this book: Comprehensive Cybersecurity Knowledge: Delve into a world of cybersecurity, starting from the basics and progressing with ease. Practical Application: Bridge the gap between theory and practice by mastering the hands-on use of security technologies and tools. Confidence in Exam Preparation: Equip yourself with expert strategies and tackle the CompTIA Security+ Exam with confidence. Clear Understanding of Complex Concepts: Say goodbye to confusion as we break down intricate cybersecurity topics into digestible nuggets. Real-World Scenarios: Navigate through real-world scenarios, gaining practical insights into handling threats, attacks, and vulnerabilities. Flexible Learning: Enjoy a user-friendly learning experience, complete with illustrations and examples, making cybersecurity concepts a breeze to understand. And Much, Much More… Our guide is your ally, offering you an immersive learning experience and addressing your pain points head-on. We understand the challenges you face as a determined professional striving for career growth. This book is meticu"
  },
  {
-  "asin": "B0CPWBB823",
-  "title": "CompTIA Security+ Practice Tests: Exam SY0-701 (Sybex Study Guide)",
-  "bsr": 868562,
-  "rating": 4.6,
-  "price": 27.0,
-  "pub_date": "2023-12-08",
-  "pages": 704,
-  "publisher": "Sybex",
+  "asin": "B08NC38RQY",
+  "title": "CompTIA Security+ All-in-One Exam Guide, Sixth Edition (Exam SY0-601)",
+  "bsr": 1036097,
+  "rating": 4.7,
+  "price": 35.99,
+  "pub_date": "2021-04-09",
+  "pages": 784,
+  "publisher": "McGraw Hill",
   "cats": [
    [
-    100,
-    "CompTIA Certification Guides"
+    14,
+    "Computer Viruses"
    ],
    [
-    268,
+    25,
+    "Web Encryption"
+   ],
+   [
+    28,
+    "Computer Cryptography"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 937,
+  "description": "This fully updated study guide covers every topic on the current version of the CompTIA Security+ exam Get complete coverage of all objectives included on the CompTIA Security+ exam SY0-601 from this comprehensive resource. Written by a team of leading information security experts, this authoritative guide fully addresses the skills required to perform essential security functions and to secure hardware, systems, and software. You’ll find learning objectives at the beginning of each chapter, exam tips, practice exam questions, and in-depth explanations. Designed to help you pass the exam with ease, this definitive volume also serves as an essential on-the-job reference. Covers all exam domains, including: Threats, Attacks, and Vulnerabilities Architecture and Design Implementation Operations and Incident Response Governance, Risk, and Compliance Online content includes: 250 practice exam questions Test engine that provides full-length practice exams and customizable quizzes by chapter or by exam domain  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceX3UsSBMv3CCI3foxjF8eZA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon"
+ },
+ {
+  "asin": "B0CRXKH3SB",
+  "title": "CompTIA Security+ SY0-701 Last Minute Cram",
+  "bsr": 355401,
+  "rating": 4.8,
+  "price": 9.99,
+  "pub_date": "2024-01-08",
+  "pages": 85,
+  "publisher": null,
+  "cats": [
+   [
+    89,
+    "Two-Hour Computers & Technology Short Reads"
+   ],
+   [
+    117,
+    "Certification, Training & Reference"
+   ],
+   [
+    295,
+    "Computer & Technology Certification Guides"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 68,
+  "description": "Pass your CompTIA Security+ SY0-701 with this quick review guide that summarizes all of the exam objectives in just a few sentences. It will also provide you with a list of all the acronyms on the exam and an explanation of each.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstanceRAKnrw7IgSX-XcEDAaAaIw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_label__2ydKL{margin-bottom:5px}._tell-amazon-desktop_style_alert_type__34m2d{display:none}._tell-amazon-desktop_style_tell_amazon_freeform_text__DOb62{margin:10px 0}._tell-amazon-desktop_style"
+ },
+ {
+  "asin": "B0HNPV7KV8",
+  "title": "CompTIA Security+ SY0-801 Study Guide: Exam-Focused V8 Reference with AI Threats, Exam Tra",
+  "bsr": 155936,
+  "rating": 4.2,
+  "price": 12.99,
+  "pub_date": "2026-10-20",
+  "pages": 678,
+  "publisher": null,
+  "cats": [
+   [
+    18,
+    "Certification, Training & Reference"
+   ],
+   [
+    33,
+    "Security Certifications"
+   ],
+   [
+    34,
+    "Security & Encryption"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 27,
+  "description": "Walk into the SY0-801 exam having already sat it the hard way. Security+ is the certification that moves you from general IT into security work. The new SY0-801 exam does not reward memorized definitions. It hands you a scenario, four options that all sound right, and a clock. This study guide teaches every objective, then makes you prove it twice: on the page, and on a timed exam built like the real one. What you will learn General Security Concepts: security controls, the CIA triad, zero trust, change management and cryptography, and how they drive real decisions. Threats, Vulnerabilities, and Attacks: threat actors, vectors, indicators of malicious activity, and the new AI objective: prompt injection, poisoning, model manipulation and jailbreaking. Security Architecture: cloud, on-premises and hybrid models, protecting data, resilience and recovery. Security Operations: hardening, vulnerability management, monitoring, identity and access, automation and incident response. The largest domain on the exam, and the longest part of the book. Security Program Management and Oversight: governance, risk, third parties, compliance, audits and security awareness. Inside the book 27 chapters, one for every SY0-801 objective. 216 scenario questions where every answer choice is explained: why the right one wins and why each wrong one loses. Answers start on a new page, so you commit before you check. Exam Trap boxes flag the confusions the exam is built on, a What Changed table maps SY0-701 to SY0-801, and the back of the book gives you acronyms, ports and protocols, an objective-to-page map and an index. The Online Training Suite: practice under real pressure Included with your copy, built for SY0-801 from the first question to the last. Timed exam simulator: 90 questions in 90 "
+ },
+ {
+  "asin": "B0HSKCV11G",
+  "title": "CompTIA Security+ SY0-801 Visual Study Guide: An unofficial full-color guide to the CompTI",
+  "bsr": 256451,
+  "rating": 4.7,
+  "price": 12.99,
+  "pub_date": "2026-11-22",
+  "pages": 498,
+  "publisher": null,
+  "cats": [
+   [
+    26,
     "Network Security"
    ],
    [
-    340,
+    43,
+    "Certification, Training & Reference"
+   ],
+   [
+    51,
     "Security Certifications"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 100,
-  "description": "Prepare for the Security+ certification exam confidently and quickly CompTIA Security+ Practice Tests: Exam SY0-701, Third Edition, prepares you for the newly updated CompTIA Security+ exam. You'll focus on challenging areas and get ready to ace the exam and earn your Security+ certification. This essential collection of practice tests contains study questions covering every single objective domain included on the SY0-701. Comprehensive coverage of every essential exam topic guarantees that you'll know what to expect on exam day, minimize test anxiety, and maximize your chances of success. You'll find 1000 practice questions on topics like general security concepts, threats, vulnerabilities, mitigations, security architecture, security operations, and security program oversight. You'll also find: Complimentary access to the Sybex test bank and interactive learning environment Clear and accurate answers, complete with explanations and discussions of exam objectives Material that integrates with the CompTIA Security+ Study Guide: Exam SY0-701, Ninth Edition The questions contained in CompTIA Security+ Practice Tests increase comprehension, strengthen your retention, and measure overall knowledge. It's an indispensable part of any complete study plan for Security+ certification.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceS18Iroxd1tkJv6sx9VQXTQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs"
+  "reviews_n": null,
+  "description": "The new Security+ exam, drawn out in full color so it finally makes sense. CompTIA Security+ SY0-801 (V8) is the new version of the Security+ exam, live from November 17, 2026 and replacing SY0-701. This guide covers every objective, one chapter per objective, with diagrams, tables and color-coded summaries instead of walls of text. You see how each idea works, practice it right away, and check yourself before moving on. Inside this book: Nearly 500 full-color pages of diagrams, tables and color-coded summaries 27 chapters, one for every SY0-801 objective , across all five exam domains 486 practice questions with every answer explained, plus a page reference to review 27 Scenario Labs in the style of the exam's performance-based questions (PBQs) What's new in SY0-801: a clear map of what changed from SY0-701 The new AI objective (2.6): prompt injection, jailbreaking, data poisoning and hallucinations An 8-week study plan and an exam-day checklist Follow Maya, a new help-desk tech at Riverbend Clinic, from her first week sorting security controls to her first real incident response. Each chapter starts with her task, shows what she learned, and ends with practice questions and explained answers. Who it's for: first-time Security+ candidates, help-desk and IT staff moving into security, teams training staff for the certification, students, and anyone who learns better from pictures than from paragraphs. Study one objective a day. Practice it the same day. Walk into the exam ready. Not affiliated with or endorsed by CompTIA. CompTIA® and Security+® are trademarks of CompTIA, Inc. Practice questions are original and are not actual exam questions.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceAHC756LNn3yVKI-ho-QqKw')('"
  }
 ]

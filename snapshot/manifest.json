@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-09T03:28:13Z",
+ "generated_at": "2026-12-10T02:42:48Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,43 +9,29 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 225,
- "elapsed_seconds": 3465,
+ "requests": 50,
+ "elapsed_seconds": 757,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 15,
-   "requests": 225,
-   "seconds": 3465
+   "words": 4,
+   "requests": 50,
+   "seconds": 757
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "hidden-switches",
-  "isometrics-anywhere",
-  "orienting-intelligence",
-  "emergency-proof-off-grid",
-  "kindle-library",
-  "christmas-cookie",
-  "academic-talk",
-  "artificial-intelligence",
-  "claude-ai",
-  "lonely-planet",
-  "sign-language",
-  "technician-class",
-  "potty-training",
-  "show-up",
-  "draw-faces"
+  "comptia-security",
+  "ham-radio",
+  "household-cybersecurity",
+  "arduino-ide"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "arduino ide"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -121,7 +107,7 @@
   },
   "arduino-ide": {
    "keyword": "arduino ide",
-   "fetched_at": "2026-12-01"
+   "fetched_at": "2026-12-10"
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
@@ -253,7 +239,7 @@
   },
   "comptia-security": {
    "keyword": "comptia security",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-10"
   },
   "conflict-resolution": {
    "keyword": "conflict resolution",
@@ -437,7 +423,7 @@
   },
   "ham-radio": {
    "keyword": "ham radio",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-10"
   },
   "hands-on-projects": {
    "keyword": "hands-on projects",
@@ -497,7 +483,7 @@
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-10"
   },
   "human-body": {
    "keyword": "human body",
@@ -1053,8 +1039,8 @@
   "cards/anxiety-relief/competitors.json": "18e443701cbbc214fb4d9304632f5491580d64567ee5c934da9e4b1873d8c4ae",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
-  "cards/arduino-ide/card.md": "f9daa82277e9bfdb9bf89bebcad50e30b323124fd978082edb2efa4fec500f5b",
-  "cards/arduino-ide/competitors.json": "8288a2a0e7173e87e019a98d0c7bddb8bd4ca1397e40ce9d232669ff67de4304",
+  "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
+  "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
   "cards/artificial-intelligence/card.md": "2d637cfb91c2867af354e4233cbea0a32cea6a18eeab5c24509feae9cb497a23",
   "cards/artificial-intelligence/competitors.json": "4da19e9289bd35c996236b2d4de7c244b07fa5dbf5f62c190addfc0b5c1c912c",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
@@ -1119,8 +1105,8 @@
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
   "cards/comptia-linux/competitors.json": "d9e44a9786896f33f29f7c66a4edbe1956e57dba0d9bedab648a3fa4bdcf0192",
-  "cards/comptia-security/card.md": "4f5c01be2e4dcd2f868506dad1605dd7c1fb7de1a188c0eea0fa087190202dd4",
-  "cards/comptia-security/competitors.json": "67391bcbce7714243fdaf5c1ade11f39accdc801a653b1b79d85f252864a743a",
+  "cards/comptia-security/card.md": "2dd9ea30ed8eafed88772d9c6e7ebb5199ceb9b2741f1f66ace940a90f466f75",
+  "cards/comptia-security/competitors.json": "d8ef26b1a31f50cd9d2e78e4254c8bdf5f139bca28e3cb67e87e857ef900c6d6",
   "cards/conflict-resolution/card.md": "690f90fb24f0c1e91f374b14bc8d70ff45daafa50078e1681de555a405cb35ec",
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
@@ -1211,8 +1197,8 @@
   "cards/guided-copywork/competitors.json": "b02d8facf01f7db0afe3d6319ca0e98651d27553c99da6c1ae6a308d65386841",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
-  "cards/ham-radio/card.md": "0172e9fd4c0fedf435b9d46663d268deb6a8e5a5b8a67749a87c88ddf5aab275",
-  "cards/ham-radio/competitors.json": "a7add0446e313ff67fff9976a1f03ddad685510f9258c10fe24ce4ad60976111",
+  "cards/ham-radio/card.md": "587ceadb19ddfb370936ff9869fbff0c98f518f3464179667ad6f3a50f405aac",
+  "cards/ham-radio/competitors.json": "afdc3f9e9c07b2d211e978aacfe4d9280497ace13cb67e1d03548866dc27b0b4",
   "cards/hands-on-projects/card.md": "2907f02539caefca39c534819a7cb7dd86827f3289897683fde9e5590e176122",
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
@@ -1241,8 +1227,8 @@
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
   "cards/homesteading/card.md": "f71972dd6599a656ecda5dcbcd9919809fc95987ee27d756c5c325720b8d23ff",
   "cards/homesteading/competitors.json": "0429b576cbbe9f298c1aab93696aae9b7ce8957c717e76b66784ca013a0610dd",
-  "cards/household-cybersecurity/card.md": "ecb744e19634b770ddeee5d785b6381a83221cf0b026ad602ac280ebe330511b",
-  "cards/household-cybersecurity/competitors.json": "8b7f219670ee0422a763f17abef89110c4b5d15e98b6d3b2b423445b08652f74",
+  "cards/household-cybersecurity/card.md": "f783e257aa7782b422a73cbc46aeee6ad3f84c334fc808339d550331ee244652",
+  "cards/household-cybersecurity/competitors.json": "2a8dc42d4e62c085d7016a19b1c3cc2239f565e80a9280c2ab5a76dc77ef3c51",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
@@ -1505,70 +1491,70 @@
  },
  "queue": [
   {
-   "slug": "arduino-ide",
-   "keyword": "arduino ide",
-   "position": 1,
-   "eta_date": "2026-12-10"
-  },
-  {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 2,
+   "position": 1,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 3,
+   "position": 2,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 4,
+   "position": 3,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 5,
+   "position": 4,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 6,
+   "position": 5,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 7,
+   "position": 6,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 8,
+   "position": 7,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 9,
+   "position": 8,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
+   "position": 9,
+   "eta_date": "2026-12-11"
+  },
+  {
+   "slug": "off-grid",
+   "keyword": "off grid",
    "position": 10,
-   "eta_date": "2026-12-10"
+   "eta_date": "2026-12-11"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
    "position": 11,
-   "eta_date": "2026-12-10"
+   "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
@@ -1596,8 +1582,8 @@
   }
  ],
  "budget": {
-  "date": "2026-12-09",
-  "used": 225,
+  "date": "2026-12-10",
+  "used": 50,
   "limit": 240
  }
 }

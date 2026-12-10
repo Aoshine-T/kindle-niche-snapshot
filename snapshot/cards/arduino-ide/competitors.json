@@ -2,7 +2,7 @@
  {
   "asin": "B0CQ2N4VWG",
   "title": "Hands-on ESP32 with Arduino IDE: Unleash the power of IoT with ESP32 and build exciting pr",
-  "bsr": 695070,
+  "bsr": 1188666,
   "rating": 3.5,
   "price": 15.24,
   "pub_date": "2024-01-19",
@@ -10,15 +10,15 @@
   "publisher": "Packt Publishing",
   "cats": [
    [
-    72,
-    "Internet & Networking"
-   ],
-   [
-    92,
+    139,
     "Internet & Networking Computer Hardware"
    ],
    [
-    157,
+    181,
+    "Internet & Networking"
+   ],
+   [
+    242,
     "Single Board Computers (Books)"
    ]
   ],
@@ -27,36 +27,9 @@
   "description": "Build a strong foundation in IoT development and take your skills to the next level by mastering ESP32 and Arduino IDE 2.0, learning IoT protocols, and automating your projects Key Features Learn how to Interface ESP32 with various components for IoT projects Understand IoT protocols and automation theories with practical examples Implement automation and IoT knowledge in ESP32 projects for real-world applications Purchase of the print or Kindle book includes a free PDF eBook Book Description ESP32 is a versatile microcontroller and a great starting point for anyone venturing into the IoT realm, but its configuration and interfacing of sensors can be challenging for new users. Arduino Integrated Development Environment (IDE) simplifies programming, uploading code, and utilization of ESP32 capabilities, enabling users to incorporate it into their IoT projects with ease. This book will help you learn the essentials of sensing, networking, data processing, and applications with ESP32, laying a strong foundation for further IoT development. Starting with ESP32 and Arduino Ide 2.0 basics, you'll first explore practical implementation examples of interfacing sensors with ESP32. These examples will also teach you how to interface the ESP32 camera and display modules with ESP32. As you progress, you’ll get to grips with IoT network and data protocols, as well as the many options they unlock within IoT applications. The book will also help you leverage your newly acquired knowledge with exciting projects ranging from smart connected devices to data loggers and automation. By the end of this book, you'll confidently navigate ESP32 projects with newfound knowledge and skills, know what IoT protocol to select for your applications, and successfully build and deploy your own IoT pro"
  },
  {
-  "asin": "B075FW65LK",
-  "title": "Arduino Programming: Step-by-step guide to mastering arduino hardware and software (Arduin",
-  "bsr": 987815,
-  "rating": 3.7,
-  "price": 2.99,
-  "pub_date": "2017-09-07",
-  "pages": 223,
-  "publisher": null,
-  "cats": [
-   [
-    31,
-    "Children's Electricity & Electronics"
-   ],
-   [
-    64,
-    "C Programming"
-   ],
-   [
-    159,
-    "C Programming Language"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 159,
-  "description": "Second Edition June 7, 2018: Perfectly Proofread ARDUINO - ARDUINO PROGRAMMING - ARDUINO FOR BEGINNERS This book/course is for all those who are willing to build exciting projects with Arduino. You actually do not need to know the Arduino platform beforehand as all projects will be explained step by step with clear instructions. If you want to work with sensors shields and digital electronics, so this book also is for you. Every software and hardware components you will need along the way will be explained as well. Also this book will take you into the internet of things field. You will create a project using the Arduino Ethernet shield at the end of the book. If you prefer you can just read the description of every project, but I really recommend doing the projects yourself to really learn the Arduino programming. At the beginning of each chapter you will find the components list that you will need for the project with step-by-step explanations . At the end of each chapter there will be exercises/quizzes in order to make the learning process easy, fast and enjoyable . Click Add To Cart To Get It Now  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstancenNdc6vub_EAIiBlvQ3ybpQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tel"
- },
- {
   "asin": "B0GX3B63XS",
   "title": "ESP32 Programming with Arduino IDE and MicroPython: Build ESP32-S3 IoT Projects, Smart Hom",
-  "bsr": 1342933,
+  "bsr": 725509,
   "rating": 1.0,
   "price": 8.99,
   "pub_date": "2026-06-02",
@@ -64,16 +37,16 @@
   "publisher": null,
   "cats": [
    [
-    54,
-    "Microprocessor Design"
-   ],
-   [
-    59,
-    "Internet & Networking Computer Hardware"
+    91,
+    "Microprocessors & System Design"
    ],
    [
     91,
-    "Computer Hardware Embedded Systems"
+    "Internet & Networking"
+   ],
+   [
+    136,
+    "Internet & Networking Computer Hardware"
    ]
   ],
   "free_promo": false,
@@ -81,25 +54,79 @@
   "description": "Have you ever looked at an ESP32 board and wondered what it could really do? Could you turn an idea into a smart home system? Build your own web server? Connect sensors, devices, and cloud services without spending a fortune on hardware? More importantly, where do you even begin if you're new to embedded systems and IoT development? What if you had a practical guide that walked you step by step through the entire process—from setting up your development environment to building real-world connected solutions? ESP32 Programming with Arduino IDE and MicroPython was written to answer those questions. Whether you're a complete beginner, a student exploring electronics, a hobbyist eager to build exciting projects, or a developer looking to expand into the world of IoT, this book provides the knowledge and confidence you need to transform concepts into working systems. Have you been struggling to choose between Arduino IDE and MicroPython? Why limit yourself to one when you can master both? This book shows you how each platform works, when to use it, and how to leverage its strengths for different types of projects. Curious about the powerful ESP32-S3? Want to understand Wi-Fi communication, Bluetooth connectivity, GPIO control, sensors, actuators, web technologies, and automation without getting overwhelmed by technical jargon? This book breaks complex topics into clear, manageable lessons that make learning both practical and enjoyable. As you progress, you'll move beyond theory and start building. Imagine creating smart home solutions that respond to real-world conditions. Imagine hosting web servers directly on your ESP32-S3. Imagine collecting sensor data, controlling devices remotely, and connecting everything into intelligent systems that solve real problems. Inside, yo"
  },
  {
+  "asin": "B0HPL1HJ4K",
+  "title": "HANDBOOK OF ESP32: A Step-by-Step Guide to ESP32 Programming with Arduino IDE, Wi-Fi, Blue",
+  "bsr": 139858,
+  "rating": 4.4,
+  "price": 9.99,
+  "pub_date": "2026-10-28",
+  "pages": 780,
+  "publisher": null,
+  "cats": [
+   [
+    4,
+    "Microprocessors & System Design"
+   ],
+   [
+    10,
+    "Robotic Engineering"
+   ],
+   [
+    11,
+    "Microprocessor Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 12,
+  "description": "Start with a Simple Circuit. Connect Your World. Build Something of Your Own. Want to learn ESP32 programming and build smart electronic devices, even if you have never written code or connected a circuit? Handbook of ESP32 is a beginner-friendly, step-by-step guide to ESP32 programming, electronics, and the Internet of Things (IoT). Start with a simple LED circuit, learn how sensors and programs work together, and gradually build devices that can sense, respond, and communicate. No previous electronics or programming experience is required. Begin with your ESP32 board, essential components, simple circuits, and your first program using the Arduino IDE. Learn what each component does, how your program controls it, and how to solve problems when something does not work as expected. What's Inside This Handbook? You Will Learn: ESP32 Fundamentals: Understand microcontrollers, development boards, electronic components, breadboards, and basic circuit connections. ESP32 Programming with Arduino IDE: Set up your board, upload programs, and learn variables, conditions, loops, functions, and basic programming concepts. Sensors and Electronic Devices: Connect temperature, humidity, light, distance, and motion sensors. Control LEDs, displays, relays, motors, and servos. Wi-Fi and Bluetooth Communication: Learn how ESP32 communicates with phones, computers, and other devices through wireless connections. Internet of Things (IoT): Explore web servers, MQTT, cloud services, data logging, remote monitoring, and smart home applications. Advanced Wireless Projects: Discover LoRa communication, GPS tracking, solar-powered monitoring, and connected systems. Edge AI and Embedded Rust: Explore introductory Edge AI concepts, motion-learning experiments, and an optional Embedded Rust programm"
+ },
+ {
+  "asin": "B075FW65LK",
+  "title": "Arduino Programming: Step-by-step guide to mastering arduino hardware and software (Arduin",
+  "bsr": 302301,
+  "rating": 3.7,
+  "price": 2.99,
+  "pub_date": "2017-09-07",
+  "pages": 223,
+  "publisher": null,
+  "cats": [
+   [
+    9,
+    "Children's Electricity & Electronics"
+   ],
+   [
+    12,
+    "C Programming"
+   ],
+   [
+    44,
+    "C Programming Language"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 159,
+  "description": "Second Edition June 7, 2018: Perfectly Proofread ARDUINO - ARDUINO PROGRAMMING - ARDUINO FOR BEGINNERS This book/course is for all those who are willing to build exciting projects with Arduino. You actually do not need to know the Arduino platform beforehand as all projects will be explained step by step with clear instructions. If you want to work with sensors shields and digital electronics, so this book also is for you. Every software and hardware components you will need along the way will be explained as well. Also this book will take you into the internet of things field. You will create a project using the Arduino Ethernet shield at the end of the book. If you prefer you can just read the description of every project, but I really recommend doing the projects yourself to really learn the Arduino programming. At the beginning of each chapter you will find the components list that you will need for the project with step-by-step explanations . At the end of each chapter there will be exercises/quizzes in order to make the learning process easy, fast and enjoyable . Click Add To Cart To Get It Now  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstanceLFflZvr5MP1WoSQp1tIkJQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tel"
+ },
+ {
   "asin": "B0HPX7DM6Q",
   "title": "The ESP32 Programming Workshop with Arduino IDE 2.3.10: A Practical Guide to C++ Programmi",
-  "bsr": 852753,
-  "rating": null,
+  "bsr": 1723015,
+  "rating": 4.5,
   "price": 10.99,
   "pub_date": "2026-10-31",
   "pages": 885,
   "publisher": null,
   "cats": [
    [
-    50,
+    145,
     "Microelectronics Engineering"
    ],
    [
-    104,
+    286,
     "Microprocessors & System Design"
    ],
    [
-    151,
+    350,
     "Microelectronics"
    ]
   ],
@@ -108,36 +135,36 @@
   "description": "Build Practical Embedded Systems and Electronic Projects Modern electronic devices can measure their surroundings, control physical components, process information, and communicate wirelessly. Creating these systems requires a combination of programming knowledge, electronic circuit design, hardware configuration, and systematic testing. This book provides a practical introduction to microcontroller programming, embedded software development, wireless communication, and connected electronic systems. Through structured explanations and project-oriented learning, you will develop the skills needed to turn programming concepts into working electronic applications. ## What You Will Learn - Microcontroller fundamentals: Understand processor architecture, memory organization, development boards, input and output pins, and integrated hardware resources. - Development environment setup: Configure programming tools, manage hardware definitions, select device settings, and resolve common installation problems. - Embedded programming with C++: Work with variables, functions, control structures, data types, and reusable program components. - Electronic input and output: Read switches, control indicators, measure analog signals, generate pulse-width modulation signals, and connect external components. - Sensor and peripheral integration: Work with measurement devices, displays, motor controllers, and other electronic modules. - Communication protocols: Understand serial data exchange and use supported two-wire, synchronous serial, and asynchronous serial interfaces. - Wireless applications: Explore network connectivity, short-range device communication, local control interfaces, and connected measurement systems. - Data exchange and remote monitoring: Learn about web-based interface"
  },
  {
-  "asin": "B0HPL1HJ4K",
-  "title": "HANDBOOK OF ESP32: A Step-by-Step Guide to ESP32 Programming with Arduino IDE, Wi-Fi, Blue",
-  "bsr": 80366,
-  "rating": 4.4,
-  "price": 9.99,
-  "pub_date": "2026-10-28",
-  "pages": 780,
-  "publisher": null,
+  "asin": "B07J1DNF5V",
+  "title": "Programming Arduino Next Steps: Going Further with Sketches, Second Edition",
+  "bsr": 709445,
+  "rating": 4.7,
+  "price": 14.16,
+  "pub_date": "2018-11-02",
+  "pages": 320,
+  "publisher": "McGraw Hill TAB",
   "cats": [
    [
-    3,
-    "Microprocessors & System Design"
+    46,
+    "C Programming"
    ],
    [
-    4,
-    "Computer Hardware Embedded Systems"
+    47,
+    "Computer Hardware Peripherals"
    ],
    [
-    4,
-    "Single Board Computers (Books)"
+    60,
+    "Science Experiments & Projects"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 12,
-  "description": "Start with a Simple Circuit. Connect Your World. Build Something of Your Own. Want to learn ESP32 programming and build smart electronic devices, even if you have never written code or connected a circuit? Handbook of ESP32 is a beginner-friendly, step-by-step guide to ESP32 programming, electronics, and the Internet of Things (IoT). Start with a simple LED circuit, learn how sensors and programs work together, and gradually build devices that can sense, respond, and communicate. No previous electronics or programming experience is required. Begin with your ESP32 board, essential components, simple circuits, and your first program using the Arduino IDE. Learn what each component does, how your program controls it, and how to solve problems when something does not work as expected. What's Inside This Handbook? You Will Learn: ESP32 Fundamentals: Understand microcontrollers, development boards, electronic components, breadboards, and basic circuit connections. ESP32 Programming with Arduino IDE: Set up your board, upload programs, and learn variables, conditions, loops, functions, and basic programming concepts. Sensors and Electronic Devices: Connect temperature, humidity, light, distance, and motion sensors. Control LEDs, displays, relays, motors, and servos. Wi-Fi and Bluetooth Communication: Learn how ESP32 communicates with phones, computers, and other devices through wireless connections. Internet of Things (IoT): Explore web servers, MQTT, cloud services, data logging, remote monitoring, and smart home applications. Advanced Wireless Projects: Discover LoRa communication, GPS tracking, solar-powered monitoring, and connected systems. Edge AI and Embedded Rust: Explore introductory Edge AI concepts, motion-learning experiments, and an optional Embedded Rust programm"
+  "reviews_n": 263,
+  "description": "Go beyond the basics with this up to date Arduino programming resource Take your Arduino programming skills to the next level using the hands-on information contained in this thoroughly revised, easy to follow TAB guide. Aimed at programmers and hobbyists who have mastered the fundamentals, Programming Arduino Next Steps: Going Further with Sketches, Second Edition reveals professional programming tips and tricks. This up-to-date edition covers the Internet of Things (IoT) and features new chapters on interfacing your Arduino with other microcontrollers. You will get dozens of illustrated examples and downloadable code examples that clearly demonstrate each powerful technique.Discover how to:•Configure your Arduino IDE and develop your own sketches•Boost performance and speed by writing time-efficient sketches •Optimize power consumption and memory usage •Interface with different types of serial busses, including I2C, 1-Wire, SPI, and TTL Serial •Use Arduino with USB and UART •Incorporate Ethernet, Bluetooth, and DSP•Program Arduino for the Internet •Manage your sketches using One Process•Accomplish more than one task at a time―without multi-threading •Create your own code library and share it with other hobbyists  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstanceqDo6glgaixr58ZMNtD1KrQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_0',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;marg"
  },
  {
   "asin": "B0CZ6HTK3F",
   "title": "Arduino Software Internals: A Complete Guide to How Your Arduino Language and Hardware Wor",
-  "bsr": 354022,
+  "bsr": 1041828,
   "rating": 4.9,
   "price": 39.66,
   "pub_date": "2024-06-29",
@@ -145,26 +172,53 @@
   "publisher": "Apress",
   "cats": [
    [
-    5,
+    7,
     "Compiler Design"
    ],
    [
-    7,
+    12,
     "Software Programming Compilers"
    ],
    [
-    35,
+    61,
     "Single Board Computers (Books)"
    ]
   ],
   "free_promo": false,
   "reviews_n": 11,
-  "description": "\"It's not enough to just build your Arduino projects; it's time to actually learn how things work!\" This book goes beyond the basics, providing a comprehensive understanding of Arduino software and hardware, as well as how they intertwine. Gain valuable insights into the inner workings of Arduino and its language, and discover how to communicate with the microcontroller in its native language, AVR C++.Explore the latest version (0.30.0) which offers a multitude of configuration options that can be conveniently modified using the command-line interface (CLI). What You’ll Learn: How the Arduino Language interfaces with the hardware, as well as how it actually works in C++; How to burn bootloaders with the latest version (0.30.0) of Arduino software. How to program your device using an In Circuit System Programmer (ICSP) How to build their own Arduino clone from scratch How to efficiently handle different boards and libraries Uncover new features and enhancements, including the ability to set up and use profiles, and employ Makefiles. Who This Book Is For: This book welcomes everyone with an interest in learning about Arduino, regardless of expertise. Whether you're a beginner or an experienced Maker, \"Arduino Software Internals\" equips you with the knowledge to truly comprehend and leverage the power of Arduino.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceXn5x_An1oK0GkLxuQJ8CbA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouet"
+  "description": "\"It's not enough to just build your Arduino projects; it's time to actually learn how things work!\" This book goes beyond the basics, providing a comprehensive understanding of Arduino software and hardware, as well as how they intertwine. Gain valuable insights into the inner workings of Arduino and its language, and discover how to communicate with the microcontroller in its native language, AVR C++.Explore the latest version (0.30.0) which offers a multitude of configuration options that can be conveniently modified using the command-line interface (CLI). What You’ll Learn: How the Arduino Language interfaces with the hardware, as well as how it actually works in C++; How to burn bootloaders with the latest version (0.30.0) of Arduino software. How to program your device using an In Circuit System Programmer (ICSP) How to build their own Arduino clone from scratch How to efficiently handle different boards and libraries Uncover new features and enhancements, including the ability to set up and use profiles, and employ Makefiles. Who This Book Is For: This book welcomes everyone with an interest in learning about Arduino, regardless of expertise. Whether you're a beginner or an experienced Maker, \"Arduino Software Internals\" equips you with the knowledge to truly comprehend and leverage the power of Arduino.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceTvgrW2kHh2zdxt1AX52NIw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouet"
+ },
+ {
+  "asin": "B07FQJYLJ3",
+  "title": "NodeMCU ESP8266 Communication Methods and Protocols : Programming with Arduino IDE",
+  "bsr": 1016809,
+  "rating": 4.3,
+  "price": 2.99,
+  "pub_date": "2018-07-19",
+  "pages": 296,
+  "publisher": null,
+  "cats": [
+   [
+    138,
+    "Computer Engineering"
+   ],
+   [
+    353,
+    "Single Board Computers (Books)"
+   ],
+   [
+    494,
+    "Computers & Technology Teaching & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 86,
+  "description": "This book will give hands on all IoT (internet of things ) related protocol, You will learn almost all IoT Protocols using NodeMCU ESP8266 and Arduino IDE, It covers many advance protocols such as WebSocket, MODBUS RTU, MODBUS TCP, UDP and sendning emails etc. Modbus TCP is widely used in industries for communication between PLC and HMI. Book is kept simple read less and Do more with more than 30 example programs.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstance6Fudb9Wy202AGfajxjtweg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_labe"
  },
  {
   "asin": "B0GX3FFBSF",
   "title": "ESP32 Programming with Arduino IDE 2.0: A Complete Guide to IoT Projects, Microcontrollers",
-  "bsr": 1922783,
+  "bsr": 1930432,
   "rating": 1.0,
   "price": 8.99,
   "pub_date": "2026-04-21",
@@ -172,16 +226,16 @@
   "publisher": null,
   "cats": [
    [
-    329,
+    337,
     "Microprocessors & System Design"
    ],
    [
-    351,
-    "Internet & Networking Computer Hardware"
+    352,
+    "Internet & Networking"
    ],
    [
-    356,
-    "Internet & Networking"
+    367,
+    "Internet & Networking Computer Hardware"
    ]
   ],
   "free_promo": false,
@@ -189,58 +243,17 @@
   "description": "What if you could take a simple idea—something as small as a blinking LED or a smart home switch—and turn it into a fully functional, connected system? What if the power to build real-world IoT solutions was already within your reach, just waiting for the right guide to unlock it? Have you ever looked at the ESP32 microcontroller and wondered… where do I even begin? Or maybe you’ve tried coding with Arduino IDE 2.0 but felt like you were only scratching the surface. What if you could move beyond basic tutorials and actually master the craft of embedded systems development? This book isn’t here to overwhelm you—it’s here to walk with you. Step by step. Question by question. Build by build. Are you ready to stop copying code—and start truly understanding it? Why does your circuit behave the way it does? How does your ESP32 communicate wirelessly? What really happens behind the scenes when you upload a sketch? Inside these pages, you’ll explore: The true potential of ESP32—beyond just “getting it to work” How to confidently navigate Arduino IDE 2.0 like a pro Practical IoT projects that move from simple to sophisticated Real-world applications that connect software, hardware, and logic seamlessly But more importantly… What if you could build systems that actually solve problems? Not just classroom exercises, but projects that automate, monitor, and interact with the world around you? Imagine creating: Smart devices that respond to your environment Wireless systems that communicate effortlessly Embedded solutions that feel like magic—but are powered by your knowledge And as you go deeper, you’ll start asking better questions. Better questions lead to better solutions. Are you just learning… or are you becoming a creator? Are you experimenting randomly… or designing with pur"
  },
  {
-  "asin": "B0G6MB37VM",
-  "title": "Arduino Nano ESP32: Advanced Development with Arduino IDE, PlatformIO, and ESP-IDF (Beginn",
-  "bsr": 1609928,
-  "rating": null,
-  "price": 8.99,
-  "pub_date": "2025-12-12",
-  "pages": 205,
-  "publisher": null,
-  "cats": [
-   [
-    134,
-    "Microelectronics Engineering"
-   ],
-   [
-    253,
-    "Microprocessors & System Design"
-   ],
-   [
-    314,
-    "Microelectronics"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Have you ever wondered what it takes to truly master modern microcontrollers and build intelligent, connected devices from scratch? Do you know how dual-core architectures can revolutionize your embedded systems, or how to efficiently balance Wi-Fi, BLE, and low-power modes for real-world IoT applications? Have you considered the challenges of sensor fusion, motor control, and precision analog interfacing , and how to overcome them with professional strategies and robust system design? What if you could learn how to implement secure cloud integration , manage OTA firmware updates, and develop reliable, scalable devices that can survive in industrial and consumer environments? Do you struggle with debugging complex tasks, optimizing your code for performance, or ensuring that your power-hungry projects remain energy efficient? Imagine having clear guidance on PWM generation, interrupts, co-processor utilization, and advanced communication protocols all in one expert-level resource. Are you ready to go beyond basic sketches and truly understand the nuances of PCB design, RF optimization, real-time scheduling, and secure IoT deployments ? Do you want to see how case studies, professional tips, and advanced hacks can transform prototypes into production-ready solutions ? If you’ve ever asked yourself how to take your embedded projects to the next level, this is the resource that will answer those questions. From beginners to seasoned professionals, it’s designed to equip you with the knowledge, strategies, and confidence to build innovative, reliable, and high-performance systems. Dive in now and start transforming your ideas into smart, connected, and fully optimized embedded solutions!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]'"
- },
- {
   "asin": "B0BMVP557V",
   "title": "Arduino IDE: Einführung in die Sprache der Entwicklungsumgebung (Experimente mit Mikrocont",
   "bsr": null,
-  "rating": null,
+  "rating": 4.4,
   "price": 7.25,
   "pub_date": "2022-11-17",
   "pages": 57,
   "publisher": null,
   "cats": [],
   "free_promo": false,
-  "reviews_n": null,
-  "description": "Dieses kleine Buch hat die Aufgabe, die Nutzung grundlegenden Befehle der Arduino IDE vorzustellen. Es kann, und soll, keine komplette Anweisung zur Programmierung dieser kleinen, aber recht nützlichen Entwicklungsumgebung sein. Die Beschränkung auf den Arduino Uno R3 und der Arduino Nano sagt nichts aus über das wahre Potential dieser IDE. Es sind eine Vielzahl weiterer Boards der Arduino-Familie und auch, mit einer kleineren Erweiterung, von Boards mit anderen Controllern, wie ESP8266 und ESP32, möglich. Und das auch mit der (vereinfachten) Sprache der Arduino IDE. Besonders wertvoll auch, dass diese Sprache zusammen mit Befehlen von C/C++ verwendet werden kann.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceCKymcVB79frZIGiUS1wr0g')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__"
- },
- {
-  "asin": "B08FPBMJW8",
-  "title": "ARDUINO IDE: Domina la programación y controla la placa (Spanish Edition)",
-  "bsr": null,
-  "rating": 5.0,
-  "price": 6.5,
-  "pub_date": "2020-08-11",
-  "pages": 114,
-  "publisher": null,
-  "cats": [],
-  "free_promo": false,
-  "reviews_n": 1,
-  "description": "Arduino puede utilizarse para crear una enorme cantidad de proyectos, desde algunos muy sencillos hasta otros realmente avanzados. Para ello, necesitas conocer no solo la placa de desarrollo y los elementos adicionales, como sensores o actuadores (el hardware), sino también el lenguaje de programación que te permitirá desarrollar el código para que tus proyectos funcionen, y el entorno de desarrollo adecuado para escribir, depurar y cargar los programas a la placa Arduino. En este e-book se tratan los temas fundamentales para conocer Arduino IDE, el entorno que contiene todo lo necesario para escribir el código para tus proyectos.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceTe-VLWDadTW9HA27ijQL-A')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-d"
+  "reviews_n": 11,
+  "description": "Dieses kleine Buch hat die Aufgabe, die Nutzung grundlegenden Befehle der Arduino IDE vorzustellen. Es kann, und soll, keine komplette Anweisung zur Programmierung dieser kleinen, aber recht nützlichen Entwicklungsumgebung sein. Die Beschränkung auf den Arduino Uno R3 und der Arduino Nano sagt nichts aus über das wahre Potential dieser IDE. Es sind eine Vielzahl weiterer Boards der Arduino-Familie und auch, mit einer kleineren Erweiterung, von Boards mit anderen Controllern, wie ESP8266 und ESP32, möglich. Und das auch mit der (vereinfachten) Sprache der Arduino IDE. Besonders wertvoll auch, dass diese Sprache zusammen mit Befehlen von C/C++ verwendet werden kann.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceluVwsyBevYKiEccJ93tHXQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__"
  }
 ]
