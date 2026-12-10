@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-10T03:11:29Z",
+ "generated_at": "2026-12-10T03:27:34Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 158,
- "elapsed_seconds": 2477,
+ "requests": 220,
+ "elapsed_seconds": 3443,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 12,
-   "requests": 158,
-   "seconds": 2477
+   "words": 16,
+   "requests": 220,
+   "seconds": 3443
   },
   "seeds": {
    "seeds": 34
@@ -37,9 +37,16 @@
   "etymologist-field",
   "interaction-count",
   "quantum-mechanics",
-  "prompt-engineering"
+  "prompt-engineering",
+  "cybersecurity-skills",
+  "off-grid",
+  "mental-health",
+  "international-bestselling"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "watercolor painting"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -267,7 +274,7 @@
   },
   "cybersecurity-skills": {
    "keyword": "cybersecurity skills",
-   "fetched_at": "2026-12-01"
+   "fetched_at": "2026-12-10"
   },
   "diy-atmospheric": {
    "keyword": "diy atmospheric",
@@ -523,7 +530,7 @@
   },
   "international-bestselling": {
    "keyword": "international bestselling",
-   "fetched_at": "2026-11-10"
+   "fetched_at": "2026-12-10"
   },
   "investing-mind": {
    "keyword": "investing mind",
@@ -627,7 +634,7 @@
   },
   "mental-health": {
    "keyword": "mental health",
-   "fetched_at": "2026-11-23"
+   "fetched_at": "2026-12-10"
   },
   "middle-east": {
    "keyword": "middle east",
@@ -663,7 +670,7 @@
   },
   "off-grid": {
    "keyword": "off grid",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-10"
   },
   "off-grid-mesh": {
    "keyword": "off-grid mesh",
@@ -1123,8 +1130,8 @@
   "cards/credit-repair/competitors.json": "751c328c222aeb6b92e2b51ee65422381bfdb6f255c4668fcaf55618c3b58a68",
   "cards/crochet/card.md": "1d568985607f4f0cbee35866500a3ba0b6ee988360b81cce08d9ac2ef779a38b",
   "cards/crochet/competitors.json": "7fb8b1cc9af57eff7d25e1dabfcc1a370ae532ef8ea8302fa3728c74c55cbc2c",
-  "cards/cybersecurity-skills/card.md": "b526823ea320b8cb64b0fa2ff2408ed0724a5eb5f97502e802e6b08ed004b68a",
-  "cards/cybersecurity-skills/competitors.json": "80ad57d91d80c0b623c4b7bf2301f3b09f36cf47fb9bfdd1c8926efa7a83b418",
+  "cards/cybersecurity-skills/card.md": "e1fd189d1339291cdcecbeef139f35218803da5dab85d451ab596fff8b040ce3",
+  "cards/cybersecurity-skills/competitors.json": "c2a15e18ccd08375b3182070329e89c673c4bc2a7a79329381f9f197830075f5",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
   "cards/diy-atmospheric/competitors.json": "44bcde02bb85a5eeec19adf46e45b18b5c00e5062ee01b535f04ce91149a7015",
   "cards/diy-projects/card.md": "a2014d90227d9ce277ce20e070b56e2636b3ba013636a4b11274f5cab842a540",
@@ -1251,8 +1258,8 @@
   "cards/interaction-count/competitors.json": "460fb6a35d957ec8fe1c7841ac2e93d56048d6dd344aaeae0188d6d589471f91",
   "cards/intermittent-fasting/card.md": "3796d19a0642df1243ca2204f78348aadaaa22b4e5f82ab880205efc1a8dcc9b",
   "cards/intermittent-fasting/competitors.json": "1503558eb1f9868158e19e966dfa1a33e08f3b1e237f0e7779716f35a2b846a3",
-  "cards/international-bestselling/card.md": "c55d26c185283f7f776bef6fb1c16fc4ae839149aa179f297032cc5a8a8c5f46",
-  "cards/international-bestselling/competitors.json": "d173f026119d8b55f392d8e5d06a03eebee39b203bb563fde5b9b209e3259372",
+  "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
+  "cards/international-bestselling/competitors.json": "821d8c54c733ebe64a7e608fdc12dad017ccf2d5f1a2298939595d08760c2db6",
   "cards/investing-mind/card.md": "13831d6699036f8cf5dda0141e8192b2d4b682d41b6a59de90acb02b4bb13394",
   "cards/investing-mind/competitors.json": "eb68f428f3bcef54da10ef3b153394cd74a5c0f565fe4dcaf9739caa52aa422e",
   "cards/invisible-wounds/card.md": "80ee20f89c2056caf6fcd9db7de39d03b734a9fee8117d69457d9a1980e8acd0",
@@ -1303,8 +1310,8 @@
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "b3de05175aa9aaba0d74756343c9d0e3a5eaedd2ceb00af57096eee7458ece31",
   "cards/mediterranean-diet/competitors.json": "b8180ccdd2150b96c2161c60d650629cfaf6ea5ac59cccaacffbf52845207583",
-  "cards/mental-health/card.md": "b785d195083f1c5e28d616cb1f407c6f79cf0f5189ea7e5675eed4973ceb2cf0",
-  "cards/mental-health/competitors.json": "9e8ff1471e9dfda00147fb390c338d9ae29ffcb8a4fc54f50eb766ac18d01d52",
+  "cards/mental-health/card.md": "6c8178b73df6b4d9c487c25156dedea86e4ac2df053c7c3394ba365be9daeae0",
+  "cards/mental-health/competitors.json": "07188886bc53b077cbabedd201f63be00e79e89a5b2b13075512a1a737b6811a",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
   "cards/mindset-shifts/card.md": "b2771d0cbd1dd7483a51cedb6196efb417f7f15200735acd2df06a5bdd4bd936",
@@ -1327,8 +1334,8 @@
   "cards/off-grid-meshtastic/competitors.json": "a3e632c40ebf8df2f520757a0ba2fc1e4b9ae99cb005305700e8cce5b4a9c07e",
   "cards/off-grid-survival/card.md": "f57e70c283f131ce693fcccff5ef6e17ab541254ad513c256a0e5946406f665e",
   "cards/off-grid-survival/competitors.json": "92be2aefcec18c40514196e2b301277d342edfc976ddb0ac73ca17ccd8b5cdd8",
-  "cards/off-grid/card.md": "de5d4e3f37a68d1f0485bcc792ba45657af2b8c12c5eebd7e72a2a05678e070a",
-  "cards/off-grid/competitors.json": "d40a40c19e6f8531abe726c5172f3f6e58d74b628b9e4dbb7ec3f4dd773ce8fd",
+  "cards/off-grid/card.md": "8b77f6c5cfca84e21e0b9851f7e390d375351759b0848f902a57e68bf7b9e41a",
+  "cards/off-grid/competitors.json": "0b884ce9ca5f05ee88e280b38cd8a51b042a2540174673896d61be9c7946e81c",
   "cards/official-companion/card.md": "fafd10588be3e2f877d9b1228f342944289f888930a87d68656b6f1338d40d5c",
   "cards/official-companion/competitors.json": "de9c7ad65a865f41d39381390be46c9e49b336161788b81f73b340cd404e1455",
   "cards/online-safety/card.md": "b07598045f1ccf51f48d61370152ae74f56726ed31b8fdc761240bc4bffe2df8",
@@ -1499,51 +1506,27 @@
  },
  "queue": [
   {
-   "slug": "cybersecurity-skills",
-   "keyword": "cybersecurity skills",
-   "position": 1,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "off-grid",
-   "keyword": "off grid",
-   "position": 2,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "mental-health",
-   "keyword": "mental health",
-   "position": 3,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "international-bestselling",
-   "keyword": "international bestselling",
-   "position": 4,
-   "eta_date": "2026-12-11"
-  },
-  {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-10",
-  "used": 158,
+  "used": 220,
   "limit": 240
  }
 }
