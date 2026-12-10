@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-10T02:57:50Z",
+ "generated_at": "2026-12-10T03:11:29Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 108,
- "elapsed_seconds": 1659,
+ "requests": 158,
+ "elapsed_seconds": 2477,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 8,
-   "requests": 108,
-   "seconds": 1659
+   "words": 12,
+   "requests": 158,
+   "seconds": 2477
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "question-pool",
   "mindset-shifts",
   "in-demand-chief",
-  "actually-matters"
+  "actually-matters",
+  "etymologist-field",
+  "interaction-count",
+  "quantum-mechanics",
+  "prompt-engineering"
  ],
  "stopped": null,
  "card_index": {
@@ -327,7 +331,7 @@
   },
   "etymologist-field": {
    "keyword": "etymologist field",
-   "fetched_at": "2026-11-21"
+   "fetched_at": "2026-12-10"
   },
   "exam-prep": {
    "keyword": "exam prep",
@@ -511,7 +515,7 @@
   },
   "interaction-count": {
    "keyword": "interaction count",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-10"
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
@@ -719,7 +723,7 @@
   },
   "prompt-engineering": {
    "keyword": "prompt engineering",
-   "fetched_at": "2026-10-31"
+   "fetched_at": "2026-12-10"
   },
   "protect-yourself": {
    "keyword": "protect yourself",
@@ -743,7 +747,7 @@
   },
   "quantum-mechanics": {
    "keyword": "quantum mechanics",
-   "fetched_at": "2026-11-10"
+   "fetched_at": "2026-12-10"
   },
   "quantum-physics": {
    "keyword": "quantum physics",
@@ -1151,8 +1155,8 @@
   "cards/etsy-selling/competitors.json": "a5025b58de697ca51b19a90c18b10d39eafe6b125c13808723187b7596b70c25",
   "cards/etymological-past/card.md": "5d894086d07fb6c8d0aab78ee10be18ad05e2ab2d9150ba71a9e9d413f1ffb24",
   "cards/etymological-past/competitors.json": "76022816313ea3239f167f9f6e3f6ece4e95a8bb99d3a443ddd8bba19e63cd8d",
-  "cards/etymologist-field/card.md": "b08ad74b0eaaf6985c223c55945635f82036f20241a6fab76becd0f6b55e808f",
-  "cards/etymologist-field/competitors.json": "ca2c5461207ed65a0e563611861440ccb45852b456633b55fe6703a7b316af82",
+  "cards/etymologist-field/card.md": "8dca7cbdee6802e022a9240f26c9eea7a07cc5961dffd62a8a368ea05d47c610",
+  "cards/etymologist-field/competitors.json": "6bbdc5ceeabb9441fb219ba81767144549741ded71a76b48e7207dee1a4d41e6",
   "cards/exam-prep/card.md": "cdfa013db8594d936be719d227acddd24be69d196dec9b2c36b5a070bc5d26b3",
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "ac7191a9112ee82a6c072cfecd6d8b306a3633703dee68967a209d4fad36eeda",
@@ -1243,8 +1247,8 @@
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
   "cards/inner-creativity/card.md": "90952bd5d5bd7417ae10223403e65cd54a4c1fb008810aa6b0878d3a2ca7238b",
   "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
-  "cards/interaction-count/card.md": "5a35fb5ab8f903a3fe39f3b558d6b0edc4dd96d62745225c890c4d46fb1f891a",
-  "cards/interaction-count/competitors.json": "95db0dbf70bbc01323a2c45162df01721b6858bf3e89c0612f2008a788236560",
+  "cards/interaction-count/card.md": "73485ddc9ed322b292344eb5be75971a02589ed46980df688f60b97cbd091a46",
+  "cards/interaction-count/competitors.json": "460fb6a35d957ec8fe1c7841ac2e93d56048d6dd344aaeae0188d6d589471f91",
   "cards/intermittent-fasting/card.md": "3796d19a0642df1243ca2204f78348aadaaa22b4e5f82ab880205efc1a8dcc9b",
   "cards/intermittent-fasting/competitors.json": "1503558eb1f9868158e19e966dfa1a33e08f3b1e237f0e7779716f35a2b846a3",
   "cards/international-bestselling/card.md": "c55d26c185283f7f776bef6fb1c16fc4ae839149aa179f297032cc5a8a8c5f46",
@@ -1347,8 +1351,8 @@
   "cards/practice-tests/competitors.json": "5850a184a3af61a5757880db401cf72907bddde3b5d492d94ad6d45029c4f913",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
-  "cards/prompt-engineering/card.md": "32afc51e5f88cb23e2e16e6e2d663864600bb26e1bd1a64571fbac7baf500821",
-  "cards/prompt-engineering/competitors.json": "1e50f22cef1ed1e9a594502dabc1cf8458a1c163590bc37ed2fe1892518830ea",
+  "cards/prompt-engineering/card.md": "832991b345a4313ebe7ac7d5396fb6a2ce980730cdc566de6d6f0040e2ae34e7",
+  "cards/prompt-engineering/competitors.json": "07d67079f87e0c16102c96e2cc336c1e819648209cda89d4eaf69fb92dc22de4",
   "cards/protect-yourself/card.md": "7b30dafa93e8d9c018acd375cdfba7ddf4c29680bf09e7e8bdb6af4879a3afe9",
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
   "cards/ptcb-exam/card.md": "179f8d6b9f3b3403cd004e0d1d8b5215f278058e1d8ad3b2d1c58a71cfaa16b1",
@@ -1359,8 +1363,8 @@
   "cards/publishing-faster/competitors.json": "918fad5afc8ec7139c4ba8a4fe74b44685f4868560f0d8b0392d894cedbc9e9b",
   "cards/python-programming/card.md": "11608fe59723b7ba582cb200dfa683b7a70c4aa8a742e217d1b02fdd96885e6f",
   "cards/python-programming/competitors.json": "edef737e80b78104c735923f749fd4c9a945e0518b58ad79f9fe12481ac8c25d",
-  "cards/quantum-mechanics/card.md": "8138752961bd6f532162a382152ca6e61fe5c5a81dc82e747a45ab83f7893420",
-  "cards/quantum-mechanics/competitors.json": "83b44e9a0a65e1a9ee6a0ff2c30d644ab407974f5c0bd0102dfcbfcabd7f480e",
+  "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
+  "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
   "cards/quantum-physics/card.md": "3a173b1cf7605547edd6aa081b33473756bb7938ede46b188e1392bcb9af15d2",
   "cards/quantum-physics/competitors.json": "ff420bb944fca1934dd62bd07f2b3281f289f82b6ef14e9f5e07f86fa65112b8",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
@@ -1495,75 +1499,51 @@
  },
  "queue": [
   {
-   "slug": "etymologist-field",
-   "keyword": "etymologist field",
-   "position": 1,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "interaction-count",
-   "keyword": "interaction count",
-   "position": 2,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "quantum-mechanics",
-   "keyword": "quantum mechanics",
-   "position": 3,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "prompt-engineering",
-   "keyword": "prompt engineering",
-   "position": 4,
-   "eta_date": "2026-12-10"
-  },
-  {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 7,
-   "eta_date": "2026-12-11"
+   "position": 3,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-10",
-  "used": 108,
+  "used": 158,
   "limit": 240
  }
 }
