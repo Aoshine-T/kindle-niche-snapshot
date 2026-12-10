@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-10T02:42:48Z",
+ "generated_at": "2026-12-10T02:57:50Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 50,
- "elapsed_seconds": 757,
+ "requests": 108,
+ "elapsed_seconds": 1659,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 4,
-   "requests": 50,
-   "seconds": 757
+   "words": 8,
+   "requests": 108,
+   "seconds": 1659
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "comptia-security",
   "ham-radio",
   "household-cybersecurity",
-  "arduino-ide"
+  "arduino-ide",
+  "question-pool",
+  "mindset-shifts",
+  "in-demand-chief",
+  "actually-matters"
  ],
  "stopped": null,
  "card_index": {
@@ -39,7 +43,7 @@
   },
   "actually-matters": {
    "keyword": "actually matters",
-   "fetched_at": "2026-11-25"
+   "fetched_at": "2026-12-10"
   },
   "adams-time": {
    "keyword": "adams time",
@@ -495,7 +499,7 @@
   },
   "in-demand-chief": {
    "keyword": "in-demand chief",
-   "fetched_at": "2026-11-18"
+   "fetched_at": "2026-12-10"
   },
   "independence-self-reliance": {
    "keyword": "independence self-reliance",
@@ -627,7 +631,7 @@
   },
   "mindset-shifts": {
    "keyword": "mindset shifts",
-   "fetched_at": "2026-12-01"
+   "fetched_at": "2026-12-10"
   },
   "multiplier-mindset": {
    "keyword": "multiplier mindset",
@@ -755,7 +759,7 @@
   },
   "question-pool": {
    "keyword": "question pool",
-   "fetched_at": "2026-12-01"
+   "fetched_at": "2026-12-10"
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
@@ -1005,8 +1009,8 @@
  "files": {
   "cards/academic-talk/card.md": "cb3c339dea890fc3247808c24d8a2b5c3357b89df273383eaea7b424dcda4ae1",
   "cards/academic-talk/competitors.json": "582e64836af2fc04916633190a1d4209b3840d4ce3c075caeb00178b960d7a13",
-  "cards/actually-matters/card.md": "60cbff69ccab641242a2688baa1679dff1a606e27d3aa030a5f2bf7437bd75d1",
-  "cards/actually-matters/competitors.json": "f9e1e40572fd3ae8e8b24c9d96e4eb58266a8b9c8509f1f558a81d7e6da74154",
+  "cards/actually-matters/card.md": "0269ca1935c6438a23c8e55a41907d3f2a66aa549c392bad4b0307b7fe6da4c6",
+  "cards/actually-matters/competitors.json": "be700601eca3d8ffe91764d4648435a6bfbba76146ea07efe40ab10c45ab2ea6",
   "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
   "cards/adams-time/competitors.json": "2cb88e72a04ba866f81d597124205afd09c36c19424d84906ea8f9eac19bc35b",
   "cards/adult-ccrn/card.md": "dda9157fd0c4d5d28fdba4c35caa173ee93352e42ebb8a4c933a80614e075d61",
@@ -1233,8 +1237,8 @@
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
   "cards/important-relationships/competitors.json": "b5ac0faf3f98182250f89f32036f670b4b1c78fb22941d67e7755a0f09df8651",
-  "cards/in-demand-chief/card.md": "87494c82035717e652d73f8467b079d819e9d818f5d60a5be5eef3a44cbdb63a",
-  "cards/in-demand-chief/competitors.json": "29bf61ab1bf6b5cbb919ea952c5de2b56c09843ad19019223208afc3d72fee7f",
+  "cards/in-demand-chief/card.md": "8774a93ce25b6aaed3b54fee26f9dbefb3eb2aefb82ce504e712ac721a8c8bd3",
+  "cards/in-demand-chief/competitors.json": "3c14b98cd27df3700a6c66f4876688c25b23bf1cfcbb88f183225b985ca4c789",
   "cards/independence-self-reliance/card.md": "e27efe55f0ee8c6dab2929e8f7e513faad00dad58ad58c692ad37424e2e1f15a",
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
   "cards/inner-creativity/card.md": "90952bd5d5bd7417ae10223403e65cd54a4c1fb008810aa6b0878d3a2ca7238b",
@@ -1299,8 +1303,8 @@
   "cards/mental-health/competitors.json": "9e8ff1471e9dfda00147fb390c338d9ae29ffcb8a4fc54f50eb766ac18d01d52",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
-  "cards/mindset-shifts/card.md": "b7dd6154cc8360b1966a4ce58d5b8861086fac6c264f62570c760a4c76853f0c",
-  "cards/mindset-shifts/competitors.json": "f4e9334f4279cdcaafe62ea1545bf0f719c1ca594b2a0f896d9d562dfa936769",
+  "cards/mindset-shifts/card.md": "b2771d0cbd1dd7483a51cedb6196efb417f7f15200735acd2df06a5bdd4bd936",
+  "cards/mindset-shifts/competitors.json": "9f66b0ed180fcfc68dac00ad779e9eb8fc4ec889603b93e5594ce32f34780c94",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
   "cards/multiplier-mindset/competitors.json": "7411f6c8445ef93ebd00b22cfdb7d3248dda45ef978517a8e16c8ad546d1d77b",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
@@ -1363,8 +1367,8 @@
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
-  "cards/question-pool/card.md": "ce252e754d5b80fa01bbba324fe96134aea2fc3287eb62445631692216a50e95",
-  "cards/question-pool/competitors.json": "a895e8a995410fc3875e2414586a3a4d38e93346a7c1a4465da9f4a83416bb20",
+  "cards/question-pool/card.md": "14179de902c7e4d7264ef1c3062f98cac4a1aeb06abaf20cb9768223863647fe",
+  "cards/question-pool/competitors.json": "40ea54ed067ba290511cc1a6c5df3a8b57f784595018716d7b687b6fd23dc332",
   "cards/real-estate-investing/card.md": "4d71e9328d278dc50417c243d50e538a0be19f74f11da1e6b4eab08531fff867",
   "cards/real-estate-investing/competitors.json": "524f569911439cba5b7bf0972118b3c35945a6ecca9ac703439cf00a5c154deb",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
@@ -1491,99 +1495,75 @@
  },
  "queue": [
   {
-   "slug": "question-pool",
-   "keyword": "question pool",
-   "position": 1,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "mindset-shifts",
-   "keyword": "mindset shifts",
-   "position": 2,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "in-demand-chief",
-   "keyword": "in-demand chief",
-   "position": 3,
-   "eta_date": "2026-12-10"
-  },
-  {
-   "slug": "actually-matters",
-   "keyword": "actually matters",
-   "position": 4,
-   "eta_date": "2026-12-10"
-  },
-  {
    "slug": "etymologist-field",
    "keyword": "etymologist field",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-10"
   },
   {
    "slug": "cybersecurity-skills",
    "keyword": "cybersecurity skills",
-   "position": 9,
-   "eta_date": "2026-12-11"
+   "position": 5,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "off-grid",
    "keyword": "off grid",
-   "position": 10,
-   "eta_date": "2026-12-11"
+   "position": 6,
+   "eta_date": "2026-12-10"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "international-bestselling",
    "keyword": "international bestselling",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
   "date": "2026-12-10",
-  "used": 50,
+  "used": 108,
   "limit": 240
  }
 }
