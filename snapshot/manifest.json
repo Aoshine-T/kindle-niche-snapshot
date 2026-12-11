@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-10T03:27:34Z",
+ "generated_at": "2026-12-11T02:42:19Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,44 +9,29 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 220,
- "elapsed_seconds": 3443,
+ "requests": 47,
+ "elapsed_seconds": 733,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 16,
-   "requests": 220,
-   "seconds": 3443
+   "words": 4,
+   "requests": 47,
+   "seconds": 733
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "comptia-security",
-  "ham-radio",
-  "household-cybersecurity",
-  "arduino-ide",
-  "question-pool",
-  "mindset-shifts",
-  "in-demand-chief",
-  "actually-matters",
-  "etymologist-field",
-  "interaction-count",
-  "quantum-mechanics",
-  "prompt-engineering",
-  "cybersecurity-skills",
-  "off-grid",
-  "mental-health",
-  "international-bestselling"
+  "less-useful",
+  "right-broke",
+  "america-obscura",
+  "watercolor-painting"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "watercolor painting"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -110,7 +95,7 @@
   },
   "america-obscura": {
    "keyword": "america obscura",
-   "fetched_at": "2026-12-04"
+   "fetched_at": "2026-12-11"
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
@@ -590,7 +575,7 @@
   },
   "less-useful": {
    "keyword": "less useful",
-   "fetched_at": "2026-12-04"
+   "fetched_at": "2026-12-11"
   },
   "lonely-planet": {
    "keyword": "lonely planet",
@@ -802,7 +787,7 @@
   },
   "right-broke": {
    "keyword": "right broke",
-   "fetched_at": "2026-12-04"
+   "fetched_at": "2026-12-11"
   },
   "right-numbers": {
    "keyword": "right numbers",
@@ -986,7 +971,7 @@
   },
   "watercolor-painting": {
    "keyword": "watercolor painting",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-11"
   },
   "weight-loss": {
    "keyword": "weight loss",
@@ -1048,8 +1033,8 @@
   "cards/ai-side-hustles/competitors.json": "6099bddccf121f90ec7298ddb74cbd473c2aaeda1b42c195d7b5813933fe682b",
   "cards/air-fryer/card.md": "00e621bff3f9fa0ce5c97dc7d01cb221f2e8e3564253f29c8b7a39355871aba3",
   "cards/air-fryer/competitors.json": "fdf5f9de117b4377198eb37c036a52f3f5244bbf8ab19921b0b45abbc623e506",
-  "cards/america-obscura/card.md": "b1677a2e062fcf03bf26d25994600a925d2679d3385e3d1eb8e2256734a78eae",
-  "cards/america-obscura/competitors.json": "a114e8f327f2487984231dfaf423289694efa667c7dac5c4277bce29cbb05714",
+  "cards/america-obscura/card.md": "9797c3c1249c9867779ad4d3287bacef0ec7cbc2d7cb0fb5383732e2311059cc",
+  "cards/america-obscura/competitors.json": "8f67e3290a54f29ebbc44e7bcc53bd6a3323a70fcf5b3121cedc0617abcb092f",
   "cards/anxiety-relief/card.md": "b1742b6805cecae97f23925b9c562ef3d39a2c6c09412e9be890f32d0c7c59e8",
   "cards/anxiety-relief/competitors.json": "18e443701cbbc214fb4d9304632f5491580d64567ee5c934da9e4b1873d8c4ae",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
@@ -1288,8 +1273,8 @@
   "cards/learn-hebrew/competitors.json": "117e8965bb83313cdf54ebfd218f0e299f48d2345c8c037ef206518e3ca1d687",
   "cards/less-time/card.md": "3d3cd7f2fba169440550144f7002eef4b0083d523229efe3a92b0150f49ce19d",
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
-  "cards/less-useful/card.md": "190e85ad0ddabcf44b936b81e08c733ad4f43f213db856bb300a29c403a4358e",
-  "cards/less-useful/competitors.json": "e02bdf4de5a4bb7511a38bff862a42989bcae9fac092119ae20c6c1d9777aecb",
+  "cards/less-useful/card.md": "0ada08f28f51ea4e219709282cb235bec4b1723898644a33ccbf4f5b6d80905d",
+  "cards/less-useful/competitors.json": "d10a0aef8e0af98f02c9a9a80682f58b50be36dd1978b7d348a8d84c8608a5bf",
   "cards/lonely-planet/card.md": "39d373db896cf54d5e3e77c57a01b74e8928c7638512510cb2684251d93eab39",
   "cards/lonely-planet/competitors.json": "936ae90bc516e215bb8d8c131cc9e3f29acdec5af7c52b3df3ebad92b7e43009",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
@@ -1394,8 +1379,8 @@
   "cards/retirement-planning/competitors.json": "d3e2a15999bab59e786e872dfa5b00fbd46ee7e1af10dd7365f4065357b00823",
   "cards/rick-steves/card.md": "2eef2bc3a4a782e60eba230a9c73275c9ba7cbbe017b140833efc57600da2fbe",
   "cards/rick-steves/competitors.json": "2e45d648ec39786502a2a7fa7bddc93127603e0bb33dc71630eb39a794f5497d",
-  "cards/right-broke/card.md": "389e177a49c8310bcf3e914f84b0d1db37a13498c8e8e5b44105800e19264544",
-  "cards/right-broke/competitors.json": "a205ff59e4c5f856d5e78b08b49e75d5241ebd8db28b5cfb8c487b1a26572066",
+  "cards/right-broke/card.md": "a32912dc8422023a47d91c3291d3e03969b8df8ffa226017fa871d61c30cf4f5",
+  "cards/right-broke/competitors.json": "a60cbccf9ae924555f47b608c3839f3fc8b30346377428d7e861a2aea82d1fe6",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
   "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
@@ -1486,8 +1471,8 @@
   "cards/water-freedom/competitors.json": "a76c069741867e28956890c17c2ece2ad000db20da6cae7a207b83e9e96f8495",
   "cards/water-independence/card.md": "08c090eebfa8786ade41603844b69f37d15bd73ab2d41ff1db5cec02ffeea17b",
   "cards/water-independence/competitors.json": "d31a3e790b6f6c7d076930a62d4abd45179790e5cedfd2225f6ae8ff9f450f36",
-  "cards/watercolor-painting/card.md": "e11e050b9d4508a10656ad304726d12ef3df8fe920d2b29864556cdeb63b72f9",
-  "cards/watercolor-painting/competitors.json": "43bdc5b48141ae9a4c608d8be7aec303d87fc252bc1e66741c7a8caf2ddfb65e",
+  "cards/watercolor-painting/card.md": "d0016f43425a48a3e46be23b869504bd47fe1263499dfb4ba48b2c869de9a70b",
+  "cards/watercolor-painting/competitors.json": "7ba283d93286df67cee15a1f1f5b75d80c9715b87243cb9775a6352367c1bb58",
   "cards/weight-loss/card.md": "80f14378091c2acdd3cb7ec55e507b7495f74df6edf76a48af442a545a5ee084",
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
@@ -1506,27 +1491,21 @@
  },
  "queue": [
   {
-   "slug": "watercolor-painting",
-   "keyword": "watercolor painting",
-   "position": 1,
-   "eta_date": "2026-12-11"
-  },
-  {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 2,
+   "position": 1,
    "eta_date": "2026-12-11"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 3,
+   "position": 2,
    "eta_date": "2026-12-11"
   }
  ],
  "budget": {
-  "date": "2026-12-10",
-  "used": 220,
+  "date": "2026-12-11",
+  "used": 47,
   "limit": 240
  }
 }
