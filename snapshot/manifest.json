@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-11T02:42:19Z",
+ "generated_at": "2026-12-11T02:49:57Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 47,
- "elapsed_seconds": 733,
+ "requests": 76,
+ "elapsed_seconds": 1191,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 4,
-   "requests": 47,
-   "seconds": 733
+   "words": 6,
+   "requests": 76,
+   "seconds": 1191
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,9 @@
   "less-useful",
   "right-broke",
   "america-obscura",
-  "watercolor-painting"
+  "watercolor-painting",
+  "crochet",
+  "genealogy"
  ],
  "stopped": null,
  "card_index": {
@@ -255,7 +257,7 @@
   },
   "crochet": {
    "keyword": "crochet",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-11"
   },
   "cybersecurity-skills": {
    "keyword": "cybersecurity skills",
@@ -383,7 +385,7 @@
   },
   "genealogy": {
    "keyword": "genealogy",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-11"
   },
   "gods-goddesses": {
    "keyword": "gods goddesses",
@@ -1113,8 +1115,8 @@
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
   "cards/credit-repair/card.md": "27bfaf8f5632a16c7d340a5caa3250441b136482ac20ba7de5031c1158ea3b2b",
   "cards/credit-repair/competitors.json": "751c328c222aeb6b92e2b51ee65422381bfdb6f255c4668fcaf55618c3b58a68",
-  "cards/crochet/card.md": "1d568985607f4f0cbee35866500a3ba0b6ee988360b81cce08d9ac2ef779a38b",
-  "cards/crochet/competitors.json": "7fb8b1cc9af57eff7d25e1dabfcc1a370ae532ef8ea8302fa3728c74c55cbc2c",
+  "cards/crochet/card.md": "2a089f60002616f246afbeeddea7ab45411738304cae00b7fe71d3b1a54accb3",
+  "cards/crochet/competitors.json": "a12233102e02edd7c831b085b6d8430f99280e9d926e2ceb960a9e1ac6af0364",
   "cards/cybersecurity-skills/card.md": "e1fd189d1339291cdcecbeef139f35218803da5dab85d451ab596fff8b040ce3",
   "cards/cybersecurity-skills/competitors.json": "c2a15e18ccd08375b3182070329e89c673c4bc2a7a79329381f9f197830075f5",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
@@ -1177,8 +1179,8 @@
   "cards/gaap-explained/competitors.json": "ead0579bc590257e0b5c3806f6c68262503250c4e452376c71691d50874d43fa",
   "cards/ged-study/card.md": "62bc07cfb4f3e8921995d194a5fb745ebeade72f31b7c1fbcf7c33e37d827c2d",
   "cards/ged-study/competitors.json": "f29a6949257140f0f7d5dcd7f47604692991a0fd239b0fd2e87d64b6b018c5e5",
-  "cards/genealogy/card.md": "88ea1f6be71ddcf1cf64483bb4cfa95bc8317343b096a9529e4bd4765becefb6",
-  "cards/genealogy/competitors.json": "a06107dd499603b25f646f8f79f16a531a24bd1c1d89695477202330b61dc965",
+  "cards/genealogy/card.md": "f15fd283b5fbee3f0cb6a1f68fa593545fbba8c1763939062a678d093d921c45",
+  "cards/genealogy/competitors.json": "be01906c25b51d65e93dac2ca31b0afdef7b606d34683bcae4f752920bf76300",
   "cards/gods-goddesses/card.md": "7edc8308ed8f6a2be96d21499b063c7a97d494ecd366387948d599edb8087e4c",
   "cards/gods-goddesses/competitors.json": "7ff9ce6e55f1a07c298effe62f327771bb53e8789772acce1397fb72a3a4353f",
   "cards/going-out/card.md": "90a9e4a777e6f3fab116af93fdb076355ca1aaefbc28f51f30bf8d3b724a33be",
@@ -1489,23 +1491,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "76b08bb392011b6cb6438ccb8de901c8c5cee7a9075ea34d1a3a830137c74fc9"
  },
- "queue": [
-  {
-   "slug": "crochet",
-   "keyword": "crochet",
-   "position": 1,
-   "eta_date": "2026-12-11"
-  },
-  {
-   "slug": "genealogy",
-   "keyword": "genealogy",
-   "position": 2,
-   "eta_date": "2026-12-11"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-11",
-  "used": 47,
+  "used": 76,
   "limit": 240
  }
 }
