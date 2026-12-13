@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-12T02:38:10Z",
+ "generated_at": "2026-12-13T02:44:16Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,8 +9,8 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 34,
- "elapsed_seconds": 472,
+ "requests": 55,
+ "elapsed_seconds": 827,
  "steps": {
   "topics": {
    "requests": 45,
@@ -18,22 +18,20 @@
   },
   "deep": {
    "words": 4,
-   "requests": 34,
-   "seconds": 472
+   "requests": 55,
+   "seconds": 827
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "rick-steves",
-  "time-management",
-  "bambu-studio"
+  "stress-less",
+  "self-help-author",
+  "mediterranean-diet",
+  "side-hustles"
  ],
- "stopped": {
-  "reason": "bot-check",
-  "next": "self-help author"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -617,7 +615,7 @@
   },
   "mediterranean-diet": {
    "keyword": "mediterranean diet",
-   "fetched_at": "2026-12-05"
+   "fetched_at": "2026-12-13"
   },
   "mental-health": {
    "keyword": "mental health",
@@ -817,7 +815,7 @@
   },
   "self-help-author": {
    "keyword": "self-help author",
-   "fetched_at": "2026-12-05"
+   "fetched_at": "2026-12-13"
   },
   "self-publishing": {
    "keyword": "self publishing",
@@ -829,7 +827,7 @@
   },
   "side-hustles": {
    "keyword": "side hustles",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "sign-language": {
    "keyword": "sign language",
@@ -897,7 +895,7 @@
   },
   "stress-less": {
    "keyword": "stress less",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "survival-project": {
    "keyword": "survival project",
@@ -1295,8 +1293,8 @@
   "cards/meal-prep/competitors.json": "4fb8030a15a89682349188e3a48a1a23e1c01845fc806377798fac44b2f1ecd5",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
-  "cards/mediterranean-diet/card.md": "b3de05175aa9aaba0d74756343c9d0e3a5eaedd2ceb00af57096eee7458ece31",
-  "cards/mediterranean-diet/competitors.json": "b8180ccdd2150b96c2161c60d650629cfaf6ea5ac59cccaacffbf52845207583",
+  "cards/mediterranean-diet/card.md": "c550a7c873dff0bc437779b09f93c0134a33d0ea07e2d80c4afd25fe2c9cfebb",
+  "cards/mediterranean-diet/competitors.json": "e58f04b7ad5fd61c3caaada324faaef29204153d1ea19f719a38002aa0eb280f",
   "cards/mental-health/card.md": "6c8178b73df6b4d9c487c25156dedea86e4ac2df053c7c3394ba365be9daeae0",
   "cards/mental-health/competitors.json": "07188886bc53b077cbabedd201f63be00e79e89a5b2b13075512a1a737b6811a",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
@@ -1395,14 +1393,14 @@
   "cards/safe-haven/competitors.json": "92003ac91cf181f7a4839f8fd632c7922f4bb6307397f38f05c9a91e6b70938d",
   "cards/scaffolding-complex/card.md": "ab2bbd27442734218d8dda732fdde337a84d11cee21f8e4d3a011dcdd274963a",
   "cards/scaffolding-complex/competitors.json": "a7771a1196c4c0a7244bf5762088c07553e563e80a7eb718a2086dd088980e76",
-  "cards/self-help-author/card.md": "ac3045b79c5f24f274e420e2c8cdd9d48f6978c3a93883b459513524c623cd05",
-  "cards/self-help-author/competitors.json": "451e8e75cbb580eff145e9d6f95bc16ab11ad2bf5daf73da429d843dbe03ba01",
+  "cards/self-help-author/card.md": "f25d6f6af21029e8899c8a098d29f53e0ab47e558f79fbda2f5029be62473643",
+  "cards/self-help-author/competitors.json": "799159494083f401e87279b9cda17f7bce4a80e5e57e39ef0637fef9ffc92d4c",
   "cards/self-publishing/card.md": "7161181c3eb4f4abc50ebb7d12a8cfa12b8caca6300e6c7436feadafb7fb6e91",
   "cards/self-publishing/competitors.json": "0cac655c71c72f16ae42ab0a426b4074da527ec7063323f0c763ba4b02c7ecb3",
   "cards/show-up/card.md": "e3fa6a5b260694d136420fe9caa460b84a085444de50302f9e8ddd1065a79942",
   "cards/show-up/competitors.json": "f3620898562da23256112e0ad3a86ddfa5b11bfea8b7abef0275b25845181eab",
-  "cards/side-hustles/card.md": "37a7e016a428f1683825aad407f2884bf0c4bc2d46dd0111a14f0b87d14e1692",
-  "cards/side-hustles/competitors.json": "805c3873498169668e506c642da9e2d0ffdb4b80654f16e47b146872c444e26e",
+  "cards/side-hustles/card.md": "75debe2798a999e4058e8c2bc509c3ef83cab3d73b31ed92a8b2be62487085c4",
+  "cards/side-hustles/competitors.json": "f2b38becec0575f4cc52997bb8d81cb83f57702121330a2d3aeb4f75fe506fe9",
   "cards/sign-language/card.md": "a815a3d7ae6234c66e31eff627a361aa2362dca1b43c462f52fc8460971ca841",
   "cards/sign-language/competitors.json": "a3815fffd86d8971a72f73ecb887aa03754eeeeed8ce490c745be2f59ffa5394",
   "cards/silicon-valley/card.md": "ff1bfb1ebd077cdf282f85cbc77b295802a05feb698d31770e0e0a3168697ffb",
@@ -1435,8 +1433,8 @@
   "cards/stock-market/competitors.json": "70cbb0b522dcc51e5f54003617271ad3b53d768c438f767ec981e00a912dbf6d",
   "cards/strength-training-over-50/card.md": "d467c64e4fb7e58bdbc3801e5b7a05734a178d286ef81fc589eab25aff6343df",
   "cards/strength-training-over-50/competitors.json": "ab663da905f15ea43e40d81b7b534c9c06fce19d9b132a21b3dc04b6bf2b3dc2",
-  "cards/stress-less/card.md": "680c3f91a10e9c3a9e63cd5e465639ce6fd70952ea28a50f4715cc84bddde7d5",
-  "cards/stress-less/competitors.json": "3c498793ed099581079dc7538d15f4a470602eb8402e47c1286466f98e3efcd0",
+  "cards/stress-less/card.md": "b3500ddd0009f822c532cc62aeeea8aefcffc49163af91f888b857a357827529",
+  "cards/stress-less/competitors.json": "a580b6415198228333f03b1120c92434a7dabe89848632bc8ee54a6b2c7a8c9e",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
   "cards/survival-project/competitors.json": "6fc4a19c7b5d49cd22bfe42bd53e493a8e0a72da0125fd45f4774ed2884eba06",
   "cards/survival-projects/card.md": "659515d79065bba0621016679bb421d7e12302385481cf6f405f70666e3fecc1",
@@ -1493,33 +1491,99 @@
  },
  "queue": [
   {
-   "slug": "self-help-author",
-   "keyword": "self-help author",
+   "slug": "ai-side-hustles",
+   "keyword": "ai side hustles",
    "position": 1,
    "eta_date": "2026-12-13"
   },
   {
-   "slug": "mediterranean-diet",
-   "keyword": "mediterranean diet",
+   "slug": "passive-income",
+   "keyword": "passive income",
    "position": 2,
+   "eta_date": "2026-12-13"
+  },
+  {
+   "slug": "chatgpt-for-beginners",
+   "keyword": "chatgpt for beginners",
+   "position": 3,
+   "eta_date": "2026-12-13"
+  },
+  {
+   "slug": "real-estate-investing",
+   "keyword": "real estate investing",
+   "position": 4,
+   "eta_date": "2026-12-13"
+  },
+  {
+   "slug": "stock-market",
+   "keyword": "stock market",
+   "position": 5,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "python-programming",
    "keyword": "python programming",
-   "position": 3,
+   "position": 6,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "public-speaking",
    "keyword": "public speaking",
-   "position": 4,
+   "position": 7,
    "eta_date": "2026-12-13"
+  },
+  {
+   "slug": "anxiety-relief",
+   "keyword": "anxiety relief",
+   "position": 8,
+   "eta_date": "2026-12-13"
+  },
+  {
+   "slug": "sleep-better",
+   "keyword": "sleep better",
+   "position": 9,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "intermittent-fasting",
+   "keyword": "intermittent fasting",
+   "position": 10,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "strength-training-over-50",
+   "keyword": "strength training over 50",
+   "position": 11,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "meal-prep",
+   "keyword": "meal prep",
+   "position": 12,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "air-fryer",
+   "keyword": "air fryer",
+   "position": 13,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "sourdough",
+   "keyword": "sourdough",
+   "position": 14,
+   "eta_date": "2026-12-14"
+  },
+  {
+   "slug": "canning-and-preserving",
+   "keyword": "canning and preserving",
+   "position": 15,
+   "eta_date": "2026-12-14"
   }
  ],
  "budget": {
-  "date": "2026-12-12",
-  "used": 34,
+  "date": "2026-12-13",
+  "used": 55,
   "limit": 240
  }
 }
