@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-13T02:59:32Z",
+ "generated_at": "2026-12-13T03:11:27Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 113,
- "elapsed_seconds": 1743,
+ "requests": 159,
+ "elapsed_seconds": 2457,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 8,
-   "requests": 113,
-   "seconds": 1743
+   "words": 11,
+   "requests": 159,
+   "seconds": 2457
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,10 @@
   "ai-side-hustles",
   "passive-income",
   "chatgpt-for-beginners",
-  "real-estate-investing"
+  "real-estate-investing",
+  "stock-market",
+  "python-programming",
+  "public-speaking"
  ],
  "stopped": null,
  "card_index": {
@@ -731,7 +734,7 @@
   },
   "public-speaking": {
    "keyword": "public speaking",
-   "fetched_at": "2026-12-05"
+   "fetched_at": "2026-12-13"
   },
   "publishing-faster": {
    "keyword": "publishing faster",
@@ -739,7 +742,7 @@
   },
   "python-programming": {
    "keyword": "python programming",
-   "fetched_at": "2026-12-05"
+   "fetched_at": "2026-12-13"
   },
   "quantum-mechanics": {
    "keyword": "quantum mechanics",
@@ -891,7 +894,7 @@
   },
   "stock-market": {
    "keyword": "stock market",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
@@ -1353,12 +1356,12 @@
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
   "cards/ptcb-exam/card.md": "179f8d6b9f3b3403cd004e0d1d8b5215f278058e1d8ad3b2d1c58a71cfaa16b1",
   "cards/ptcb-exam/competitors.json": "3308d0414f1a474f82a61c8a8fb6cc43f251cae3e10bb528a60c29767dfd457f",
-  "cards/public-speaking/card.md": "1ce26d5cd3ad2d60dd67d70a034664903d9a47eb875b6f48086c6266baeaa572",
-  "cards/public-speaking/competitors.json": "76cf547b08a970ebf7a1fca34c00a2813fbf6b4a21ff60f3171d2a9e1954cd9e",
+  "cards/public-speaking/card.md": "3e32527c2ac9fe10ba5f1cf5e1fd5b8c21433667b7c105a09e6aada2214fb87d",
+  "cards/public-speaking/competitors.json": "991c4ac4841d27d5b9247846bba979b7199bb711543c5bd1c1bcf82d86a14551",
   "cards/publishing-faster/card.md": "31b75ba319eaf12950bef7f9dc3be5d0767ab61fc8feada0280eaa05cedc1824",
   "cards/publishing-faster/competitors.json": "918fad5afc8ec7139c4ba8a4fe74b44685f4868560f0d8b0392d894cedbc9e9b",
-  "cards/python-programming/card.md": "11608fe59723b7ba582cb200dfa683b7a70c4aa8a742e217d1b02fdd96885e6f",
-  "cards/python-programming/competitors.json": "edef737e80b78104c735923f749fd4c9a945e0518b58ad79f9fe12481ac8c25d",
+  "cards/python-programming/card.md": "d229cdb77f2cad65e66b2f00bf33f186c734b9d9e73efec00b4226e4eae9258c",
+  "cards/python-programming/competitors.json": "0a671ea5bba15239318afe98eb15baba46f64d0952cd2559bf9879547f07b622",
   "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
   "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
   "cards/quantum-physics/card.md": "3a173b1cf7605547edd6aa081b33473756bb7938ede46b188e1392bcb9af15d2",
@@ -1433,8 +1436,8 @@
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
   "cards/statistics-probability/card.md": "0d712744627cb79b6337e12bb425e4ecfb547559eaf3c598273a6b403827db49",
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
-  "cards/stock-market/card.md": "483426b469867a8639dfcadf5206ad63bc69e4ee645ef5b04a3d143729856455",
-  "cards/stock-market/competitors.json": "70cbb0b522dcc51e5f54003617271ad3b53d768c438f767ec981e00a912dbf6d",
+  "cards/stock-market/card.md": "64c365903bdddc717692c76ffe6fff4aa373bd3a71c60acdea7aff8da021dae9",
+  "cards/stock-market/competitors.json": "dbdc1aeda06b51d7ab63752b6e7112676774ba9b1660f43e7a8178c13c385288",
   "cards/strength-training-over-50/card.md": "d467c64e4fb7e58bdbc3801e5b7a05734a178d286ef81fc589eab25aff6343df",
   "cards/strength-training-over-50/competitors.json": "ab663da905f15ea43e40d81b7b534c9c06fce19d9b132a21b3dc04b6bf2b3dc2",
   "cards/stress-less/card.md": "b3500ddd0009f822c532cc62aeeea8aefcffc49163af91f888b857a357827529",
@@ -1495,75 +1498,57 @@
  },
  "queue": [
   {
-   "slug": "stock-market",
-   "keyword": "stock market",
-   "position": 1,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "python-programming",
-   "keyword": "python programming",
-   "position": 2,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "public-speaking",
-   "keyword": "public speaking",
-   "position": 3,
-   "eta_date": "2026-12-13"
-  },
-  {
    "slug": "anxiety-relief",
    "keyword": "anxiety relief",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "sleep-better",
    "keyword": "sleep better",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "intermittent-fasting",
    "keyword": "intermittent fasting",
-   "position": 6,
-   "eta_date": "2026-12-14"
+   "position": 3,
+   "eta_date": "2026-12-13"
   },
   {
    "slug": "strength-training-over-50",
    "keyword": "strength training over 50",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "meal-prep",
    "keyword": "meal prep",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "air-fryer",
    "keyword": "air fryer",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "sourdough",
    "keyword": "sourdough",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-14"
   }
  ],
  "budget": {
   "date": "2026-12-13",
-  "used": 113,
+  "used": 159,
   "limit": 240
  }
 }
