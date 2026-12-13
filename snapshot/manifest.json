@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-13T03:11:27Z",
+ "generated_at": "2026-12-13T03:28:22Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 159,
- "elapsed_seconds": 2457,
+ "requests": 226,
+ "elapsed_seconds": 3473,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 11,
-   "requests": 159,
-   "seconds": 2457
+   "words": 15,
+   "requests": 226,
+   "seconds": 3473
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,16 @@
   "real-estate-investing",
   "stock-market",
   "python-programming",
-  "public-speaking"
+  "public-speaking",
+  "anxiety-relief",
+  "sleep-better",
+  "intermittent-fasting",
+  "strength-training-over-50"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "meal prep"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -106,7 +113,7 @@
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "appalachian-trail": {
    "keyword": "appalachian trail",
@@ -518,7 +525,7 @@
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "international-bestselling": {
    "keyword": "international bestselling",
@@ -850,7 +857,7 @@
   },
   "sleep-better": {
    "keyword": "sleep better",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "small-changes": {
    "keyword": "small changes",
@@ -898,7 +905,7 @@
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "stress-less": {
    "keyword": "stress less",
@@ -1042,8 +1049,8 @@
   "cards/air-fryer/competitors.json": "fdf5f9de117b4377198eb37c036a52f3f5244bbf8ab19921b0b45abbc623e506",
   "cards/america-obscura/card.md": "9797c3c1249c9867779ad4d3287bacef0ec7cbc2d7cb0fb5383732e2311059cc",
   "cards/america-obscura/competitors.json": "8f67e3290a54f29ebbc44e7bcc53bd6a3323a70fcf5b3121cedc0617abcb092f",
-  "cards/anxiety-relief/card.md": "b1742b6805cecae97f23925b9c562ef3d39a2c6c09412e9be890f32d0c7c59e8",
-  "cards/anxiety-relief/competitors.json": "18e443701cbbc214fb4d9304632f5491580d64567ee5c934da9e4b1873d8c4ae",
+  "cards/anxiety-relief/card.md": "55559492a4caf2a7b128b7cd42ae766bb686aea49c58f8019a43e0819c832d86",
+  "cards/anxiety-relief/competitors.json": "302497593a2b437ef540b658a4e14d434caee2dc2d93fbd15e1aefd9fa1da72a",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
@@ -1248,8 +1255,8 @@
   "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
   "cards/interaction-count/card.md": "73485ddc9ed322b292344eb5be75971a02589ed46980df688f60b97cbd091a46",
   "cards/interaction-count/competitors.json": "460fb6a35d957ec8fe1c7841ac2e93d56048d6dd344aaeae0188d6d589471f91",
-  "cards/intermittent-fasting/card.md": "3796d19a0642df1243ca2204f78348aadaaa22b4e5f82ab880205efc1a8dcc9b",
-  "cards/intermittent-fasting/competitors.json": "1503558eb1f9868158e19e966dfa1a33e08f3b1e237f0e7779716f35a2b846a3",
+  "cards/intermittent-fasting/card.md": "c43f423d98cd1b93a21f0d3a3307a0577db837b3c5271e009ea550bdedba93dc",
+  "cards/intermittent-fasting/competitors.json": "70672b73444960bef83573f9cc36dc5c31d80a56832a5581c8f725f63b97ae30",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
   "cards/international-bestselling/competitors.json": "821d8c54c733ebe64a7e608fdc12dad017ccf2d5f1a2298939595d08760c2db6",
   "cards/investing-mind/card.md": "13831d6699036f8cf5dda0141e8192b2d4b682d41b6a59de90acb02b4bb13394",
@@ -1414,8 +1421,8 @@
   "cards/silicon-valley/competitors.json": "94e48fcb10cd6408260cf3f2ae6314c7a681a2f876f0bd11b76d20f063d4f96e",
   "cards/size-organization/card.md": "64d51bbfc73cbae007c410756537304ad878806f2cde6d8894dabcd298e19e96",
   "cards/size-organization/competitors.json": "7a4f020d00aca08e83287ff9f8e0c3a11ea6d8b69c5170a31a9461f8fa4a7c66",
-  "cards/sleep-better/card.md": "5a9387bf3471c6b2a50db606529f739cf2d6b753313f57e6c71acf83c78ca7e8",
-  "cards/sleep-better/competitors.json": "c1a4856baa4594554ad4387af129ce78e247fc1cc9b242daa700a26faab7ce7c",
+  "cards/sleep-better/card.md": "2ec73b201282bb96e5568e2d6abd852568c9c0eba2d456209ee42f8cb5acc724",
+  "cards/sleep-better/competitors.json": "d7ea7e772b2538ea0b32e690065d85e32e9d46712228a1375c673eb8e00591fa",
   "cards/small-changes/card.md": "e429fc737fa98af3e549e696f86025eb664b2227b037d0642b168629445a3324",
   "cards/small-changes/competitors.json": "09f75f23901b0351bd1c905e20c9741761abbfdf7756a57be29d75d6b2cfb770",
   "cards/small-engine/card.md": "8dbd68d2973aabc712b26b6cb64e7651c62ac18eeff20c35fabdd39192b6ccdc",
@@ -1438,8 +1445,8 @@
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
   "cards/stock-market/card.md": "64c365903bdddc717692c76ffe6fff4aa373bd3a71c60acdea7aff8da021dae9",
   "cards/stock-market/competitors.json": "dbdc1aeda06b51d7ab63752b6e7112676774ba9b1660f43e7a8178c13c385288",
-  "cards/strength-training-over-50/card.md": "d467c64e4fb7e58bdbc3801e5b7a05734a178d286ef81fc589eab25aff6343df",
-  "cards/strength-training-over-50/competitors.json": "ab663da905f15ea43e40d81b7b534c9c06fce19d9b132a21b3dc04b6bf2b3dc2",
+  "cards/strength-training-over-50/card.md": "9acecdb2d28f15e76a7c77d2948a29752cd53360089e18a97900b57333919599",
+  "cards/strength-training-over-50/competitors.json": "ea08cc7151046e379edb5f4f7d9c90a2d66a363b05007a68f54f55906fd2869c",
   "cards/stress-less/card.md": "b3500ddd0009f822c532cc62aeeea8aefcffc49163af91f888b857a357827529",
   "cards/stress-less/competitors.json": "a580b6415198228333f03b1120c92434a7dabe89848632bc8ee54a6b2c7a8c9e",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
@@ -1498,57 +1505,33 @@
  },
  "queue": [
   {
-   "slug": "anxiety-relief",
-   "keyword": "anxiety relief",
-   "position": 1,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "sleep-better",
-   "keyword": "sleep better",
-   "position": 2,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "intermittent-fasting",
-   "keyword": "intermittent fasting",
-   "position": 3,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "strength-training-over-50",
-   "keyword": "strength training over 50",
-   "position": 4,
-   "eta_date": "2026-12-14"
-  },
-  {
    "slug": "meal-prep",
    "keyword": "meal prep",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "air-fryer",
    "keyword": "air fryer",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "sourdough",
    "keyword": "sourdough",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-14"
   }
  ],
  "budget": {
   "date": "2026-12-13",
-  "used": 159,
+  "used": 226,
   "limit": 240
  }
 }
