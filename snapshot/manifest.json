@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-13T02:44:16Z",
+ "generated_at": "2026-12-13T02:59:32Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 55,
- "elapsed_seconds": 827,
+ "requests": 113,
+ "elapsed_seconds": 1743,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 4,
-   "requests": 55,
-   "seconds": 827
+   "words": 8,
+   "requests": 113,
+   "seconds": 1743
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "stress-less",
   "self-help-author",
   "mediterranean-diet",
-  "side-hustles"
+  "side-hustles",
+  "ai-side-hustles",
+  "passive-income",
+  "chatgpt-for-beginners",
+  "real-estate-investing"
  ],
  "stopped": null,
  "card_index": {
@@ -87,7 +91,7 @@
   },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "air-fryer": {
    "keyword": "air fryer",
@@ -191,7 +195,7 @@
   },
   "chatgpt-for-beginners": {
    "keyword": "chatgpt for beginners",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "christian-high": {
    "keyword": "christian high",
@@ -687,7 +691,7 @@
   },
   "passive-income": {
    "keyword": "passive income",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "patty-lyons": {
    "keyword": "patty lyons",
@@ -759,7 +763,7 @@
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-13"
   },
   "redemption-problem": {
    "keyword": "redemption problem",
@@ -1029,8 +1033,8 @@
   "cards/ai-for-beginners/competitors.json": "4b43f2004840357c240899aef5d0dbcf60064040aeae53d9e7ff3ca4359b8849",
   "cards/ai-industry/card.md": "9d2a6ab8d8813009215cea6c376a0eef9de6ac8e7c78bcfb09a02cd3ef264d6f",
   "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
-  "cards/ai-side-hustles/card.md": "5236cb3325baecc9b6fc62670a3b87ee497d01fd961ebf39ac8ba09def29a82b",
-  "cards/ai-side-hustles/competitors.json": "6099bddccf121f90ec7298ddb74cbd473c2aaeda1b42c195d7b5813933fe682b",
+  "cards/ai-side-hustles/card.md": "8eed423393b40b6e65233974d5b3ca3fc953774ef87bfb738a82308638431fc4",
+  "cards/ai-side-hustles/competitors.json": "6fefcefa126919ad5f0d51ada82c302ff3b935b9e6db1c5ba0fef01cceb15c5c",
   "cards/air-fryer/card.md": "00e621bff3f9fa0ce5c97dc7d01cb221f2e8e3564253f29c8b7a39355871aba3",
   "cards/air-fryer/competitors.json": "fdf5f9de117b4377198eb37c036a52f3f5244bbf8ab19921b0b45abbc623e506",
   "cards/america-obscura/card.md": "9797c3c1249c9867779ad4d3287bacef0ec7cbc2d7cb0fb5383732e2311059cc",
@@ -1081,8 +1085,8 @@
   "cards/center-stage/competitors.json": "5160c65aa5ff806890f09ad47e25a8f806070b556fb3276f083c30bcf961bb45",
   "cards/certified-fraud/card.md": "0b6b6a5d1cff8caca15d32ab264dd55470fb21f5d99060aeee77f97a90f496b6",
   "cards/certified-fraud/competitors.json": "4f7ccebe9a3da9abdd7beeb2bfe30ba6ee8a7abdb37f449c311f2c553761903f",
-  "cards/chatgpt-for-beginners/card.md": "6f099bb6e6f243a0f0dc87029aa9446c7ef3593a6191d70a5b90d3dff2ba0b21",
-  "cards/chatgpt-for-beginners/competitors.json": "57647bad468437826a880e1d8d5f654dd759b367547c31e219c962bec3ee7bd6",
+  "cards/chatgpt-for-beginners/card.md": "e6a3ef0592cf66190933ef1f76bb1b3b94db440a64c44ee1d72a1192e2a00a55",
+  "cards/chatgpt-for-beginners/competitors.json": "3fa7e22f2cbb17c32ac12bd51422af7400f820f9ff4306f979616260ed9e2bf4",
   "cards/christian-high/card.md": "6b6dd783b8a972d4ea7d78825d17835e3a123c5bae7a0eeff559975d66c250f0",
   "cards/christian-high/competitors.json": "a91a196167c8d81bc6c7594856288d7ce903200f6db307e2c4a1bc3b8aa72e11",
   "cards/christmas-cookie/card.md": "9fb8b6ef82c29d900945a0f7fa08e12fe7ec7639ebe32719ebf61c97d00fc99f",
@@ -1329,8 +1333,8 @@
   "cards/orienting-intelligence/competitors.json": "86debcb04f23f70a5305faccca904c9f93d75435e9ca4e18af225c20a0af5a70",
   "cards/out-loud/card.md": "1dd0caf30412bac6c7f1dc229d5b905ee406f7a1cbe07d161c9ac5def924e87a",
   "cards/out-loud/competitors.json": "f509e1b63f87ca4d3bc54aed3240e48bbb19f729ae159f2f6fa509b06a91a90a",
-  "cards/passive-income/card.md": "db69d19d6a9e103c84db4b60cbb14fb1e4e9007c097eb73a6373ce3e71d53176",
-  "cards/passive-income/competitors.json": "81831505501d0cea0d346ae6b774fe148fb9cef76482ec1b0209e8e6bc63c3cf",
+  "cards/passive-income/card.md": "b49b5b93042c4f0a5cd0bad97a040925ab8ae839091ebed0dad4d9ab17c4ceef",
+  "cards/passive-income/competitors.json": "72e189b82381676a92c47882324da6b5b69bee943613d8f9660c7d7fc85ba0cb",
   "cards/patty-lyons/card.md": "02bc0d6fefaf6b3df916dd03d6a4111139cbd9a2713b6cf6fbef0c738d72a8b3",
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
@@ -1365,8 +1369,8 @@
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
   "cards/question-pool/card.md": "14179de902c7e4d7264ef1c3062f98cac4a1aeb06abaf20cb9768223863647fe",
   "cards/question-pool/competitors.json": "40ea54ed067ba290511cc1a6c5df3a8b57f784595018716d7b687b6fd23dc332",
-  "cards/real-estate-investing/card.md": "4d71e9328d278dc50417c243d50e538a0be19f74f11da1e6b4eab08531fff867",
-  "cards/real-estate-investing/competitors.json": "524f569911439cba5b7bf0972118b3c35945a6ecca9ac703439cf00a5c154deb",
+  "cards/real-estate-investing/card.md": "529209476bfe2aa3cc9726fb62f04105f25d75a9a9fb0528574ba6cc21af49c7",
+  "cards/real-estate-investing/competitors.json": "9f49b857b68323d759c1be43026000f8fc30b8a1cbdb2c8f33ef6b21e7696d65",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
   "cards/redemption-problem/competitors.json": "49f3fb145a0ff2a256c1e88cc44de4453e55c03bb8cbd3459df804490ceb79e2",
   "cards/relieve-stress/card.md": "e6c593038ee53ccadd19e3655cc1ac66c8bfbf887043e7c076bda0564d5d00b4",
@@ -1491,99 +1495,75 @@
  },
  "queue": [
   {
-   "slug": "ai-side-hustles",
-   "keyword": "ai side hustles",
-   "position": 1,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "passive-income",
-   "keyword": "passive income",
-   "position": 2,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "chatgpt-for-beginners",
-   "keyword": "chatgpt for beginners",
-   "position": 3,
-   "eta_date": "2026-12-13"
-  },
-  {
-   "slug": "real-estate-investing",
-   "keyword": "real estate investing",
-   "position": 4,
-   "eta_date": "2026-12-13"
-  },
-  {
    "slug": "stock-market",
    "keyword": "stock market",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "python-programming",
    "keyword": "python programming",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "public-speaking",
    "keyword": "public speaking",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "anxiety-relief",
    "keyword": "anxiety relief",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-13"
   },
   {
    "slug": "sleep-better",
    "keyword": "sleep better",
-   "position": 9,
-   "eta_date": "2026-12-14"
+   "position": 5,
+   "eta_date": "2026-12-13"
   },
   {
    "slug": "intermittent-fasting",
    "keyword": "intermittent fasting",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "strength-training-over-50",
    "keyword": "strength training over 50",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "meal-prep",
    "keyword": "meal prep",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "air-fryer",
    "keyword": "air fryer",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "sourdough",
    "keyword": "sourdough",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-14"
   }
  ],
  "budget": {
   "date": "2026-12-13",
-  "used": 55,
+  "used": 113,
   "limit": 240
  }
 }
