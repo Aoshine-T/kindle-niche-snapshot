@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-14T02:43:41Z",
+ "generated_at": "2026-12-14T02:59:44Z",
  "topics": 99,
  "cards": 242,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 33,
- "elapsed_seconds": 814,
+ "requests": 95,
+ "elapsed_seconds": 1777,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 476
   },
   "deep": {
-   "words": 8,
-   "requests": 33,
-   "seconds": 814
+   "words": 12,
+   "requests": 95,
+   "seconds": 1777
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "etsy-selling",
   "youtube-channel",
   "self-publishing",
-  "excel"
+  "excel",
+  "meal-prep",
+  "air-fryer",
+  "sourdough",
+  "canning-and-preserving"
  ],
  "stopped": null,
  "card_index": {
@@ -95,7 +99,7 @@
   },
   "air-fryer": {
    "keyword": "air fryer",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-14"
   },
   "america-obscura": {
    "keyword": "america obscura",
@@ -179,7 +183,7 @@
   },
   "canning-and-preserving": {
    "keyword": "canning and preserving",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-14"
   },
   "care-scripts": {
    "keyword": "care scripts",
@@ -611,7 +615,7 @@
   },
   "meal-prep": {
    "keyword": "meal prep",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-14"
   },
   "medicinal-herbs": {
    "keyword": "medicinal herbs",
@@ -875,7 +879,7 @@
   },
   "sourdough": {
    "keyword": "sourdough",
-   "fetched_at": "2026-12-06"
+   "fetched_at": "2026-12-14"
   },
   "speak-up": {
    "keyword": "speak up",
@@ -1035,8 +1039,8 @@
   "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
   "cards/ai-side-hustles/card.md": "8eed423393b40b6e65233974d5b3ca3fc953774ef87bfb738a82308638431fc4",
   "cards/ai-side-hustles/competitors.json": "6fefcefa126919ad5f0d51ada82c302ff3b935b9e6db1c5ba0fef01cceb15c5c",
-  "cards/air-fryer/card.md": "00e621bff3f9fa0ce5c97dc7d01cb221f2e8e3564253f29c8b7a39355871aba3",
-  "cards/air-fryer/competitors.json": "fdf5f9de117b4377198eb37c036a52f3f5244bbf8ab19921b0b45abbc623e506",
+  "cards/air-fryer/card.md": "8cb663b78fc1513b6088177d7dba448c218d96cea36750038a23a51a8a267e29",
+  "cards/air-fryer/competitors.json": "f920e4c11ee0ca8e3d571af22372e2af39cac3f5a0607463e4d537729c3a4a87",
   "cards/america-obscura/card.md": "9797c3c1249c9867779ad4d3287bacef0ec7cbc2d7cb0fb5383732e2311059cc",
   "cards/america-obscura/competitors.json": "8f67e3290a54f29ebbc44e7bcc53bd6a3323a70fcf5b3121cedc0617abcb092f",
   "cards/anxiety-relief/card.md": "55559492a4caf2a7b128b7cd42ae766bb686aea49c58f8019a43e0819c832d86",
@@ -1077,8 +1081,8 @@
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
   "cards/budgeting/card.md": "a323c1fe4b0db8ed889ad091bedb2d66270835e0afe8570f4731dee3765e284c",
   "cards/budgeting/competitors.json": "20e3c37a8cdf450e18a253ecab248ec5a162a801fbb56101c823556a9ee9c878",
-  "cards/canning-and-preserving/card.md": "325d83c6f3860e9ea742b6a880103891c029ae6773d4980a7fc0c400d377bcaa",
-  "cards/canning-and-preserving/competitors.json": "e4915a53603cc938ac75f7506d5fb77b4c1093a846e838f8e9197b18f00aed4c",
+  "cards/canning-and-preserving/card.md": "af6a103bd6d90476b37bb9555f40d3b8cb9bab7f2d1f2bef3e68294a3c2ce0ad",
+  "cards/canning-and-preserving/competitors.json": "842f1b053aed51093e7c707a3953b93d53da41d15bee50c158adc13e5d1854b7",
   "cards/care-scripts/card.md": "0c7c14e2c6e240b4c0e0567ab30a40ab49630344ef528fef6509edb49955ad8b",
   "cards/care-scripts/competitors.json": "00f66807763c68aff5d464194461c26a48fc3b53da91c244f0aa7ab9f986e985",
   "cards/center-stage/card.md": "3a920319950e7a2a29620cb35dd32467ed99ec0ffdcf45ba7f4471aa11546015",
@@ -1293,8 +1297,8 @@
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
   "cards/mature-bass/card.md": "17fc4d512e9fe83eb94f5323ae38798310497fe3e1a71ac890fead2c8ba3993e",
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
-  "cards/meal-prep/card.md": "437c0832b07cb55a7d4cb343d7de16ffa37dbf50a0133c1c3addc58b52f7a88e",
-  "cards/meal-prep/competitors.json": "4fb8030a15a89682349188e3a48a1a23e1c01845fc806377798fac44b2f1ecd5",
+  "cards/meal-prep/card.md": "1cb8ac06a276adedbf38ceaf799993c960ad7bee4a54eb4d137009735e009561",
+  "cards/meal-prep/competitors.json": "d8270b74930bad1c2e47696db4bb7d4d2399bc40c2a5f08c668fc907c36bcea6",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "c550a7c873dff0bc437779b09f93c0134a33d0ea07e2d80c4afd25fe2c9cfebb",
@@ -1425,8 +1429,8 @@
   "cards/smart-decisions/competitors.json": "15cb428ee58fc287829ef28bcec81ec0ff782e8fe4e873f4a2ab0e034cf72035",
   "cards/smarter-decisions/card.md": "9fcb54a8cf48d5929d6ce7cf926317a697da3b252768bff503fce29f7f46fa27",
   "cards/smarter-decisions/competitors.json": "9a298ed3a0379b56ef43bac95129130eb8dc38154712570adc009241ccab9678",
-  "cards/sourdough/card.md": "b5dbee798b65106555bceefa3924c59434acd8e34cd545ed7abfa47563cbda1c",
-  "cards/sourdough/competitors.json": "2aa6d7cd6d28e06cfe50ba9aeb111804309c311b358dadfad03ab027b031ee02",
+  "cards/sourdough/card.md": "fd78416a71e2408efd35d659a78841c1aeab7aa6734362111fc726aecc95babe",
+  "cards/sourdough/competitors.json": "8cf3f60f2c4e8c5cf75796589fbdf8a894fe590593a800c31959fd9b7e019ed9",
   "cards/speak-up/card.md": "6b23cfdc5423b7b7e0e0df194e890703e4a97ced67ebeda82d299a11a2b79aa0",
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
@@ -1495,69 +1499,45 @@
  },
  "queue": [
   {
-   "slug": "meal-prep",
-   "keyword": "meal prep",
-   "position": 1,
-   "eta_date": "2026-12-14"
-  },
-  {
-   "slug": "air-fryer",
-   "keyword": "air fryer",
-   "position": 2,
-   "eta_date": "2026-12-14"
-  },
-  {
-   "slug": "sourdough",
-   "keyword": "sourdough",
-   "position": 3,
-   "eta_date": "2026-12-14"
-  },
-  {
-   "slug": "canning-and-preserving",
-   "keyword": "canning and preserving",
-   "position": 4,
-   "eta_date": "2026-12-14"
-  },
-  {
    "slug": "vegetable-gardening",
    "keyword": "vegetable gardening",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "beekeeping",
    "keyword": "beekeeping",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "homesteading",
    "keyword": "homesteading",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-14"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 10,
-   "eta_date": "2026-12-15"
+   "position": 6,
+   "eta_date": "2026-12-14"
   }
  ],
  "budget": {
   "date": "2026-12-14",
-  "used": 33,
+  "used": 95,
   "limit": 240
  }
 }
