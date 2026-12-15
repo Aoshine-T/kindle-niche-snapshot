@@ -1,0 +1,268 @@
+[
+ {
+  "asin": "B00APNRSFC",
+  "title": "The Linux Mint Beginner's Guide - Second Edition",
+  "bsr": 367014,
+  "rating": 4.3,
+  "price": 0.99,
+  "pub_date": "2013-12-03",
+  "pages": 203,
+  "publisher": null,
+  "cats": [
+   [
+    32,
+    "Unix Computer Operating Systems"
+   ],
+   [
+    47,
+    "Linux"
+   ],
+   [
+    58,
+    "Unix Operating System"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 342,
+  "description": "The Linux Mint Beginner's Guide (Second Edition) will show you how to get the most out of Linux Mint, from using the Cinnamon desktop environment to advanced command-line tasks. In the Guide, you will learn how to: -Install Linux Mint. -Use the desktop environment. -Manage files and folders. -Manage users, groups, and file permissions. -Install software on a Linux Mint system, both from the command line and the GUI. -Configure network settings. -Use the vi editor to edit system configuration files. -Install and configure a Samba server for file sharing. -Install SSH for remote system control using public key/private key encryption. -Install a LAMP server. -Install web applications like WordPress. -Configure an FTP server. -Manage ebooks. -Convert digital media. -And many other topics. ABOUT THE AUTHOR Standing over six feet tall, Jonathan Moeller has the piercing blue eyes of a Conan of Cimmeria, the bronze-colored hair a Visigothic warrior-king, and the stern visage of a captain of men, none of which are useful in his career as a computer repairman, alas. He has written the DEMONSOULED series of sword-and-sorcery novels, and continues to write THE GHOSTS sequence about assassin and spy Caina Amalas, the COMPUTER BEGINNER'S GUIDE series of computer books, and numerous other works.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstance_EVnKndiGr-2FqHTvLd-qg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--ao"
+ },
+ {
+  "asin": "B0HBGXQG1W",
+  "title": "Linux Mint for Beginners: Updated 2026 Edition: Switch from Windows, Install Linux Mint Sa",
+  "bsr": 359741,
+  "rating": 4.0,
+  "price": 4.99,
+  "pub_date": "2026-07-24",
+  "pages": 262,
+  "publisher": null,
+  "cats": [
+   [
+    45,
+    "Linux"
+   ],
+   [
+    96,
+    "Linux Operating System"
+   ],
+   [
+    295,
+    "Computer Software"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 2,
+  "description": "Thinking about leaving Windows—but worried about losing files, choosing the wrong disk, or getting stuck at the terminal? Linux Mint for Beginners gives you a clear, safety-first path from Windows user to confident Linux Mint user. No programming, system administration, or previous Linux experience is required. This updated 2026 guide uses Linux Mint 22.3 “Zena” Cinnamon as its main walkthrough while teaching a practical method that still works when menus, hardware, and versions change. Inside, you will learn how to: Choose the safest way to try Linux Mint: live USB, virtual machine, dual boot, spare PC, or full installation Protect your files, verify backups, create trusted installation media, and install without guesswork Configure updates, drivers, multimedia codecs, Timeshift snapshots, and recovery options Master the Cinnamon desktop, Nemo file manager, folders, external drives, and everyday settings Move Windows files, browser data, email, and daily workflows without losing your fallback Replace common Windows applications and install software safely with Software Manager, APT, and Flatpak Use essential terminal commands with clear safety checks instead of copying commands blindly Troubleshoot Wi-Fi, Bluetooth, printers, graphics drivers, startup problems, and common system errors Build practical security, privacy, backup, maintenance, and recovery habits More than an installation manual You also receive a structured 30-day Windows-to-Mint plan, application replacement matrices, command safety cards, final readiness checklists, and an AI prompt library designed for safe Linux learning. By the final chapter, you will not simply know where to click. You will know how to identify the system, protect your data, make one controlled change, verify the result, troublesho"
+ },
+ {
+  "asin": "B0HQYH1NRB",
+  "title": "Linux Mint Cinnamon Edition: A Practical Guide for Beginners and Intermediate Users: Step-",
+  "bsr": 137361,
+  "rating": 4.6,
+  "price": 4.99,
+  "pub_date": "2026-11-08",
+  "pages": 62,
+  "publisher": null,
+  "cats": [
+   [
+    5,
+    "90-Minute Computers & Technology Short Reads"
+   ],
+   [
+    7,
+    "Linux"
+   ],
+   [
+    14,
+    "Computer Literacy"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 21,
+  "description": "Previously published as Linux Mint Cinnamon Edition: A Complete Guide for Beginners and Advanced Users by David A. Rodgers, Jr. Updated December 8, 2026 Step-by-Step Installation, Configuration, Security, Backups, and Everyday Desktop Use Ready to make the switch to Linux Mint? Whether you're leaving Windows behind, exploring Linux for the first time, or looking to become more comfortable managing your computer, this practical, easy-to-follow guide will help you get started with Linux Mint Cinnamon. Linux Mint Cinnamon Edition, Second Edition takes a hands-on approach to installing, configuring, securing, and maintaining your Linux desktop. With clear instructions and helpful screenshots, you'll learn to perform essential tasks using Linux Mint's graphical tools, without needing extensive command-line knowledge. Rather than overwhelming readers with complex Linux administration, this book concentrates on the tools and skills needed to set up and confidently use Linux Mint. What You'll Learn Installing Linux Mint Cinnamon: Download Linux Mint, create bootable installation media, understand installation options, and complete your first setup. Drivers and System Updates: Configure hardware drivers, install updates, and keep your system running smoothly. System Snapshots and Backups: Use Timeshift to create recovery snapshots and Linux Mint's Backup Tool to protect personal files. Essential Security: Enable and configure the firewall, manage user accounts, and understand basic file permissions. Installing Software: Discover applications through Software Manager, explore Synaptic, and understand Flatpak applications. Navigating the Cinnamon Desktop: Manage files with Nemo, organize your workspace, and become comfortable with everyday desktop tasks. Customizing Your Desktop: "
+ },
+ {
+  "asin": "B0GZHRTXB9",
+  "title": "Linux Mint 22.3 User Guide: A Practical Step-by-Step Beginner's Guide to Installing, Using",
+  "bsr": 1574656,
+  "rating": 1.0,
+  "price": 8.99,
+  "pub_date": "2026-06-07",
+  "pages": 363,
+  "publisher": null,
+  "cats": [
+   [
+    393,
+    "Linux"
+   ],
+   [
+    1006,
+    "Linux Operating System"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Ready to break free from Windows, breathe new life into your computer, and master Linux Mint 22.3 with confidence—even if you've never used Linux before? Many beginners are excited about Linux Mint but quickly become overwhelmed by installation steps, unfamiliar settings, customization options, security configurations, and troubleshooting challenges. If you're looking for a practical, easy-to-follow guide that takes the guesswork out of learning Linux Mint, this book is exactly what you need. Linux Mint 22.3 User Guide is a comprehensive, step-by-step handbook designed to help beginners install, use, customize, secure, troubleshoot, and master Linux Mint 22.3 with ease. Written in plain English and organized for real-world learning, this guide walks you through every stage of your Linux journey—from your very first boot to becoming a confident daily user. Whether you're switching from Windows, exploring Linux for the first time, or simply wanting to get the most out of Linux Mint 22.3, you'll find clear instructions, practical examples, and proven techniques that make learning straightforward and enjoyable. Inside this book, you'll discover how to: • Install Linux Mint 22.3 correctly and confidently on your computer • Navigate the Linux Mint desktop and understand essential system features • Configure settings for optimal performance and productivity • Customize themes, panels, icons, and desktop layouts to suit your preferences • Install, update, and manage software with ease • Manage files, folders, and storage efficiently • Connect devices, printers, and networks without frustration • Protect your system with essential Linux Mint security and privacy practices • Troubleshoot common Linux Mint problems and solve them quickly • Optimize system performance for a faster,"
+ },
+ {
+  "asin": "B0GS2RWV71",
+  "title": "Linux for Beginners: The Complete Survival Guide to Commands, Terminal, and System Adminis",
+  "bsr": 51657,
+  "rating": 4.8,
+  "price": 0.99,
+  "pub_date": "2026-03-10",
+  "pages": 230,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Unix Computer Operating Systems"
+   ],
+   [
+    1,
+    "Linux"
+   ],
+   [
+    1,
+    "Cloud Computing"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 60,
+  "description": "The Linux Survival Guide (2026 Edition) Tired of dense Linux textbooks that read like academic lectures? 😩 Frustrated by 800-page guides that bury practical skills under mountains of theory? The Linux Survival Guide cuts through the noise to give you exactly what you need: fast, focused, real-world Linux knowledge you can actually use today. Why Linux Skills Matter in 2026 96.3% of top web servers run on Linux⚛️ 100% of supercomputers use Linux-based systems 90% of cloud workloads are Linux-powered 85% of smartphones run on Linux (Android) Whether you're starting your tech career or need practical Linux skills for work—this guide gets you there without the overwhelm. What Makes This Different Unlike traditional Linux books loaded with theory, this guide stays practical and beginner-friendly. Real scenarios → Recover files, fix permissions, troubleshoot as problems actually happen Ready-to-use resources → Print-friendly cheat sheets and copy-paste scripts Learning-friendly design → Short chapters, clear steps, reinforcement quizzes 📖 What You'll Learn Getting Started → Install Linux safely, choose the right distribution, understand how it works Command Line Mastery → Navigate files, write scripts, manage users and permissions Real-World Skills → Troubleshoot problems, set up networking, find open-source app alternatives Daily Productivity → Shortcuts, automation, and workflows that save time ⚡ Perfect For Beginners exploring Linux for the first time Students preparing for certifications or coursework IT professionals needing practical skills fast Anyone curious about open-source alternatives 🎯 From Linux Newbie to Confident User This isn't another dense textbook—it's your practical roadmap to real Linux skills. Every lesson builds knowledge you can apply immediately. No "
+ },
+ {
+  "asin": "B0FKMDT35T",
+  "title": "The Official Linux Mint 22 Handbook: Your Essential Companion (2025 Edition) (Mastering Li",
+  "bsr": 756383,
+  "rating": 4.5,
+  "price": 9.0,
+  "pub_date": "2025-07-31",
+  "pages": 223,
+  "publisher": null,
+  "cats": [
+   [
+    74,
+    "System Administration"
+   ],
+   [
+    97,
+    "Unix Computer Operating Systems"
+   ],
+   [
+    124,
+    "Unix Operating System"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 32,
+  "description": "Master Linux Mint 22 \"Wilma\" , the 2025 standard for a user-friendly, secure, and powerful desktop OS. Explore Cinnamon 6.4 , MATE , and XFCE desktops. Benefit from PipeWire audio , a faster Software Manager , enhanced Flatpak security , and Linux kernel 6.8 for cutting-edge hardware compatibility. Enjoy 5-year LTS support and unparalleled privacy. Written by experienced Linux professionals, this handbook offers reliable, practical advice honed from extensive real-world usage. Gain the confidence of a seasoned pro with proven techniques for every challenge. This is your complete, up-to-date guide to Linux Mint 22. From installation and migration to shell scripting automation , VirtualBox virtualization , and troubleshooting common issues (audio, graphics, network), we cover it all. Learn about LTS releases , managing system updates , and seamless major version upgrades . Become a confident Linux power user. What's Inside: Linux Mint 22 installation (Cinnamon, MATE, XFCE). Deep dives into Cinnamon, MATE, XFCE desktop environments. Command Line Interface (CLI) mastery and Bash scripting . Virtualization with VirtualBox for multi-OS testing. Troubleshooting common driver, display, sound (PipeWire), and Wi-Fi issues . Package management (APT, Flatpak, Software Manager). Security and privacy best practices . Community contributions and staying updated with LTS releases . Ideal for Windows/macOS switchers , new Linux users , and existing Mint users upgrading to version 22. Perfect for students, hobbyists, and IT pros seeking a stable, high-performance desktop. Stop wasting time! This 2025 Edition provides current, relevant solutions for Linux Mint 22, getting you productive faster. Future-proof your skills and confidently manage your system now. Transform your Linux experienc"
+ },
+ {
+  "asin": "B0GZ98ZMQ4",
+  "title": "Linux Mint Cinnamon Edition: The Beginner to Advanced User’s Handbook",
+  "bsr": 1123543,
+  "rating": 5.0,
+  "price": 2.99,
+  "pub_date": "2026-05-01",
+  "pages": 102,
+  "publisher": null,
+  "cats": [
+   [
+    147,
+    "Open Source Programming"
+   ],
+   [
+    168,
+    "Linux Programming"
+   ],
+   [
+    232,
+    "Linux"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Take full control of your computer—without confusion, frustration, or technical overwhelm. Linux Mint Cinnamon Edition : The Beginner to Advanced User’s Handbook is your complete, practical roadmap to mastering one of the most powerful and user-friendly operating systems available today. Built on open-source principles and known for its clean interface, stability, and flexibility, Linux Mint has become a top choice for both beginners and professionals worldwide . But most users never unlock its full potential. This book changes that. Instead of vague explanations or overly technical theory, this handbook walks you step by step—from your very first installation to advanced system control—with clarity, structure, and real-world application. 💻 What You’ll Learn Inside this book, you will gain the skills to: Install Linux Mint confidently on any compatible system Navigate the Cinnamon desktop with ease and precision Customize your system to match your workflow and preferences Install, manage, and update software safely Master the terminal without feeling overwhelmed Manage files, storage, and permissions like a pro Secure your system and protect your data Optimize performance for speed and reliability Troubleshoot common issues without panic Automate tasks and take full control of your environment  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstancecfAFhXt4yopDjkMVLTN62A')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);fi"
+ },
+ {
+  "asin": "B0DT7LRQW8",
+  "title": "Linux Mint 22.3 User Manual For Beginners and Pros : Step-by-step guide to perfect setup, ",
+  "bsr": 1288365,
+  "rating": 3.7,
+  "price": 7.99,
+  "pub_date": "2026-01-18",
+  "pages": 89,
+  "publisher": null,
+  "cats": [
+   [
+    77,
+    "Linux Programming"
+   ],
+   [
+    123,
+    "Linux & UNIX Administration"
+   ],
+   [
+    178,
+    "Unix Computer Operating Systems"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 21,
+  "description": "Linux Mint 22.3 User Guide: The Complete Step-by-Step Manual for Beginners and Pros Are you ready to dive into the world of Linux Mint 22.3? Whether you’re making the switch from another operating system or looking to enhance your Linux skills, this comprehensive user guide will walk you through every step of the way. With its sleek design, robust features, and powerful tools, Linux Mint is the perfect choice for those seeking an intuitive, stable, and customizable operating system. In this guide, you’ll find everything you need to get started with Linux Mint 22.3 and make the most of your system. From installation to advanced customizations , this book is packed with clear instructions, tips, and practical solutions designed for both beginners and experienced users . Here’s what you can expect from this easy-to-follow manual : Step-by-step instructions to help you install Linux Mint 22.3, set up your system, and personalize it to fit your needs. Practical advice on navigating the desktop environment , configuring system settings, and managing your applications, ensuring that you can work smarter, not harder. Detailed guidance on how to install software , use the terminal , and leverage Linux Mint’s powerful package management tools for easy installation and updates. Simple solutions to common issues with networking , sound , and display , ensuring that your system runs smoothly. Insights into customizing your system , including themes , wallpapers , panels , and more, to make your Linux Mint experience uniquely yours. Security tips , including firewall setup , encryption , and privacy controls to keep your system and data safe. Advanced techniques like managing drivers , external devices , and optimizing system health to help you maximize the potential of your machine."
+ },
+ {
+  "asin": "B0GXYV8QBQ",
+  "title": "Linux Mint 22.3 Handbook for Beginners: Master the Desktop, Command Line, and Everyday Tas",
+  "bsr": 903700,
+  "rating": 4.0,
+  "price": 5.0,
+  "pub_date": "2026-05-13",
+  "pages": 203,
+  "publisher": null,
+  "cats": [
+   [
+    104,
+    "Open Source Programming"
+   ],
+   [
+    185,
+    "Linux"
+   ],
+   [
+    523,
+    "Linux Operating System"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Linux Mint 22.3 Handbook for Beginners Linux Mint 22.3 is a fast, stable, and beginner-friendly operating system designed for users who want more control, better performance, and a cleaner desktop experience. Whether you are switching from Windows, reviving an older computer, or learning Linux for daily productivity, Linux Mint gives you a practical path into open-source computing without unnecessary complexity. With the Cinnamon desktop, Software Manager, Timeshift backups, Update Manager , and powerful terminal tools, Linux Mint 22.3 helps users build a reliable system for work, browsing, documents, media, file management, and everyday computing. Linux Mint 22.3 Handbook for Beginners is written as a clear, practical learning guide for real users, not as a technical manual filled with confusing theory. It covers installation planning, desktop navigation, file management, software updates, backups, command-line basics, Windows migration, troubleshooting, optimization, and long-term system stability. The book follows a step-by-step structure that helps beginners understand what to do, why it matters, and how to avoid common mistakes when using Linux Mint. In Summary This book teaches you how to install, configure, use, maintain, and troubleshoot Linux Mint 22.3 with confidence. You will learn how to choose the right edition, prepare your system, create bootable media, navigate the Cinnamon desktop, organize files, install software safely, manage updates, protect your system with Timeshift, and use essential terminal commands for everyday tasks. You will also learn how to transition from Windows to Linux Mint, find practical application alternatives, optimize performance, fix common issues, and build stable habits for long-term use. What’s Inside A beginner-friendly guid"
+ },
+ {
+  "asin": "B0CCK2B7ZY",
+  "title": "How to install Linux Mint 21: Short Guide for Beginners",
+  "bsr": 2241240,
+  "rating": 3.7,
+  "price": 0.99,
+  "pub_date": "2023-07-20",
+  "pages": 20,
+  "publisher": null,
+  "cats": [
+   [
+    247,
+    "30-Minute Computers & Technology Short Reads"
+   ],
+   [
+    626,
+    "Linux"
+   ],
+   [
+    1551,
+    "Linux Operating System"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 3,
+  "description": "How to install Linux Mint 21 Short Read for Beginners In this short read I show you how to install the Linux Operating System Linux Mint 21. With this guide it is easy to install this wonderful computer OS. Linux Mint is an open source software. You will enjoy it.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceDsG3g8x67yBPvnjMSvvyKQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15vh;margin-top:10vh;text-align:center}._tell-amazon-desktop_style_tell_amazon_no_email_alert__1t6PT{margin-bottom:60px}a[id^=tellAmazonDropdown],a[id^=tellAmazon_][id*=Dropdown]{white-space:normal!important} ._tell-amazon-desktop_style_hide_element__3ccqo,._tell-amazon-desktop_style_tell_amazon_component_preload__2jBs4{display:none}._tell-amazon-desktop_style_tell_amazon_thankyou_page__1PP1x{display:none;margin-bottom:60px;padding:30px 15px}._tell-amazon-desktop_style_tell_amazon_dropdown__3USiH{margin-top:10px}._tell-amazon-desktop_style_tell_amazon_dropdown_label__2ydKL{margin-bottom:5px}._tell-amazon-desktop_style_alert_type__34m2d{display:none}._tell-amazon-desktop_style_tell_amazon_freeform_text__DOb62{margin"
+ }
+]

@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-15T02:57:07Z",
+ "generated_at": "2026-12-15T03:12:17Z",
  "topics": 117,
- "cards": 249,
+ "cards": 253,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 108,
- "elapsed_seconds": 1608,
+ "requests": 166,
+ "elapsed_seconds": 2518,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 7,
-   "requests": 108,
-   "seconds": 1608
+   "words": 11,
+   "requests": 166,
+   "seconds": 2518
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "shopping-lists",
   "heart-health",
   "stress-protection",
-  "waking-up"
+  "waking-up",
+  "ai-pricing",
+  "linux-mint",
+  "nik-silver",
+  "asvab-study"
  ],
  "stopped": null,
  "card_index": {
@@ -88,6 +92,10 @@
    "keyword": "ai industry",
    "fetched_at": "2026-12-04"
   },
+  "ai-pricing": {
+   "keyword": "ai pricing",
+   "fetched_at": "2026-12-15"
+  },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
    "fetched_at": "2026-12-13"
@@ -119,6 +127,10 @@
   "asl-pocket": {
    "keyword": "asl pocket",
    "fetched_at": "2026-12-08"
+  },
+  "asvab-study": {
+   "keyword": "asvab study",
+   "fetched_at": "2026-12-15"
   },
   "ati-teas": {
    "keyword": "ati teas",
@@ -588,6 +600,10 @@
    "keyword": "less useful",
    "fetched_at": "2026-12-11"
   },
+  "linux-mint": {
+   "keyword": "linux mint",
+   "fetched_at": "2026-12-15"
+  },
   "lonely-planet": {
    "keyword": "lonely planet",
    "fetched_at": "2026-12-09"
@@ -659,6 +675,10 @@
   "nick-eagle": {
    "keyword": "nick eagle",
    "fetched_at": "2026-12-08"
+  },
+  "nik-silver": {
+   "keyword": "nik silver",
+   "fetched_at": "2026-12-15"
   },
   "north-america": {
    "keyword": "north america",
@@ -1060,6 +1080,8 @@
   "cards/ai-for-beginners/competitors.json": "62899ef2b3562219b812007055cb07a58f7e7baeda9264d28aa0332294492afe",
   "cards/ai-industry/card.md": "9d2a6ab8d8813009215cea6c376a0eef9de6ac8e7c78bcfb09a02cd3ef264d6f",
   "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
+  "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
+  "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
   "cards/ai-side-hustles/card.md": "8eed423393b40b6e65233974d5b3ca3fc953774ef87bfb738a82308638431fc4",
   "cards/ai-side-hustles/competitors.json": "6fefcefa126919ad5f0d51ada82c302ff3b935b9e6db1c5ba0fef01cceb15c5c",
   "cards/air-fryer/card.md": "8cb663b78fc1513b6088177d7dba448c218d96cea36750038a23a51a8a267e29",
@@ -1076,6 +1098,8 @@
   "cards/artificial-intelligence/competitors.json": "4da19e9289bd35c996236b2d4de7c244b07fa5dbf5f62c190addfc0b5c1c912c",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
   "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
+  "cards/asvab-study/card.md": "8cc6721373e3d73a79f916293834badd90cdd0c1328efd3a6f63b73c6eeaef78",
+  "cards/asvab-study/competitors.json": "371e9bca5b9f4e40b16bf2105e5caf8aecf3e3a4e8eccca9b9dfae460e18fd80",
   "cards/ati-teas/card.md": "967d20b1987e032191ef3b20491ad60c196bffae0ec9fa28141d74647c485335",
   "cards/ati-teas/competitors.json": "8fa5c6982ec9090f6a3e111ee8f6f78eaa00d075af7ebc5b6e5684bd398c9cd2",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
@@ -1310,6 +1334,8 @@
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
   "cards/less-useful/card.md": "0ada08f28f51ea4e219709282cb235bec4b1723898644a33ccbf4f5b6d80905d",
   "cards/less-useful/competitors.json": "d10a0aef8e0af98f02c9a9a80682f58b50be36dd1978b7d348a8d84c8608a5bf",
+  "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
+  "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
   "cards/lonely-planet/card.md": "39d373db896cf54d5e3e77c57a01b74e8928c7638512510cb2684251d93eab39",
   "cards/lonely-planet/competitors.json": "936ae90bc516e215bb8d8c131cc9e3f29acdec5af7c52b3df3ebad92b7e43009",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
@@ -1346,6 +1372,8 @@
   "cards/neurodivergent-adults/competitors.json": "a203e6791b2eae60b44e9b74ca046c59f86224565888228a07b89895a1d9b819",
   "cards/nick-eagle/card.md": "9835dce8caaa2ffe05b5600aca186a16d97cbc912c40baedc624d0c21fa244ab",
   "cards/nick-eagle/competitors.json": "cd744b35bd486d28e59e5fbc1133703dac990b21cf7f95832ab244a06ce77a6e",
+  "cards/nik-silver/card.md": "6164bdafddf5c391d2102b93b06b5ddea58bac72f7e7dd4d56c3891a02cb9791",
+  "cards/nik-silver/competitors.json": "a052d0c18dcd2a5bfe73373b1fb04307bf5c486b2faba9b323e3d443f52582d8",
   "cards/north-america/card.md": "bd25b7384b73af1fc58dbc170511653f2155d100f2a7722c076e7493e7774dae",
   "cards/north-america/competitors.json": "414e69436cf3285d493e8ed0f70567afac2512c75495413007f70bf0a52c8321",
   "cards/nursing-mnemonic/card.md": "06076632af005b4a2abe20380382a5b904be9177e45624bfea445f90fa238621",
@@ -1536,195 +1564,171 @@
  },
  "queue": [
   {
-   "slug": "ai-pricing",
-   "keyword": "ai pricing",
+   "slug": "work-faster",
+   "keyword": "work faster",
    "position": 1,
    "eta_date": "2026-12-15"
   },
   {
-   "slug": "linux-mint",
-   "keyword": "linux mint",
-   "position": 2,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "nik-silver",
-   "keyword": "nik silver",
-   "position": 3,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "asvab-study",
-   "keyword": "asvab study",
-   "position": 4,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "work-faster",
-   "keyword": "work faster",
-   "position": 5,
-   "eta_date": "2026-12-16"
-  },
-  {
    "slug": "marine-solar",
    "keyword": "marine solar",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "hawaii-island",
    "keyword": "hawaii island",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "falling-asleep",
    "keyword": "falling asleep",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "off-grid-solar",
    "keyword": "off-grid solar",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "technician-study",
    "keyword": "technician study",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "instant-decisions",
    "keyword": "instant decisions",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "iphone-photography",
    "keyword": "iphone photography",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "physical-therapist",
    "keyword": "physical therapist",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 16,
-   "eta_date": "2026-12-17"
+   "position": 12,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "healing-trauma",
    "keyword": "healing trauma",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 27,
-   "eta_date": "2026-12-18"
+   "position": 23,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 29,
+   "position": 25,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 30,
+   "position": 26,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 31,
+   "position": 27,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-15",
-  "used": 153,
+  "used": 211,
   "limit": 240
  }
 }
