@@ -1,31 +1,35 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-15T02:08:20Z",
+ "generated_at": "2026-12-15T02:42:10Z",
  "topics": 117,
- "cards": 242,
+ "cards": 245,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 482,
+ "requests": 51,
+ "elapsed_seconds": 711,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 18,
-   "requests": 123,
-   "seconds": 2464
+   "words": 3,
+   "requests": 51,
+   "seconds": 711
   },
   "seeds": {
    "seeds": 34
   }
  },
- "new_cards": [],
+ "new_cards": [
+  "solar-power",
+  "move-forward",
+  "family-meals"
+ ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
@@ -328,6 +332,10 @@
    "keyword": "excel",
    "fetched_at": "2026-12-14"
   },
+  "family-meals": {
+   "keyword": "family meals",
+   "fetched_at": "2026-12-15"
+  },
   "fandom-playbook": {
    "keyword": "fandom playbook",
    "fetched_at": "2026-12-02"
@@ -624,6 +632,10 @@
    "keyword": "mindset shifts",
    "fetched_at": "2026-12-10"
   },
+  "move-forward": {
+   "keyword": "move forward",
+   "fetched_at": "2026-12-15"
+  },
   "multiplier-mindset": {
    "keyword": "multiplier mindset",
    "fetched_at": "2026-11-09"
@@ -863,6 +875,10 @@
   "smarter-decisions": {
    "keyword": "smarter decisions",
    "fetched_at": "2026-10-22"
+  },
+  "solar-power": {
+   "keyword": "solar power",
+   "fetched_at": "2026-12-15"
   },
   "sourdough": {
    "keyword": "sourdough",
@@ -1148,6 +1164,8 @@
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "24b17a48b02d89fa59ff737ce5aa6bb7d168fc360313839b8be9516ca75389b6",
   "cards/excel/competitors.json": "50693250170295d5d430540ec313ed263dddc1d5c2e69e8b9d37c483950ab76b",
+  "cards/family-meals/card.md": "32c98797336c95191b10c0640a610ff4d1913f64f4eaec8e3d8d04329bc69cf7",
+  "cards/family-meals/competitors.json": "5449a0dc3278718e60075d1eae04b497c6ebc4ce1c3ce38b827f4c1f6e9b456e",
   "cards/fandom-playbook/card.md": "ac757586c692d21651eebba57aba33170dbb9ce099b6629e1c2acf55c6048c1f",
   "cards/fandom-playbook/competitors.json": "16bf4e50dbc460f5d27fce6cf76e457ae7c39501d7601a96ac77ff99d95e36d3",
   "cards/far-aim/card.md": "d351cbc1f515dbbe422199c773158b9f6ae7af9b37f1a94db0376df7317db311",
@@ -1296,6 +1314,8 @@
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
   "cards/mindset-shifts/card.md": "b2771d0cbd1dd7483a51cedb6196efb417f7f15200735acd2df06a5bdd4bd936",
   "cards/mindset-shifts/competitors.json": "9f66b0ed180fcfc68dac00ad779e9eb8fc4ec889603b93e5594ce32f34780c94",
+  "cards/move-forward/card.md": "d999b1c9031035bba08d3138e3c4a95b519cf2e4dbc5ea6081dca401cc8bc6b3",
+  "cards/move-forward/competitors.json": "9d652cf392a8b3e802628afd85048dae13d6994ad4a6cc8dcad5c224d4356f24",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
   "cards/multiplier-mindset/competitors.json": "7411f6c8445ef93ebd00b22cfdb7d3248dda45ef978517a8e16c8ad546d1d77b",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
@@ -1416,6 +1436,8 @@
   "cards/smart-decisions/competitors.json": "15cb428ee58fc287829ef28bcec81ec0ff782e8fe4e873f4a2ab0e034cf72035",
   "cards/smarter-decisions/card.md": "9fcb54a8cf48d5929d6ce7cf926317a697da3b252768bff503fce29f7f46fa27",
   "cards/smarter-decisions/competitors.json": "9a298ed3a0379b56ef43bac95129130eb8dc38154712570adc009241ccab9678",
+  "cards/solar-power/card.md": "e9835c496640f3a1e87b050c4452563c8dd51eb049c478dae266d59b78ac025b",
+  "cards/solar-power/competitors.json": "a66cc15a0ac5f6d76f8ce8a1cebc946ae46a170117b8979c7f67693f480b626e",
   "cards/sourdough/card.md": "fd78416a71e2408efd35d659a78841c1aeab7aa6734362111fc726aecc95babe",
   "cards/sourdough/competitors.json": "8cf3f60f2c4e8c5cf75796589fbdf8a894fe590593a800c31959fd9b7e019ed9",
   "cards/speak-up/card.md": "6b23cfdc5423b7b7e0e0df194e890703e4a97ced67ebeda82d299a11a2b79aa0",
@@ -1486,237 +1508,219 @@
  },
  "queue": [
   {
-   "slug": "solar-power",
-   "keyword": "solar power",
-   "position": 1,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "move-forward",
-   "keyword": "move forward",
-   "position": 2,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "family-meals",
-   "keyword": "family meals",
-   "position": 3,
-   "eta_date": "2026-12-15"
-  },
-  {
    "slug": "shopping-lists",
    "keyword": "shopping lists",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "heart-health",
    "keyword": "heart health",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "stress-protection",
    "keyword": "stress protection",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "waking-up",
    "keyword": "waking up",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "ai-pricing",
    "keyword": "ai pricing",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "linux-mint",
    "keyword": "linux mint",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "nik-silver",
    "keyword": "nik silver",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "work-faster",
    "keyword": "work faster",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "marine-solar",
    "keyword": "marine solar",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "hawaii-island",
    "keyword": "hawaii island",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "falling-asleep",
    "keyword": "falling asleep",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "off-grid-solar",
    "keyword": "off-grid solar",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "technician-study",
    "keyword": "technician study",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "instant-decisions",
    "keyword": "instant decisions",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "iphone-photography",
    "keyword": "iphone photography",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "physical-therapist",
    "keyword": "physical therapist",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "healing-trauma",
    "keyword": "healing trauma",
-   "position": 24,
+   "position": 21,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 25,
+   "position": 22,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 26,
+   "position": 23,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 27,
+   "position": 24,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 28,
+   "position": 25,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 29,
+   "position": 26,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 30,
+   "position": 27,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 31,
+   "position": 28,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 32,
+   "position": 29,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 33,
+   "position": 30,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 34,
+   "position": 31,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 35,
+   "position": 32,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 36,
+   "position": 33,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 37,
+   "position": 34,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 38,
+   "position": 35,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-15",
-  "used": 45,
+  "used": 96,
   "limit": 240
  }
 }
