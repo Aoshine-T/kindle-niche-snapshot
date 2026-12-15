@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-15T02:42:10Z",
+ "generated_at": "2026-12-15T02:57:07Z",
  "topics": 117,
- "cards": 245,
+ "cards": 249,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 51,
- "elapsed_seconds": 711,
+ "requests": 108,
+ "elapsed_seconds": 1608,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 3,
-   "requests": 51,
-   "seconds": 711
+   "words": 7,
+   "requests": 108,
+   "seconds": 1608
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "solar-power",
   "move-forward",
-  "family-meals"
+  "family-meals",
+  "shopping-lists",
+  "heart-health",
+  "stress-protection",
+  "waking-up"
  ],
  "stopped": null,
  "card_index": {
@@ -440,6 +444,10 @@
    "keyword": "health recoded",
    "fetched_at": "2026-12-02"
   },
+  "heart-health": {
+   "keyword": "heart health",
+   "fetched_at": "2026-12-15"
+  },
   "hidden-switches": {
    "keyword": "hidden switches",
    "fetched_at": "2026-12-09"
@@ -828,6 +836,10 @@
    "keyword": "self publishing",
    "fetched_at": "2026-12-14"
   },
+  "shopping-lists": {
+   "keyword": "shopping lists",
+   "fetched_at": "2026-12-15"
+  },
   "show-up": {
    "keyword": "show up",
    "fetched_at": "2026-12-09"
@@ -908,6 +920,10 @@
    "keyword": "stress less",
    "fetched_at": "2026-12-13"
   },
+  "stress-protection": {
+   "keyword": "stress protection",
+   "fetched_at": "2026-12-15"
+  },
   "survival-project": {
    "keyword": "survival project",
    "fetched_at": "2026-11-15"
@@ -967,6 +983,10 @@
   "vocabulary-builder": {
    "keyword": "vocabulary builder",
    "fetched_at": "2026-10-28"
+  },
+  "waking-up": {
+   "keyword": "waking up",
+   "fetched_at": "2026-12-15"
   },
   "walt-disney": {
    "keyword": "walt disney",
@@ -1218,6 +1238,8 @@
   "cards/happy-place/competitors.json": "46ceafd696e6b994db73d1ade85232db3c31d0e77cb56cd717ac25a37b2cf749",
   "cards/health-recoded/card.md": "347d5c36911eb7a6b90f4ca7e20ef7125be47af257267844c549a9cfffc4cbbb",
   "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
+  "cards/heart-health/card.md": "4ed93bce2121a615ac40a5280534a8addaa6b4dfc3bdc1326a0a43bece3b0792",
+  "cards/heart-health/competitors.json": "894ec8e3ed54fb1e0ff8b8fc1e5a8f2fbe5b47a7e8382d0ec7f805b4b6dfda1c",
   "cards/hidden-switches/card.md": "0e07fd7ff77c8391542be0461c0b3614ad8a7a1d990756983919405d9dcac211",
   "cards/hidden-switches/competitors.json": "c9b3a8e6121980308b2742a67ff098e5c66dcee244cd6bea295e799b34897030",
   "cards/hidden-tuition/card.md": "2a16fe859d276890d5f40479d33de6701753b327fd84cf2089d7db7dcc2a1b9e",
@@ -1412,6 +1434,8 @@
   "cards/self-help-author/competitors.json": "799159494083f401e87279b9cda17f7bce4a80e5e57e39ef0637fef9ffc92d4c",
   "cards/self-publishing/card.md": "4fce4436478aca1cab24c9c85d4adb2d5aabfae25cfe987e0ce07fb188686076",
   "cards/self-publishing/competitors.json": "7e32ce975b449da490913b19bb7768faec2d7e7951fdb1cfd873a3cd3e7095cf",
+  "cards/shopping-lists/card.md": "1a650e3e49a59bafd3291d3d1835d04e9fb195cfe6c494cc576109af4850a751",
+  "cards/shopping-lists/competitors.json": "18d5fe01b8dc6c146973ed741a24080eda551ad35ecf592461674af35d588cc0",
   "cards/show-up/card.md": "e3fa6a5b260694d136420fe9caa460b84a085444de50302f9e8ddd1065a79942",
   "cards/show-up/competitors.json": "f3620898562da23256112e0ad3a86ddfa5b11bfea8b7abef0275b25845181eab",
   "cards/side-hustles/card.md": "75debe2798a999e4058e8c2bc509c3ef83cab3d73b31ed92a8b2be62487085c4",
@@ -1452,6 +1476,8 @@
   "cards/strength-training-over-50/competitors.json": "ea08cc7151046e379edb5f4f7d9c90a2d66a363b05007a68f54f55906fd2869c",
   "cards/stress-less/card.md": "b3500ddd0009f822c532cc62aeeea8aefcffc49163af91f888b857a357827529",
   "cards/stress-less/competitors.json": "a580b6415198228333f03b1120c92434a7dabe89848632bc8ee54a6b2c7a8c9e",
+  "cards/stress-protection/card.md": "18d3b80858cf8b095842be5e88b246a4a4629610c31cf8167687dbfbf17d2458",
+  "cards/stress-protection/competitors.json": "383c615d4f260c470b8276d845086f1d1a0ecd76d5166a5019154b00bb57461c",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
   "cards/survival-project/competitors.json": "6fc4a19c7b5d49cd22bfe42bd53e493a8e0a72da0125fd45f4774ed2884eba06",
   "cards/survival-projects/card.md": "659515d79065bba0621016679bb421d7e12302385481cf6f405f70666e3fecc1",
@@ -1482,6 +1508,8 @@
   "cards/vegetable-gardening/competitors.json": "ed867c097194a56ee183a6272d229347fc7d364c2b9274488dbe4c5644aa7607",
   "cards/vocabulary-builder/card.md": "85ece951cfa6ac811dd0aa6d0c067b77a0203f611bc64933a6095f25bd7d8115",
   "cards/vocabulary-builder/competitors.json": "86811ac4de945f25b057cceb8f21ccc12a83d6126dc72f646b4e75adbb5aefcb",
+  "cards/waking-up/card.md": "5d71803c9005ae2521554e887575cb7ba447c10054ac074735d0abc1a6597ca5",
+  "cards/waking-up/competitors.json": "9773fb767c1e64aa373932e0f3405b83361d01dc5d028886f39ae652e5e095b6",
   "cards/walt-disney/card.md": "170705276d6ddde822cec8910998e741ef73292f21369bac2b2dffd3f754719d",
   "cards/walt-disney/competitors.json": "c705d308f3bff26bd9486b2fdbdff762d90d31c1c8a1dd7de4a3404334f2de24",
   "cards/water-freedom/card.md": "ef7d1c629c1926209b343ef91eafca5cdfe857c28797d4ec985d45982114a77f",
@@ -1508,219 +1536,195 @@
  },
  "queue": [
   {
-   "slug": "shopping-lists",
-   "keyword": "shopping lists",
-   "position": 1,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "heart-health",
-   "keyword": "heart health",
-   "position": 2,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "stress-protection",
-   "keyword": "stress protection",
-   "position": 3,
-   "eta_date": "2026-12-15"
-  },
-  {
-   "slug": "waking-up",
-   "keyword": "waking up",
-   "position": 4,
-   "eta_date": "2026-12-15"
-  },
-  {
    "slug": "ai-pricing",
    "keyword": "ai pricing",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "linux-mint",
    "keyword": "linux mint",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-15"
   },
   {
    "slug": "nik-silver",
    "keyword": "nik silver",
-   "position": 7,
-   "eta_date": "2026-12-16"
+   "position": 3,
+   "eta_date": "2026-12-15"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 8,
-   "eta_date": "2026-12-16"
+   "position": 4,
+   "eta_date": "2026-12-15"
   },
   {
    "slug": "work-faster",
    "keyword": "work faster",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "marine-solar",
    "keyword": "marine solar",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "hawaii-island",
    "keyword": "hawaii island",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "falling-asleep",
    "keyword": "falling asleep",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "off-grid-solar",
    "keyword": "off-grid solar",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "technician-study",
    "keyword": "technician study",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "instant-decisions",
    "keyword": "instant decisions",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "iphone-photography",
    "keyword": "iphone photography",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "physical-therapist",
    "keyword": "physical therapist",
-   "position": 18,
-   "eta_date": "2026-12-17"
+   "position": 14,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 19,
-   "eta_date": "2026-12-17"
+   "position": 15,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "healing-trauma",
    "keyword": "healing trauma",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 29,
-   "eta_date": "2026-12-18"
+   "position": 25,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 30,
-   "eta_date": "2026-12-18"
+   "position": 26,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 31,
+   "position": 27,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 32,
+   "position": 28,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 33,
+   "position": 29,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 34,
+   "position": 30,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 35,
+   "position": 31,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-15",
-  "used": 96,
+  "used": 153,
   "limit": 240
  }
 }
