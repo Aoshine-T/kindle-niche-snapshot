@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-16T02:58:39Z",
+ "generated_at": "2026-12-16T03:13:34Z",
  "topics": 117,
- "cards": 262,
+ "cards": 266,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 111,
- "elapsed_seconds": 1716,
+ "requests": 168,
+ "elapsed_seconds": 2611,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 8,
-   "requests": 111,
-   "seconds": 1716
+   "words": 12,
+   "requests": 168,
+   "seconds": 2611
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "technician-study",
   "instant-decisions",
   "small-batch-meals",
-  "iphone-photography"
+  "iphone-photography",
+  "physical-therapist",
+  "from-scratch-recipes",
+  "budget-friendly-make-ahead",
+  "healing-trauma"
  ],
  "stopped": null,
  "card_index": {
@@ -176,6 +180,10 @@
   "bucket-retirement": {
    "keyword": "bucket retirement",
    "fetched_at": "2026-11-15"
+  },
+  "budget-friendly-make-ahead": {
+   "keyword": "budget-friendly make-ahead",
+   "fetched_at": "2026-12-16"
   },
   "budget-friendly-recipes": {
    "keyword": "budget-friendly recipes",
@@ -389,6 +397,10 @@
    "keyword": "foolproof recipes",
    "fetched_at": "2026-10-25"
   },
+  "from-scratch-recipes": {
+   "keyword": "from-scratch recipes",
+   "fetched_at": "2026-12-16"
+  },
   "full-length-practice": {
    "keyword": "full-length practice",
    "fetched_at": "2026-11-03"
@@ -455,6 +467,10 @@
   },
   "hawaii-island": {
    "keyword": "hawaii island",
+   "fetched_at": "2026-12-16"
+  },
+  "healing-trauma": {
+   "keyword": "healing trauma",
    "fetched_at": "2026-12-16"
   },
   "health-recoded": {
@@ -752,6 +768,10 @@
   "peak-performance": {
    "keyword": "peak performance",
    "fetched_at": "2026-10-23"
+  },
+  "physical-therapist": {
+   "keyword": "physical therapist",
+   "fetched_at": "2026-12-16"
   },
   "potty-training": {
    "keyword": "potty training",
@@ -1157,6 +1177,8 @@
   "cards/brain-storytelling/competitors.json": "ea281b6aa123c757f2ac2906566a261d1bc17e265c681d3c73bb980240c767e3",
   "cards/bucket-retirement/card.md": "b0000ecf9259595ba52cc83b248c7fb0246b76b84af8d254a109683b0bc430e4",
   "cards/bucket-retirement/competitors.json": "d09b2645792112115fcc50787a513f8e28a14ba5c84f32a6b57c459436a55ace",
+  "cards/budget-friendly-make-ahead/card.md": "447d1eeb3a20d082e115c833c09764ead9b148b97bb45a787cdcdb7d07f0a450",
+  "cards/budget-friendly-make-ahead/competitors.json": "5f6c48daad2958c82157560ff8a5338b36706335277f6c14d840639e4e6553b9",
   "cards/budget-friendly-recipes/card.md": "f6ccc6f8fe362736e40917d14d8f4f48699906d57bfca1a837f8b2c6e2f70d96",
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
   "cards/budgeting/card.md": "a323c1fe4b0db8ed889ad091bedb2d66270835e0afe8570f4731dee3765e284c",
@@ -1263,6 +1285,8 @@
   "cards/food-preservation/competitors.json": "c620103f8978ef75f5c3a93ac0f3b38df157d6de0feeae7ec9d7b16a0e6254c3",
   "cards/foolproof-recipes/card.md": "7199a29c06a72368c6193fd2cd8ffad85bb7cc0dbc65d9115aedd6344fa6015d",
   "cards/foolproof-recipes/competitors.json": "dcbd662523f473a9376ec1d29a4d17ae1789c88ca6bddb65fedd031eff272794",
+  "cards/from-scratch-recipes/card.md": "209dc2d55280129d3a09982fd091e77c6e9e849ea693c6e78bdda4252d4bde33",
+  "cards/from-scratch-recipes/competitors.json": "a7ba80746213a1cad2131dc1b7f3ac77b9015a74e3d623542067415f1d40a3b5",
   "cards/full-length-practice/card.md": "1ee63a95fa3328c0f9649cbc1df01bd6b47d021ac9e1ac1be4414f20650872bb",
   "cards/full-length-practice/competitors.json": "338bf658467b0b07645259f2a1e41a46dc6353e1536e19211ec864ccedc40f17",
   "cards/gaap-explained/card.md": "66a3553da0df80ed106a893a6132fea4655d279edaf8d7ab4d33eae3b9d4a57c",
@@ -1297,6 +1321,8 @@
   "cards/happy-place/competitors.json": "46ceafd696e6b994db73d1ade85232db3c31d0e77cb56cd717ac25a37b2cf749",
   "cards/hawaii-island/card.md": "ad37e50dbb47d99b26d5529564fef8b2ceef2de7547959af51f3981178d02042",
   "cards/hawaii-island/competitors.json": "4dfcccdd82f23e932d4f740cfe1d96e492f25ea06d4e788d55f6022635f2e114",
+  "cards/healing-trauma/card.md": "27090e34df37fa92eb17a6a980743f46086d250a8c0f630ff5c4f3c67f6b257b",
+  "cards/healing-trauma/competitors.json": "00a4ecf316f2ac7f58f20bc6561418d79fb0af1e4b0346cd6dcaa09afa87248e",
   "cards/health-recoded/card.md": "347d5c36911eb7a6b90f4ca7e20ef7125be47af257267844c549a9cfffc4cbbb",
   "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
   "cards/heart-health/card.md": "4ed93bce2121a615ac40a5280534a8addaa6b4dfc3bdc1326a0a43bece3b0792",
@@ -1445,6 +1471,8 @@
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
   "cards/peak-performance/competitors.json": "5b3ffd3eed0e216138a061e49e3eefdefe6299c582493e0233a34f10299e47b8",
+  "cards/physical-therapist/card.md": "3f98e0393e3e668be5a62ba312c62a1a5708b6a208b0d1155f1a81a264abffd6",
+  "cards/physical-therapist/competitors.json": "670f6e89ca74c0506da5ac3b5c3670b285950348aab4bba66337c92d36c08f8d",
   "cards/potty-training/card.md": "1ef1de9d4619ca03bb53568e26cecb501427e4486c44a951af73a3ab2da78a78",
   "cards/potty-training/competitors.json": "779f3179ab1880e816cbfcc8fe3055344648b7f5d6c96c30848287930a3e13fa",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
@@ -1615,153 +1643,129 @@
  },
  "queue": [
   {
-   "slug": "physical-therapist",
-   "keyword": "physical therapist",
-   "position": 1,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "from-scratch-recipes",
-   "keyword": "from-scratch recipes",
-   "position": 2,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "budget-friendly-make-ahead",
-   "keyword": "budget-friendly make-ahead",
-   "position": 3,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "healing-trauma",
-   "keyword": "healing trauma",
-   "position": 4,
-   "eta_date": "2026-12-16"
-  },
-  {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 7,
-   "eta_date": "2026-12-17"
+   "position": 3,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 18,
-   "eta_date": "2026-12-18"
+   "position": 14,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-16",
-  "used": 111,
+  "used": 168,
   "limit": 240
  }
 }
