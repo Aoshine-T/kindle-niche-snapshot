@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-16T03:13:34Z",
+ "generated_at": "2026-12-16T03:28:45Z",
  "topics": 117,
- "cards": 266,
+ "cards": 268,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 168,
- "elapsed_seconds": 2611,
+ "requests": 227,
+ "elapsed_seconds": 3522,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 12,
-   "requests": 168,
-   "seconds": 2611
+   "words": 16,
+   "requests": 227,
+   "seconds": 3522
   },
   "seeds": {
    "seeds": 34
@@ -37,9 +37,16 @@
   "physical-therapist",
   "from-scratch-recipes",
   "budget-friendly-make-ahead",
-  "healing-trauma"
+  "healing-trauma",
+  "warren-buffett",
+  "setting-boundaries",
+  "guided-copywork",
+  "claude-ai"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "practice tests"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -235,7 +242,7 @@
   },
   "claude-ai": {
    "keyword": "claude ai",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-16"
   },
   "clear-explanations": {
    "keyword": "clear explanations",
@@ -447,7 +454,7 @@
   },
   "guided-copywork": {
    "keyword": "guided copywork",
-   "fetched_at": "2026-12-08"
+   "fetched_at": "2026-12-16"
   },
   "guided-devotional": {
    "keyword": "guided devotional",
@@ -897,6 +904,10 @@
    "keyword": "self publishing",
    "fetched_at": "2026-12-14"
   },
+  "setting-boundaries": {
+   "keyword": "setting boundaries",
+   "fetched_at": "2026-12-16"
+  },
   "shopping-lists": {
    "keyword": "shopping lists",
    "fetched_at": "2026-12-15"
@@ -1061,6 +1072,10 @@
    "keyword": "walt disney",
    "fetched_at": "2026-10-22"
   },
+  "warren-buffett": {
+   "keyword": "warren buffett",
+   "fetched_at": "2026-12-16"
+  },
   "water-freedom": {
    "keyword": "water freedom",
    "fetched_at": "2026-11-25"
@@ -1203,8 +1218,8 @@
   "cards/civilian-field/competitors.json": "db933d73f5d15d2cbd6d8818b466638cb0c21222472690effd40e627855a508b",
   "cards/class-act/card.md": "1fdbf4ce30db28d34cd143d325d47db45dba23de3482a030db2acea90908d0a4",
   "cards/class-act/competitors.json": "76f1bddce56f51645d3ea268a2659f0d00a249765f5e3f1d85a52c8884c9fb6c",
-  "cards/claude-ai/card.md": "11821655d850db2b199b0f99c0b256a3b05485b9fe95698ea031393fe2513e8c",
-  "cards/claude-ai/competitors.json": "2d724aa9da7a7a4ac38c085449fc51a0a8203c135fc7695fb89a62c882bb07b0",
+  "cards/claude-ai/card.md": "6ed2138a69ea8b251efabd307f02c095d014c1c72e3b3898ffc665b8e007eac0",
+  "cards/claude-ai/competitors.json": "29e4b3e952330b94b5500a3ca496839b8390a4e46d0faf04da9de3f4951f667e",
   "cards/clear-explanations/card.md": "50b8d29d5530854a47c21f5a21327382ddc196317c0c09194bd9425507349d52",
   "cards/clear-explanations/competitors.json": "d4ab2697389c64d469d93248fad72a4d7754a65adff20c036f83bc47366344e1",
   "cards/coach-resistance/card.md": "6a7cd7fafd65fd8c6ebcbf46ce0a60496bb4648e402a0caf193bb502050a85a2",
@@ -1309,8 +1324,8 @@
   "cards/grok-bot/competitors.json": "0113aa4971b21aff28305d2867c080364078f90815856c2d65aa5ad0fadb1b9d",
   "cards/gta-vi/card.md": "669784e8a84460108aab935f0d9d9386a713d06dcc091fa076817a4fd2c27fe7",
   "cards/gta-vi/competitors.json": "b929486807ec9f41134d5fb10f0b6aac306175015b9e4f87e7ee6a0035b51bd9",
-  "cards/guided-copywork/card.md": "5adf0941d21bec45bf3f3a0043241d7c5e5d1fc25157e233a390547bca499a9f",
-  "cards/guided-copywork/competitors.json": "b02d8facf01f7db0afe3d6319ca0e98651d27553c99da6c1ae6a308d65386841",
+  "cards/guided-copywork/card.md": "8bc2120a13742342cfb65a1e7141fb6786302da5ed56238cbe2a15fc2daab21a",
+  "cards/guided-copywork/competitors.json": "c7926774026669c9b6bbaf3e83eef0ebd524c53eb1c9ea08949d19daa9cd3ecd",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
   "cards/ham-radio/card.md": "587ceadb19ddfb370936ff9869fbff0c98f518f3464179667ad6f3a50f405aac",
@@ -1535,6 +1550,8 @@
   "cards/self-help-author/competitors.json": "799159494083f401e87279b9cda17f7bce4a80e5e57e39ef0637fef9ffc92d4c",
   "cards/self-publishing/card.md": "4fce4436478aca1cab24c9c85d4adb2d5aabfae25cfe987e0ce07fb188686076",
   "cards/self-publishing/competitors.json": "7e32ce975b449da490913b19bb7768faec2d7e7951fdb1cfd873a3cd3e7095cf",
+  "cards/setting-boundaries/card.md": "4d528fe2eed68ce5d611a59ac1a160da05b1ecf8dd2d1b14f00c123edd680dcc",
+  "cards/setting-boundaries/competitors.json": "fd723af42e535e14dd371409fdfc92ca789bffebba4fb748b071ca518b1f2bad",
   "cards/shopping-lists/card.md": "1a650e3e49a59bafd3291d3d1835d04e9fb195cfe6c494cc576109af4850a751",
   "cards/shopping-lists/competitors.json": "18d5fe01b8dc6c146973ed741a24080eda551ad35ecf592461674af35d588cc0",
   "cards/show-up/card.md": "e3fa6a5b260694d136420fe9caa460b84a085444de50302f9e8ddd1065a79942",
@@ -1617,6 +1634,8 @@
   "cards/waking-up/competitors.json": "9773fb767c1e64aa373932e0f3405b83361d01dc5d028886f39ae652e5e095b6",
   "cards/walt-disney/card.md": "170705276d6ddde822cec8910998e741ef73292f21369bac2b2dffd3f754719d",
   "cards/walt-disney/competitors.json": "c705d308f3bff26bd9486b2fdbdff762d90d31c1c8a1dd7de4a3404334f2de24",
+  "cards/warren-buffett/card.md": "a246e612abe01e90a498dddad5f6f6e1d7e98cd79b71df7e8da95cf802ab3792",
+  "cards/warren-buffett/competitors.json": "489795d4ce1baa29ae9c89db860ea0ada08d470a2ec8459bd75c46544e85fb57",
   "cards/water-freedom/card.md": "ef7d1c629c1926209b343ef91eafca5cdfe857c28797d4ec985d45982114a77f",
   "cards/water-freedom/competitors.json": "a76c069741867e28956890c17c2ece2ad000db20da6cae7a207b83e9e96f8495",
   "cards/water-independence/card.md": "08c090eebfa8786ade41603844b69f37d15bd73ab2d41ff1db5cec02ffeea17b",
@@ -1643,129 +1662,105 @@
  },
  "queue": [
   {
-   "slug": "warren-buffett",
-   "keyword": "warren buffett",
-   "position": 1,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "setting-boundaries",
-   "keyword": "setting boundaries",
-   "position": 2,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "guided-copywork",
-   "keyword": "guided copywork",
-   "position": 3,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "claude-ai",
-   "keyword": "claude ai",
-   "position": 4,
-   "eta_date": "2026-12-17"
-  },
-  {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 15,
-   "eta_date": "2026-12-18"
+   "position": 11,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-16",
-  "used": 168,
+  "used": 227,
   "limit": 240
  }
 }
