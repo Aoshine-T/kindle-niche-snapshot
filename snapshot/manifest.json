@@ -1,48 +1,37 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-15T03:16:16Z",
+ "generated_at": "2026-12-16T02:43:30Z",
  "topics": 117,
- "cards": 254,
+ "cards": 258,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 182,
- "elapsed_seconds": 2757,
+ "requests": 54,
+ "elapsed_seconds": 807,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 12,
-   "requests": 182,
-   "seconds": 2757
+   "words": 4,
+   "requests": 54,
+   "seconds": 807
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "solar-power",
-  "move-forward",
-  "family-meals",
-  "shopping-lists",
-  "heart-health",
-  "stress-protection",
-  "waking-up",
-  "ai-pricing",
-  "linux-mint",
-  "nik-silver",
-  "asvab-study",
-  "work-faster"
+  "marine-solar",
+  "hawaii-island",
+  "falling-asleep",
+  "off-grid-solar"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "marine solar"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -352,6 +341,10 @@
    "keyword": "excel",
    "fetched_at": "2026-12-14"
   },
+  "falling-asleep": {
+   "keyword": "falling asleep",
+   "fetched_at": "2026-12-16"
+  },
   "family-meals": {
    "keyword": "family meals",
    "fetched_at": "2026-12-15"
@@ -455,6 +448,10 @@
   "happy-place": {
    "keyword": "happy place",
    "fetched_at": "2026-10-26"
+  },
+  "hawaii-island": {
+   "keyword": "hawaii island",
+   "fetched_at": "2026-12-16"
   },
   "health-recoded": {
    "keyword": "health recoded",
@@ -632,6 +629,10 @@
    "keyword": "make-ahead dry",
    "fetched_at": "2026-11-11"
   },
+  "marine-solar": {
+   "keyword": "marine solar",
+   "fetched_at": "2026-12-16"
+  },
   "mature-bass": {
    "keyword": "mature bass",
    "fetched_at": "2026-10-26"
@@ -703,6 +704,10 @@
   "off-grid-meshtastic": {
    "keyword": "off-grid meshtastic",
    "fetched_at": "2026-11-26"
+  },
+  "off-grid-solar": {
+   "keyword": "off-grid solar",
+   "fetched_at": "2026-12-16"
   },
   "off-grid-survival": {
    "keyword": "off-grid survival",
@@ -1216,6 +1221,8 @@
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "24b17a48b02d89fa59ff737ce5aa6bb7d168fc360313839b8be9516ca75389b6",
   "cards/excel/competitors.json": "50693250170295d5d430540ec313ed263dddc1d5c2e69e8b9d37c483950ab76b",
+  "cards/falling-asleep/card.md": "0445ae36819ec96ec30f5898691d8801dcba8f46ec4cf478ed8327d864a1a589",
+  "cards/falling-asleep/competitors.json": "4478ae40a5bb5b8c3263848715ad8e1d1c6714e4a9be5da06b22c6558687c199",
   "cards/family-meals/card.md": "32c98797336c95191b10c0640a610ff4d1913f64f4eaec8e3d8d04329bc69cf7",
   "cards/family-meals/competitors.json": "5449a0dc3278718e60075d1eae04b497c6ebc4ce1c3ce38b827f4c1f6e9b456e",
   "cards/fandom-playbook/card.md": "ac757586c692d21651eebba57aba33170dbb9ce099b6629e1c2acf55c6048c1f",
@@ -1268,6 +1275,8 @@
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
   "cards/happy-place/competitors.json": "46ceafd696e6b994db73d1ade85232db3c31d0e77cb56cd717ac25a37b2cf749",
+  "cards/hawaii-island/card.md": "ad37e50dbb47d99b26d5529564fef8b2ceef2de7547959af51f3981178d02042",
+  "cards/hawaii-island/competitors.json": "4dfcccdd82f23e932d4f740cfe1d96e492f25ea06d4e788d55f6022635f2e114",
   "cards/health-recoded/card.md": "347d5c36911eb7a6b90f4ca7e20ef7125be47af257267844c549a9cfffc4cbbb",
   "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
   "cards/heart-health/card.md": "4ed93bce2121a615ac40a5280534a8addaa6b4dfc3bdc1326a0a43bece3b0792",
@@ -1356,6 +1365,8 @@
   "cards/lymphatic-flow/competitors.json": "397da81fd9505886901ff41fcbb455360a2c2424bde32579390f7319b9334f25",
   "cards/make-ahead-dry/card.md": "0f5faff4b4355004047755eea6be5a2654a821dd0050dfd7e61baaa371ab3716",
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
+  "cards/marine-solar/card.md": "5d138be7171cc8cdb234f1a3d3b4f8005874adb25de17338ddff47144db8bafa",
+  "cards/marine-solar/competitors.json": "b4281d131503c2589f7ae5995dae2b4da506eb7209dc4a05c06abea9f5059b23",
   "cards/mature-bass/card.md": "17fc4d512e9fe83eb94f5323ae38798310497fe3e1a71ac890fead2c8ba3993e",
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
   "cards/meal-prep/card.md": "1cb8ac06a276adedbf38ceaf799993c960ad7bee4a54eb4d137009735e009561",
@@ -1390,6 +1401,8 @@
   "cards/off-grid-mesh/competitors.json": "d3b0599efdcaa87302485f2e6574db48fbc606052f4b68831982a0d9a43d2cef",
   "cards/off-grid-meshtastic/card.md": "4628beb7b4730484417063121b03eb65b17d35d02511a16e453cb58dee140024",
   "cards/off-grid-meshtastic/competitors.json": "a3e632c40ebf8df2f520757a0ba2fc1e4b9ae99cb005305700e8cce5b4a9c07e",
+  "cards/off-grid-solar/card.md": "2e66251e9a8c56d401552e916abbe6c67c98f2a0e5cdd7175471f931e819145e",
+  "cards/off-grid-solar/competitors.json": "755c12b09e2aef52ea4b1ba295b0514240686565da39d07795e726fb37c10e63",
   "cards/off-grid-survival/card.md": "f57e70c283f131ce693fcccff5ef6e17ab541254ad513c256a0e5946406f665e",
   "cards/off-grid-survival/competitors.json": "92be2aefcec18c40514196e2b301277d342edfc976ddb0ac73ca17ccd8b5cdd8",
   "cards/off-grid/card.md": "8b77f6c5cfca84e21e0b9851f7e390d375351759b0848f902a57e68bf7b9e41a",
@@ -1574,98 +1587,98 @@
  },
  "queue": [
   {
-   "slug": "marine-solar",
-   "keyword": "marine solar",
-   "position": 1,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "hawaii-island",
-   "keyword": "hawaii island",
-   "position": 2,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "falling-asleep",
-   "keyword": "falling asleep",
-   "position": 3,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "off-grid-solar",
-   "keyword": "off-grid solar",
-   "position": 4,
-   "eta_date": "2026-12-16"
-  },
-  {
    "slug": "technician-study",
    "keyword": "technician study",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "instant-decisions",
    "keyword": "instant decisions",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "iphone-photography",
    "keyword": "iphone photography",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "physical-therapist",
    "keyword": "physical therapist",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "healing-trauma",
    "keyword": "healing trauma",
-   "position": 12,
-   "eta_date": "2026-12-17"
+   "position": 8,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 15,
+   "position": 11,
+   "eta_date": "2026-12-17"
+  },
+  {
+   "slug": "claude-ai",
+   "keyword": "claude ai",
+   "position": 12,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
+   "position": 13,
+   "eta_date": "2026-12-17"
+  },
+  {
+   "slug": "artificial-intelligence",
+   "keyword": "artificial intelligence",
+   "position": 14,
+   "eta_date": "2026-12-17"
+  },
+  {
+   "slug": "lonely-planet",
+   "keyword": "lonely planet",
+   "position": 15,
+   "eta_date": "2026-12-17"
+  },
+  {
+   "slug": "emergency-proof-off-grid",
+   "keyword": "emergency-proof off-grid",
    "position": 16,
    "eta_date": "2026-12-17"
   },
@@ -1682,57 +1695,69 @@
    "eta_date": "2026-12-17"
   },
   {
-   "slug": "ai-industry",
-   "keyword": "ai industry",
+   "slug": "draw-faces",
+   "keyword": "draw faces",
    "position": 19,
    "eta_date": "2026-12-17"
   },
   {
+   "slug": "ai-industry",
+   "keyword": "ai industry",
+   "position": 20,
+   "eta_date": "2026-12-18"
+  },
+  {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 20,
-   "eta_date": "2026-12-17"
+   "position": 21,
+   "eta_date": "2026-12-18"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 21,
-   "eta_date": "2026-12-17"
+   "position": 22,
+   "eta_date": "2026-12-18"
+  },
+  {
+   "slug": "hidden-switches",
+   "keyword": "hidden switches",
+   "position": 23,
+   "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 22,
-   "eta_date": "2026-12-17"
+   "position": 24,
+   "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 23,
+   "position": 25,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 24,
+   "position": 26,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 25,
+   "position": 27,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 26,
+   "position": 28,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
-  "date": "2026-12-15",
-  "used": 227,
+  "date": "2026-12-16",
+  "used": 54,
   "limit": 240
  }
 }
