@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-16T02:43:30Z",
+ "generated_at": "2026-12-16T02:58:39Z",
  "topics": 117,
- "cards": 258,
+ "cards": 262,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 54,
- "elapsed_seconds": 807,
+ "requests": 111,
+ "elapsed_seconds": 1716,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 4,
-   "requests": 54,
-   "seconds": 807
+   "words": 8,
+   "requests": 111,
+   "seconds": 1716
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "marine-solar",
   "hawaii-island",
   "falling-asleep",
-  "off-grid-solar"
+  "off-grid-solar",
+  "technician-study",
+  "instant-decisions",
+  "small-batch-meals",
+  "iphone-photography"
  ],
  "stopped": null,
  "card_index": {
@@ -529,6 +533,10 @@
    "keyword": "inner creativity",
    "fetched_at": "2026-12-03"
   },
+  "instant-decisions": {
+   "keyword": "instant decisions",
+   "fetched_at": "2026-12-16"
+  },
   "interaction-count": {
    "keyword": "interaction count",
    "fetched_at": "2026-12-10"
@@ -548,6 +556,10 @@
   "invisible-wounds": {
    "keyword": "invisible wounds",
    "fetched_at": "2026-11-18"
+  },
+  "iphone-photography": {
+   "keyword": "iphone photography",
+   "fetched_at": "2026-12-16"
   },
   "isometrics-anywhere": {
    "keyword": "isometrics anywhere",
@@ -893,6 +905,10 @@
    "keyword": "sleep better",
    "fetched_at": "2026-12-13"
   },
+  "small-batch-meals": {
+   "keyword": "small-batch meals",
+   "fetched_at": "2026-12-16"
+  },
   "small-changes": {
    "keyword": "small changes",
    "fetched_at": "2026-10-21"
@@ -972,6 +988,10 @@
   "technician-class": {
    "keyword": "technician class",
    "fetched_at": "2026-12-09"
+  },
+  "technician-study": {
+   "keyword": "technician study",
+   "fetched_at": "2026-12-16"
   },
   "terminal-atc": {
    "keyword": "terminal atc",
@@ -1315,6 +1335,8 @@
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
   "cards/inner-creativity/card.md": "90952bd5d5bd7417ae10223403e65cd54a4c1fb008810aa6b0878d3a2ca7238b",
   "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
+  "cards/instant-decisions/card.md": "21e7c3272e8e893817c6737c9d13f7a225974076de9f9c2c84d5b75574d192bb",
+  "cards/instant-decisions/competitors.json": "e42cd97cb966386b7a5a24b1840b84bbcb7da4daf5aef607888ed19a8dcedc83",
   "cards/interaction-count/card.md": "73485ddc9ed322b292344eb5be75971a02589ed46980df688f60b97cbd091a46",
   "cards/interaction-count/competitors.json": "460fb6a35d957ec8fe1c7841ac2e93d56048d6dd344aaeae0188d6d589471f91",
   "cards/intermittent-fasting/card.md": "c43f423d98cd1b93a21f0d3a3307a0577db837b3c5271e009ea550bdedba93dc",
@@ -1325,6 +1347,8 @@
   "cards/investing-mind/competitors.json": "eb68f428f3bcef54da10ef3b153394cd74a5c0f565fe4dcaf9739caa52aa422e",
   "cards/invisible-wounds/card.md": "80ee20f89c2056caf6fcd9db7de39d03b734a9fee8117d69457d9a1980e8acd0",
   "cards/invisible-wounds/competitors.json": "f6f04a1919e515623196cb9ab6004030a61906d9f36d02448bc8967c89e7610a",
+  "cards/iphone-photography/card.md": "efd1a612a0e7af439b6937e22fc0a62e6372f5686f6f7dd920967efb510fd028",
+  "cards/iphone-photography/competitors.json": "e6f215ef7917a4a744063ca20fe887becc7ef662b97cd759341d5ef9eb156113",
   "cards/isometrics-anywhere/card.md": "a29642377cdb675632eb3caf6d710691a720b9c0006108c5f5a820b7846dcf70",
   "cards/isometrics-anywhere/competitors.json": "e4a2eb6b650860ef359ae65e6b2cba3535241f255323c1af17c7ef55aa0a7930",
   "cards/just-add-water-mason/card.md": "1ee51c7ba22a9edf9e7375744e073eb861fc77b5d8230e00e45276235b61c8b4",
@@ -1497,6 +1521,8 @@
   "cards/size-organization/competitors.json": "7a4f020d00aca08e83287ff9f8e0c3a11ea6d8b69c5170a31a9461f8fa4a7c66",
   "cards/sleep-better/card.md": "2ec73b201282bb96e5568e2d6abd852568c9c0eba2d456209ee42f8cb5acc724",
   "cards/sleep-better/competitors.json": "d7ea7e772b2538ea0b32e690065d85e32e9d46712228a1375c673eb8e00591fa",
+  "cards/small-batch-meals/card.md": "8cf4ba8916c7937f614d61e7cc8326a782138e3e771d4ccecfae0fc4a47a0290",
+  "cards/small-batch-meals/competitors.json": "e7d8d932fc4ac82ed5c61e9dc5556b73eb8a0080cb1bb73dc6bead3186203588",
   "cards/small-changes/card.md": "e429fc737fa98af3e549e696f86025eb664b2227b037d0642b168629445a3324",
   "cards/small-changes/competitors.json": "09f75f23901b0351bd1c905e20c9741761abbfdf7756a57be29d75d6b2cfb770",
   "cards/small-engine/card.md": "8dbd68d2973aabc712b26b6cb64e7651c62ac18eeff20c35fabdd39192b6ccdc",
@@ -1537,6 +1563,8 @@
   "cards/taking-charge/competitors.json": "cd31f8991f9e844e8e51cebf2f1d47fa41196bf3e6acbe98d3ebcd136a2572bf",
   "cards/technician-class/card.md": "9f92d475e428d8b2d4878a49550c51448ec945ac5c20b8ef63ba432d279a5423",
   "cards/technician-class/competitors.json": "a69fb47861107c65166ebc3284260b3e9091112e21965f3bfcec16153e1d77e6",
+  "cards/technician-study/card.md": "e2566d9d71f22b2ae5c1f679387cfc408f9f62a9c61d18083e6ba5e3d3360fae",
+  "cards/technician-study/competitors.json": "eb2846a646cd94a9972e0e7d7f63495f1af2781ce66c399c43a4d8072f076e60",
   "cards/terminal-atc/card.md": "371e64807c1ea55566e82aa1dcf8c708d4851f40c41b4e30b4ec1563db79387e",
   "cards/terminal-atc/competitors.json": "0deef10bab9ddff9cb08e1d8e63ca79cc02f06e2258711f93db1f97034967de8",
   "cards/test-free-law/card.md": "1c193160c663f660e51d11656bf959070fb61d142901444527dbea10f728ae2b",
@@ -1587,177 +1615,153 @@
  },
  "queue": [
   {
-   "slug": "technician-study",
-   "keyword": "technician study",
-   "position": 1,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "instant-decisions",
-   "keyword": "instant decisions",
-   "position": 2,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "small-batch-meals",
-   "keyword": "small-batch meals",
-   "position": 3,
-   "eta_date": "2026-12-16"
-  },
-  {
-   "slug": "iphone-photography",
-   "keyword": "iphone photography",
-   "position": 4,
-   "eta_date": "2026-12-16"
-  },
-  {
    "slug": "physical-therapist",
    "keyword": "physical therapist",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "healing-trauma",
    "keyword": "healing trauma",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-16"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 9,
-   "eta_date": "2026-12-17"
+   "position": 5,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "setting-boundaries",
    "keyword": "setting boundaries",
-   "position": 10,
-   "eta_date": "2026-12-17"
+   "position": 6,
+   "eta_date": "2026-12-16"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 20,
-   "eta_date": "2026-12-18"
+   "position": 16,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 21,
-   "eta_date": "2026-12-18"
+   "position": 17,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-16",
-  "used": 54,
+  "used": 111,
   "limit": 240
  }
 }
