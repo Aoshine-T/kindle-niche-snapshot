@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-17T02:58:54Z",
+ "generated_at": "2026-12-17T03:14:34Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 105,
- "elapsed_seconds": 1717,
+ "requests": 165,
+ "elapsed_seconds": 2657,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 9,
-   "requests": 105,
-   "seconds": 1717
+   "words": 13,
+   "requests": 165,
+   "seconds": 2657
   },
   "seeds": {
    "seeds": 34
@@ -34,7 +34,11 @@
   "artificial-intelligence",
   "lonely-planet",
   "emergency-proof-off-grid",
-  "ati-teas"
+  "ati-teas",
+  "adult-ccrn",
+  "draw-faces",
+  "ai-industry",
+  "brain-hacks"
  ],
  "stopped": null,
  "card_index": {
@@ -52,7 +56,7 @@
   },
   "adult-ccrn": {
    "keyword": "adult ccrn",
-   "fetched_at": "2026-11-20"
+   "fetched_at": "2026-12-17"
   },
   "affordable-retirement": {
    "keyword": "affordable retirement",
@@ -88,7 +92,7 @@
   },
   "ai-industry": {
    "keyword": "ai industry",
-   "fetched_at": "2026-12-04"
+   "fetched_at": "2026-12-17"
   },
   "ai-pricing": {
    "keyword": "ai pricing",
@@ -168,7 +172,7 @@
   },
   "brain-hacks": {
    "keyword": "brain hacks",
-   "fetched_at": "2026-12-08"
+   "fetched_at": "2026-12-17"
   },
   "brain-storytelling": {
    "keyword": "brain storytelling",
@@ -296,7 +300,7 @@
   },
   "draw-faces": {
    "keyword": "draw faces",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-17"
   },
   "draw-realistic": {
    "keyword": "draw realistic",
@@ -1118,8 +1122,8 @@
   "cards/actually-matters/competitors.json": "be700601eca3d8ffe91764d4648435a6bfbba76146ea07efe40ab10c45ab2ea6",
   "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
   "cards/adams-time/competitors.json": "2cb88e72a04ba866f81d597124205afd09c36c19424d84906ea8f9eac19bc35b",
-  "cards/adult-ccrn/card.md": "dda9157fd0c4d5d28fdba4c35caa173ee93352e42ebb8a4c933a80614e075d61",
-  "cards/adult-ccrn/competitors.json": "674414ce17c36d6a7304389bf963184e218fc79da44e5738db33a0799f4248ae",
+  "cards/adult-ccrn/card.md": "b7f8e8135dd7aeff149e046d6908617992e7288227708a7bdc880890fd119c7a",
+  "cards/adult-ccrn/competitors.json": "05e1b808e888b0d5e1660e28d9471bc9a1ccc64c88f4ad8af095cdcddb39a8cb",
   "cards/affordable-retirement/card.md": "57bf4819295c0fd99c60b0cbc02daa8b6227ab0b996ced59615c0c9052a69a2c",
   "cards/affordable-retirement/competitors.json": "b8e13a5e1f4dc707c4a6b709d694b48f1637e5321247c9d6f14cb57bfcc76c4a",
   "cards/agent-operator/card.md": "28c342def492846d6d59a57136f7074588ef2ff5ef62e470e1d623d08c6445b1",
@@ -1136,8 +1140,8 @@
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
   "cards/ai-for-beginners/card.md": "1f745fae69fba5b60efcb8a1cd9cede490ea980389353f5e7e8d97077320b17b",
   "cards/ai-for-beginners/competitors.json": "62899ef2b3562219b812007055cb07a58f7e7baeda9264d28aa0332294492afe",
-  "cards/ai-industry/card.md": "9d2a6ab8d8813009215cea6c376a0eef9de6ac8e7c78bcfb09a02cd3ef264d6f",
-  "cards/ai-industry/competitors.json": "f1d01382dbbdb17be98e21c460c0e6cd1c385bdc64922498b7abde124d43667d",
+  "cards/ai-industry/card.md": "70093f3312fb1bd3b695d6a3bd494bf7457983b42259f297c8c2780914ba5177",
+  "cards/ai-industry/competitors.json": "4aec994cc9980974548c00e3885d15b008bf1ead282ab5a22221509363b183c1",
   "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
   "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
   "cards/ai-side-hustles/card.md": "8eed423393b40b6e65233974d5b3ca3fc953774ef87bfb738a82308638431fc4",
@@ -1176,8 +1180,8 @@
   "cards/board-seat/competitors.json": "b2580d74ef097107b66562f0d710abd367f17bd4fe526aa7093a4d9c1fc0267c",
   "cards/borrow-library/card.md": "8b8e9dc341f7942f75039ad972d3b18dfc04f88ba63e3c1e36ebea7de8cb32ea",
   "cards/borrow-library/competitors.json": "501fbd46788ca58ea13f6f7a439c4739768961899c4f10ac40ecd40310b94afd",
-  "cards/brain-hacks/card.md": "2fd75f91146434a67aefc7aa3559fa6bdcc1a629d8806dbb9f8aa117aa7483d7",
-  "cards/brain-hacks/competitors.json": "0b92725cb4603b4ced18abd30e6904c62738565b22fe147339181e28b805cf93",
+  "cards/brain-hacks/card.md": "419f7417aa32f44dfa5a8d3aa2648bfade0fe2d893372ab3876796a350a1b52d",
+  "cards/brain-hacks/competitors.json": "a84efc99bf669944d8d1bfa6d9a3fa9979e4268b737f986aaba4cfe16fcf6bfb",
   "cards/brain-storytelling/card.md": "a6a2aa60d9f1de5bd841996e5f4bb1fcc144068463c1709df63b80b58b28864a",
   "cards/brain-storytelling/competitors.json": "ea281b6aa123c757f2ac2906566a261d1bc17e265c681d3c73bb980240c767e3",
   "cards/bucket-retirement/card.md": "b0000ecf9259595ba52cc83b248c7fb0246b76b84af8d254a109683b0bc430e4",
@@ -1240,8 +1244,8 @@
   "cards/dog-training/competitors.json": "b50f866db7644de6adf30e21f402cdff2de244d303184c187ee94d8cd9622fac",
   "cards/draft-survival/card.md": "912f47b1b6bd6cbde97390a8f395322acc40a836e1fa23a3201a682142a40ec8",
   "cards/draft-survival/competitors.json": "881eb0e79b390d614dcb299fdb92bc87252aa271a2a0a6996b014831756c84ce",
-  "cards/draw-faces/card.md": "e803394ce68f43e9af7001adea156b43d92145bfb438bda34e89b373ce43d0d1",
-  "cards/draw-faces/competitors.json": "075c76cd6b2f508fd7333f87f2d1bbafd306841417cad6a3f322e200627d45f2",
+  "cards/draw-faces/card.md": "0103b9d91644ba1add870390479a9e29b6a26483215f6888a9ba2d851d508f8c",
+  "cards/draw-faces/competitors.json": "fdc767fe3e9f8474da8f63813ae18a63e1e4211bc35022152c7ff2ee4d5410d0",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
   "cards/draw-realistic/competitors.json": "9faf61958d07a36af1874d3506b1e0d979dd7413ae5d2513a680bad424a1e06d",
   "cards/dry-mix/card.md": "568a86cc593b4aa855becb3a43bc22eb83b350527dbb561447e0967a698d6cd2",
@@ -1652,111 +1656,87 @@
  },
  "queue": [
   {
-   "slug": "adult-ccrn",
-   "keyword": "adult ccrn",
-   "position": 1,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "draw-faces",
-   "keyword": "draw faces",
-   "position": 2,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "ai-industry",
-   "keyword": "ai industry",
-   "position": 3,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "brain-hacks",
-   "keyword": "brain hacks",
-   "position": 4,
-   "eta_date": "2026-12-17"
-  },
-  {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 7,
-   "eta_date": "2026-12-18"
+   "position": 3,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-17",
-  "used": 105,
+  "used": 165,
   "limit": 240
  }
 }
