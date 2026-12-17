@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-16T03:28:45Z",
+ "generated_at": "2026-12-17T02:42:42Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,44 +9,30 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 227,
- "elapsed_seconds": 3522,
+ "requests": 44,
+ "elapsed_seconds": 745,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 16,
-   "requests": 227,
-   "seconds": 3522
+   "words": 5,
+   "requests": 44,
+   "seconds": 745
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "marine-solar",
-  "hawaii-island",
-  "falling-asleep",
-  "off-grid-solar",
-  "technician-study",
-  "instant-decisions",
-  "small-batch-meals",
-  "iphone-photography",
-  "physical-therapist",
-  "from-scratch-recipes",
-  "budget-friendly-make-ahead",
-  "healing-trauma",
-  "warren-buffett",
-  "setting-boundaries",
-  "guided-copywork",
-  "claude-ai"
+  "comptia-security",
+  "ham-radio",
+  "practice-tests",
+  "question-pool",
+  "cybersecurity-skills"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "practice tests"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -266,7 +252,7 @@
   },
   "comptia-security": {
    "keyword": "comptia security",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-17"
   },
   "conflict-resolution": {
    "keyword": "conflict resolution",
@@ -286,7 +272,7 @@
   },
   "cybersecurity-skills": {
    "keyword": "cybersecurity skills",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-17"
   },
   "diy-atmospheric": {
    "keyword": "diy atmospheric",
@@ -462,7 +448,7 @@
   },
   "ham-radio": {
    "keyword": "ham radio",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-17"
   },
   "hands-on-projects": {
    "keyword": "hands-on projects",
@@ -790,7 +776,7 @@
   },
   "practice-tests": {
    "keyword": "practice tests",
-   "fetched_at": "2026-12-04"
+   "fetched_at": "2026-12-17"
   },
   "prepper-survival": {
    "keyword": "prepper survival",
@@ -838,7 +824,7 @@
   },
   "question-pool": {
    "keyword": "question pool",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-17"
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
@@ -1230,8 +1216,8 @@
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
   "cards/comptia-linux/competitors.json": "d9e44a9786896f33f29f7c66a4edbe1956e57dba0d9bedab648a3fa4bdcf0192",
-  "cards/comptia-security/card.md": "2dd9ea30ed8eafed88772d9c6e7ebb5199ceb9b2741f1f66ace940a90f466f75",
-  "cards/comptia-security/competitors.json": "d8ef26b1a31f50cd9d2e78e4254c8bdf5f139bca28e3cb67e87e857ef900c6d6",
+  "cards/comptia-security/card.md": "227817ae114901c9c8bccee292b3444d617eecca2addffbc2604c0437d3e3b46",
+  "cards/comptia-security/competitors.json": "eebbe9c960def6e3c38d492ce7756ec2f54720f56153960de948850de608be69",
   "cards/conflict-resolution/card.md": "690f90fb24f0c1e91f374b14bc8d70ff45daafa50078e1681de555a405cb35ec",
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
@@ -1240,8 +1226,8 @@
   "cards/credit-repair/competitors.json": "4291dbcaf364c0b8791f1b070f0c995ca7b0267cbb5db990f8cb6b5f02304c8c",
   "cards/crochet/card.md": "2a089f60002616f246afbeeddea7ab45411738304cae00b7fe71d3b1a54accb3",
   "cards/crochet/competitors.json": "a12233102e02edd7c831b085b6d8430f99280e9d926e2ceb960a9e1ac6af0364",
-  "cards/cybersecurity-skills/card.md": "e1fd189d1339291cdcecbeef139f35218803da5dab85d451ab596fff8b040ce3",
-  "cards/cybersecurity-skills/competitors.json": "c2a15e18ccd08375b3182070329e89c673c4bc2a7a79329381f9f197830075f5",
+  "cards/cybersecurity-skills/card.md": "959a6a2c91f63a1000000d38192102ce5d47a0010a5d293a6ec55976f1cbfb40",
+  "cards/cybersecurity-skills/competitors.json": "64d764a2d09c4255d2f6b6f2cfce4db495aac6c0452833e4b15c489a6e6bca74",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
   "cards/diy-atmospheric/competitors.json": "44bcde02bb85a5eeec19adf46e45b18b5c00e5062ee01b535f04ce91149a7015",
   "cards/diy-projects/card.md": "a2014d90227d9ce277ce20e070b56e2636b3ba013636a4b11274f5cab842a540",
@@ -1328,8 +1314,8 @@
   "cards/guided-copywork/competitors.json": "c7926774026669c9b6bbaf3e83eef0ebd524c53eb1c9ea08949d19daa9cd3ecd",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
-  "cards/ham-radio/card.md": "587ceadb19ddfb370936ff9869fbff0c98f518f3464179667ad6f3a50f405aac",
-  "cards/ham-radio/competitors.json": "afdc3f9e9c07b2d211e978aacfe4d9280497ace13cb67e1d03548866dc27b0b4",
+  "cards/ham-radio/card.md": "e4cba804de66d0dea0c246dba11258b7f241875941d0d4e451f04f854055ad09",
+  "cards/ham-radio/competitors.json": "568d9ce9d1123b777c6447e66bbe453d5c89695b8f25226fe101e017e893ed5b",
   "cards/hands-on-projects/card.md": "2907f02539caefca39c534819a7cb7dd86827f3289897683fde9e5590e176122",
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
@@ -1492,8 +1478,8 @@
   "cards/potty-training/competitors.json": "779f3179ab1880e816cbfcc8fe3055344648b7f5d6c96c30848287930a3e13fa",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
   "cards/practice-questions/competitors.json": "c5c798991c8587dcd8eac2b02b39c2b7ad8bd6356e7a1e194bfc92156d1027bb",
-  "cards/practice-tests/card.md": "92855c9f25cb270daa0ea046f7148f68e1279404f45f2f592bc1bd23a51cdfb8",
-  "cards/practice-tests/competitors.json": "5850a184a3af61a5757880db401cf72907bddde3b5d492d94ad6d45029c4f913",
+  "cards/practice-tests/card.md": "89a59d9c58dcb859493c1c0ce82cfa7557cbbbed12ccab80c6475570e4fd1299",
+  "cards/practice-tests/competitors.json": "e79f07804e3257ff60c7aea425e718cfcef567f44d34d285a6ca6570ba5fa7c9",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
   "cards/prompt-engineering/card.md": "832991b345a4313ebe7ac7d5396fb6a2ce980730cdc566de6d6f0040e2ae34e7",
@@ -1516,8 +1502,8 @@
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
-  "cards/question-pool/card.md": "14179de902c7e4d7264ef1c3062f98cac4a1aeb06abaf20cb9768223863647fe",
-  "cards/question-pool/competitors.json": "40ea54ed067ba290511cc1a6c5df3a8b57f784595018716d7b687b6fd23dc332",
+  "cards/question-pool/card.md": "570de6a44c9b3808eec57342aaf7e2462207e635fc700028e82e166b8c3a6342",
+  "cards/question-pool/competitors.json": "fb48417e9af9209469b1a07e3df90f3fccf730ea970f01dbf8da74e56f76eea0",
   "cards/real-estate-investing/card.md": "529209476bfe2aa3cc9726fb62f04105f25d75a9a9fb0528574ba6cc21af49c7",
   "cards/real-estate-investing/competitors.json": "9f49b857b68323d759c1be43026000f8fc30b8a1cbdb2c8f33ef6b21e7696d65",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
@@ -1662,70 +1648,70 @@
  },
  "queue": [
   {
-   "slug": "practice-tests",
-   "keyword": "practice tests",
-   "position": 1,
-   "eta_date": "2026-12-17"
-  },
-  {
    "slug": "artificial-intelligence",
    "keyword": "artificial intelligence",
-   "position": 2,
+   "position": 1,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "lonely-planet",
    "keyword": "lonely planet",
-   "position": 3,
+   "position": 2,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "emergency-proof-off-grid",
    "keyword": "emergency-proof off-grid",
-   "position": 4,
+   "position": 3,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ati-teas",
    "keyword": "ati teas",
-   "position": 5,
+   "position": 4,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 6,
+   "position": 5,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 7,
+   "position": 6,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 8,
+   "position": 7,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 9,
+   "position": 8,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 10,
+   "position": 9,
    "eta_date": "2026-12-17"
+  },
+  {
+   "slug": "mindset-shifts",
+   "keyword": "mindset shifts",
+   "position": 10,
+   "eta_date": "2026-12-18"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
    "position": 11,
-   "eta_date": "2026-12-17"
+   "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
@@ -1734,33 +1720,63 @@
    "eta_date": "2026-12-18"
   },
   {
+   "slug": "actually-matters",
+   "keyword": "actually matters",
+   "position": 13,
+   "eta_date": "2026-12-18"
+  },
+  {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 13,
+   "position": 14,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 14,
+   "position": 15,
+   "eta_date": "2026-12-18"
+  },
+  {
+   "slug": "interaction-count",
+   "keyword": "interaction count",
+   "position": 16,
+   "eta_date": "2026-12-18"
+  },
+  {
+   "slug": "prompt-engineering",
+   "keyword": "prompt engineering",
+   "position": 17,
+   "eta_date": "2026-12-18"
+  },
+  {
+   "slug": "household-cybersecurity",
+   "keyword": "household cybersecurity",
+   "position": 18,
+   "eta_date": "2026-12-18"
+  },
+  {
+   "slug": "mental-health",
+   "keyword": "mental health",
+   "position": 19,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 15,
+   "position": 20,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 16,
-   "eta_date": "2026-12-18"
+   "position": 21,
+   "eta_date": "2026-12-19"
   }
  ],
  "budget": {
-  "date": "2026-12-16",
-  "used": 227,
+  "date": "2026-12-17",
+  "used": 44,
   "limit": 240
  }
 }
