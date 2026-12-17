@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-17T03:14:34Z",
+ "generated_at": "2026-12-17T03:27:36Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 165,
- "elapsed_seconds": 2657,
+ "requests": 218,
+ "elapsed_seconds": 3438,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 13,
-   "requests": 165,
-   "seconds": 2657
+   "words": 16,
+   "requests": 218,
+   "seconds": 3438
   },
   "seeds": {
    "seeds": 34
@@ -38,9 +38,15 @@
   "adult-ccrn",
   "draw-faces",
   "ai-industry",
-  "brain-hacks"
+  "brain-hacks",
+  "investing-mind",
+  "mindset-shifts",
+  "hidden-switches"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "quantum physics"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -484,7 +490,7 @@
   },
   "hidden-switches": {
    "keyword": "hidden switches",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-17"
   },
   "hidden-tuition": {
    "keyword": "hidden tuition",
@@ -568,7 +574,7 @@
   },
   "investing-mind": {
    "keyword": "investing mind",
-   "fetched_at": "2026-12-08"
+   "fetched_at": "2026-12-17"
   },
   "invisible-wounds": {
    "keyword": "invisible wounds",
@@ -688,7 +694,7 @@
   },
   "mindset-shifts": {
    "keyword": "mindset shifts",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-17"
   },
   "move-forward": {
    "keyword": "move forward",
@@ -1336,8 +1342,8 @@
   "cards/health-recoded/competitors.json": "7e1ba8020b09c7b4210ca2e0ae301ba3c3828b4544a66abf47e4944a0f0245d0",
   "cards/heart-health/card.md": "4ed93bce2121a615ac40a5280534a8addaa6b4dfc3bdc1326a0a43bece3b0792",
   "cards/heart-health/competitors.json": "894ec8e3ed54fb1e0ff8b8fc1e5a8f2fbe5b47a7e8382d0ec7f805b4b6dfda1c",
-  "cards/hidden-switches/card.md": "0e07fd7ff77c8391542be0461c0b3614ad8a7a1d990756983919405d9dcac211",
-  "cards/hidden-switches/competitors.json": "c9b3a8e6121980308b2742a67ff098e5c66dcee244cd6bea295e799b34897030",
+  "cards/hidden-switches/card.md": "2e777707caa14291f575f56fdb972f097c90bb59c36c5c18c010409c882e856b",
+  "cards/hidden-switches/competitors.json": "00786413da3531542585700762f322db676a847d6ab58ef58f7f90b2f8b64132",
   "cards/hidden-tuition/card.md": "2a16fe859d276890d5f40479d33de6701753b327fd84cf2089d7db7dcc2a1b9e",
   "cards/hidden-tuition/competitors.json": "bf834faf719964a8384bb4701081ddfb4be8ff51a450b01836ccc3922b9a1254",
   "cards/hindenburg-disaster/card.md": "c19d08c1732a4c1ec6ef7ac61d5084e38d344e35c7102073a58fca4fcb026043",
@@ -1378,8 +1384,8 @@
   "cards/intermittent-fasting/competitors.json": "70672b73444960bef83573f9cc36dc5c31d80a56832a5581c8f725f63b97ae30",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
   "cards/international-bestselling/competitors.json": "821d8c54c733ebe64a7e608fdc12dad017ccf2d5f1a2298939595d08760c2db6",
-  "cards/investing-mind/card.md": "13831d6699036f8cf5dda0141e8192b2d4b682d41b6a59de90acb02b4bb13394",
-  "cards/investing-mind/competitors.json": "eb68f428f3bcef54da10ef3b153394cd74a5c0f565fe4dcaf9739caa52aa422e",
+  "cards/investing-mind/card.md": "594b3ff1052431d016ee878ed1ad70e401eeed14b863f6b6d17c1c205b961e24",
+  "cards/investing-mind/competitors.json": "ef68760e71119c1962db33f91c3f2b2a23d1c2ab4423eb7d5f982feb24ae04ff",
   "cards/invisible-wounds/card.md": "80ee20f89c2056caf6fcd9db7de39d03b734a9fee8117d69457d9a1980e8acd0",
   "cards/invisible-wounds/competitors.json": "f6f04a1919e515623196cb9ab6004030a61906d9f36d02448bc8967c89e7610a",
   "cards/iphone-photography/card.md": "efd1a612a0e7af439b6937e22fc0a62e6372f5686f6f7dd920967efb510fd028",
@@ -1438,8 +1444,8 @@
   "cards/mental-health/competitors.json": "07188886bc53b077cbabedd201f63be00e79e89a5b2b13075512a1a737b6811a",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
-  "cards/mindset-shifts/card.md": "b2771d0cbd1dd7483a51cedb6196efb417f7f15200735acd2df06a5bdd4bd936",
-  "cards/mindset-shifts/competitors.json": "9f66b0ed180fcfc68dac00ad779e9eb8fc4ec889603b93e5594ce32f34780c94",
+  "cards/mindset-shifts/card.md": "f66f87e3dc6c41485324b92554309daaf411a96ac83ca29ab01ad513d5aee46c",
+  "cards/mindset-shifts/competitors.json": "798df8c8a64942d8ceaf77c50eabc3b25ba233c88d5e702f5f666794e7583311",
   "cards/move-forward/card.md": "d999b1c9031035bba08d3138e3c4a95b519cf2e4dbc5ea6081dca401cc8bc6b3",
   "cards/move-forward/competitors.json": "9d652cf392a8b3e802628afd85048dae13d6994ad4a6cc8dcad5c224d4356f24",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
@@ -1656,87 +1662,69 @@
  },
  "queue": [
   {
-   "slug": "investing-mind",
-   "keyword": "investing mind",
-   "position": 1,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "mindset-shifts",
-   "keyword": "mindset shifts",
-   "position": 2,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "hidden-switches",
-   "keyword": "hidden switches",
-   "position": 3,
-   "eta_date": "2026-12-17"
-  },
-  {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-17",
-  "used": 165,
+  "used": 218,
   "limit": 240
  }
 }
