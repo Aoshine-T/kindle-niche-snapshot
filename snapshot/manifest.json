@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-17T02:42:42Z",
+ "generated_at": "2026-12-17T02:58:54Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 44,
- "elapsed_seconds": 745,
+ "requests": 105,
+ "elapsed_seconds": 1717,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 5,
-   "requests": 44,
-   "seconds": 745
+   "words": 9,
+   "requests": 105,
+   "seconds": 1717
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,11 @@
   "ham-radio",
   "practice-tests",
   "question-pool",
-  "cybersecurity-skills"
+  "cybersecurity-skills",
+  "artificial-intelligence",
+  "lonely-planet",
+  "emergency-proof-off-grid",
+  "ati-teas"
  ],
  "stopped": null,
  "card_index": {
@@ -116,7 +120,7 @@
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-17"
   },
   "asl-pocket": {
    "keyword": "asl pocket",
@@ -128,7 +132,7 @@
   },
   "ati-teas": {
    "keyword": "ati teas",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-17"
   },
   "autodesk-fusion": {
    "keyword": "autodesk fusion",
@@ -316,7 +320,7 @@
   },
   "emergency-proof-off-grid": {
    "keyword": "emergency-proof off-grid",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-17"
   },
   "empowered-projector": {
    "keyword": "empowered projector",
@@ -628,7 +632,7 @@
   },
   "lonely-planet": {
    "keyword": "lonely planet",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-17"
   },
   "long-term-survival": {
    "keyword": "long-term survival",
@@ -1148,14 +1152,14 @@
   "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
   "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
-  "cards/artificial-intelligence/card.md": "2d637cfb91c2867af354e4233cbea0a32cea6a18eeab5c24509feae9cb497a23",
-  "cards/artificial-intelligence/competitors.json": "4da19e9289bd35c996236b2d4de7c244b07fa5dbf5f62c190addfc0b5c1c912c",
+  "cards/artificial-intelligence/card.md": "5d8f17db327f98f004f41ec8b00e932f43b3467dbb36b93df4a569707d1a74e1",
+  "cards/artificial-intelligence/competitors.json": "d1a4346025db50e14c47d9339b913170b9c545c9da1f1fb4479661b9f4155c05",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
   "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
   "cards/asvab-study/card.md": "8cc6721373e3d73a79f916293834badd90cdd0c1328efd3a6f63b73c6eeaef78",
   "cards/asvab-study/competitors.json": "371e9bca5b9f4e40b16bf2105e5caf8aecf3e3a4e8eccca9b9dfae460e18fd80",
-  "cards/ati-teas/card.md": "967d20b1987e032191ef3b20491ad60c196bffae0ec9fa28141d74647c485335",
-  "cards/ati-teas/competitors.json": "8fa5c6982ec9090f6a3e111ee8f6f78eaa00d075af7ebc5b6e5684bd398c9cd2",
+  "cards/ati-teas/card.md": "e68da12b0402fd85238b58660c5ec7e8d0387d6b3f6c004a42157d572baa4160",
+  "cards/ati-teas/competitors.json": "ed1871925c6990ac1e74f669ce8d908311a8df58524bd25f4afa969d8d44a7f6",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
   "cards/bambu-studio/card.md": "29b32571f9e1af68bc4d840739eb8ac492fad698b4abacbf34c3dc37655c5784",
@@ -1248,8 +1252,8 @@
   "cards/electrical-engineering/competitors.json": "30f2437bf0305dd7e0168d4c87631b7f1e9c8042fabf2659e5d6578084343fc5",
   "cards/emergency-preparedness/card.md": "4dbde09507637542ec47085cc871216bf8ff5e888de3ac1e39409a072cfbe8b0",
   "cards/emergency-preparedness/competitors.json": "fc3ec5c2836a22d658cd7d6e907ffccad5848e299c7eb963dc643be21c2169f9",
-  "cards/emergency-proof-off-grid/card.md": "7e09b5a11ef7460684cf2df6cc9bd0b74c8bb359a40a639006c0ebedc1db8c9f",
-  "cards/emergency-proof-off-grid/competitors.json": "d8b2051a828e0fa9f39ea0a973574ea09aeec1b70371e3ddc33da4fd28251b4c",
+  "cards/emergency-proof-off-grid/card.md": "9ef7120a37bef7a27c7473832f25ee8881d29d08c9dfb759668ead70baf7fed6",
+  "cards/emergency-proof-off-grid/competitors.json": "534ec0a3d767952478779a75fb4079b0cd466d84975e89702ef0ce788b13e39d",
   "cards/empowered-projector/card.md": "608a6909492f2e65eaf048b94396b54fba1dd927779b5b2a9979dda3dafeef70",
   "cards/empowered-projector/competitors.json": "0528a4841df6a66497d25631a8796128f14638ca29f428a08279463c0542bbfd",
   "cards/english-grammar/card.md": "025c36abb2fac5ffcac7e6abb11f4fb30919897a5dd4312a1f86fe7b61418190",
@@ -1404,8 +1408,8 @@
   "cards/less-useful/competitors.json": "d10a0aef8e0af98f02c9a9a80682f58b50be36dd1978b7d348a8d84c8608a5bf",
   "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
   "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
-  "cards/lonely-planet/card.md": "39d373db896cf54d5e3e77c57a01b74e8928c7638512510cb2684251d93eab39",
-  "cards/lonely-planet/competitors.json": "936ae90bc516e215bb8d8c131cc9e3f29acdec5af7c52b3df3ebad92b7e43009",
+  "cards/lonely-planet/card.md": "c005ff2a143772ba15e1cb881cf07d5bd245f732e287aba142a5f91d03043105",
+  "cards/lonely-planet/competitors.json": "dee8a9219c01e89d173d82c0870e87a2e06895ab008c12b66089d82f250031c2",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
@@ -1648,135 +1652,111 @@
  },
  "queue": [
   {
-   "slug": "artificial-intelligence",
-   "keyword": "artificial intelligence",
-   "position": 1,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "lonely-planet",
-   "keyword": "lonely planet",
-   "position": 2,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "emergency-proof-off-grid",
-   "keyword": "emergency-proof off-grid",
-   "position": 3,
-   "eta_date": "2026-12-17"
-  },
-  {
-   "slug": "ati-teas",
-   "keyword": "ati teas",
-   "position": 4,
-   "eta_date": "2026-12-17"
-  },
-  {
    "slug": "adult-ccrn",
    "keyword": "adult ccrn",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "draw-faces",
    "keyword": "draw faces",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "brain-hacks",
    "keyword": "brain hacks",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "investing-mind",
    "keyword": "investing mind",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-17"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 10,
-   "eta_date": "2026-12-18"
+   "position": 6,
+   "eta_date": "2026-12-17"
   },
   {
    "slug": "hidden-switches",
    "keyword": "hidden switches",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-18"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 21,
-   "eta_date": "2026-12-19"
+   "position": 17,
+   "eta_date": "2026-12-18"
   }
  ],
  "budget": {
   "date": "2026-12-17",
-  "used": 44,
+  "used": 105,
   "limit": 240
  }
 }
