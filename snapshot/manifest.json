@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-19T02:58:32Z",
+ "generated_at": "2026-12-19T03:12:46Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 111,
- "elapsed_seconds": 1700,
+ "requests": 163,
+ "elapsed_seconds": 2554,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 8,
-   "requests": 111,
-   "seconds": 1700
+   "words": 12,
+   "requests": 163,
+   "seconds": 2554
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,11 @@
   "bambu-studio",
   "america-obscura",
   "quantum-physics",
-  "actually-matters"
+  "actually-matters",
+  "inner-creativity",
+  "nursing-mnemonic",
+  "interaction-count",
+  "prompt-engineering"
  ],
  "stopped": null,
  "card_index": {
@@ -543,7 +547,7 @@
   },
   "inner-creativity": {
    "keyword": "inner creativity",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-19"
   },
   "instant-decisions": {
    "keyword": "instant decisions",
@@ -551,7 +555,7 @@
   },
   "interaction-count": {
    "keyword": "interaction count",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-19"
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
@@ -715,7 +719,7 @@
   },
   "nursing-mnemonic": {
    "keyword": "nursing mnemonic",
-   "fetched_at": "2026-12-03"
+   "fetched_at": "2026-12-19"
   },
   "off-grid": {
    "keyword": "off grid",
@@ -787,7 +791,7 @@
   },
   "prompt-engineering": {
    "keyword": "prompt engineering",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-19"
   },
   "protect-yourself": {
    "keyword": "protect yourself",
@@ -1363,12 +1367,12 @@
   "cards/in-demand-chief/competitors.json": "3c14b98cd27df3700a6c66f4876688c25b23bf1cfcbb88f183225b985ca4c789",
   "cards/independence-self-reliance/card.md": "e27efe55f0ee8c6dab2929e8f7e513faad00dad58ad58c692ad37424e2e1f15a",
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
-  "cards/inner-creativity/card.md": "90952bd5d5bd7417ae10223403e65cd54a4c1fb008810aa6b0878d3a2ca7238b",
-  "cards/inner-creativity/competitors.json": "de2caf5068971db91e8476e02be0449faf8d700b95ef25a700bb56fbe654b318",
+  "cards/inner-creativity/card.md": "15cf3ea4e65b8b13835f19fe19c9ef437787cbd32e17d14ee8f4d6209a88ec0f",
+  "cards/inner-creativity/competitors.json": "70d662b8231756b4b824f88b5682816b70119c3fc7ed6e5dc754441d1314428e",
   "cards/instant-decisions/card.md": "21e7c3272e8e893817c6737c9d13f7a225974076de9f9c2c84d5b75574d192bb",
   "cards/instant-decisions/competitors.json": "e42cd97cb966386b7a5a24b1840b84bbcb7da4daf5aef607888ed19a8dcedc83",
-  "cards/interaction-count/card.md": "73485ddc9ed322b292344eb5be75971a02589ed46980df688f60b97cbd091a46",
-  "cards/interaction-count/competitors.json": "460fb6a35d957ec8fe1c7841ac2e93d56048d6dd344aaeae0188d6d589471f91",
+  "cards/interaction-count/card.md": "607d59aee0a7dd25fed499f72f377147b3aa4cb2d810fb4039c9725f629754d6",
+  "cards/interaction-count/competitors.json": "3c2a8fd9894bef4ccfeb4254210d7a6dfc796114656cb37d53c53942c4bb6b07",
   "cards/intermittent-fasting/card.md": "c43f423d98cd1b93a21f0d3a3307a0577db837b3c5271e009ea550bdedba93dc",
   "cards/intermittent-fasting/competitors.json": "70672b73444960bef83573f9cc36dc5c31d80a56832a5581c8f725f63b97ae30",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
@@ -1449,8 +1453,8 @@
   "cards/nik-silver/competitors.json": "a052d0c18dcd2a5bfe73373b1fb04307bf5c486b2faba9b323e3d443f52582d8",
   "cards/north-america/card.md": "bd25b7384b73af1fc58dbc170511653f2155d100f2a7722c076e7493e7774dae",
   "cards/north-america/competitors.json": "414e69436cf3285d493e8ed0f70567afac2512c75495413007f70bf0a52c8321",
-  "cards/nursing-mnemonic/card.md": "06076632af005b4a2abe20380382a5b904be9177e45624bfea445f90fa238621",
-  "cards/nursing-mnemonic/competitors.json": "5ef8ce453298d7410f2c024b6a41bc21381341ad0b668fd9ed71732670108a21",
+  "cards/nursing-mnemonic/card.md": "4f816372fae438f63a85206acd80160527e8a3a26ff182d429ab48ce4c1c012b",
+  "cards/nursing-mnemonic/competitors.json": "7f0663fb67a9d36ba69210f12c0c388769e3ba7877a3846cf906bcec7ccb1e0b",
   "cards/off-grid-mesh/card.md": "c8cae4d6ccc16ba782ad3f6a72d17b50f26c1c8896d8db8665b75a92d7460fe3",
   "cards/off-grid-mesh/competitors.json": "d3b0599efdcaa87302485f2e6574db48fbc606052f4b68831982a0d9a43d2cef",
   "cards/off-grid-meshtastic/card.md": "4628beb7b4730484417063121b03eb65b17d35d02511a16e453cb58dee140024",
@@ -1485,8 +1489,8 @@
   "cards/practice-tests/competitors.json": "e79f07804e3257ff60c7aea425e718cfcef567f44d34d285a6ca6570ba5fa7c9",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
-  "cards/prompt-engineering/card.md": "832991b345a4313ebe7ac7d5396fb6a2ce980730cdc566de6d6f0040e2ae34e7",
-  "cards/prompt-engineering/competitors.json": "07d67079f87e0c16102c96e2cc336c1e819648209cda89d4eaf69fb92dc22de4",
+  "cards/prompt-engineering/card.md": "ef519549973c8524fdf59312088702de4b6e50a1fb660ff73a0b09ba4d5ba2d4",
+  "cards/prompt-engineering/competitors.json": "ae9e0005a783c6b2b815ce63436e6a9be2e3f5e8b70867e330a21ce974a5f1cd",
   "cards/protect-yourself/card.md": "7b30dafa93e8d9c018acd375cdfba7ddf4c29680bf09e7e8bdb6af4879a3afe9",
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
   "cards/ptcb-exam/card.md": "179f8d6b9f3b3403cd004e0d1d8b5215f278058e1d8ad3b2d1c58a71cfaa16b1",
@@ -1651,75 +1655,51 @@
  },
  "queue": [
   {
-   "slug": "inner-creativity",
-   "keyword": "inner creativity",
-   "position": 1,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "nursing-mnemonic",
-   "keyword": "nursing mnemonic",
-   "position": 2,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "interaction-count",
-   "keyword": "interaction count",
-   "position": 3,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "prompt-engineering",
-   "keyword": "prompt engineering",
-   "position": 4,
-   "eta_date": "2026-12-19"
-  },
-  {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 7,
-   "eta_date": "2026-12-20"
+   "position": 3,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-20"
   }
  ],
  "budget": {
   "date": "2026-12-19",
-  "used": 111,
+  "used": 163,
   "limit": 240
  }
 }

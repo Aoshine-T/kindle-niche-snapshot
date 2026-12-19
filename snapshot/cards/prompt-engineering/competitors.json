@@ -1,35 +1,8 @@
 [
  {
-  "asin": "B0G4BBJRNP",
-  "title": "AI Prompt Engineering: Foundations of Communication with LLMs – Building Generative AI and",
-  "bsr": 98485,
-  "rating": 4.5,
-  "price": 9.93,
-  "pub_date": "2025-11-27",
-  "pages": 355,
-  "publisher": null,
-  "cats": [
-   [
-    3,
-    "Technical Writing Reference"
-   ],
-   [
-    3,
-    "Documentation & Technical Writing"
-   ],
-   [
-    5,
-    "Technical Writing Reference (Books)"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 174,
-  "description": "Master the skill that separates average AI results from exceptional ones Prompt engineering is what determines every AI output. Even as large language models continue to develop at a dizzying speed, a majority of AI-driven tools, content, and applications suffer from what the online community has coined as “slop.” The important realization is this: AI already has the capability , but it can only go as far as the user who is prompting it. Computer scientist and bestselling author Nelson Ming leads the discussion across 44 modules organized into eight chapters. As you progress through the various levels of prompt design, techniques, and systems, each step is supported by clear examples and visual diagrams, providing a thorough, in-depth understanding of the topic. Main Topics • Foundational prompt components and techniques • Prompting AI agents and autonomous systems • Prompting for image and video generation • Building and maintaining prompt systems Features • Personal insights from production environments • Prompt examples • 60+ visualizations and figures • 140+ primary research citations Who This Book Is For This book is written for developers, AI architects, engineers, and enthusiasts who are interested in replicable, high-quality outcomes. You do not need any prior knowledge of coding or machine learning. The material is presented at an intermediate level. Table of Contents • Chapter I – Introduction to Prompt Engineering • Chapter II – Prompting Techniques • Chapter III – Prompting AI Agents • Chapter IV – Image and Video Generation • Chapter V – Building Prompt Systems • Chapter VI – Evaluation and Testing • Chapter VII – Governance and Risk • Chapter VIII – Maintenance Whether you are learning the basics of prompt engineering or seeking to refine your professional"
- },
- {
   "asin": "B0D4FBPLX1",
   "title": "Prompt Engineering for Generative AI",
-  "bsr": 699151,
+  "bsr": 722261,
   "rating": 4.2,
   "price": 47.5,
   "pub_date": "2024-05-16",
@@ -41,22 +14,103 @@
     "Machine Theory (Books)"
    ],
    [
-    22,
+    13,
     "Computer Neural Networks"
    ],
    [
-    31,
+    19,
     "Natural Language Processing (Books)"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 124,
-  "description": "Large language models (LLMs) and diffusion models such as ChatGPT and Stable Diffusion have unprecedented potential. Because they have been trained on all the public text and images on the internet, they can make useful contributions to a wide variety of tasks. And with the barrier to entry greatly reduced today, practically any developer can harness LLMs and diffusion models to tackle problems previously unsuitable for automation. With this book, you'll gain a solid foundation in generative AI, including how to apply these models in practice. When first integrating LLMs and diffusion models into their workflows, most developers struggle to coax reliable enough results from them to use in automated systems. Authors James Phoenix and Mike Taylor show you how a set of principles called prompt engineering can enable you to work effectively with AI. Learn how to empower AI to work for you. This book explains: The structure of the interaction chain of your program's AI model and the fine-grained steps in between How AI model requests arise from transforming the application problem into a document completion problem in the model training domain The influence of LLM and diffusion model architecture—and how to best interact with it How these principles apply in practice in the domains of natural language processing, text and image generation, and code  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstancefmAw4S8ev2esmsHpXhHFBw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-s"
+  "reviews_n": 125,
+  "description": "Large language models (LLMs) and diffusion models such as ChatGPT and Stable Diffusion have unprecedented potential. Because they have been trained on all the public text and images on the internet, they can make useful contributions to a wide variety of tasks. And with the barrier to entry greatly reduced today, practically any developer can harness LLMs and diffusion models to tackle problems previously unsuitable for automation. With this book, you'll gain a solid foundation in generative AI, including how to apply these models in practice. When first integrating LLMs and diffusion models into their workflows, most developers struggle to coax reliable enough results from them to use in automated systems. Authors James Phoenix and Mike Taylor show you how a set of principles called prompt engineering can enable you to work effectively with AI. Learn how to empower AI to work for you. This book explains: The structure of the interaction chain of your program's AI model and the fine-grained steps in between How AI model requests arise from transforming the application problem into a document completion problem in the model training domain The influence of LLM and diffusion model architecture—and how to best interact with it How these principles apply in practice in the domains of natural language processing, text and image generation, and code  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstance9PZ5ibM4jgbt5kATNhb0yg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-s"
+ },
+ {
+  "asin": "B0G4BBJRNP",
+  "title": "AI Prompt Engineering: Foundations of Communication with LLMs – Building Generative AI and",
+  "bsr": 107624,
+  "rating": 4.5,
+  "price": 9.93,
+  "pub_date": "2025-11-27",
+  "pages": 355,
+  "publisher": null,
+  "cats": [
+   [
+    2,
+    "Technical Writing Reference"
+   ],
+   [
+    2,
+    "Documentation & Technical Writing"
+   ],
+   [
+    7,
+    "Technical Writing Reference (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 173,
+  "description": "Master the skill that separates average AI results from exceptional ones Prompt engineering is what determines every AI output. Even as large language models continue to develop at a dizzying speed, a majority of AI-driven tools, content, and applications suffer from what the online community has coined as “slop.” The important realization is this: AI already has the capability , but it can only go as far as the user who is prompting it. Computer scientist and bestselling author Nelson Ming leads the discussion across 44 modules organized into eight chapters. As you progress through the various levels of prompt design, techniques, and systems, each step is supported by clear examples and visual diagrams, providing a thorough, in-depth understanding of the topic. Main Topics • Foundational prompt components and techniques • Prompting AI agents and autonomous systems • Prompting for image and video generation • Building and maintaining prompt systems Features • Personal insights from production environments • Prompt examples • 60+ visualizations and figures • 140+ primary research citations Who This Book Is For This book is written for developers, AI architects, engineers, and enthusiasts who are interested in replicable, high-quality outcomes. You do not need any prior knowledge of coding or machine learning. The material is presented at an intermediate level. Table of Contents • Chapter I – Introduction to Prompt Engineering • Chapter II – Prompting Techniques • Chapter III – Prompting AI Agents • Chapter IV – Image and Video Generation • Chapter V – Building Prompt Systems • Chapter VI – Evaluation and Testing • Chapter VII – Governance and Risk • Chapter VIII – Maintenance Whether you are learning the basics of prompt engineering or seeking to refine your professional"
+ },
+ {
+  "asin": "B0DPLNK9GN",
+  "title": "AI Engineering: Building Applications with Foundation Models",
+  "bsr": 18061,
+  "rating": 4.6,
+  "price": 43.67,
+  "pub_date": "2024-12-04",
+  "pages": 875,
+  "publisher": "O'Reilly Media",
+  "cats": [
+   [
+    1,
+    "Enterprise Applications"
+   ],
+   [
+    1,
+    "Natural Language Processing"
+   ],
+   [
+    1,
+    "Computer Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1073,
+  "description": "Recent breakthroughs in AI have not only increased demand for AI products, they've also lowered the barriers to entry for those who want to build AI products. The model-as-a-service approach has transformed AI from an esoteric discipline into a powerful development tool that anyone can use. Everyone, including those with minimal or no prior AI experience, can now leverage AI models to build applications. In this book, author Chip Huyen discusses AI engineering: the process of building applications with readily available foundation models. The book starts with an overview of AI engineering, explaining how it differs from traditional ML engineering and discussing the new AI stack. The more AI is used, the more opportunities there are for catastrophic failures, and therefore, the more important evaluation becomes. This book discusses different approaches to evaluating open-ended models, including the rapidly growing AI-as-a-judge approach. AI application developers will discover how to navigate the AI landscape, including models, datasets, evaluation benchmarks, and the seemingly infinite number of use cases and application patterns. You'll learn a framework for developing an AI application, starting with simple techniques and progressing toward more sophisticated methods, and discover how to efficiently deploy these applications. Understand what AI engineering is and how it differs from traditional machine learning engineering Learn the process for developing an AI application, the challenges at each step, and approaches to address them Explore various model adaptation techniques, including prompt engineering, RAG, fine-tuning, agents, and dataset engineering, and understand how and why they work Examine the bottlenecks for latency and cost when serving foundation models "
+ },
+ {
+  "asin": "B0GYK4HMM7",
+  "title": "Claude Anthology: The 4-in-1 Path From First Prompt to Recurring Revenue | Prompt Engineer",
+  "bsr": 14625,
+  "rating": 4.6,
+  "price": 1.0,
+  "pub_date": "2026-04-25",
+  "pages": 449,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Business Intelligence Tools"
+   ],
+   [
+    1,
+    "JavaScript Programming (Books)"
+   ],
+   [
+    1,
+    "JavaScript Programming"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 56,
+  "description": "You're spending hours wrestling with Claude — rewriting prompts, copying outputs into documents, watching tutorials that were outdated before you finished them — and you still can't figure out how to make AI do anything that actually matters for your bottom line. Meanwhile, someone with half your skills just automated their entire workflow, launched a side income stream, and did it all with the same tool sitting open in your browser right now. The difference wasn't talent. It wasn't some secret API key. It was knowing how to talk to Claude like a professional instead of guessing like a tourist. Every generic \"beginner's guide to AI\" leaves you with the same hollow feeling: you understand the concept but can't execute the reality. You're stuck between curiosity and capability, burning weeks in a gap that should take days to close. Imagine opening Claude tomorrow and knowing — not hoping, knowing — exactly how to engineer prompts that produce professional-grade output on the first try. Imagine deploying Claude Code to build tools you'd normally pay a developer thousands for. Imagine setting up AI agents that handle repetitive work while you sleep, then waking up to a system that doesn't just save time but generates revenue. That's not a fantasy. That's a skill stack, and it's four layers deep. Here's what you walk away with: ✓ Prompt engineering mastery that eliminates trial-and-error and gets precise, usable results from your very first interaction with Claude ✓ Claude Code fluency that lets you build, automate, and ship real projects — even if you've never written a line of code in your life ✓ AI agent architecture that runs workflows autonomously, freeing you from the tasks that eat your hours but don't grow your income ✓ A concrete monetization framework that turns Cl"
  },
  {
   "asin": "B0FHDQ62YJ",
   "title": "AI Prompt Engineering Bible (7 Books in 1): Beginner-to-Pro System to Master ChatGPT and G",
-  "bsr": 84181,
+  "bsr": 70387,
   "rating": 4.6,
   "price": 9.99,
   "pub_date": "2025-07-12",
@@ -72,7 +126,7 @@
     "Expert Systems"
    ],
    [
-    7,
+    6,
     "Small Business Advertising"
    ]
   ],
@@ -81,90 +135,9 @@
   "description": "“View this workbook using the free Kindle app for best results.” If you want to master ChatGPT, Midjourney, or other Generative AI tools but feel stuck, overwhelmed, or unsure of what to type, this is the book for you. FREE POWER BONUS inside: Get instant access to a downloadable Prompt Toolkit with 500+ expert-crafted prompts for writing, visuals, voice, video, multimodal tools, and even making money with AI. Enjoy the flexibility! Dive deeper into your book here, or download your favorite prompts instantly as a handy PDF. SPECIAL FREE GIFT: Faceless Creator Bundle - an exclusive toolkit designed to help you build a profitable, AI-powered brand without ever showing your face. It includes done-for-you prompts, a faceless brand ebook, a checklist, a workbook, and an expert strategy guide to grow privately and profitably. You’ve seen what AI can do—write blog posts, create viral content, generate art, narrate audio, and even compose music. However, when you try it, the results are often random, repetitive, or completely off-target. You’re not the only one. Most people struggle with AI not because it’s broken, but because they don’t know how to communicate with it effectively. And that language is prompt engineering. The good news? Prompting is not a secret skill for tech elites. It’s a learnable framework. This book will teach you how to use it, providing practical guidance and step-by-step instructions. In AI Prompt Engineering Bible (7 books in 1) , you’ll learn how to: Use the powerful framework to structure prompts for crystal-clear results every time Turn vague requests into clear commands that get AI tools to deliver exactly what you want Write prompts that generate blog posts, marketing copy, professional emails, stories, and scripts Create AI-generated art , uniqu"
  },
  {
-  "asin": "B0DPLNK9GN",
-  "title": "AI Engineering: Building Applications with Foundation Models",
-  "bsr": 24506,
-  "rating": 4.6,
-  "price": 43.67,
-  "pub_date": "2024-12-04",
-  "pages": 875,
-  "publisher": "O'Reilly Media",
-  "cats": [
-   [
-    1,
-    "Enterprise Applications"
-   ],
-   [
-    1,
-    "Machine Theory"
-   ],
-   [
-    1,
-    "Computer Engineering"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 1058,
-  "description": "Recent breakthroughs in AI have not only increased demand for AI products, they've also lowered the barriers to entry for those who want to build AI products. The model-as-a-service approach has transformed AI from an esoteric discipline into a powerful development tool that anyone can use. Everyone, including those with minimal or no prior AI experience, can now leverage AI models to build applications. In this book, author Chip Huyen discusses AI engineering: the process of building applications with readily available foundation models. The book starts with an overview of AI engineering, explaining how it differs from traditional ML engineering and discussing the new AI stack. The more AI is used, the more opportunities there are for catastrophic failures, and therefore, the more important evaluation becomes. This book discusses different approaches to evaluating open-ended models, including the rapidly growing AI-as-a-judge approach. AI application developers will discover how to navigate the AI landscape, including models, datasets, evaluation benchmarks, and the seemingly infinite number of use cases and application patterns. You'll learn a framework for developing an AI application, starting with simple techniques and progressing toward more sophisticated methods, and discover how to efficiently deploy these applications. Understand what AI engineering is and how it differs from traditional machine learning engineering Learn the process for developing an AI application, the challenges at each step, and approaches to address them Explore various model adaptation techniques, including prompt engineering, RAG, fine-tuning, agents, and dataset engineering, and understand how and why they work Examine the bottlenecks for latency and cost when serving foundation models "
- },
- {
-  "asin": "B0H6QTGYPW",
-  "title": "Prompt Engineering in Practice: Design, test, and improve AI prompts",
-  "bsr": 955740,
-  "rating": 4.4,
-  "price": 43.99,
-  "pub_date": "2026-10-27",
-  "pages": 250,
-  "publisher": "Manning",
-  "cats": [
-   [
-    189,
-    "Natural Language Processing"
-   ],
-   [
-    197,
-    "Natural Language Processing (Books)"
-   ],
-   [
-    1052,
-    "Artificial Intelligence & Semantics"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": 3,
-  "description": "Get the eBook free when you register your print book at Manning. Sometimes your LLMs return brilliant responses. Other times, not so much. Do you know why? Prompt Engineering in Practice shows you how to move from accidental AI results to reliable, production-grade systems you can deploy with confidence. Written by AI veterans Richard Davies and Rafael Fischer , this book introduces a unique approach: treat prompts as engineered, self-contained interfaces that you can compose, evaluate, and refine. This shift reframes model interactions as a strict software design discipline rather than a series of fuzzy trial-and-error exercises. Spanning 11 comprehensive chapters, Prompt Engineering in Practice establishes a logical “design stack” that builds from microscopic syntax to macroscopic system architecture. You’ll start by learning to define the structural elements of a prompt, including delimiters and falsifiable constraints, along with linguistic characteristics like precision, directness, and brevity. These techniques equip you to write well-specified prompts that you can successfully incorporate into reusable production components. You’ll then explore the foundational patterns that form the core of prompt engineering and enable you to build robust, scalable agentic workflows. Reviewer Dewang Sultania , Senior Machine Learning Engineer at Netflix, noted “The nine-pattern taxonomy provides genuinely useful composable prompt engineering strategies. It’s also a great introduction on how LLM-powered systems actually work!” Because LLM responses are consistently inconsistent, the book provides a practical framework to diagnose prompt failures systematically by treating prompts as specifications and investigating sources of variance. Throughout the book, you’ll practice a proc"
- },
- {
-  "asin": "B0HDG61WPR",
-  "title": "Prompt Engineering - Stop Guessing or Fall Behind: Build the 30-Day System That Tests, Sco",
-  "bsr": 743027,
-  "rating": 4.5,
-  "price": 12.99,
-  "pub_date": "2026-08-07",
-  "pages": 233,
-  "publisher": null,
-  "cats": [
-   [
-    168,
-    "Neural Networks"
-   ],
-   [
-    187,
-    "Expert Systems"
-   ],
-   [
-    335,
-    "Computer Neural Networks"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Your prompt works once. Then it ignores an instruction, invents a detail, or gives you an answer you have to rewrite. You change the wording. Add another example. Try a different model. Sometimes the answer improves. But you still don’t know which change helped or whether it will work on the next input. Stop guessing. Build prompts you can test, improve, and reuse. This book gives you a practical system for optimizing prompts against the work you actually need AI to do. Define a good result, test real examples, compare versions, and keep the changes that improve performance across your tests. Spend less time correcting the same mistakes. Get more value from the AI you already use. Start with a prompt you rely on. Turn it into a clear specification with defined inputs, outputs, constraints, and examples. Then build the testing system that shows you where it fails and whether your fixes hold. Here’s what you’ll be able to do: 1. Write prompts with clear expectations. Specify the task, required format, boundaries, and success criteria. 2. Test beyond the easy example. Build an initial 20-case test set covering typical inputs, difficult cases, and known failures. 3. Compare prompt versions side by side. See which performs better against your standards. 4. Fix the cause of weak output. Diagnose failures, change 1 thing at a time, and retest for unintended consequences. 5. Score answers consistently. Build an AI evaluator and check its judgments against your own. 6. Catch regressions before release. Add an automated gate that blocks changes failing your test thresholds. 7. Evaluate new models and demonstrate your value. Compare results across models and package your findings in a client-ready report. You also get the complete prompt system in a free companion GitHub repositor"
- },
- {
   "asin": "B0DM3VLNSK",
   "title": "Prompt Engineering for LLMs: The Art and Science of Building Large Language Model–Based Ap",
-  "bsr": 282754,
+  "bsr": 473164,
   "rating": 4.0,
   "price": 51.78,
   "pub_date": "2024-11-04",
@@ -172,53 +145,26 @@
   "publisher": "O'Reilly Media",
   "cats": [
    [
-    8,
+    21,
     "Web Services & APIs"
    ],
    [
-    12,
+    21,
     "Web Services"
    ],
    [
-    36,
+    88,
     "Natural Language Processing"
    ]
   ],
   "free_promo": false,
   "reviews_n": 66,
-  "description": "Large language models (LLMs) are revolutionizing the world, promising to automate tasks and solve complex problems. A new generation of software applications are using these models as building blocks to unlock new potential in almost every domain, but reliably accessing these capabilities requires new skills. This book will teach you the art and science of prompt engineering-the key to unlocking the true potential of LLMs. Industry experts John Berryman and Albert Ziegler share how to communicate effectively with AI, transforming your ideas into a language model-friendly format. By learning both the philosophical foundation and practical techniques, you'll be equipped with the knowledge and confidence to build the next generation of LLM-powered applications. Understand LLM architecture and learn how to best interact with it Design a complete prompt-crafting strategy for an application Gather, triage, and present context elements to make an efficient prompt Master specific prompt-crafting techniques like few-shot learning, chain-of-thought prompting, and RAG  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstance1hg5Sx_4STB_GBiaBi_b4w')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 2"
- },
- {
-  "asin": "B0HP7RQ41T",
-  "title": "The AI Prompt Engineering Cheat Code Book: Master the Art of Prompting, Get Better AI Resu",
-  "bsr": 3554262,
-  "rating": 4.6,
-  "price": 2.99,
-  "pub_date": "2026-10-25",
-  "pages": 352,
-  "publisher": null,
-  "cats": [
-   [
-    875,
-    "Computer Engineering"
-   ],
-   [
-    7556,
-    "Business Decision-Making"
-   ],
-   [
-    7633,
-    "AI & Semantics"
-   ]
-  ],
-  "free_promo": false,
-  "reviews_n": null,
-  "description": "Stop Getting Generic AI Answers. Master the Art of High-Leverage Prompt Engineering. Most professionals use artificial intelligence like a search engine: they type a hurried sentence, hope the model reads their mind, and feel frustrated when the output is generic, robotic, or factually flawed. When an AI model produces a mediocre answer, the defect rarely lies in the model's intelligence—it lies in underspecified task design . Large language models are statistical pattern engines, not telepathic mind readers. If you submit vague requests, you get statistically average results. The AI Prompt Engineering Cheat Code Book is a complete, field-tested operating manual for professionals, developers, entrepreneurs, researchers, and creators who want predictable, reliable, and exceptional results from modern AI systems (ChatGPT, Claude, Gemini, and open-source models). What You Will Discover Inside: The FOCUSED Framework: An intuitive, original 7-pillar prompt architecture (Foundational Objective, Operational Context, Content, Unambiguous Instructions, Strict Constraints, Expected Output, and Diagnostic Evaluation) that guarantees clarity and precision. The Context Cheat Code: How to curate high-signal reference context and eliminate \"Lost in the Middle\" attention decay in long documents. Structured Output Domination: How to force models to return clean Markdown tables, executive BLUF briefings, and valid JSON schemas without conversational filler. Advanced Task Decomposition: Why monolithic prompts fail, and how to chain multi-step pipelines with automated quality gates and human-in-the-loop checkpoints. Source-Grounded Fact-Checking: Techniques to eliminate hallucinations, enforce closed-book extraction, and audit citations independently. Enterprise Software & Code Engineering"
+  "description": "Large language models (LLMs) are revolutionizing the world, promising to automate tasks and solve complex problems. A new generation of software applications are using these models as building blocks to unlock new potential in almost every domain, but reliably accessing these capabilities requires new skills. This book will teach you the art and science of prompt engineering-the key to unlocking the true potential of LLMs. Industry experts John Berryman and Albert Ziegler share how to communicate effectively with AI, transforming your ideas into a language model-friendly format. By learning both the philosophical foundation and practical techniques, you'll be equipped with the knowledge and confidence to build the next generation of LLM-powered applications. Understand LLM architecture and learn how to best interact with it Design a complete prompt-crafting strategy for an application Gather, triage, and present context elements to make an efficient prompt Master specific prompt-crafting techniques like few-shot learning, chain-of-thought prompting, and RAG  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstancexwEht7sMVWFwS7M2k9Fp9A')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 2"
  },
  {
   "asin": "B0FY42XXH9",
   "title": "EASY AI PROMPT ENGINEERING WORKBOOK: Perfect the Art of Talking to Machines",
-  "bsr": 1095304,
+  "bsr": 640072,
   "rating": 4.6,
   "price": 0.99,
   "pub_date": "2025-10-28",
@@ -226,47 +172,84 @@
   "publisher": null,
   "cats": [
    [
-    245,
+    152,
     "Computer Literacy"
    ],
    [
-    486,
+    225,
     "Education Workbooks"
    ],
    [
-    544,
+    287,
     "Computers & Technology Teaching & Reference"
    ]
   ],
   "free_promo": false,
   "reviews_n": 42,
-  "description": "What if you could train your brain to think like an AI—and train AI to think like you? If you’ve ever stared at a blank prompt screen wondering why AI “just doesn’t get it,” you’re not alone. Most people don’t need more tools—they need better communication. That’s where EASY AI: Prompt Engineering Workbook comes in. This practical companion to Michael Grant Malloy’s bestselling guide EASY AI: Conquer Prompt Engineering turns knowledge into action. Instead of just reading about prompts, you’ll build them—step by step, framework by framework—until precision becomes second nature. No coding. No technical jargon. Just simple, structured learning that produces immediate results. Inside, you’ll discover: 9 essential prompt frameworks with guided, fill-in-the-blank worksheets Step-by-step exercises to master clarity, context, and creativity Ready-to-reuse Prompt Library templates for any use case Real-world scenarios across business, education, healthcare, and more Checklists and reflection pages to track your growth and performance Each page is designed to sharpen how you think, write, and iterate—so you can make AI work for you , not against you. Whether you’re an entrepreneur, educator, content creator, or everyday user, this workbook helps you move from guessing to knowing how to make AI deliver consistent, high-quality results. This EASY AI Workbook is your personal training ground for the most important skill of the future: the ability to communicate effectively with intelligent machines.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstance-ttkwB-DXEBaAF9lkMLPcA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{colo"
+  "description": "What if you could train your brain to think like an AI—and train AI to think like you? If you’ve ever stared at a blank prompt screen wondering why AI “just doesn’t get it,” you’re not alone. Most people don’t need more tools—they need better communication. That’s where EASY AI: Prompt Engineering Workbook comes in. This practical companion to Michael Grant Malloy’s bestselling guide EASY AI: Conquer Prompt Engineering turns knowledge into action. Instead of just reading about prompts, you’ll build them—step by step, framework by framework—until precision becomes second nature. No coding. No technical jargon. Just simple, structured learning that produces immediate results. Inside, you’ll discover: 9 essential prompt frameworks with guided, fill-in-the-blank worksheets Step-by-step exercises to master clarity, context, and creativity Ready-to-reuse Prompt Library templates for any use case Real-world scenarios across business, education, healthcare, and more Checklists and reflection pages to track your growth and performance Each page is designed to sharpen how you think, write, and iterate—so you can make AI work for you , not against you. Whether you’re an entrepreneur, educator, content creator, or everyday user, this workbook helps you move from guessing to knowing how to make AI deliver consistent, high-quality results. This EASY AI Workbook is your personal training ground for the most important skill of the future: the ability to communicate effectively with intelligent machines.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstancedDTtvS3o7knbfZ6TdwwmfA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{colo"
  },
  {
-  "asin": "B0GWY8H4H1",
-  "title": "Prompt Engineering Mastery: Advanced Prompt Engineering for Business - The FORGED System w",
-  "bsr": 735741,
-  "rating": 4.9,
-  "price": 8.99,
-  "pub_date": "2026-04-12",
-  "pages": 263,
+  "asin": "B0HJM87429",
+  "title": "Prompt Engineering Made Easy: A Non-Programmer's Guide to Mastering ChatGPT, Claude, and A",
+  "bsr": 1008195,
+  "rating": 4.8,
+  "price": 0.99,
+  "pub_date": "2026-09-12",
+  "pages": 148,
   "publisher": null,
   "cats": [
    [
-    97,
-    "IT Project Management"
+    1241,
+    "Business Communication Skills"
    ],
    [
-    117,
-    "Software Project Management"
+    1252,
+    "Generative AI"
    ],
    [
-    129,
-    "Natural Language Processing"
+    2037,
+    "Generative AI (Books)"
    ]
   ],
   "free_promo": false,
-  "reviews_n": 12,
-  "description": "You Already Know How to Prompt. Now Learn How to Build. Most AI books teach you what to type. Prompt Engineering Mastery teaches you how to architect systems that produce consistent, professional results—every time, across every platform you already use. Built around the proprietary FORGED System —a six-phase framework designed for business professionals who need more than beginner tips—this book gives you a complete operating architecture for AI-powered work across ChatGPT, Claude, Gemini, and Microsoft Copilot. What Makes This Different 147 ready-to-use templates organized across 12 chapters and a professional prompt library — copy, paste, adapt, and run Four platforms, one system — ChatGPT, Claude, Gemini, and Microsoft Copilot covered in a single, unified framework. No other book does this. Business-first throughout — every technique applied to real scenarios: strategic analysis, content at scale, operations, data interpretation, and workflow automation From prompts to pipelines — the only book that takes you from advanced prompting through full AI workflow automation No AI-generated filler — written by a practitioner, for practitioners. Concrete, tested, applied. Free bonus downloads — all 147 templates plus FORGED System reference cards, chain architecture blueprints, and platform optimization guides. Also unlocks the bonus template library for The AI Prompt Playbook . Download both at apexclaritypress.com/bonus The FORGED System Six structured phases that turn isolated prompts into scalable, repeatable AI systems your business runs on: F rame — Define problems with the precision that makes AI useful, not generic O rchestrate — Design multi-step prompt chains that build on each other R efine — Iterate and optimize outputs until they're production-ready G enerate —"
+  "reviews_n": null,
+  "description": "If you've ever typed a question into ChatGPT, received a disappointing answer, and wondered, “Maybe I'm just not technical enough for this,” you can put that thought aside. Prompt engineering isn't programming. You don't need to know Python, understand neural networks, or have a computer science degree. You simply need to learn how to tell AI what you actually want. Prompt Engineering Made Easy is a practical guide for everyday users who want better results from tools like ChatGPT, Claude, and Gemini. It focuses on a simple idea: the quality of an AI response often depends on the quality of the instructions you give it. A vague request usually leads to a vague answer. Give the AI enough context, explain what you're trying to achieve, and define what a useful response should look like, and the results can change dramatically. This book shows you how to do that without technical jargon or complicated theories. Inside, you'll learn: The Anatomy of a Great Prompt: Understand the basic building blocks that turn a simple request into a useful instruction. The Skill That Makes the Biggest Difference: Learn how specificity, context, and clarity can improve your results more than clever wording ever will. How to Guide the AI: Use roles, examples, constraints, structured instructions, and formatting requirements to shape the response you receive. Practical Everyday Uses: Apply prompting techniques to emails, reports, brainstorming, research, planning, and other day-to-day work. How to Fix Weak Responses: Learn what to change when an AI gives you something too generic, inaccurate, overly complicated, or simply not useful. A Reusable Prompt Template Library: Get more than 50 templates you can adapt to your own work and everyday tasks. You don't need the job title prompt engineer to"
+ },
+ {
+  "asin": "B0HSM9FGVD",
+  "title": "PROMPT ENGINEERING FOR EVERYONE : THE FRAME METHOD FOR GETTING RELIABLE RESULTS FROM ANY A",
+  "bsr": 1060713,
+  "rating": 4.7,
+  "price": 7.99,
+  "pub_date": "2026-11-22",
+  "pages": 114,
+  "publisher": null,
+  "cats": [
+   [
+    12666,
+    "Computers & Technology"
+   ],
+   [
+    37509,
+    "Computers & Technology (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Prompt Engineering for Everyone The FRAME Method for Getting Reliable Results from Any AI Are you using ChatGPT or other AI tools but often getting answers that are vague, incomplete, or simply not what you asked for? The problem may not be the AI. It may be the way the instruction is written. Prompt Engineering for Everyone is a practical, beginner-friendly guide to prompt engineering that teaches you how to write clearer AI prompts and get more useful, consistent results from ChatGPT and other AI tools. You do not need to be a programmer, AI expert, or technology professional. This book breaks prompt engineering down into simple principles that anyone can learn and apply. Discover the FRAME Method The book introduces a practical five-step framework for creating better AI prompts: F — Focus on the Goal Learn how to clearly define what you want the AI to accomplish. R — Reference the Right Material Give AI the right context, information, examples, and source material. A — Know Your Audience Tell the AI who the output is for and guide its tone, voice, and level of detail. M — Mold the Output Control the format, structure, length, and style of the response. E — Evaluate and Iterate Learn how to check AI responses, identify weaknesses, and improve your prompts. Inside this book, you will learn how to: • Write effective prompts for ChatGPT and other AI assistants • Give AI clearer instructions and better context • Use examples to improve AI responses • Break complicated tasks into manageable steps • Create prompts for writing, editing, research, learning, and analysis • Use AI for spreadsheets, data, coding, and image generation • Build reusable prompt templates and prompt libraries • Create repeatable AI workflows instead of relying on one-off prompts • Brief and work with"
+ },
+ {
+  "asin": "B0HCM3SNMF",
+  "title": "Prompt Engineering with Large Language Models: A Practical Guide to Modern AI Interaction",
+  "bsr": null,
+  "rating": 5.0,
+  "price": 2.99,
+  "pub_date": "2026-08-02",
+  "pages": 302,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Prompt engineering is no longer simply about finding clever ways to talk to an AI. It is becoming a practical engineering discipline for designing reliable, testable, and production-ready interactions with large language models. Prompt Engineering with Large Language Models provides a clear and structured path from the foundations of generative AI to the design of advanced AI systems. Rather than offering a collection of isolated prompt tricks, this book explains why prompting techniques work, when to use them, and how to evaluate their results. Through practical examples, reusable frameworks, case studies, and exercises, you will learn how to: • Understand how large language models generate and interpret text • Write clear, structured, and context-aware prompts • Apply zero-shot, few-shot, role, instruction, and reasoning-oriented prompting • Reduce ambiguity, hallucinations, and inconsistent outputs • Design reusable prompt templates and prompt libraries • Use context engineering and retrieval-augmented generation (RAG) • Build workflows involving AI agents, tools, memory, and planning • Evaluate, test, version, and continuously improve prompts • Apply prompt engineering to software development, data science, engineering, research, business strategy, and decision-making • Implement governance, security, monitoring, and PromptOps practices • Design a complete production-ready AI system through a practical capstone project Written for students, engineers, software developers, researchers, data professionals, business leaders, and AI practitioners, this book requires no advanced background in machine learning. Technical concepts are introduced progressively and connected to realistic professional applications. Whether you are beginning your journey with generative AI or "
  }
 ]
