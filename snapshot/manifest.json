@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-19T03:12:46Z",
+ "generated_at": "2026-12-19T03:29:20Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 163,
- "elapsed_seconds": 2554,
+ "requests": 228,
+ "elapsed_seconds": 3548,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 12,
-   "requests": 163,
-   "seconds": 2554
+   "words": 16,
+   "requests": 228,
+   "seconds": 3548
   },
   "seeds": {
    "seeds": 34
@@ -37,9 +37,16 @@
   "inner-creativity",
   "nursing-mnemonic",
   "interaction-count",
-  "prompt-engineering"
+  "prompt-engineering",
+  "household-cybersecurity",
+  "mental-health",
+  "kindle-unlimited",
+  "appalachian-trail"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "watercolor painting"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -115,7 +122,7 @@
   },
   "appalachian-trail": {
    "keyword": "appalachian trail",
-   "fetched_at": "2026-10-31"
+   "fetched_at": "2026-12-19"
   },
   "arduino-ide": {
    "keyword": "arduino ide",
@@ -527,7 +534,7 @@
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-19"
   },
   "human-body": {
    "keyword": "human body",
@@ -595,7 +602,7 @@
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
-   "fetched_at": "2026-12-01"
+   "fetched_at": "2026-12-19"
   },
   "lead-anyway": {
    "keyword": "lead anyway",
@@ -679,7 +686,7 @@
   },
   "mental-health": {
    "keyword": "mental health",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-19"
   },
   "middle-east": {
    "keyword": "middle east",
@@ -1151,8 +1158,8 @@
   "cards/america-obscura/competitors.json": "2d4a0461c378fb791e17904123fb00fe1ebebf55d999fb9d9e57f792dab9269c",
   "cards/anxiety-relief/card.md": "55559492a4caf2a7b128b7cd42ae766bb686aea49c58f8019a43e0819c832d86",
   "cards/anxiety-relief/competitors.json": "302497593a2b437ef540b658a4e14d434caee2dc2d93fbd15e1aefd9fa1da72a",
-  "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
-  "cards/appalachian-trail/competitors.json": "f4faba9d0e9f6c4351f6a2b34b28b485fe1ca001ba01c9075c5121fbf8c3c45a",
+  "cards/appalachian-trail/card.md": "e484f2eeca993a2c20a88cc7271a99f32e5ca89f045f1380c9c209f2ca07fd27",
+  "cards/appalachian-trail/competitors.json": "f7177ad9e02b6f0dcb056db252001368dc758980771b5acc72cb633b17b72083",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
   "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
   "cards/artificial-intelligence/card.md": "5d8f17db327f98f004f41ec8b00e932f43b3467dbb36b93df4a569707d1a74e1",
@@ -1357,8 +1364,8 @@
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
   "cards/homesteading/card.md": "ee9998398d5b98b4f4604753fd1ccba4232b5596d6df08fefcb39e4ad3c0938b",
   "cards/homesteading/competitors.json": "f1696b58fe6ed62bc7ec42ac1d074d0733c2c48321e9e451e017c6b6365a3a30",
-  "cards/household-cybersecurity/card.md": "f783e257aa7782b422a73cbc46aeee6ad3f84c334fc808339d550331ee244652",
-  "cards/household-cybersecurity/competitors.json": "2a8dc42d4e62c085d7016a19b1c3cc2239f565e80a9280c2ab5a76dc77ef3c51",
+  "cards/household-cybersecurity/card.md": "47f2ce409fe0abd07b7b72f58ec955ba331074860b7530c08f28b01e65c44ac6",
+  "cards/household-cybersecurity/competitors.json": "a4adaedabe516944f3da5cabb74949ed891963863e2a265a8981389fdb71f277",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
@@ -1391,8 +1398,8 @@
   "cards/kindle-app/competitors.json": "e51167a875baa091d95843059a5215b1231fcd63c96115f2687af902b424d8d8",
   "cards/kindle-library/card.md": "7eccf6cd19f92001f244965412dc6c70779e42c78ad7a1749afb62dc0e6a4bff",
   "cards/kindle-library/competitors.json": "f5e9e27c1cac817a3e5b800fdefd1c684fe2a573379871ebd0b96b9eb14e08bf",
-  "cards/kindle-unlimited/card.md": "5d3c4182aaebe5bbbe387e5c156ce00f838633a2c799359d2091d50ce1ec6e4d",
-  "cards/kindle-unlimited/competitors.json": "ea17b92cfb75b0049a07a1a24864078ff700a2e80cbd2a08f7ffed7ff29d6404",
+  "cards/kindle-unlimited/card.md": "a5af91fde4601ea808ad0880456a9c2b07045e1173e85fe8fadd5ba0455e914a",
+  "cards/kindle-unlimited/competitors.json": "1fb4b718b7e176186f44516ce95cee62ee203c38977a794abbcc98f7ec810362",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
   "cards/lead-anyway/competitors.json": "3e45784708543d6dff143737cfd225527ed11805e3b61d0b8f5cf4f8c02f7b8d",
   "cards/leading-former/card.md": "2cd028deb7cfb40c72dd20f6aeef8d29353af449fdec9f220544fb5183ddaf89",
@@ -1433,8 +1440,8 @@
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "c550a7c873dff0bc437779b09f93c0134a33d0ea07e2d80c4afd25fe2c9cfebb",
   "cards/mediterranean-diet/competitors.json": "e58f04b7ad5fd61c3caaada324faaef29204153d1ea19f719a38002aa0eb280f",
-  "cards/mental-health/card.md": "6c8178b73df6b4d9c487c25156dedea86e4ac2df053c7c3394ba365be9daeae0",
-  "cards/mental-health/competitors.json": "07188886bc53b077cbabedd201f63be00e79e89a5b2b13075512a1a737b6811a",
+  "cards/mental-health/card.md": "9ba31de3d00156518cb6a591cc1c88972a22201b4cc6ea8c3663350f371307ba",
+  "cards/mental-health/competitors.json": "9547d38ae85b6bcf7dc17208ed08fce8dfc03256ca88ce4b10141335d4574998",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
   "cards/mindset-shifts/card.md": "f66f87e3dc6c41485324b92554309daaf411a96ac83ca29ab01ad513d5aee46c",
@@ -1655,51 +1662,27 @@
  },
  "queue": [
   {
-   "slug": "household-cybersecurity",
-   "keyword": "household cybersecurity",
-   "position": 1,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "mental-health",
-   "keyword": "mental health",
-   "position": 2,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "kindle-unlimited",
-   "keyword": "kindle unlimited",
-   "position": 3,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "appalachian-trail",
-   "keyword": "appalachian trail",
-   "position": 4,
-   "eta_date": "2026-12-20"
-  },
-  {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-20"
   }
  ],
  "budget": {
   "date": "2026-12-19",
-  "used": 163,
+  "used": 228,
   "limit": 240
  }
 }
