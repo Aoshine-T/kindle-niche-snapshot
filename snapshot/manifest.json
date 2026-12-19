@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-17T03:27:36Z",
+ "generated_at": "2026-12-19T02:44:22Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,44 +9,29 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 218,
- "elapsed_seconds": 3438,
+ "requests": 59,
+ "elapsed_seconds": 851,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 16,
-   "requests": 218,
-   "seconds": 3438
+   "words": 4,
+   "requests": 59,
+   "seconds": 851
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "comptia-security",
-  "ham-radio",
-  "practice-tests",
-  "question-pool",
-  "cybersecurity-skills",
-  "artificial-intelligence",
-  "lonely-planet",
-  "emergency-proof-off-grid",
-  "ati-teas",
-  "adult-ccrn",
-  "draw-faces",
-  "ai-industry",
-  "brain-hacks",
-  "investing-mind",
-  "mindset-shifts",
-  "hidden-switches"
+  "right-broke",
+  "time-management",
+  "less-useful",
+  "rick-steves"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "quantum physics"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -634,7 +619,7 @@
   },
   "less-useful": {
    "keyword": "less useful",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-19"
   },
   "linux-mint": {
    "keyword": "linux mint",
@@ -866,11 +851,11 @@
   },
   "rick-steves": {
    "keyword": "rick steves",
-   "fetched_at": "2026-12-12"
+   "fetched_at": "2026-12-19"
   },
   "right-broke": {
    "keyword": "right broke",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-19"
   },
   "right-numbers": {
    "keyword": "right numbers",
@@ -1038,7 +1023,7 @@
   },
   "time-management": {
    "keyword": "time management",
-   "fetched_at": "2026-12-12"
+   "fetched_at": "2026-12-19"
   },
   "time-traveler": {
    "keyword": "time traveler",
@@ -1414,8 +1399,8 @@
   "cards/learn-hebrew/competitors.json": "117e8965bb83313cdf54ebfd218f0e299f48d2345c8c037ef206518e3ca1d687",
   "cards/less-time/card.md": "3d3cd7f2fba169440550144f7002eef4b0083d523229efe3a92b0150f49ce19d",
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
-  "cards/less-useful/card.md": "0ada08f28f51ea4e219709282cb235bec4b1723898644a33ccbf4f5b6d80905d",
-  "cards/less-useful/competitors.json": "d10a0aef8e0af98f02c9a9a80682f58b50be36dd1978b7d348a8d84c8608a5bf",
+  "cards/less-useful/card.md": "90c741f49c4e24486f53b82aca814d52ddd594ea5b0764bb20e51e5349b9d4a9",
+  "cards/less-useful/competitors.json": "ab8123b43f3bce152068f3178a0f1de9d84c87e4a4d9827997b37d4feb7ec6ce",
   "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
   "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
   "cards/lonely-planet/card.md": "c005ff2a143772ba15e1cb881cf07d5bd245f732e287aba142a5f91d03043105",
@@ -1530,10 +1515,10 @@
   "cards/retirees-repatriados/competitors.json": "8c7e0c3d1def5ddc90110c007ee37bfede266c20aec51bf5ea19cf4aa844f547",
   "cards/retirement-planning/card.md": "d7a5b446fbbcf5d3274d9b4651c7da4e71001b15f122b112012193173745ed6e",
   "cards/retirement-planning/competitors.json": "fa6e9e3705cf69891b3ad3fdd6c90fb25cfde184c0cedb7b0af88835c193aa7f",
-  "cards/rick-steves/card.md": "b87381883fb34b77c075be00df7c5af31443a7e788e076dbea4be964394fa7ab",
-  "cards/rick-steves/competitors.json": "658da4c5297452e218f40080413737612bd906d4b6badb28843f180e64aaec91",
-  "cards/right-broke/card.md": "a32912dc8422023a47d91c3291d3e03969b8df8ffa226017fa871d61c30cf4f5",
-  "cards/right-broke/competitors.json": "a60cbccf9ae924555f47b608c3839f3fc8b30346377428d7e861a2aea82d1fe6",
+  "cards/rick-steves/card.md": "10b477a77346114f06ca5f1608d500e7e3d8d09fd5ebe20e2bfb1f3b434d77c6",
+  "cards/rick-steves/competitors.json": "92018c6b1fbd5f279b5e51c6027c67f5e95a074cc155dc720974d86f669b6242",
+  "cards/right-broke/card.md": "b9f276e2fafe7713ee2305adb4ce12714a1dcdb59787baaaab07b1122d8f6df1",
+  "cards/right-broke/competitors.json": "5e013fae3d33cfbd1d1daf45d44da67022f7123f39ca850456b6c36389f7567f",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
   "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
@@ -1616,8 +1601,8 @@
   "cards/test-free-law/competitors.json": "8134e8948a0ba2b66747ae72822a606117290a926eadb9854d191a56551b64e7",
   "cards/tested-advice/card.md": "1bd120acd2fe1f2ec50c37d14f5f5d65e8ddeda0cfea3c300cbb3f31b0bd2215",
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
-  "cards/time-management/card.md": "376b4f82696da8af51355b2e72f3fa1e3b5f65727f5177cecf661a11af4e1a43",
-  "cards/time-management/competitors.json": "2d0bdb8100c8897ca13448c7a9e4a8580035cf0a76bbdd28fd445b81f75d085a",
+  "cards/time-management/card.md": "5da726cf7f056f7e98b7fd5129ac964f85cb04d2cbabd00feac7cec442b1ea18",
+  "cards/time-management/competitors.json": "c10c06d8f7d1756f96dcc9ae0c28cb6cbd6fc1633a220787ece4e021174846cd",
   "cards/time-traveler/card.md": "c185641b82db920f648f4ea5f8934cd52c5d3fb163f2924824482564a7868c25",
   "cards/time-traveler/competitors.json": "6f1d408424c3e0787d33c6006e7d1a6b10f375b29b87d37f1e567d278cb85c27",
   "cards/too-late/card.md": "1e8daa43dd7d8b9faaa523d0d9205b1eda7c9bfdb4c95be5110f6da7ad82eb45",
@@ -1662,69 +1647,99 @@
  },
  "queue": [
   {
+   "slug": "bambu-studio",
+   "keyword": "bambu studio",
+   "position": 1,
+   "eta_date": "2026-12-19"
+  },
+  {
+   "slug": "america-obscura",
+   "keyword": "america obscura",
+   "position": 2,
+   "eta_date": "2026-12-19"
+  },
+  {
    "slug": "quantum-physics",
    "keyword": "quantum physics",
-   "position": 1,
-   "eta_date": "2026-12-18"
+   "position": 3,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 2,
-   "eta_date": "2026-12-18"
+   "position": 4,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 3,
-   "eta_date": "2026-12-18"
+   "position": 5,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 4,
-   "eta_date": "2026-12-18"
+   "position": 6,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 5,
-   "eta_date": "2026-12-18"
+   "position": 7,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 6,
-   "eta_date": "2026-12-18"
+   "position": 8,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 7,
-   "eta_date": "2026-12-18"
+   "position": 9,
+   "eta_date": "2026-12-20"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 8,
-   "eta_date": "2026-12-18"
+   "position": 10,
+   "eta_date": "2026-12-20"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 9,
-   "eta_date": "2026-12-18"
+   "position": 11,
+   "eta_date": "2026-12-20"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 10,
-   "eta_date": "2026-12-18"
+   "position": 12,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "watercolor-painting",
+   "keyword": "watercolor painting",
+   "position": 13,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "crochet",
+   "keyword": "crochet",
+   "position": 14,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "genealogy",
+   "keyword": "genealogy",
+   "position": 15,
+   "eta_date": "2026-12-20"
   }
  ],
  "budget": {
-  "date": "2026-12-17",
-  "used": 218,
+  "date": "2026-12-19",
+  "used": 59,
   "limit": 240
  }
 }
