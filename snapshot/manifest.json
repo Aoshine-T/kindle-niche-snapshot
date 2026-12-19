@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-19T02:44:22Z",
+ "generated_at": "2026-12-19T02:58:32Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 59,
- "elapsed_seconds": 851,
+ "requests": 111,
+ "elapsed_seconds": 1700,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 4,
-   "requests": 59,
-   "seconds": 851
+   "words": 8,
+   "requests": 111,
+   "seconds": 1700
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "right-broke",
   "time-management",
   "less-useful",
-  "rick-steves"
+  "rick-steves",
+  "bambu-studio",
+  "america-obscura",
+  "quantum-physics",
+  "actually-matters"
  ],
  "stopped": null,
  "card_index": {
@@ -39,7 +43,7 @@
   },
   "actually-matters": {
    "keyword": "actually matters",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-19"
   },
   "adams-time": {
    "keyword": "adams time",
@@ -99,7 +103,7 @@
   },
   "america-obscura": {
    "keyword": "america obscura",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-19"
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
@@ -135,7 +139,7 @@
   },
   "bambu-studio": {
    "keyword": "bambu studio",
-   "fetched_at": "2026-12-12"
+   "fetched_at": "2026-12-19"
   },
   "beekeeping": {
    "keyword": "beekeeping",
@@ -811,7 +815,7 @@
   },
   "quantum-physics": {
    "keyword": "quantum physics",
-   "fetched_at": "2026-12-05"
+   "fetched_at": "2026-12-19"
   },
   "quebec-french": {
    "keyword": "quebec french",
@@ -1109,8 +1113,8 @@
  "files": {
   "cards/academic-talk/card.md": "cb3c339dea890fc3247808c24d8a2b5c3357b89df273383eaea7b424dcda4ae1",
   "cards/academic-talk/competitors.json": "582e64836af2fc04916633190a1d4209b3840d4ce3c075caeb00178b960d7a13",
-  "cards/actually-matters/card.md": "0269ca1935c6438a23c8e55a41907d3f2a66aa549c392bad4b0307b7fe6da4c6",
-  "cards/actually-matters/competitors.json": "be700601eca3d8ffe91764d4648435a6bfbba76146ea07efe40ab10c45ab2ea6",
+  "cards/actually-matters/card.md": "6c99de8f6852e8c04b54a3b5d97217ee6e47008c7d6cd76ad544abc73b7182a9",
+  "cards/actually-matters/competitors.json": "e2c3b43aa4151f28e17efcb5d1de65af9f8984d004f898e68c2a49f3c558c8bc",
   "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
   "cards/adams-time/competitors.json": "2cb88e72a04ba866f81d597124205afd09c36c19424d84906ea8f9eac19bc35b",
   "cards/adult-ccrn/card.md": "b7f8e8135dd7aeff149e046d6908617992e7288227708a7bdc880890fd119c7a",
@@ -1139,8 +1143,8 @@
   "cards/ai-side-hustles/competitors.json": "6fefcefa126919ad5f0d51ada82c302ff3b935b9e6db1c5ba0fef01cceb15c5c",
   "cards/air-fryer/card.md": "8cb663b78fc1513b6088177d7dba448c218d96cea36750038a23a51a8a267e29",
   "cards/air-fryer/competitors.json": "f920e4c11ee0ca8e3d571af22372e2af39cac3f5a0607463e4d537729c3a4a87",
-  "cards/america-obscura/card.md": "9797c3c1249c9867779ad4d3287bacef0ec7cbc2d7cb0fb5383732e2311059cc",
-  "cards/america-obscura/competitors.json": "8f67e3290a54f29ebbc44e7bcc53bd6a3323a70fcf5b3121cedc0617abcb092f",
+  "cards/america-obscura/card.md": "f641d85975c8c1ba186e45a651ba2471b0bed30df99d6793bbe5581fca6f0dd2",
+  "cards/america-obscura/competitors.json": "2d4a0461c378fb791e17904123fb00fe1ebebf55d999fb9d9e57f792dab9269c",
   "cards/anxiety-relief/card.md": "55559492a4caf2a7b128b7cd42ae766bb686aea49c58f8019a43e0819c832d86",
   "cards/anxiety-relief/competitors.json": "302497593a2b437ef540b658a4e14d434caee2dc2d93fbd15e1aefd9fa1da72a",
   "cards/appalachian-trail/card.md": "1cb83e15aeb69624d48620ebbd05cf6fc28a69df719b8085661290b7eb708f8d",
@@ -1157,8 +1161,8 @@
   "cards/ati-teas/competitors.json": "ed1871925c6990ac1e74f669ce8d908311a8df58524bd25f4afa969d8d44a7f6",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
-  "cards/bambu-studio/card.md": "29b32571f9e1af68bc4d840739eb8ac492fad698b4abacbf34c3dc37655c5784",
-  "cards/bambu-studio/competitors.json": "090b55d3629ea7e85134d302409ab26d324f4643ac7e81e039b5fbe37f10aebb",
+  "cards/bambu-studio/card.md": "e68e24f24a75f939961eda6927f8f96f869a8f8f40d65bfe78d9f2da1125d783",
+  "cards/bambu-studio/competitors.json": "032ada8e0738ffd320e528f871d4982918dd5620fca5e979476d080ac03759c8",
   "cards/beekeeping/card.md": "29df18433a688f4a37bdca90df348973cd978f8a9dd44962e795aaf32591e618",
   "cards/beekeeping/competitors.json": "1bd78d18b2b018a18e70b1286bce1e7223806d443fb022c62555899702365edb",
   "cards/beginner-friendly-patterns/card.md": "66fd4cd4deea14dfd11e57994a492cd1c804568078133dd7e86a80867b28aee7",
@@ -1495,8 +1499,8 @@
   "cards/python-programming/competitors.json": "0a671ea5bba15239318afe98eb15baba46f64d0952cd2559bf9879547f07b622",
   "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
   "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
-  "cards/quantum-physics/card.md": "3a173b1cf7605547edd6aa081b33473756bb7938ede46b188e1392bcb9af15d2",
-  "cards/quantum-physics/competitors.json": "ff420bb944fca1934dd62bd07f2b3281f289f82b6ef14e9f5e07f86fa65112b8",
+  "cards/quantum-physics/card.md": "2b451f35dc716f87f9532ab2e101bc4d61d16eaf70a6e7756d39879fbfe386bb",
+  "cards/quantum-physics/competitors.json": "2b2e1eedc6f50973ef38470f5ccf297479c41848edbe4ded4be4528ff93898ff",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
@@ -1647,99 +1651,75 @@
  },
  "queue": [
   {
-   "slug": "bambu-studio",
-   "keyword": "bambu studio",
-   "position": 1,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "america-obscura",
-   "keyword": "america obscura",
-   "position": 2,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "quantum-physics",
-   "keyword": "quantum physics",
-   "position": 3,
-   "eta_date": "2026-12-19"
-  },
-  {
-   "slug": "actually-matters",
-   "keyword": "actually matters",
-   "position": 4,
-   "eta_date": "2026-12-19"
-  },
-  {
    "slug": "inner-creativity",
    "keyword": "inner creativity",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "nursing-mnemonic",
    "keyword": "nursing mnemonic",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "interaction-count",
    "keyword": "interaction count",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "prompt-engineering",
    "keyword": "prompt engineering",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-19"
   },
   {
    "slug": "household-cybersecurity",
    "keyword": "household cybersecurity",
-   "position": 9,
-   "eta_date": "2026-12-20"
+   "position": 5,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 10,
-   "eta_date": "2026-12-20"
+   "position": 6,
+   "eta_date": "2026-12-19"
   },
   {
    "slug": "kindle-unlimited",
    "keyword": "kindle unlimited",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "appalachian-trail",
    "keyword": "appalachian trail",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-20"
   }
  ],
  "budget": {
   "date": "2026-12-19",
-  "used": 59,
+  "used": 111,
   "limit": 240
  }
 }
