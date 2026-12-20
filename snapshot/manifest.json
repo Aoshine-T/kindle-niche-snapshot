@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-20T02:44:02Z",
+ "generated_at": "2026-12-20T02:59:07Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 819,
+ "requests": 86,
+ "elapsed_seconds": 1724,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 6,
-   "requests": 45,
-   "seconds": 819
+   "words": 13,
+   "requests": 86,
+   "seconds": 1724
   },
   "seeds": {
    "seeds": 34
@@ -31,7 +31,14 @@
   "side-hustles",
   "ai-side-hustles",
   "passive-income",
-  "chatgpt-for-beginners"
+  "chatgpt-for-beginners",
+  "real-estate-investing",
+  "stock-market",
+  "python-programming",
+  "public-speaking",
+  "anxiety-relief",
+  "sleep-better",
+  "intermittent-fasting"
  ],
  "stopped": null,
  "card_index": {
@@ -105,7 +112,7 @@
   },
   "anxiety-relief": {
    "keyword": "anxiety relief",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "appalachian-trail": {
    "keyword": "appalachian trail",
@@ -553,7 +560,7 @@
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "international-bestselling": {
    "keyword": "international bestselling",
@@ -797,7 +804,7 @@
   },
   "public-speaking": {
    "keyword": "public speaking",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "publishing-faster": {
    "keyword": "publishing faster",
@@ -805,7 +812,7 @@
   },
   "python-programming": {
    "keyword": "python programming",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "quantum-mechanics": {
    "keyword": "quantum mechanics",
@@ -829,7 +836,7 @@
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "redemption-problem": {
    "keyword": "redemption problem",
@@ -921,7 +928,7 @@
   },
   "sleep-better": {
    "keyword": "sleep better",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "small-batch-meals": {
    "keyword": "small-batch meals",
@@ -973,7 +980,7 @@
   },
   "stock-market": {
    "keyword": "stock market",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
@@ -1143,8 +1150,8 @@
   "cards/air-fryer/competitors.json": "f920e4c11ee0ca8e3d571af22372e2af39cac3f5a0607463e4d537729c3a4a87",
   "cards/america-obscura/card.md": "f641d85975c8c1ba186e45a651ba2471b0bed30df99d6793bbe5581fca6f0dd2",
   "cards/america-obscura/competitors.json": "2d4a0461c378fb791e17904123fb00fe1ebebf55d999fb9d9e57f792dab9269c",
-  "cards/anxiety-relief/card.md": "55559492a4caf2a7b128b7cd42ae766bb686aea49c58f8019a43e0819c832d86",
-  "cards/anxiety-relief/competitors.json": "302497593a2b437ef540b658a4e14d434caee2dc2d93fbd15e1aefd9fa1da72a",
+  "cards/anxiety-relief/card.md": "fa55b7d293b4465ade560a260b2bfab36171340964e073e9f54c88f4fd06eb66",
+  "cards/anxiety-relief/competitors.json": "bcdbce885073ff8bdaf2b6bb8744c738b2e7326ef485a6d194e38c8b3c06cebc",
   "cards/appalachian-trail/card.md": "e484f2eeca993a2c20a88cc7271a99f32e5ca89f045f1380c9c209f2ca07fd27",
   "cards/appalachian-trail/competitors.json": "f7177ad9e02b6f0dcb056db252001368dc758980771b5acc72cb633b17b72083",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
@@ -1367,8 +1374,8 @@
   "cards/instant-decisions/competitors.json": "e42cd97cb966386b7a5a24b1840b84bbcb7da4daf5aef607888ed19a8dcedc83",
   "cards/interaction-count/card.md": "607d59aee0a7dd25fed499f72f377147b3aa4cb2d810fb4039c9725f629754d6",
   "cards/interaction-count/competitors.json": "3c2a8fd9894bef4ccfeb4254210d7a6dfc796114656cb37d53c53942c4bb6b07",
-  "cards/intermittent-fasting/card.md": "c43f423d98cd1b93a21f0d3a3307a0577db837b3c5271e009ea550bdedba93dc",
-  "cards/intermittent-fasting/competitors.json": "70672b73444960bef83573f9cc36dc5c31d80a56832a5581c8f725f63b97ae30",
+  "cards/intermittent-fasting/card.md": "53d5cffcc4ff8244f4ca580ab068e0a627570da310e7ac86ac2a2c35319b1a5c",
+  "cards/intermittent-fasting/competitors.json": "64e6134f7088aaf826ac1c7379c3ddd5c704ec94ceb755aa489066744f854ffd",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
   "cards/international-bestselling/competitors.json": "821d8c54c733ebe64a7e608fdc12dad017ccf2d5f1a2298939595d08760c2db6",
   "cards/investing-mind/card.md": "594b3ff1052431d016ee878ed1ad70e401eeed14b863f6b6d17c1c205b961e24",
@@ -1489,12 +1496,12 @@
   "cards/protect-yourself/competitors.json": "1bbfcdb2dd6d961f9ae7c776e081a19585993e8d0b0b74bbf00ffaa665c6ac2b",
   "cards/ptcb-exam/card.md": "179f8d6b9f3b3403cd004e0d1d8b5215f278058e1d8ad3b2d1c58a71cfaa16b1",
   "cards/ptcb-exam/competitors.json": "3308d0414f1a474f82a61c8a8fb6cc43f251cae3e10bb528a60c29767dfd457f",
-  "cards/public-speaking/card.md": "3e32527c2ac9fe10ba5f1cf5e1fd5b8c21433667b7c105a09e6aada2214fb87d",
-  "cards/public-speaking/competitors.json": "991c4ac4841d27d5b9247846bba979b7199bb711543c5bd1c1bcf82d86a14551",
+  "cards/public-speaking/card.md": "9a6a7e7ee48a5f91333929c8297ba90a5d2c2fe9cf7c5d59206aac9292943bf6",
+  "cards/public-speaking/competitors.json": "c8b25c36cde2249aca4e1e0e64ed5fcbbc467eefd57f527268aa19968a90ad89",
   "cards/publishing-faster/card.md": "31b75ba319eaf12950bef7f9dc3be5d0767ab61fc8feada0280eaa05cedc1824",
   "cards/publishing-faster/competitors.json": "918fad5afc8ec7139c4ba8a4fe74b44685f4868560f0d8b0392d894cedbc9e9b",
-  "cards/python-programming/card.md": "d229cdb77f2cad65e66b2f00bf33f186c734b9d9e73efec00b4226e4eae9258c",
-  "cards/python-programming/competitors.json": "0a671ea5bba15239318afe98eb15baba46f64d0952cd2559bf9879547f07b622",
+  "cards/python-programming/card.md": "67dfdafed2d40734d71466b07bd22c0912ce2ca2f84e6d2ce59d17dc5a72b3e4",
+  "cards/python-programming/competitors.json": "b128bf9f48070e5592fc535c85e3863a7996d9533880747ec02d1ba9b1b052fe",
   "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
   "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
   "cards/quantum-physics/card.md": "2b451f35dc716f87f9532ab2e101bc4d61d16eaf70a6e7756d39879fbfe386bb",
@@ -1505,8 +1512,8 @@
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
   "cards/question-pool/card.md": "570de6a44c9b3808eec57342aaf7e2462207e635fc700028e82e166b8c3a6342",
   "cards/question-pool/competitors.json": "fb48417e9af9209469b1a07e3df90f3fccf730ea970f01dbf8da74e56f76eea0",
-  "cards/real-estate-investing/card.md": "529209476bfe2aa3cc9726fb62f04105f25d75a9a9fb0528574ba6cc21af49c7",
-  "cards/real-estate-investing/competitors.json": "9f49b857b68323d759c1be43026000f8fc30b8a1cbdb2c8f33ef6b21e7696d65",
+  "cards/real-estate-investing/card.md": "78bbe885b35b47ac6e3a97f9677291115544170def6c15f9ef04e3b0357adb64",
+  "cards/real-estate-investing/competitors.json": "b4fc846bdc91a2b7cca5c29b22881c81365803ee686cdff2427217dd2c4dca99",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
   "cards/redemption-problem/competitors.json": "49f3fb145a0ff2a256c1e88cc44de4453e55c03bb8cbd3459df804490ceb79e2",
   "cards/relieve-stress/card.md": "e6c593038ee53ccadd19e3655cc1ac66c8bfbf887043e7c076bda0564d5d00b4",
@@ -1551,8 +1558,8 @@
   "cards/silicon-valley/competitors.json": "94e48fcb10cd6408260cf3f2ae6314c7a681a2f876f0bd11b76d20f063d4f96e",
   "cards/size-organization/card.md": "64d51bbfc73cbae007c410756537304ad878806f2cde6d8894dabcd298e19e96",
   "cards/size-organization/competitors.json": "7a4f020d00aca08e83287ff9f8e0c3a11ea6d8b69c5170a31a9461f8fa4a7c66",
-  "cards/sleep-better/card.md": "2ec73b201282bb96e5568e2d6abd852568c9c0eba2d456209ee42f8cb5acc724",
-  "cards/sleep-better/competitors.json": "d7ea7e772b2538ea0b32e690065d85e32e9d46712228a1375c673eb8e00591fa",
+  "cards/sleep-better/card.md": "c2d301672dde561ccda111a374c77b88f4712947dc519134c904c7b9d4d7ef7b",
+  "cards/sleep-better/competitors.json": "56b1c7be90e29c5dcaa272a58ca439762e260037ff82b85b14c053a69daea2a9",
   "cards/small-batch-meals/card.md": "8cf4ba8916c7937f614d61e7cc8326a782138e3e771d4ccecfae0fc4a47a0290",
   "cards/small-batch-meals/competitors.json": "e7d8d932fc4ac82ed5c61e9dc5556b73eb8a0080cb1bb73dc6bead3186203588",
   "cards/small-changes/card.md": "e429fc737fa98af3e549e696f86025eb664b2227b037d0642b168629445a3324",
@@ -1577,8 +1584,8 @@
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
   "cards/statistics-probability/card.md": "0d712744627cb79b6337e12bb425e4ecfb547559eaf3c598273a6b403827db49",
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
-  "cards/stock-market/card.md": "64c365903bdddc717692c76ffe6fff4aa373bd3a71c60acdea7aff8da021dae9",
-  "cards/stock-market/competitors.json": "dbdc1aeda06b51d7ab63752b6e7112676774ba9b1660f43e7a8178c13c385288",
+  "cards/stock-market/card.md": "bedfee81746c10592dc82d2c29a66170388be3e9d44f2cb643424d3394aa9071",
+  "cards/stock-market/competitors.json": "08e3917de363cc5c406d4ec5e3ad50556c37b3eb1682bc1252c4020b440560a3",
   "cards/strength-training-over-50/card.md": "9acecdb2d28f15e76a7c77d2948a29752cd53360089e18a97900b57333919599",
   "cards/strength-training-over-50/competitors.json": "ea08cc7151046e379edb5f4f7d9c90a2d66a363b05007a68f54f55906fd2869c",
   "cards/stress-less/card.md": "d33174f776c7989614f1971b097f280acd56cc7db274cbc0567ad90a9ce8db27",
@@ -1649,75 +1656,33 @@
  },
  "queue": [
   {
-   "slug": "real-estate-investing",
-   "keyword": "real estate investing",
-   "position": 1,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "stock-market",
-   "keyword": "stock market",
-   "position": 2,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "python-programming",
-   "keyword": "python programming",
-   "position": 3,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "public-speaking",
-   "keyword": "public speaking",
-   "position": 4,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "anxiety-relief",
-   "keyword": "anxiety relief",
-   "position": 5,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "sleep-better",
-   "keyword": "sleep better",
-   "position": 6,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "intermittent-fasting",
-   "keyword": "intermittent fasting",
-   "position": 7,
-   "eta_date": "2026-12-20"
-  },
-  {
    "slug": "strength-training-over-50",
    "keyword": "strength training over 50",
-   "position": 8,
+   "position": 1,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 9,
+   "position": 2,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 10,
-   "eta_date": "2026-12-21"
+   "position": 3,
+   "eta_date": "2026-12-20"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 11,
-   "eta_date": "2026-12-21"
+   "position": 4,
+   "eta_date": "2026-12-20"
   }
  ],
  "budget": {
   "date": "2026-12-20",
-  "used": 45,
+  "used": 86,
   "limit": 240
  }
 }
