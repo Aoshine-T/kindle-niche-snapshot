@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-20T02:59:07Z",
+ "generated_at": "2026-12-20T03:13:22Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 86,
- "elapsed_seconds": 1724,
+ "requests": 139,
+ "elapsed_seconds": 2579,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 13,
-   "requests": 86,
-   "seconds": 1724
+   "words": 17,
+   "requests": 139,
+   "seconds": 2579
   },
   "seeds": {
    "seeds": 34
@@ -38,7 +38,11 @@
   "public-speaking",
   "anxiety-relief",
   "sleep-better",
-  "intermittent-fasting"
+  "intermittent-fasting",
+  "strength-training-over-50",
+  "watercolor-painting",
+  "crochet",
+  "genealogy"
  ],
  "stopped": null,
  "card_index": {
@@ -276,7 +280,7 @@
   },
   "crochet": {
    "keyword": "crochet",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-20"
   },
   "cybersecurity-skills": {
    "keyword": "cybersecurity skills",
@@ -416,7 +420,7 @@
   },
   "genealogy": {
    "keyword": "genealogy",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-20"
   },
   "gods-goddesses": {
    "keyword": "gods goddesses",
@@ -984,7 +988,7 @@
   },
   "strength-training-over-50": {
    "keyword": "strength training over 50",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "stress-less": {
    "keyword": "stress less",
@@ -1080,7 +1084,7 @@
   },
   "watercolor-painting": {
    "keyword": "watercolor painting",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-20"
   },
   "weight-loss": {
    "keyword": "weight loss",
@@ -1232,8 +1236,8 @@
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
   "cards/credit-repair/card.md": "6aea97253bb72d8642016dc55cdd4732dc330ad39582cf511d057f0909d6b25d",
   "cards/credit-repair/competitors.json": "4291dbcaf364c0b8791f1b070f0c995ca7b0267cbb5db990f8cb6b5f02304c8c",
-  "cards/crochet/card.md": "2a089f60002616f246afbeeddea7ab45411738304cae00b7fe71d3b1a54accb3",
-  "cards/crochet/competitors.json": "a12233102e02edd7c831b085b6d8430f99280e9d926e2ceb960a9e1ac6af0364",
+  "cards/crochet/card.md": "61ea60820ba0debeb823e2271f6c5a70521d7754491cc80cb4f76d010c0518b0",
+  "cards/crochet/competitors.json": "7ea0167e13da8affec534860bb1c5cfacd68dc28046c2f35ff5d5ed3cdb43fea",
   "cards/cybersecurity-skills/card.md": "959a6a2c91f63a1000000d38192102ce5d47a0010a5d293a6ec55976f1cbfb40",
   "cards/cybersecurity-skills/competitors.json": "64d764a2d09c4255d2f6b6f2cfce4db495aac6c0452833e4b15c489a6e6bca74",
   "cards/diy-atmospheric/card.md": "7dbb12444f61d44e0b9c269692ec13b809f7b3b9aa2ba41c9bb315612ea221fb",
@@ -1302,8 +1306,8 @@
   "cards/gaap-explained/competitors.json": "ead0579bc590257e0b5c3806f6c68262503250c4e452376c71691d50874d43fa",
   "cards/ged-study/card.md": "62bc07cfb4f3e8921995d194a5fb745ebeade72f31b7c1fbcf7c33e37d827c2d",
   "cards/ged-study/competitors.json": "f29a6949257140f0f7d5dcd7f47604692991a0fd239b0fd2e87d64b6b018c5e5",
-  "cards/genealogy/card.md": "f15fd283b5fbee3f0cb6a1f68fa593545fbba8c1763939062a678d093d921c45",
-  "cards/genealogy/competitors.json": "be01906c25b51d65e93dac2ca31b0afdef7b606d34683bcae4f752920bf76300",
+  "cards/genealogy/card.md": "e3dbc8b5ec0de6feaa061d4e20bb7e8af7b711c4319defaf52957bcb0f79725a",
+  "cards/genealogy/competitors.json": "c8f889062b4de5fdbf3135d6d2ed184848da0b64049e7c3dc305da1387b9c03a",
   "cards/gods-goddesses/card.md": "7edc8308ed8f6a2be96d21499b063c7a97d494ecd366387948d599edb8087e4c",
   "cards/gods-goddesses/competitors.json": "7ff9ce6e55f1a07c298effe62f327771bb53e8789772acce1397fb72a3a4353f",
   "cards/going-out/card.md": "90a9e4a777e6f3fab116af93fdb076355ca1aaefbc28f51f30bf8d3b724a33be",
@@ -1586,8 +1590,8 @@
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
   "cards/stock-market/card.md": "bedfee81746c10592dc82d2c29a66170388be3e9d44f2cb643424d3394aa9071",
   "cards/stock-market/competitors.json": "08e3917de363cc5c406d4ec5e3ad50556c37b3eb1682bc1252c4020b440560a3",
-  "cards/strength-training-over-50/card.md": "9acecdb2d28f15e76a7c77d2948a29752cd53360089e18a97900b57333919599",
-  "cards/strength-training-over-50/competitors.json": "ea08cc7151046e379edb5f4f7d9c90a2d66a363b05007a68f54f55906fd2869c",
+  "cards/strength-training-over-50/card.md": "a7d727d86daa4a32541111f7f70e5b6e81b974e040a60d01436398d580bd9e99",
+  "cards/strength-training-over-50/competitors.json": "c67a1cec1a8a2793f0dadd783d0b1b28b8def679527fd8dacc0ad3145d531c4f",
   "cards/stress-less/card.md": "d33174f776c7989614f1971b097f280acd56cc7db274cbc0567ad90a9ce8db27",
   "cards/stress-less/competitors.json": "6f2312c60e3f41c52c68257f762815dc84d0004c7df6d697e2b5a5eba831fb81",
   "cards/stress-protection/card.md": "18d3b80858cf8b095842be5e88b246a4a4629610c31cf8167687dbfbf17d2458",
@@ -1634,8 +1638,8 @@
   "cards/water-freedom/competitors.json": "a76c069741867e28956890c17c2ece2ad000db20da6cae7a207b83e9e96f8495",
   "cards/water-independence/card.md": "08c090eebfa8786ade41603844b69f37d15bd73ab2d41ff1db5cec02ffeea17b",
   "cards/water-independence/competitors.json": "d31a3e790b6f6c7d076930a62d4abd45179790e5cedfd2225f6ae8ff9f450f36",
-  "cards/watercolor-painting/card.md": "d0016f43425a48a3e46be23b869504bd47fe1263499dfb4ba48b2c869de9a70b",
-  "cards/watercolor-painting/competitors.json": "7ba283d93286df67cee15a1f1f5b75d80c9715b87243cb9775a6352367c1bb58",
+  "cards/watercolor-painting/card.md": "6a0d6978b92c872f5a2cbdc8c31a81ffd04fd19ebc24cb88fc13cec5b1acb665",
+  "cards/watercolor-painting/competitors.json": "6074481f48974940600b11d5c562fc0c1930a8b131490158c0ac23f583f8b53f",
   "cards/weight-loss/card.md": "80f14378091c2acdd3cb7ec55e507b7495f74df6edf76a48af442a545a5ee084",
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
@@ -1654,35 +1658,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "c0da9622e1355adc25174fc5409a6986e6f2f77f5a7f45009fe631f769f68a9c"
  },
- "queue": [
-  {
-   "slug": "strength-training-over-50",
-   "keyword": "strength training over 50",
-   "position": 1,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "watercolor-painting",
-   "keyword": "watercolor painting",
-   "position": 2,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "crochet",
-   "keyword": "crochet",
-   "position": 3,
-   "eta_date": "2026-12-20"
-  },
-  {
-   "slug": "genealogy",
-   "keyword": "genealogy",
-   "position": 4,
-   "eta_date": "2026-12-20"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-20",
-  "used": 86,
+  "used": 139,
   "limit": 240
  }
 }
