@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-19T03:29:20Z",
+ "generated_at": "2026-12-20T02:44:02Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,44 +9,31 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 228,
- "elapsed_seconds": 3548,
+ "requests": 45,
+ "elapsed_seconds": 819,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 16,
-   "requests": 228,
-   "seconds": 3548
+   "words": 6,
+   "requests": 45,
+   "seconds": 819
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "right-broke",
-  "time-management",
-  "less-useful",
-  "rick-steves",
-  "bambu-studio",
-  "america-obscura",
-  "quantum-physics",
-  "actually-matters",
-  "inner-creativity",
-  "nursing-mnemonic",
-  "interaction-count",
-  "prompt-engineering",
-  "household-cybersecurity",
-  "mental-health",
-  "kindle-unlimited",
-  "appalachian-trail"
+  "stress-less",
+  "mediterranean-diet",
+  "side-hustles",
+  "ai-side-hustles",
+  "passive-income",
+  "chatgpt-for-beginners"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "watercolor painting"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -106,7 +93,7 @@
   },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "air-fryer": {
    "keyword": "air fryer",
@@ -218,7 +205,7 @@
   },
   "chatgpt-for-beginners": {
    "keyword": "chatgpt for beginners",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "christian-high": {
    "keyword": "christian high",
@@ -682,7 +669,7 @@
   },
   "mediterranean-diet": {
    "keyword": "mediterranean diet",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "mental-health": {
    "keyword": "mental health",
@@ -766,7 +753,7 @@
   },
   "passive-income": {
    "keyword": "passive income",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "patty-lyons": {
    "keyword": "patty lyons",
@@ -918,7 +905,7 @@
   },
   "side-hustles": {
    "keyword": "side hustles",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "sign-language": {
    "keyword": "sign language",
@@ -994,7 +981,7 @@
   },
   "stress-less": {
    "keyword": "stress less",
-   "fetched_at": "2026-12-13"
+   "fetched_at": "2026-12-20"
   },
   "stress-protection": {
    "keyword": "stress protection",
@@ -1150,8 +1137,8 @@
   "cards/ai-industry/competitors.json": "4aec994cc9980974548c00e3885d15b008bf1ead282ab5a22221509363b183c1",
   "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
   "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
-  "cards/ai-side-hustles/card.md": "8eed423393b40b6e65233974d5b3ca3fc953774ef87bfb738a82308638431fc4",
-  "cards/ai-side-hustles/competitors.json": "6fefcefa126919ad5f0d51ada82c302ff3b935b9e6db1c5ba0fef01cceb15c5c",
+  "cards/ai-side-hustles/card.md": "47c1014a75899d0d94bc4eed101efbdf0a8f4d1a9246591776567010a1888731",
+  "cards/ai-side-hustles/competitors.json": "0a21bc83f16bde8d00cbf5d7a10269010ecc468a5fd48f531a05492e996fa7d1",
   "cards/air-fryer/card.md": "8cb663b78fc1513b6088177d7dba448c218d96cea36750038a23a51a8a267e29",
   "cards/air-fryer/competitors.json": "f920e4c11ee0ca8e3d571af22372e2af39cac3f5a0607463e4d537729c3a4a87",
   "cards/america-obscura/card.md": "f641d85975c8c1ba186e45a651ba2471b0bed30df99d6793bbe5581fca6f0dd2",
@@ -1206,8 +1193,8 @@
   "cards/center-stage/competitors.json": "5160c65aa5ff806890f09ad47e25a8f806070b556fb3276f083c30bcf961bb45",
   "cards/certified-fraud/card.md": "0b6b6a5d1cff8caca15d32ab264dd55470fb21f5d99060aeee77f97a90f496b6",
   "cards/certified-fraud/competitors.json": "4f7ccebe9a3da9abdd7beeb2bfe30ba6ee8a7abdb37f449c311f2c553761903f",
-  "cards/chatgpt-for-beginners/card.md": "e6a3ef0592cf66190933ef1f76bb1b3b94db440a64c44ee1d72a1192e2a00a55",
-  "cards/chatgpt-for-beginners/competitors.json": "3fa7e22f2cbb17c32ac12bd51422af7400f820f9ff4306f979616260ed9e2bf4",
+  "cards/chatgpt-for-beginners/card.md": "2f7f530860ed9aab6b9eb7b7addddb3eab2a8ee570067e3988b392cd42eb0ab7",
+  "cards/chatgpt-for-beginners/competitors.json": "21bcb2ed68191ef65711b31fe42ff8e047b0bff6f2ba00e999ef509ef9d934f3",
   "cards/christian-high/card.md": "6b6dd783b8a972d4ea7d78825d17835e3a123c5bae7a0eeff559975d66c250f0",
   "cards/christian-high/competitors.json": "a91a196167c8d81bc6c7594856288d7ce903200f6db307e2c4a1bc3b8aa72e11",
   "cards/christmas-cookie/card.md": "9fb8b6ef82c29d900945a0f7fa08e12fe7ec7639ebe32719ebf61c97d00fc99f",
@@ -1438,8 +1425,8 @@
   "cards/meal-prep/competitors.json": "d8270b74930bad1c2e47696db4bb7d4d2399bc40c2a5f08c668fc907c36bcea6",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
-  "cards/mediterranean-diet/card.md": "c550a7c873dff0bc437779b09f93c0134a33d0ea07e2d80c4afd25fe2c9cfebb",
-  "cards/mediterranean-diet/competitors.json": "e58f04b7ad5fd61c3caaada324faaef29204153d1ea19f719a38002aa0eb280f",
+  "cards/mediterranean-diet/card.md": "5f0b168cd43f5f0d1450efb89ff46526b22dcc466b3a62d04ee94898674444c4",
+  "cards/mediterranean-diet/competitors.json": "3fd0f21b0312bc3b1215761a0e940032169979b3370bc9b32d09666ccad218fe",
   "cards/mental-health/card.md": "9ba31de3d00156518cb6a591cc1c88972a22201b4cc6ea8c3663350f371307ba",
   "cards/mental-health/competitors.json": "9547d38ae85b6bcf7dc17208ed08fce8dfc03256ca88ce4b10141335d4574998",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
@@ -1480,8 +1467,8 @@
   "cards/orienting-intelligence/competitors.json": "86debcb04f23f70a5305faccca904c9f93d75435e9ca4e18af225c20a0af5a70",
   "cards/out-loud/card.md": "1dd0caf30412bac6c7f1dc229d5b905ee406f7a1cbe07d161c9ac5def924e87a",
   "cards/out-loud/competitors.json": "f509e1b63f87ca4d3bc54aed3240e48bbb19f729ae159f2f6fa509b06a91a90a",
-  "cards/passive-income/card.md": "b49b5b93042c4f0a5cd0bad97a040925ab8ae839091ebed0dad4d9ab17c4ceef",
-  "cards/passive-income/competitors.json": "72e189b82381676a92c47882324da6b5b69bee943613d8f9660c7d7fc85ba0cb",
+  "cards/passive-income/card.md": "56074c4ffbba51e3193ee38307904f18f39541b00ceb4927c16ad72f3e743fde",
+  "cards/passive-income/competitors.json": "65eccc21a855f69151c90cd33066615ff718840ede2fb4c0e48ee5efb4c55237",
   "cards/patty-lyons/card.md": "02bc0d6fefaf6b3df916dd03d6a4111139cbd9a2713b6cf6fbef0c738d72a8b3",
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
@@ -1556,8 +1543,8 @@
   "cards/shopping-lists/competitors.json": "18d5fe01b8dc6c146973ed741a24080eda551ad35ecf592461674af35d588cc0",
   "cards/show-up/card.md": "e3fa6a5b260694d136420fe9caa460b84a085444de50302f9e8ddd1065a79942",
   "cards/show-up/competitors.json": "f3620898562da23256112e0ad3a86ddfa5b11bfea8b7abef0275b25845181eab",
-  "cards/side-hustles/card.md": "75debe2798a999e4058e8c2bc509c3ef83cab3d73b31ed92a8b2be62487085c4",
-  "cards/side-hustles/competitors.json": "f2b38becec0575f4cc52997bb8d81cb83f57702121330a2d3aeb4f75fe506fe9",
+  "cards/side-hustles/card.md": "581d295a52c56e4592bd033ae97a52784e0f111da04d743fe969f9ba8bcd0b5f",
+  "cards/side-hustles/competitors.json": "705764c635cd559885bc610992c3b5c0cdd0b51dbac51db20a21f23f9b693428",
   "cards/sign-language/card.md": "a815a3d7ae6234c66e31eff627a361aa2362dca1b43c462f52fc8460971ca841",
   "cards/sign-language/competitors.json": "a3815fffd86d8971a72f73ecb887aa03754eeeeed8ce490c745be2f59ffa5394",
   "cards/silicon-valley/card.md": "ff1bfb1ebd077cdf282f85cbc77b295802a05feb698d31770e0e0a3168697ffb",
@@ -1594,8 +1581,8 @@
   "cards/stock-market/competitors.json": "dbdc1aeda06b51d7ab63752b6e7112676774ba9b1660f43e7a8178c13c385288",
   "cards/strength-training-over-50/card.md": "9acecdb2d28f15e76a7c77d2948a29752cd53360089e18a97900b57333919599",
   "cards/strength-training-over-50/competitors.json": "ea08cc7151046e379edb5f4f7d9c90a2d66a363b05007a68f54f55906fd2869c",
-  "cards/stress-less/card.md": "b3500ddd0009f822c532cc62aeeea8aefcffc49163af91f888b857a357827529",
-  "cards/stress-less/competitors.json": "a580b6415198228333f03b1120c92434a7dabe89848632bc8ee54a6b2c7a8c9e",
+  "cards/stress-less/card.md": "d33174f776c7989614f1971b097f280acd56cc7db274cbc0567ad90a9ce8db27",
+  "cards/stress-less/competitors.json": "6f2312c60e3f41c52c68257f762815dc84d0004c7df6d697e2b5a5eba831fb81",
   "cards/stress-protection/card.md": "18d3b80858cf8b095842be5e88b246a4a4629610c31cf8167687dbfbf17d2458",
   "cards/stress-protection/competitors.json": "383c615d4f260c470b8276d845086f1d1a0ecd76d5166a5019154b00bb57461c",
   "cards/survival-project/card.md": "6ca3a95d7f80dc7c51390d8ffd81c300daca3d0d26c661b2f979427ad12a35c6",
@@ -1662,27 +1649,75 @@
  },
  "queue": [
   {
+   "slug": "real-estate-investing",
+   "keyword": "real estate investing",
+   "position": 1,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "stock-market",
+   "keyword": "stock market",
+   "position": 2,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "python-programming",
+   "keyword": "python programming",
+   "position": 3,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "public-speaking",
+   "keyword": "public speaking",
+   "position": 4,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "anxiety-relief",
+   "keyword": "anxiety relief",
+   "position": 5,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "sleep-better",
+   "keyword": "sleep better",
+   "position": 6,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "intermittent-fasting",
+   "keyword": "intermittent fasting",
+   "position": 7,
+   "eta_date": "2026-12-20"
+  },
+  {
+   "slug": "strength-training-over-50",
+   "keyword": "strength training over 50",
+   "position": 8,
+   "eta_date": "2026-12-20"
+  },
+  {
    "slug": "watercolor-painting",
    "keyword": "watercolor painting",
-   "position": 1,
+   "position": 9,
    "eta_date": "2026-12-20"
   },
   {
    "slug": "crochet",
    "keyword": "crochet",
-   "position": 2,
-   "eta_date": "2026-12-20"
+   "position": 10,
+   "eta_date": "2026-12-21"
   },
   {
    "slug": "genealogy",
    "keyword": "genealogy",
-   "position": 3,
-   "eta_date": "2026-12-20"
+   "position": 11,
+   "eta_date": "2026-12-21"
   }
  ],
  "budget": {
-  "date": "2026-12-19",
-  "used": 228,
+  "date": "2026-12-20",
+  "used": 45,
   "limit": 240
  }
 }
