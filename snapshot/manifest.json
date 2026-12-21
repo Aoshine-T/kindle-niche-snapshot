@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-20T03:13:22Z",
+ "generated_at": "2026-12-21T02:41:32Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,40 +9,26 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 139,
- "elapsed_seconds": 2579,
+ "requests": 48,
+ "elapsed_seconds": 685,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 17,
-   "requests": 139,
-   "seconds": 2579
+   "words": 3,
+   "requests": 48,
+   "seconds": 685
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "stress-less",
-  "mediterranean-diet",
-  "side-hustles",
-  "ai-side-hustles",
-  "passive-income",
-  "chatgpt-for-beginners",
-  "real-estate-investing",
-  "stock-market",
-  "python-programming",
-  "public-speaking",
-  "anxiety-relief",
-  "sleep-better",
-  "intermittent-fasting",
-  "strength-training-over-50",
-  "watercolor-painting",
-  "crochet",
-  "genealogy"
+  "ai-for-beginners",
+  "budgeting",
+  "credit-repair"
  ],
  "stopped": null,
  "card_index": {
@@ -92,7 +78,7 @@
   },
   "ai-for-beginners": {
    "keyword": "ai for beginners",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "ai-industry": {
    "keyword": "ai industry",
@@ -196,7 +182,7 @@
   },
   "budgeting": {
    "keyword": "budgeting",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "canning-and-preserving": {
    "keyword": "canning and preserving",
@@ -276,7 +262,7 @@
   },
   "credit-repair": {
    "keyword": "credit repair",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "crochet": {
    "keyword": "crochet",
@@ -1142,8 +1128,8 @@
   "cards/ai-agents/competitors.json": "895ec673f500ae8b3d07d50dead60ede0ae83e4135a7adbffacaec52631f72fc",
   "cards/ai-apocalypse/card.md": "ea1f613a732bec7e14760e16ea8e279239e60c1ba69c93902ac4199b6de359c2",
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
-  "cards/ai-for-beginners/card.md": "1f745fae69fba5b60efcb8a1cd9cede490ea980389353f5e7e8d97077320b17b",
-  "cards/ai-for-beginners/competitors.json": "62899ef2b3562219b812007055cb07a58f7e7baeda9264d28aa0332294492afe",
+  "cards/ai-for-beginners/card.md": "8333901ef2f000693255f127912a0317c76dc0dc70a2d9c59436948a8ce2ead3",
+  "cards/ai-for-beginners/competitors.json": "1c5a378a91ece6732a4b3e96c5839d962b06e5be1db5973c89ef1b03ca6e76fd",
   "cards/ai-industry/card.md": "70093f3312fb1bd3b695d6a3bd494bf7457983b42259f297c8c2780914ba5177",
   "cards/ai-industry/competitors.json": "4aec994cc9980974548c00e3885d15b008bf1ead282ab5a22221509363b183c1",
   "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
@@ -1194,8 +1180,8 @@
   "cards/budget-friendly-make-ahead/competitors.json": "5f6c48daad2958c82157560ff8a5338b36706335277f6c14d840639e4e6553b9",
   "cards/budget-friendly-recipes/card.md": "f6ccc6f8fe362736e40917d14d8f4f48699906d57bfca1a837f8b2c6e2f70d96",
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
-  "cards/budgeting/card.md": "a323c1fe4b0db8ed889ad091bedb2d66270835e0afe8570f4731dee3765e284c",
-  "cards/budgeting/competitors.json": "20e3c37a8cdf450e18a253ecab248ec5a162a801fbb56101c823556a9ee9c878",
+  "cards/budgeting/card.md": "47c8589f4351a4ea94e30f15f14d3b8fa491472c8ac6a09af58d089a138fe469",
+  "cards/budgeting/competitors.json": "ec9b358d11067b964e1224da308450b81e29cda30fd11c6956226525350f4da4",
   "cards/canning-and-preserving/card.md": "af6a103bd6d90476b37bb9555f40d3b8cb9bab7f2d1f2bef3e68294a3c2ce0ad",
   "cards/canning-and-preserving/competitors.json": "842f1b053aed51093e7c707a3953b93d53da41d15bee50c158adc13e5d1854b7",
   "cards/care-scripts/card.md": "0c7c14e2c6e240b4c0e0567ab30a40ab49630344ef528fef6509edb49955ad8b",
@@ -1234,8 +1220,8 @@
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
-  "cards/credit-repair/card.md": "6aea97253bb72d8642016dc55cdd4732dc330ad39582cf511d057f0909d6b25d",
-  "cards/credit-repair/competitors.json": "4291dbcaf364c0b8791f1b070f0c995ca7b0267cbb5db990f8cb6b5f02304c8c",
+  "cards/credit-repair/card.md": "0c83ffb874aba68ddb23d7ab68decc7aa07ea6a51b556f9d339b3e096f818df1",
+  "cards/credit-repair/competitors.json": "6160f8eeee59df06da277f90c9fa5f37a7c358f8ad8db55e18c02e34964b843c",
   "cards/crochet/card.md": "61ea60820ba0debeb823e2271f6c5a70521d7754491cc80cb4f76d010c0518b0",
   "cards/crochet/competitors.json": "7ea0167e13da8affec534860bb1c5cfacd68dc28046c2f35ff5d5ed3cdb43fea",
   "cards/cybersecurity-skills/card.md": "959a6a2c91f63a1000000d38192102ce5d47a0010a5d293a6ec55976f1cbfb40",
@@ -1658,10 +1644,101 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "c0da9622e1355adc25174fc5409a6986e6f2f77f5a7f45009fe631f769f68a9c"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "retirement-planning",
+   "keyword": "retirement planning",
+   "position": 1,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "etsy-selling",
+   "keyword": "etsy selling",
+   "position": 2,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "youtube-channel",
+   "keyword": "youtube channel",
+   "position": 3,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "self-publishing",
+   "keyword": "self publishing",
+   "position": 4,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "excel",
+   "keyword": "excel",
+   "position": 5,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "meal-prep",
+   "keyword": "meal prep",
+   "position": 6,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "air-fryer",
+   "keyword": "air fryer",
+   "position": 7,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "sourdough",
+   "keyword": "sourdough",
+   "position": 8,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "canning-and-preserving",
+   "keyword": "canning and preserving",
+   "position": 9,
+   "eta_date": "2026-12-21"
+  },
+  {
+   "slug": "vegetable-gardening",
+   "keyword": "vegetable gardening",
+   "position": 10,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "beekeeping",
+   "keyword": "beekeeping",
+   "position": 11,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "homesteading",
+   "keyword": "homesteading",
+   "position": 12,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "woodworking",
+   "keyword": "woodworking",
+   "position": 13,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "home-repair",
+   "keyword": "home repair",
+   "position": 14,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "dog-training",
+   "keyword": "dog training",
+   "position": 15,
+   "eta_date": "2026-12-22"
+  }
+ ],
  "budget": {
-  "date": "2026-12-20",
-  "used": 139,
+  "date": "2026-12-21",
+  "used": 48,
   "limit": 240
  }
 }
