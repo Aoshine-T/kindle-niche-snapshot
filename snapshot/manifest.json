@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-21T02:57:44Z",
+ "generated_at": "2026-12-21T03:13:27Z",
  "topics": 117,
  "cards": 268,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 110,
- "elapsed_seconds": 1656,
+ "requests": 169,
+ "elapsed_seconds": 2599,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 482
   },
   "deep": {
-   "words": 7,
-   "requests": 110,
-   "seconds": 1656
+   "words": 11,
+   "requests": 169,
+   "seconds": 2599
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "retirement-planning",
   "etsy-selling",
   "youtube-channel",
-  "self-publishing"
+  "self-publishing",
+  "excel",
+  "meal-prep",
+  "air-fryer",
+  "sourdough"
  ],
  "stopped": null,
  "card_index": {
@@ -98,7 +102,7 @@
   },
   "air-fryer": {
    "keyword": "air fryer",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "america-obscura": {
    "keyword": "america obscura",
@@ -346,7 +350,7 @@
   },
   "excel": {
    "keyword": "excel",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "falling-asleep": {
    "keyword": "falling asleep",
@@ -662,7 +666,7 @@
   },
   "meal-prep": {
    "keyword": "meal prep",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "medicinal-herbs": {
    "keyword": "medicinal herbs",
@@ -958,7 +962,7 @@
   },
   "sourdough": {
    "keyword": "sourdough",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-21"
   },
   "speak-up": {
    "keyword": "speak up",
@@ -1140,8 +1144,8 @@
   "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
   "cards/ai-side-hustles/card.md": "47c1014a75899d0d94bc4eed101efbdf0a8f4d1a9246591776567010a1888731",
   "cards/ai-side-hustles/competitors.json": "0a21bc83f16bde8d00cbf5d7a10269010ecc468a5fd48f531a05492e996fa7d1",
-  "cards/air-fryer/card.md": "8cb663b78fc1513b6088177d7dba448c218d96cea36750038a23a51a8a267e29",
-  "cards/air-fryer/competitors.json": "f920e4c11ee0ca8e3d571af22372e2af39cac3f5a0607463e4d537729c3a4a87",
+  "cards/air-fryer/card.md": "c232ffda2d55ac12204e249a75109feb698b325c447ea69bdfd02fd096de2402",
+  "cards/air-fryer/competitors.json": "1ca8799d9b5d9147d9ae113a7efc00d0d7b6b797996395347b8c24f37f4b23d8",
   "cards/america-obscura/card.md": "f641d85975c8c1ba186e45a651ba2471b0bed30df99d6793bbe5581fca6f0dd2",
   "cards/america-obscura/competitors.json": "2d4a0461c378fb791e17904123fb00fe1ebebf55d999fb9d9e57f792dab9269c",
   "cards/anxiety-relief/card.md": "fa55b7d293b4465ade560a260b2bfab36171340964e073e9f54c88f4fd06eb66",
@@ -1264,8 +1268,8 @@
   "cards/etymologist-field/competitors.json": "6bbdc5ceeabb9441fb219ba81767144549741ded71a76b48e7207dee1a4d41e6",
   "cards/exam-prep/card.md": "cdfa013db8594d936be719d227acddd24be69d196dec9b2c36b5a070bc5d26b3",
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
-  "cards/excel/card.md": "24b17a48b02d89fa59ff737ce5aa6bb7d168fc360313839b8be9516ca75389b6",
-  "cards/excel/competitors.json": "50693250170295d5d430540ec313ed263dddc1d5c2e69e8b9d37c483950ab76b",
+  "cards/excel/card.md": "02cbfdbcdb00ba9da0e08489dac99d58c9575bab12798b6108a83b19a4acb63e",
+  "cards/excel/competitors.json": "daddfd8b1b660d413b8ad063d8726b1b2db9b08b43fea939c77191da537e018e",
   "cards/falling-asleep/card.md": "0445ae36819ec96ec30f5898691d8801dcba8f46ec4cf478ed8327d864a1a589",
   "cards/falling-asleep/competitors.json": "4478ae40a5bb5b8c3263848715ad8e1d1c6714e4a9be5da06b22c6558687c199",
   "cards/family-meals/card.md": "32c98797336c95191b10c0640a610ff4d1913f64f4eaec8e3d8d04329bc69cf7",
@@ -1422,8 +1426,8 @@
   "cards/marine-solar/competitors.json": "b4281d131503c2589f7ae5995dae2b4da506eb7209dc4a05c06abea9f5059b23",
   "cards/mature-bass/card.md": "17fc4d512e9fe83eb94f5323ae38798310497fe3e1a71ac890fead2c8ba3993e",
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
-  "cards/meal-prep/card.md": "1cb8ac06a276adedbf38ceaf799993c960ad7bee4a54eb4d137009735e009561",
-  "cards/meal-prep/competitors.json": "d8270b74930bad1c2e47696db4bb7d4d2399bc40c2a5f08c668fc907c36bcea6",
+  "cards/meal-prep/card.md": "d64c3e3120caca02cbcb750600e139a09786b72985dfad08ab36c2a12f6034bc",
+  "cards/meal-prep/competitors.json": "07885a243ef4c790dc2b88d3d4f03253ab8caddb4330d94c554a43a0b01a6a21",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "5f0b168cd43f5f0d1450efb89ff46526b22dcc466b3a62d04ee94898674444c4",
@@ -1570,8 +1574,8 @@
   "cards/smarter-decisions/competitors.json": "9a298ed3a0379b56ef43bac95129130eb8dc38154712570adc009241ccab9678",
   "cards/solar-power/card.md": "e9835c496640f3a1e87b050c4452563c8dd51eb049c478dae266d59b78ac025b",
   "cards/solar-power/competitors.json": "a66cc15a0ac5f6d76f8ce8a1cebc946ae46a170117b8979c7f67693f480b626e",
-  "cards/sourdough/card.md": "fd78416a71e2408efd35d659a78841c1aeab7aa6734362111fc726aecc95babe",
-  "cards/sourdough/competitors.json": "8cf3f60f2c4e8c5cf75796589fbdf8a894fe590593a800c31959fd9b7e019ed9",
+  "cards/sourdough/card.md": "bf82fba5d2b1ec80d98a0c3d009ea223aaf9063aee98aa12b6edc8236729e149",
+  "cards/sourdough/competitors.json": "6cc21ab3ee05ac86a0572e6afb48a7adda18c6b4bb0f8b14dc264d7ed0c6a432",
   "cards/speak-up/card.md": "6b23cfdc5423b7b7e0e0df194e890703e4a97ced67ebeda82d299a11a2b79aa0",
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
@@ -1650,75 +1654,51 @@
  },
  "queue": [
   {
-   "slug": "excel",
-   "keyword": "excel",
-   "position": 1,
-   "eta_date": "2026-12-21"
-  },
-  {
-   "slug": "meal-prep",
-   "keyword": "meal prep",
-   "position": 2,
-   "eta_date": "2026-12-21"
-  },
-  {
-   "slug": "air-fryer",
-   "keyword": "air fryer",
-   "position": 3,
-   "eta_date": "2026-12-21"
-  },
-  {
-   "slug": "sourdough",
-   "keyword": "sourdough",
-   "position": 4,
-   "eta_date": "2026-12-21"
-  },
-  {
    "slug": "canning-and-preserving",
    "keyword": "canning and preserving",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-21"
   },
   {
    "slug": "vegetable-gardening",
    "keyword": "vegetable gardening",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-21"
   },
   {
    "slug": "beekeeping",
    "keyword": "beekeeping",
-   "position": 7,
-   "eta_date": "2026-12-22"
+   "position": 3,
+   "eta_date": "2026-12-21"
   },
   {
    "slug": "homesteading",
    "keyword": "homesteading",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-22"
   }
  ],
  "budget": {
   "date": "2026-12-21",
-  "used": 110,
+  "used": 169,
   "limit": 240
  }
 }
