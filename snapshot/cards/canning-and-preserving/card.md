@@ -1,9 +1,9 @@
 # Niche card · canning and preserving
-_exported 2026-12-14 · gate rubric v2_
+_exported 2026-12-21 · gate rubric v2_
 
 ### canning and preserving  —  39/100  [FAIL]
-- 市场规模：前 10 名合计 ≈ 13.3 本/天；做到第 3 名 ≈ $57/月版税（中位价 $1.99）
-- 为什么能做：3 本 BSR<50k；8 本弱竞品；3 本 ≤12 月新书已进 BSR<100k；前 10 有 2 本评论≥1000
-- 头部书名常用词（切入角线索）：canning, preserving, cookbook, beginners, recipes, canned
-- 参考竞品：The Complete Canning and Preserving Book for  (BSR 37,809, 71 rev) | The Ultimate Canning and Preserving Meats Coo (BSR 82,046, 17 rev) | The All New Ball Book Of Canning And Preservi (BSR 41,664, 14037 rev)
-- 可用小分类：Canning & Preserving (Books) (#2); Pressure Cooker Recipes (#2); Cooking Fruit (#4)
+- 市场规模：前 10 名合计 ≈ 11.1 本/天；做到第 3 名 ≈ $58/月版税（中位价 $2.49）
+- 为什么能做：1 本 BSR<50k；6 本弱竞品；3 本 ≤12 月新书已进 BSR<100k；前 10 有 1 本评论≥1000
+- 头部书名常用词（切入角线索）：canning, preserving, cookbook, beginners, recipes, amish
+- 参考竞品：The Complete Canning and Preserving Book for  (BSR 45,946, 0 rev) | The All-in-One Canning & Home Preserving Bibl (BSR 2,354,636, 48 rev) | Amish Canning And Preserving Cookbook: 350+ T (BSR 54,603, 928 rev)
+- 可用小分类：Cooking Fruit (#1); Culinary Arts & Techniques (#1); Canning & Preserving (#2)
