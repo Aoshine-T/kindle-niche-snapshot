@@ -1,7 +1,7 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-21T03:28:37Z",
- "topics": 117,
+ "generated_at": "2026-12-22T02:08:14Z",
+ "topics": 119,
  "cards": 268,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
@@ -9,12 +9,12 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 226,
- "elapsed_seconds": 3509,
+ "requests": 45,
+ "elapsed_seconds": 474,
  "steps": {
   "topics": {
    "requests": 45,
-   "seconds": 482
+   "seconds": 474
   },
   "deep": {
    "words": 15,
@@ -25,27 +25,8 @@
    "seeds": 34
   }
  },
- "new_cards": [
-  "ai-for-beginners",
-  "budgeting",
-  "credit-repair",
-  "retirement-planning",
-  "etsy-selling",
-  "youtube-channel",
-  "self-publishing",
-  "excel",
-  "meal-prep",
-  "air-fryer",
-  "sourdough",
-  "canning-and-preserving",
-  "vegetable-gardening",
-  "beekeeping",
-  "homesteading"
- ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "woodworking"
- },
+ "new_cards": [],
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -1657,31 +1638,271 @@
   "cards/youtube-channel/competitors.json": "ff1afb6d3d16d1dc7f058a23e5ae8cc9b96187d00c8a959bcdef2bade9332849",
   "cards/youtube-millionaire/card.md": "22d672d8f9adc57574a27c6e41d5ba30c1d4e6bfc42e68dd3694b8f7a3a2d4bb",
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
-  "topics.json": "c0da9622e1355adc25174fc5409a6986e6f2f77f5a7f45009fe631f769f68a9c"
+  "topics.json": "8dbce6f0b099cfe027006da16ee838c23bf935fa8465f5260d8dcb0381b5c702"
  },
  "queue": [
   {
-   "slug": "woodworking",
-   "keyword": "woodworking",
+   "slug": "ai-prompts",
+   "keyword": "ai prompts",
    "position": 1,
    "eta_date": "2026-12-22"
   },
   {
-   "slug": "home-repair",
-   "keyword": "home repair",
+   "slug": "medical-assistant",
+   "keyword": "medical assistant",
    "position": 2,
    "eta_date": "2026-12-22"
   },
   {
-   "slug": "dog-training",
-   "keyword": "dog training",
+   "slug": "stand-out",
+   "keyword": "stand out",
    "position": 3,
    "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "perfectly-portioned",
+   "keyword": "perfectly portioned",
+   "position": 4,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "neurodivergent-brain",
+   "keyword": "neurodivergent brain",
+   "position": 5,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "thinking-clearly",
+   "keyword": "thinking clearly",
+   "position": 6,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "lost-skills",
+   "keyword": "lost skills",
+   "position": 7,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "so-ai",
+   "keyword": "so ai",
+   "position": 8,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "arrl-ham",
+   "keyword": "arrl ham",
+   "position": 9,
+   "eta_date": "2026-12-22"
+  },
+  {
+   "slug": "amazon-kdp",
+   "keyword": "amazon kdp",
+   "position": 10,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "cisco-ccna",
+   "keyword": "cisco ccna",
+   "position": 11,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "love-secure",
+   "keyword": "love secure",
+   "position": 12,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "bearing-arms",
+   "keyword": "bearing arms",
+   "position": 13,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "geometry-dash",
+   "keyword": "geometry dash",
+   "position": 14,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "laser-crafter",
+   "keyword": "laser crafter",
+   "position": 15,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "homemade-mixes",
+   "keyword": "homemade mixes",
+   "position": 16,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "mind-potential",
+   "keyword": "mind potential",
+   "position": 17,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "finding-meaning",
+   "keyword": "finding meaning",
+   "position": 18,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "forget-everyday",
+   "keyword": "forget everyday",
+   "position": 19,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "brand-impossible",
+   "keyword": "brand impossible",
+   "position": 20,
+   "eta_date": "2026-12-23"
+  },
+  {
+   "slug": "area-intelligence",
+   "keyword": "area intelligence",
+   "position": 21,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "technical-program",
+   "keyword": "technical program",
+   "position": 22,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "electronic-circuit",
+   "keyword": "electronic circuit",
+   "position": 23,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "music-theory",
+   "keyword": "music theory",
+   "position": 24,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "problem-solving",
+   "keyword": "problem solving",
+   "position": 25,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "machine-learning",
+   "keyword": "machine learning",
+   "position": 26,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "critical-thinking",
+   "keyword": "critical thinking",
+   "position": 27,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "learn-ancient",
+   "keyword": "learn ancient",
+   "position": 28,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "dry-mix",
+   "keyword": "dry mix",
+   "position": 29,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "agentic-ai",
+   "keyword": "agentic ai",
+   "position": 30,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "diy-projects",
+   "keyword": "diy projects",
+   "position": 31,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "sign-language",
+   "keyword": "sign language",
+   "position": 32,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "off-grid-survival",
+   "keyword": "off-grid survival",
+   "position": 33,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "adams-time",
+   "keyword": "adams time",
+   "position": 34,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "academic-talk",
+   "keyword": "academic talk",
+   "position": 35,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "scaffolding-complex",
+   "keyword": "scaffolding complex",
+   "position": 36,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "kindle-app",
+   "keyword": "kindle app",
+   "position": 37,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "kindle-library",
+   "keyword": "kindle library",
+   "position": 38,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "potty-training",
+   "keyword": "potty training",
+   "position": 39,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "relieve-stress",
+   "keyword": "relieve stress",
+   "position": 40,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "woodworking",
+   "keyword": "woodworking",
+   "position": 41,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "home-repair",
+   "keyword": "home repair",
+   "position": 42,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "dog-training",
+   "keyword": "dog training",
+   "position": 43,
+   "eta_date": "2026-12-26"
   }
  ],
  "budget": {
-  "date": "2026-12-21",
-  "used": 226,
+  "date": "2026-12-22",
+  "used": 45,
   "limit": 240
  }
 }
