@@ -1,31 +1,36 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-22T02:08:14Z",
+ "generated_at": "2026-12-22T02:44:39Z",
  "topics": 119,
- "cards": 268,
+ "cards": 272,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 474,
+ "requests": 58,
+ "elapsed_seconds": 859,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 15,
-   "requests": 226,
-   "seconds": 3509
+   "words": 4,
+   "requests": 58,
+   "seconds": 859
   },
   "seeds": {
    "seeds": 34
   }
  },
- "new_cards": [],
+ "new_cards": [
+  "ai-prompts",
+  "medical-assistant",
+  "stand-out",
+  "perfectly-portioned"
+ ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
@@ -83,6 +88,10 @@
   "ai-pricing": {
    "keyword": "ai pricing",
    "fetched_at": "2026-12-15"
+  },
+  "ai-prompts": {
+   "keyword": "ai prompts",
+   "fetched_at": "2026-12-22"
   },
   "ai-side-hustles": {
    "keyword": "ai side hustles",
@@ -656,6 +665,10 @@
    "keyword": "meal prep",
    "fetched_at": "2026-12-21"
   },
+  "medical-assistant": {
+   "keyword": "medical assistant",
+   "fetched_at": "2026-12-22"
+  },
   "medicinal-herbs": {
    "keyword": "medicinal herbs",
    "fetched_at": "2026-11-19"
@@ -755,6 +768,10 @@
   "peak-performance": {
    "keyword": "peak performance",
    "fetched_at": "2026-10-23"
+  },
+  "perfectly-portioned": {
+   "keyword": "perfectly portioned",
+   "fetched_at": "2026-12-22"
   },
   "physical-therapist": {
    "keyword": "physical therapist",
@@ -960,6 +977,10 @@
    "keyword": "stack high-value",
    "fetched_at": "2026-11-15"
   },
+  "stand-out": {
+   "keyword": "stand out",
+   "fetched_at": "2026-12-22"
+  },
   "statistics-probability": {
    "keyword": "statistics probability",
    "fetched_at": "2026-12-05"
@@ -1130,6 +1151,8 @@
   "cards/ai-industry/competitors.json": "4aec994cc9980974548c00e3885d15b008bf1ead282ab5a22221509363b183c1",
   "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
   "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
+  "cards/ai-prompts/card.md": "5122a629c67529d3c90f5119008e15a297a08e3248d086a8abd4ed1f0a9e4432",
+  "cards/ai-prompts/competitors.json": "c1ece09db2ed35fc852ca2e49ad88a7f02841e337e076313208ea0cb11b12449",
   "cards/ai-side-hustles/card.md": "47c1014a75899d0d94bc4eed101efbdf0a8f4d1a9246591776567010a1888731",
   "cards/ai-side-hustles/competitors.json": "0a21bc83f16bde8d00cbf5d7a10269010ecc468a5fd48f531a05492e996fa7d1",
   "cards/air-fryer/card.md": "c232ffda2d55ac12204e249a75109feb698b325c447ea69bdfd02fd096de2402",
@@ -1416,6 +1439,8 @@
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
   "cards/meal-prep/card.md": "d64c3e3120caca02cbcb750600e139a09786b72985dfad08ab36c2a12f6034bc",
   "cards/meal-prep/competitors.json": "07885a243ef4c790dc2b88d3d4f03253ab8caddb4330d94c554a43a0b01a6a21",
+  "cards/medical-assistant/card.md": "f18490392966f8423f2666d7872c1ea488467d2d221dd2a6badf3ec66c36afbc",
+  "cards/medical-assistant/competitors.json": "6dd6d3dbb05ca1799eb0a611248271c6f6945a5ccd98fa487925117c4d9c899e",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "5f0b168cd43f5f0d1450efb89ff46526b22dcc466b3a62d04ee94898674444c4",
@@ -1466,6 +1491,8 @@
   "cards/patty-lyons/competitors.json": "abb4669dc72dadb10af8d24518d9d70908578dbae53a4b1c47bf10c43f907665",
   "cards/peak-performance/card.md": "2a6bba0dd623b93c5db2e26a66bab29796d0413e826a376708f57760cd9dd2a4",
   "cards/peak-performance/competitors.json": "5b3ffd3eed0e216138a061e49e3eefdefe6299c582493e0233a34f10299e47b8",
+  "cards/perfectly-portioned/card.md": "99861207b11597744fd76ad3a68af1c5d47039b0c1792cb04105df743cc54ed8",
+  "cards/perfectly-portioned/competitors.json": "682c24975d83a6030ab45e32464dff3ac7d42bd26ce74388081362a34aec79ac",
   "cards/physical-therapist/card.md": "3f98e0393e3e668be5a62ba312c62a1a5708b6a208b0d1155f1a81a264abffd6",
   "cards/physical-therapist/competitors.json": "670f6e89ca74c0506da5ac3b5c3670b285950348aab4bba66337c92d36c08f8d",
   "cards/potty-training/card.md": "1ef1de9d4619ca03bb53568e26cecb501427e4486c44a951af73a3ab2da78a78",
@@ -1568,6 +1595,8 @@
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
+  "cards/stand-out/card.md": "18456c9624c3985233c61a102449ef43fc0d68581d812e64a79aa9847d07f062",
+  "cards/stand-out/competitors.json": "ec0019b60df048a76389343788c01726ccbe4678ad264048504477df72ed1b5a",
   "cards/statistics-probability/card.md": "0d712744627cb79b6337e12bb425e4ecfb547559eaf3c598273a6b403827db49",
   "cards/statistics-probability/competitors.json": "6091953f3b52ee8985c42b29158ff92ff33cd8274d657b0f61d449215183effc",
   "cards/stock-market/card.md": "bedfee81746c10592dc82d2c29a66170388be3e9d44f2cb643424d3394aa9071",
@@ -1642,267 +1671,243 @@
  },
  "queue": [
   {
-   "slug": "ai-prompts",
-   "keyword": "ai prompts",
-   "position": 1,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "medical-assistant",
-   "keyword": "medical assistant",
-   "position": 2,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "stand-out",
-   "keyword": "stand out",
-   "position": 3,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "perfectly-portioned",
-   "keyword": "perfectly portioned",
-   "position": 4,
-   "eta_date": "2026-12-22"
-  },
-  {
    "slug": "neurodivergent-brain",
    "keyword": "neurodivergent brain",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "thinking-clearly",
    "keyword": "thinking clearly",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "so-ai",
    "keyword": "so ai",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "arrl-ham",
    "keyword": "arrl ham",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "amazon-kdp",
    "keyword": "amazon kdp",
-   "position": 10,
-   "eta_date": "2026-12-23"
+   "position": 6,
+   "eta_date": "2026-12-22"
   },
   {
    "slug": "cisco-ccna",
    "keyword": "cisco ccna",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "bearing-arms",
    "keyword": "bearing arms",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "geometry-dash",
    "keyword": "geometry dash",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "laser-crafter",
    "keyword": "laser crafter",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "homemade-mixes",
    "keyword": "homemade mixes",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "mind-potential",
    "keyword": "mind potential",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "finding-meaning",
    "keyword": "finding meaning",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "forget-everyday",
    "keyword": "forget everyday",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "brand-impossible",
    "keyword": "brand impossible",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "area-intelligence",
    "keyword": "area intelligence",
-   "position": 21,
-   "eta_date": "2026-12-24"
+   "position": 17,
+   "eta_date": "2026-12-23"
   },
   {
    "slug": "technical-program",
    "keyword": "technical program",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "electronic-circuit",
    "keyword": "electronic circuit",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 29,
+   "position": 25,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 30,
+   "position": 26,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 31,
+   "position": 27,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 32,
-   "eta_date": "2026-12-25"
+   "position": 28,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 33,
+   "position": 29,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 34,
+   "position": 30,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 35,
+   "position": 31,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 36,
+   "position": 32,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 37,
+   "position": 33,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 38,
+   "position": 34,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 39,
+   "position": 35,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 40,
+   "position": 36,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 41,
+   "position": 37,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 42,
+   "position": 38,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 43,
-   "eta_date": "2026-12-26"
+   "position": 39,
+   "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-22",
-  "used": 45,
+  "used": 103,
   "limit": 240
  }
 }
