@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-22T02:44:39Z",
+ "generated_at": "2026-12-22T02:56:54Z",
  "topics": 119,
- "cards": 272,
+ "cards": 275,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 58,
- "elapsed_seconds": 859,
+ "requests": 105,
+ "elapsed_seconds": 1593,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 4,
-   "requests": 58,
-   "seconds": 859
+   "words": 7,
+   "requests": 105,
+   "seconds": 1593
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,10 @@
   "ai-prompts",
   "medical-assistant",
   "stand-out",
-  "perfectly-portioned"
+  "perfectly-portioned",
+  "neurodivergent-brain",
+  "thinking-clearly",
+  "lost-skills"
  ],
  "stopped": null,
  "card_index": {
@@ -637,6 +640,10 @@
    "keyword": "long-term survival",
    "fetched_at": "2026-11-05"
   },
+  "lost-skills": {
+   "keyword": "lost skills",
+   "fetched_at": "2026-12-22"
+  },
   "lsat-logical": {
    "keyword": "lsat logical",
    "fetched_at": "2026-12-02"
@@ -704,6 +711,10 @@
   "neurodivergent-adults": {
    "keyword": "neurodivergent adults",
    "fetched_at": "2026-11-26"
+  },
+  "neurodivergent-brain": {
+   "keyword": "neurodivergent brain",
+   "fetched_at": "2026-12-22"
   },
   "nick-eagle": {
    "keyword": "nick eagle",
@@ -1036,6 +1047,10 @@
   "tested-advice": {
    "keyword": "tested advice",
    "fetched_at": "2026-11-03"
+  },
+  "thinking-clearly": {
+   "keyword": "thinking clearly",
+   "fetched_at": "2026-12-22"
   },
   "time-management": {
    "keyword": "time management",
@@ -1425,6 +1440,8 @@
   "cards/lonely-planet/competitors.json": "dee8a9219c01e89d173d82c0870e87a2e06895ab008c12b66089d82f250031c2",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
+  "cards/lost-skills/card.md": "1d102eec5dad217bdbf8d6d0f1c4a8e91ef6dd1744067f8f4ec9d93e80880b4a",
+  "cards/lost-skills/competitors.json": "ae5e054f22a8b3a5c22f3a903a0ad5c2ab487d700c3bf20e1958435450b04579",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
   "cards/lsat-logical/competitors.json": "a249c87cc3eac4672a63c37e396073dd851010f554ca8563f605e577975f951f",
   "cards/lsat-prep/card.md": "c13a26b896e0a10862681bc85f29625d08b37eb3caf7d01af09d2f2303e77ea3",
@@ -1459,6 +1476,8 @@
   "cards/navy-seal/competitors.json": "b52b323620732a8394d26e40ae6c4154bca06fbb10d6d332ee8ffe0f07c0f739",
   "cards/neurodivergent-adults/card.md": "3ff522f5aee78d1ea6b7034c4366c4cf0c99f65194a5b0476b9da45abf17fa90",
   "cards/neurodivergent-adults/competitors.json": "a203e6791b2eae60b44e9b74ca046c59f86224565888228a07b89895a1d9b819",
+  "cards/neurodivergent-brain/card.md": "03d878a920eae45ba6b3804870f529dd815e6f21f9cb12162edeb6931b267c6d",
+  "cards/neurodivergent-brain/competitors.json": "cc6ee8fbe7d8f11f62aea4ae7ad54387bda7e44fea3020c8c2516b52188b9b4c",
   "cards/nick-eagle/card.md": "9835dce8caaa2ffe05b5600aca186a16d97cbc912c40baedc624d0c21fa244ab",
   "cards/nick-eagle/competitors.json": "cd744b35bd486d28e59e5fbc1133703dac990b21cf7f95832ab244a06ce77a6e",
   "cards/nik-silver/card.md": "6164bdafddf5c391d2102b93b06b5ddea58bac72f7e7dd4d56c3891a02cb9791",
@@ -1625,6 +1644,8 @@
   "cards/test-free-law/competitors.json": "8134e8948a0ba2b66747ae72822a606117290a926eadb9854d191a56551b64e7",
   "cards/tested-advice/card.md": "1bd120acd2fe1f2ec50c37d14f5f5d65e8ddeda0cfea3c300cbb3f31b0bd2215",
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
+  "cards/thinking-clearly/card.md": "8824c08738bbbbf2e2422c4136a46d0ccdc58127d489870ff311b1bde2435623",
+  "cards/thinking-clearly/competitors.json": "9324843b9a327020452cae6ab19d4a2a323b87ba956ce2d59c2c6c6f8fc0333c",
   "cards/time-management/card.md": "5da726cf7f056f7e98b7fd5129ac964f85cb04d2cbabd00feac7cec442b1ea18",
   "cards/time-management/competitors.json": "c10c06d8f7d1756f96dcc9ae0c28cb6cbd6fc1633a220787ece4e021174846cd",
   "cards/time-traveler/card.md": "c185641b82db920f648f4ea5f8934cd52c5d3fb163f2924824482564a7868c25",
@@ -1671,243 +1692,225 @@
  },
  "queue": [
   {
-   "slug": "neurodivergent-brain",
-   "keyword": "neurodivergent brain",
-   "position": 1,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "thinking-clearly",
-   "keyword": "thinking clearly",
-   "position": 2,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "lost-skills",
-   "keyword": "lost skills",
-   "position": 3,
-   "eta_date": "2026-12-22"
-  },
-  {
    "slug": "so-ai",
    "keyword": "so ai",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "arrl-ham",
    "keyword": "arrl ham",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "amazon-kdp",
    "keyword": "amazon kdp",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-22"
   },
   {
    "slug": "cisco-ccna",
    "keyword": "cisco ccna",
-   "position": 7,
-   "eta_date": "2026-12-23"
+   "position": 4,
+   "eta_date": "2026-12-22"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "bearing-arms",
    "keyword": "bearing arms",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "geometry-dash",
    "keyword": "geometry dash",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "laser-crafter",
    "keyword": "laser crafter",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "homemade-mixes",
    "keyword": "homemade mixes",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "mind-potential",
    "keyword": "mind potential",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "finding-meaning",
    "keyword": "finding meaning",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "forget-everyday",
    "keyword": "forget everyday",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "brand-impossible",
    "keyword": "brand impossible",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "area-intelligence",
    "keyword": "area intelligence",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "technical-program",
    "keyword": "technical program",
-   "position": 18,
-   "eta_date": "2026-12-24"
+   "position": 15,
+   "eta_date": "2026-12-23"
   },
   {
    "slug": "electronic-circuit",
    "keyword": "electronic circuit",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 24,
+   "position": 21,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 25,
+   "position": 22,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 26,
+   "position": 23,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 27,
+   "position": 24,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 28,
+   "position": 25,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 29,
-   "eta_date": "2026-12-25"
+   "position": 26,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 30,
+   "position": 27,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 31,
+   "position": 28,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 32,
+   "position": 29,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 33,
+   "position": 30,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 34,
+   "position": 31,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 35,
+   "position": 32,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 36,
+   "position": 33,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 37,
+   "position": 34,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 38,
+   "position": 35,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 39,
+   "position": 36,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-22",
-  "used": 103,
+  "used": 150,
   "limit": 240
  }
 }
