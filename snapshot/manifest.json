@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-22T02:56:54Z",
+ "generated_at": "2026-12-22T03:12:32Z",
  "topics": 119,
- "cards": 275,
+ "cards": 279,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 105,
- "elapsed_seconds": 1593,
+ "requests": 165,
+ "elapsed_seconds": 2531,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 7,
-   "requests": 105,
-   "seconds": 1593
+   "words": 11,
+   "requests": 165,
+   "seconds": 2531
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "perfectly-portioned",
   "neurodivergent-brain",
   "thinking-clearly",
-  "lost-skills"
+  "lost-skills",
+  "so-ai",
+  "arrl-ham",
+  "amazon-kdp",
+  "cisco-ccna"
  ],
  "stopped": null,
  "card_index": {
@@ -104,6 +108,10 @@
    "keyword": "air fryer",
    "fetched_at": "2026-12-21"
   },
+  "amazon-kdp": {
+   "keyword": "amazon kdp",
+   "fetched_at": "2026-12-22"
+  },
   "america-obscura": {
    "keyword": "america obscura",
    "fetched_at": "2026-12-19"
@@ -119,6 +127,10 @@
   "arduino-ide": {
    "keyword": "arduino ide",
    "fetched_at": "2026-12-10"
+  },
+  "arrl-ham": {
+   "keyword": "arrl ham",
+   "fetched_at": "2026-12-22"
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
@@ -223,6 +235,10 @@
   "christmas-ornaments": {
    "keyword": "christmas ornaments",
    "fetched_at": "2026-10-27"
+  },
+  "cisco-ccna": {
+   "keyword": "cisco ccna",
+   "fetched_at": "2026-12-22"
   },
   "civilian-field": {
    "keyword": "civilian field",
@@ -972,6 +988,10 @@
    "keyword": "smarter decisions",
    "fetched_at": "2026-10-22"
   },
+  "so-ai": {
+   "keyword": "so ai",
+   "fetched_at": "2026-12-22"
+  },
   "solar-power": {
    "keyword": "solar power",
    "fetched_at": "2026-12-15"
@@ -1172,6 +1192,8 @@
   "cards/ai-side-hustles/competitors.json": "0a21bc83f16bde8d00cbf5d7a10269010ecc468a5fd48f531a05492e996fa7d1",
   "cards/air-fryer/card.md": "c232ffda2d55ac12204e249a75109feb698b325c447ea69bdfd02fd096de2402",
   "cards/air-fryer/competitors.json": "1ca8799d9b5d9147d9ae113a7efc00d0d7b6b797996395347b8c24f37f4b23d8",
+  "cards/amazon-kdp/card.md": "93489eb52c20e710e3c76d594d8753754ef9b3510d743c1ff0abed8e82873852",
+  "cards/amazon-kdp/competitors.json": "faa31f263885538a0540594b33cef3f68840dfcad6662b69e42332b00afbf62a",
   "cards/america-obscura/card.md": "f641d85975c8c1ba186e45a651ba2471b0bed30df99d6793bbe5581fca6f0dd2",
   "cards/america-obscura/competitors.json": "2d4a0461c378fb791e17904123fb00fe1ebebf55d999fb9d9e57f792dab9269c",
   "cards/anxiety-relief/card.md": "fa55b7d293b4465ade560a260b2bfab36171340964e073e9f54c88f4fd06eb66",
@@ -1180,6 +1202,8 @@
   "cards/appalachian-trail/competitors.json": "f7177ad9e02b6f0dcb056db252001368dc758980771b5acc72cb633b17b72083",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
   "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
+  "cards/arrl-ham/card.md": "977f4b8b482130bc08a686140aec250698089588cd1a72a47b58b4eb32829788",
+  "cards/arrl-ham/competitors.json": "41d692cf1bf7012b7e58627b4d146f8435a6a7642d3d3f9ff1d8a88f642530ae",
   "cards/artificial-intelligence/card.md": "5d8f17db327f98f004f41ec8b00e932f43b3467dbb36b93df4a569707d1a74e1",
   "cards/artificial-intelligence/competitors.json": "d1a4346025db50e14c47d9339b913170b9c545c9da1f1fb4479661b9f4155c05",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
@@ -1232,6 +1256,8 @@
   "cards/christmas-cookie/competitors.json": "19e81b0bfd78796d8d4ba224171e85a730c701ded32d862aa87c98cf1a451ec7",
   "cards/christmas-ornaments/card.md": "630bbe49e9155dde41b49123a6fe9db412f90882e4e8a62bb2869cf4612e4c51",
   "cards/christmas-ornaments/competitors.json": "594973385909103c3e23d776f0fbcdb1578ef6ef64392b0fb2628d8892834c72",
+  "cards/cisco-ccna/card.md": "a08b3b228869b7b3b7da0ec9f2a38e8f4b48dcadb47687431f0f16da778e07ea",
+  "cards/cisco-ccna/competitors.json": "53cd5727aa66efe7b1cf113daa31b425c3b36a68045ede999fc8ec04f99b19b4",
   "cards/civilian-field/card.md": "c2bc68b60687f431ec6b21ed8d2803f40989b5ef9de5bcc6286c095a5561c796",
   "cards/civilian-field/competitors.json": "db933d73f5d15d2cbd6d8818b466638cb0c21222472690effd40e627855a508b",
   "cards/class-act/card.md": "1fdbf4ce30db28d34cd143d325d47db45dba23de3482a030db2acea90908d0a4",
@@ -1606,6 +1632,8 @@
   "cards/smart-decisions/competitors.json": "15cb428ee58fc287829ef28bcec81ec0ff782e8fe4e873f4a2ab0e034cf72035",
   "cards/smarter-decisions/card.md": "9fcb54a8cf48d5929d6ce7cf926317a697da3b252768bff503fce29f7f46fa27",
   "cards/smarter-decisions/competitors.json": "9a298ed3a0379b56ef43bac95129130eb8dc38154712570adc009241ccab9678",
+  "cards/so-ai/card.md": "a6adc410767c304366d13ac357f5137b7f00e8308e37fd44e2149848eb0fbc68",
+  "cards/so-ai/competitors.json": "2b7496dbb73db3226818ea1669d06d9b2ac68f0736fc44779ac75e10dd7ce6fb",
   "cards/solar-power/card.md": "e9835c496640f3a1e87b050c4452563c8dd51eb049c478dae266d59b78ac025b",
   "cards/solar-power/competitors.json": "a66cc15a0ac5f6d76f8ce8a1cebc946ae46a170117b8979c7f67693f480b626e",
   "cards/sourdough/card.md": "bf82fba5d2b1ec80d98a0c3d009ea223aaf9063aee98aa12b6edc8236729e149",
@@ -1692,225 +1720,201 @@
  },
  "queue": [
   {
-   "slug": "so-ai",
-   "keyword": "so ai",
+   "slug": "love-secure",
+   "keyword": "love secure",
    "position": 1,
    "eta_date": "2026-12-22"
   },
   {
-   "slug": "arrl-ham",
-   "keyword": "arrl ham",
-   "position": 2,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "amazon-kdp",
-   "keyword": "amazon kdp",
-   "position": 3,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "cisco-ccna",
-   "keyword": "cisco ccna",
-   "position": 4,
-   "eta_date": "2026-12-22"
-  },
-  {
-   "slug": "love-secure",
-   "keyword": "love secure",
-   "position": 5,
-   "eta_date": "2026-12-23"
-  },
-  {
    "slug": "bearing-arms",
    "keyword": "bearing arms",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "geometry-dash",
    "keyword": "geometry dash",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "laser-crafter",
    "keyword": "laser crafter",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "homemade-mixes",
    "keyword": "homemade mixes",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "mind-potential",
    "keyword": "mind potential",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "finding-meaning",
    "keyword": "finding meaning",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "forget-everyday",
    "keyword": "forget everyday",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "brand-impossible",
    "keyword": "brand impossible",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "area-intelligence",
    "keyword": "area intelligence",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "technical-program",
    "keyword": "technical program",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "electronic-circuit",
    "keyword": "electronic circuit",
-   "position": 16,
-   "eta_date": "2026-12-24"
+   "position": 12,
+   "eta_date": "2026-12-23"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 27,
-   "eta_date": "2026-12-25"
+   "position": 23,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 29,
+   "position": 25,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 30,
+   "position": 26,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 31,
+   "position": 27,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 32,
+   "position": 28,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 33,
+   "position": 29,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 34,
+   "position": 30,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 35,
+   "position": 31,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 36,
+   "position": 32,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-22",
-  "used": 150,
+  "used": 210,
   "limit": 240
  }
 }

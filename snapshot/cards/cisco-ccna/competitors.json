@@ -1,0 +1,264 @@
+[
+ {
+  "asin": "B0CXSQ7ZDX",
+  "title": "CCNA 200-301 Official Cert Guide Library",
+  "bsr": 383550,
+  "rating": 4.7,
+  "price": 53.59,
+  "pub_date": "2024-07-22",
+  "pages": 3939,
+  "publisher": "Cisco Press",
+  "cats": [
+   [
+    2,
+    "Cisco Certification Guides"
+   ],
+   [
+    2772,
+    "Computers & Technology"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 343,
+  "description": "CCNA 200-301 Official Cert Guide Library is a comprehensive review and practice package for the latest CCNA exam and is the only self-study resource approved by Cisco. The two books contained in this package, CCNA 200-301 Official Cert Guide, Volume 1 and CCNA 200-301 Official Cert Guide, Volume 2 , present complete reviews and a challenging and realistic preparation experience. The books have been fully updated to refresh the content for the latest CCNA exam topics and to enhance certain key topics that are critical for exam success. Best-selling author Wendell Odom shares preparation hints and test-taking tips, helping you identify areas of weakness and improve both your conceptual knowledge and hands-on skills. This complete study package includes A test-preparation routine proven to help you pass the exam Do I Know This Already? quizzes, which enable you to decide how much time you need to spend on each section Chapter-ending Key Topic tables, which help you drill on key concepts you must know thoroughly The powerful Pearson Test Prep Practice Test software, complete with hundreds of exam-realistic questions, customization options, and detailed performance reports A free copy of the Network Simulator Lite Volumes 1 and 2 software, complete with meaningful lab exercises that help you hone your hands-on skills with the command-line interface for routers and switches Links to a series of hands-on config labs developed by the author Online, interactive practice exercises that help you enhance your knowledge and hone your configuration skills More than 8 hours of video mentoring from the author An online, interactive Flash Cards application to help you drill on Key Terms by chapter A final preparation chapter, which guides you through tools and resources to help you craf"
+ },
+ {
+  "asin": "B078BPRHWK",
+  "title": "Cisco CCNA Command Guide: An Introductory Guide for CCNA & Computer Networking Beginners (",
+  "bsr": 365180,
+  "rating": 4.4,
+  "price": 0.99,
+  "pub_date": "2017-11-23",
+  "pages": 72,
+  "publisher": null,
+  "cats": [
+   [
+    26,
+    "Computer Networks"
+   ],
+   [
+    30,
+    "Internet & Networking"
+   ],
+   [
+    33,
+    "Cisco Certification Guides"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 480,
+  "description": "🚀 The \" Cisco CCNA Command Guide\" is the Complete Cisco CCNA Routing & Switching Command Guide for Passing your CCNA Exam . A guide that will cover everything in Cisco Routing and Switching Command, including Subnetting, VLSM, and Supernetting. You will be able to pass your CCNA (Cisco Certified Networking Associate) exam and become a Cisco technology specialist sooner than you expected. The book is structured on 4 modules, which are exactly the ones you need for CCNA. Every command you have to know is presented and explained here. 📖 After you'll read this book, you'll be able to: How to manage and configure Cisco devices (Routers, Switches) How to troubleshoot with key commands How can you apply this knowledge in a practical scenario Written for simplicity so that you can learn Cisco IOS quickly and effectively. You'll learn computer networking while executing commands. The book includes configuration scenarios such as: Basic configurations on Routers and Switches Routing Protocols (OSPF, EIGRP, eBGP, RIP) Switching (VLAN, STP, VTP) Redundancy (HSRP, EtherChannel) Security (ACL, Security Switching, VPN), etc. Becoming a professional networking engineer is now easier than ever. 👉 By getting this book TODAY , you'll shortly see that Cisco Routing and Command are something anyone can understand with a little bit of practice. Topics covered in this book: CCNA Command Guide, Cisco Commands, CCNA Commands, Cisco IOS Cheat Sheet, CCNA Cheat Sheet, Computer Networks, Cisco CCNA Command Guide, Cisco CCNA Commands, Cisco  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstancewvx5CQeeHIKH5kvd0Qv1Fw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_ico"
+ },
+ {
+  "asin": "B0HD12WL92",
+  "title": "101 Labs - Cisco CCNA: Hands-on Practical Labs for the 200-301 v2.0 Exam",
+  "bsr": 41255,
+  "rating": 4.5,
+  "price": 19.99,
+  "pub_date": "2026-11-30",
+  "pages": 560,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Certification, Training & Reference"
+   ],
+   [
+    1,
+    "Cisco Certification Guides"
+   ],
+   [
+    2,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "101 Labs - Cisco CCNA Version 5 Fully revised and updated for the Cisco CCNA 200-301 v2.0 exam, launching in February 2027. Master Cisco networking through hands-on configuration and troubleshooting labs, plus downloadable bonus labs. Passing the Cisco CCNA exam requires far more than memorizing networking theory. You need to configure routers and switches, troubleshoot network problems, interpret command output, and apply your knowledge under exam conditions. That is where the 101 Labs book series comes in. Our Learn-by-Doing teaching method bridges the gap between networking theory and the practical skills required for both the CCNA exam and a successful career as a network engineer. What's New in Version 5? This best-selling CCNA lab guide has been extensively revised to reflect the Cisco CCNA 200-301 v2.0 exam syllabus. New and updated topics include: Generative AI prompting for network troubleshooting IPv6 addressing, autoconfiguration, and troubleshooting Single-area OSPFv3 Voice VLANs Wireless networking, security, and troubleshooting STP Loop Guard, BPDU Guard, and Root Guard Storm Control DHCP Snooping Network automation and Ansible Develop Real-World Cisco Networking Skills The 101 practical labs follow the updated CCNA v2.0 exam syllabus. You'll configure, verify, and troubleshoot a wide range of networking technologies, including: VLANs and Trunking EtherChannel and Spanning Tree Protocol IPv4 and IPv6 Routing Static Routing and OSPF HSRP and VRRP Network Address Translation (NAT) Access Control Lists (ACLs) Router and Switch Security DHCP, SSH, and SNMP RADIUS and TACACS+ Network Automation And much more! Each lab includes practical tasks and step-by-step solutions, with configuration examples, network diagrams, screenshots, and verification commands where "
+ },
+ {
+  "asin": "B08LK3VGW8",
+  "title": "Cisco CCNA in 60 Days",
+  "bsr": 967182,
+  "rating": 4.7,
+  "price": 12.99,
+  "pub_date": "2020-10-20",
+  "pages": 830,
+  "publisher": null,
+  "cats": [
+   [
+    49,
+    "Cisco Certification Guides"
+   ],
+   [
+    86,
+    "Internet & Networking Computer Hardware"
+   ],
+   [
+    145,
+    "Internet & Networking"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 131,
+  "description": "MULTIPLE TIME AMAZON BESTSELLER Version 4 - Completely revised and updated for the new Cisco exam: 200-301 CCNA Implementing and Administering Cisco Solutions (CCNA) V1.1 Since 2009, this book has been used by thousands of Cisco students to study for their CCNA exams. Written by a CCNP and three CCIEs, it's all you need to pass the new-style exam. All V1.1 updates are included in the URL below for download. FREE SUPPORT The book is supported for free so just come over and register your copy to get free access to over $400 worth of videos, exams, cram guides - in60days.com/free/ccnain60days/ ABOUT THE BOOK Do any of the following problems sound familiar to you? \"I just don't know where to start studying. I feel overwhelmed by the information.\" \"I've bought all the CBT-style videos and books and have even been on a course, but I don't feel ready to take the exam, and I don't know if I ever will.\" \"I've been studying for a long time now, but I haven't booked the exam yet because I just don't feel ready.\" For every ten students who study for the CCNA qualification, nine quit. They don't quit because of laziness but because they became overwhelmed with information and didn't even know where to start. They sat down to study from one of the 'big name' manuals and half an hour later found themselves staring blankly at the same page. Can you imagine how frustrating that feels? You see, most authors throw you in at the deep end and expect you to get on with it. They forget that you have a full-time job, a long journey back home, family commitments, and any number of challenges going on in your life. The last thing you have time for is to write out a detailed study plan with plenty of review sessions. If only somebody could tell you what to study each day, every day. If only you c"
+ },
+ {
+  "asin": "B0875YW7G2",
+  "title": "Cisco CCNA Simplified: Your Complete Guide to Passing the Cisco CCNA Implementing and Admi",
+  "bsr": 409749,
+  "rating": 4.7,
+  "price": 12.99,
+  "pub_date": "2020-04-16",
+  "pages": 830,
+  "publisher": null,
+  "cats": [
+   [
+    38,
+    "Cisco Certification Guides"
+   ],
+   [
+    89,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    108,
+    "Certification, Training & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 110,
+  "description": "Are you looking to pass the coveted Cisco CCNA – Implementing and Administering Cisco Solutions exam? There are so many study guides to choose from, but most of them only serve to confuse students with unnecessary technical jargon and useless information rather than teach them what they need to know to pass the exam and actually apply what they have learned to the real world of IT. This book will prepare you for the latest Cisco CCNA Routing v1.1 exam: • 200-301 CCNA — Implementing and Administering Cisco Solutions (CCNA) Over 50% of the CCNA exam marks are awarded for your hands-on configuration and troubleshooting knowledge, so why are there next to no labs to be found in most CCNA study guides? We’ve packed over 45 follow-along mini-labs and 32 full labs into this study guide, as well as solutions and configurations you can try at home so that you really learn how to configure and troubleshoot all the important exam topics, including: • Routing protocols such as EIGRP, OSPF, and BGP • IPv6 internetworking • Securing the router and switch with passwords • VLANs and VLAN security • Access lists and Network Address Translation • Configuring wireless networks and security • Planning and designing a network addressing scheme • Spanning Tree Protocol • Answering any subnetting question within seconds – guaranteed! • Quickly troubleshooting and fixing network faults in the exam and in the real world • Understanding Software Defined Networking and JSON output • And much more The book has been in print since 2004 and has helped tens of thousands of students from all walks of life study for their CCNA exam. Let the authors help you too. In their day jobs, the authors work on live enterprise networks for global companies, so let them share their decades of internetworking exper"
+ },
+ {
+  "asin": "B0HCVXDT7D",
+  "title": "CCNA 200-301 Portable Command Guide: Your Essential On-the-Go Reference for All Key Comman",
+  "bsr": 627424,
+  "rating": 4.4,
+  "price": 0.53,
+  "pub_date": "2026-08-04",
+  "pages": 515,
+  "publisher": "Grapevine (04th August, 2026)",
+  "cats": [
+   [
+    23,
+    "LANs"
+   ],
+   [
+    72,
+    "Cisco Certification Guides"
+   ],
+   [
+    93,
+    "LANs (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "This CCNA 200-301 Command Guide is built for students preparing for the Cisco Certified Network Associate certification and IT professionals who need a reliable command reference in the lab or the field. Combining concise explanations with practical Cisco IOS commands, it helps you configure, verify, and troubleshoot networks quickly without searching through lengthy manuals. Whether you're focused on CCNA exam prep 200-301, building stronger Cisco CLI skills, or handling on-the-job network support, this portable guide follows the latest exam objectives while emphasizing the commands and workflows you'll use in real-world network scenarios. Master the commands that matter: Network Fundamentals: IP addressing and subnetting, IPv6, VLSM, route summarization, Cisco networking fundamentals, and CLI essentials. Switching & Routing: Configure router and switch commands for VLANs, trunks, EtherChannel, STP, static routing, OSPF, gateway redundancy, and IP connectivity. IP Services & Security: Deploy DHCP, NAT, NTP, DNS, Syslog, SSH, ACLs, port security, wireless networking, and network access and security features. Troubleshooting & Verification: Strengthen CCNA practical skills with verification commands, troubleshooting drills, and complete configuration scenarios. Portable Reference Tools: Includes binary, decimal, and hexadecimal tables, subnet and wildcard mask references, CCNA command cheat sheets, and a personal command and troubleshooting log. Study faster, troubleshoot smarter, and carry the commands you'll rely on throughout your CCNA journey and networking career.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstance1zEMok2TvtZWqP_drrOf4w')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage"
+ },
+ {
+  "asin": "B0GX8QK7RL",
+  "title": "CCNA V2 All-In-One Exam Prep Guide: CCNA V2 All-In-One Exam Prep Guide: 200-301 v2.0 Prep ",
+  "bsr": 210710,
+  "rating": 5.0,
+  "price": 9.99,
+  "pub_date": "2026-07-28",
+  "pages": 858,
+  "publisher": null,
+  "cats": [
+   [
+    9,
+    "Cisco Certification Guides"
+   ],
+   [
+    23,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    26,
+    "Certification, Training & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Build the networking judgment the Cisco CCNA 200-301 v2.0 exam is designed to test. Can you interpret interface state, addressing, VLAN, routing, wireless, service, security, and device evidence—and choose the next correct action instead of recalling isolated commands? Implementing and Administering Cisco Solutions (200-301 CCNA) v2.0 tests five domains: Network Infrastructure and Connectivity, Switching and Network Access, IP Routing, Network Services and Security, and AI and Network Operations and Management. Candidates must connect configuration intent to observed state, distinguish similar technologies, interpret output, and troubleshoot methodically. CCNA V2 All-In-One Exam Prep Guide develops those skills from foundations through switching, routing, services, security, operations, and final review. Comparisons clarify distinctions, scenarios connect symptoms to causes, and practice exposes weak reasoning. WHY THIS STUDY GUIDE? This associate-level guide serves first-time learners and experienced candidates seeking focused review without off-syllabus drift. Use the objective map and 18-day study plan to prioritize domains and trace missed questions to the section. KEY FEATURES: • Aligned to the official CCNA 200-301 v2.0 objectives • Associate-level learning path • Objective-to-chapter mapping • 18-day study plan • Scenario-reading guidance • Configuration-intent analysis • IPv4 addressing review • IPv6 addressing review • Wireless failure-stage isolation • DHCPv4 relay troubleshooting • CDP and LLDP documentation checks • VLAN and trunk comparison • LACP bundle troubleshooting • Rapid PVST+ role interpretation • Show-command interpretation • Routing-table decision order • Static-route troubleshooting • OSPFv2 adjacency analysis • OSPFv3 route verification • HSRP a"
+ },
+ {
+  "asin": "B0HQHGB6P6",
+  "title": "CCNA 200-301 Official Cert Guide, Volume 1",
+  "bsr": 274512,
+  "rating": 4.7,
+  "price": 55.99,
+  "pub_date": "2026-12-23",
+  "pages": null,
+  "publisher": "Cisco Press",
+  "cats": [
+   [
+    6,
+    "Cisco Certification Guides"
+   ],
+   [
+    1583,
+    "Computers & Technology"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Trust the best-selling Official Cert Guide series from Cisco Press to help you learn, prepare, and practice for exam success. They are built with the objective of providing assessment, review, and practice to help ensure you are fully prepared for your certification exam. Master Cisco CCNA 200-301 exam topics Assess your knowledge with chapter-opening quizzes Review key concepts with exam preparation tasks Prepare for certification success with exclusive discounted access to MeasureUp's CCNA Practice Tests and Skillable CCNA Hands-On Labs CCNA 200-301 Official Cert Guide, Volume 1 , Third Edition from Cisco Press enables you to succeed on the exam the first time and is the only self-study resource approved by Cisco. Best-selling author Wendell Odom shares preparation hints and test-taking tips, helping you identify areas of weakness and improve both your conceptual knowledge and hands-on skills. This complete study package includes A test-preparation routine proven to help you pass the exams Do I Know This Already? quizzes, which enable you to decide how much time you need to spend on each section Chapter-ending Key Topic tables, which help you drill on key concepts you must know thoroughly Discounted six (6) month access to MeasureUp practice exams, which are designed to help certification candidates build confidence and identify knowledge gaps before test day. Discounted six (6) month access to Skillable CCNA Hands-On Labs, which provide command-line access to live Cisco environments where learners can practice configuring, managing, and troubleshooting core CCNA technologies. Links to a series of hands-on config labs developed by the author Study plan suggestions and templates to help you organize and optimize your study time Well-regarded for its level of detail, st"
+ },
+ {
+  "asin": "B0H137HLQ5",
+  "title": "CCNA Made Simple: A Beginner-to-Certified Guide for the Cisco CCNA 200-301 Exam (Cisco Cer",
+  "bsr": 390824,
+  "rating": 4.6,
+  "price": 6.99,
+  "pub_date": "2026-06-11",
+  "pages": 904,
+  "publisher": null,
+  "cats": [
+   [
+    32,
+    "Cisco Certification Guides"
+   ],
+   [
+    67,
+    "Network Security"
+   ],
+   [
+    83,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 6,
+  "description": "Stop memorizing dry networking jargon. Master CCNA 200-301 step by step and walk into exam day with real command-line confidence. Networking does not have to feel overwhelming. Whether you are preparing for your first IT certification, switching into a network engineering career, or struggling to connect dense exam objectives to real routers and switches, CCNA Made Simple breaks every core concept into clear, plain-English lessons backed by hands-on practice. Aligned with the current Cisco CCNA 200-301 (v1.1) exam blueprint, this comprehensive 600+ page study guide walks you from zero networking background to configuring, verifying, and troubleshooting real enterprise topologies. Inside This Complete Exam-Ready Guide, You Will Master: Networking Fundamentals Made Clear: OSI and TCP/IP models, cables, interfaces, switching logic, and how packets actually move across a network. Subnetting Without the Headache: IPv4 and IPv6 addressing, VLSM, and fast mental subnetting methods you can use under exam time pressure. Switching & Network Access: VLANs, 802.1Q trunking, Inter-VLAN routing, Spanning Tree Protocol (STP/RSTP), EtherChannel, and enterprise wireless fundamentals. Routing & IP Connectivity: Static routing, Single-Area OSPFv2, first-hop redundancy concepts, and reading routing tables like a network engineer. Essential IP Services: NAT/PAT, DHCP, DNS, NTP, SNMP, Syslog, SSH, and QoS fundamentals. Network Security & Hardening: Access Control Lists (ACLs), Layer 2 security (DHCP Snooping, DAI, Port Security), AAA, and VPN concepts. Modern Automation & Programmability: REST APIs, JSON, SDN controllers, Ansible/Terraform overview, and modern AI/cloud networking concepts on the v1.1 blueprint. Hands-On Packet Tracer Labs & Practice: Guided CLI configurations, verification c"
+ },
+ {
+  "asin": "B08CB6JDWY",
+  "title": "101 Labs - Cisco CCNA: Hands-on Practical Labs for the 200-301 - Implementing and Administ",
+  "bsr": 160638,
+  "rating": 4.5,
+  "price": 12.99,
+  "pub_date": "2020-07-03",
+  "pages": 582,
+  "publisher": null,
+  "cats": [
+   [
+    10,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    12,
+    "Cisco Certification Guides"
+   ],
+   [
+    15,
+    "Certification, Training & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 167,
+  "description": "101 Labs - Book Series Fully updated and compatible with Cisco CCNA Exam v1.1 (200-301) Experts agree that we retain only 10% of what we read but 90% of what we do. Perhaps this explains why the global pass rate for most IT exams is a ghastly 40%. This is where the 101 Labs book series can help. We are revolutionizing how IT people train for their exams and the real world with our Learn - By - Doing teaching method. 101 Labs’ mission is to turn you into an IT expert by doing instead of reading. Using free software and free trials, our experts take you by the hand and walk you through every aspect of the protocols and technologies you will encounter in your IT career. We share our configuration tips and tricks with you as well as how to avoid the common mistakes many novice engineers make, which can quickly become career-ending. 101 Labs - Cisco CCNA V4 These labs have been compiled by two of the most experienced Cisco engineers in the IT industry. Let them share with you their insider tips and secrets to effective Cisco router and switch configuration. This best-selling guide has been revised and updated to prepare you for the new Cisco exam: 200-301 - Implementing and Administering Cisco Solutions Exam (CCNA) v1.1 All syllabus topics are covered, including: Configure and troubleshoot VLANs and Trunking Configure Wireless Security Access Lists OSPF Router and Switch Security SNMP HSRP/GLBP/VRRP RADIUS/TACACS+ and many more We also cover many topics NOT listed in the syllabus but tested in the exam! You cover configuration and troubleshooting, as well as important 'need to know' commands for the exam and the real world of working as a Cisco network engineer. We've added 20 challenge labs to test your skills to the limit, as well as several bonus labs. All solutions are p"
+ }
+]
