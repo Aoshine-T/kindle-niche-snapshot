@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-22T03:12:32Z",
+ "generated_at": "2026-12-22T03:16:41Z",
  "topics": 119,
- "cards": 279,
+ "cards": 280,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 165,
- "elapsed_seconds": 2531,
+ "requests": 181,
+ "elapsed_seconds": 2781,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 11,
-   "requests": 165,
-   "seconds": 2531
+   "words": 12,
+   "requests": 181,
+   "seconds": 2781
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,13 @@
   "so-ai",
   "arrl-ham",
   "amazon-kdp",
-  "cisco-ccna"
+  "cisco-ccna",
+  "love-secure"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "bearing arms"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -658,6 +662,10 @@
   },
   "lost-skills": {
    "keyword": "lost skills",
+   "fetched_at": "2026-12-22"
+  },
+  "love-secure": {
+   "keyword": "love secure",
    "fetched_at": "2026-12-22"
   },
   "lsat-logical": {
@@ -1468,6 +1476,8 @@
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
   "cards/lost-skills/card.md": "1d102eec5dad217bdbf8d6d0f1c4a8e91ef6dd1744067f8f4ec9d93e80880b4a",
   "cards/lost-skills/competitors.json": "ae5e054f22a8b3a5c22f3a903a0ad5c2ab487d700c3bf20e1958435450b04579",
+  "cards/love-secure/card.md": "66b1a6a30683f40903454b4086a28f7d71425802c8967ee38a162949a6122995",
+  "cards/love-secure/competitors.json": "99da5f9a6850d692002bf7bff7121e59244d552170d188cc1c0d4eed67912504",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
   "cards/lsat-logical/competitors.json": "a249c87cc3eac4672a63c37e396073dd851010f554ca8563f605e577975f951f",
   "cards/lsat-prep/card.md": "c13a26b896e0a10862681bc85f29625d08b37eb3caf7d01af09d2f2303e77ea3",
@@ -1720,201 +1730,195 @@
  },
  "queue": [
   {
-   "slug": "love-secure",
-   "keyword": "love secure",
-   "position": 1,
-   "eta_date": "2026-12-22"
-  },
-  {
    "slug": "bearing-arms",
    "keyword": "bearing arms",
-   "position": 2,
+   "position": 1,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "geometry-dash",
    "keyword": "geometry dash",
-   "position": 3,
+   "position": 2,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "laser-crafter",
    "keyword": "laser crafter",
-   "position": 4,
+   "position": 3,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "homemade-mixes",
    "keyword": "homemade mixes",
-   "position": 5,
+   "position": 4,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "mind-potential",
    "keyword": "mind potential",
-   "position": 6,
+   "position": 5,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "finding-meaning",
    "keyword": "finding meaning",
-   "position": 7,
+   "position": 6,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "forget-everyday",
    "keyword": "forget everyday",
-   "position": 8,
+   "position": 7,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "brand-impossible",
    "keyword": "brand impossible",
-   "position": 9,
+   "position": 8,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "area-intelligence",
    "keyword": "area intelligence",
-   "position": 10,
+   "position": 9,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "technical-program",
    "keyword": "technical program",
-   "position": 11,
+   "position": 10,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "electronic-circuit",
    "keyword": "electronic circuit",
-   "position": 12,
+   "position": 11,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 13,
+   "position": 12,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 14,
+   "position": 13,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 15,
+   "position": 14,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 16,
+   "position": 15,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 17,
+   "position": 16,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 18,
+   "position": 17,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 19,
+   "position": 18,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 20,
+   "position": 19,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 21,
+   "position": 20,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 22,
+   "position": 21,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 23,
+   "position": 22,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 24,
+   "position": 23,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 25,
+   "position": 24,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 26,
+   "position": 25,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 27,
+   "position": 26,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 28,
+   "position": 27,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 29,
+   "position": 28,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 30,
+   "position": 29,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 31,
+   "position": 30,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 32,
+   "position": 31,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-22",
-  "used": 210,
+  "used": 226,
   "limit": 240
  }
 }
