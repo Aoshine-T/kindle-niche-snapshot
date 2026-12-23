@@ -1,48 +1,36 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-22T03:16:41Z",
+ "generated_at": "2026-12-23T02:41:32Z",
  "topics": 119,
- "cards": 280,
+ "cards": 283,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 181,
- "elapsed_seconds": 2781,
+ "requests": 49,
+ "elapsed_seconds": 686,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 12,
-   "requests": 181,
-   "seconds": 2781
+   "words": 3,
+   "requests": 49,
+   "seconds": 686
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "ai-prompts",
-  "medical-assistant",
-  "stand-out",
-  "perfectly-portioned",
-  "neurodivergent-brain",
-  "thinking-clearly",
-  "lost-skills",
-  "so-ai",
-  "arrl-ham",
-  "amazon-kdp",
-  "cisco-ccna",
-  "love-secure"
+  "bearing-arms",
+  "geometry-dash",
+  "laser-crafter"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "bearing arms"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -159,6 +147,10 @@
   "bambu-studio": {
    "keyword": "bambu studio",
    "fetched_at": "2026-12-19"
+  },
+  "bearing-arms": {
+   "keyword": "bearing arms",
+   "fetched_at": "2026-12-23"
   },
   "beekeeping": {
    "keyword": "beekeeping",
@@ -436,6 +428,10 @@
    "keyword": "genealogy",
    "fetched_at": "2026-12-20"
   },
+  "geometry-dash": {
+   "keyword": "geometry dash",
+   "fetched_at": "2026-12-23"
+  },
   "gods-goddesses": {
    "keyword": "gods goddesses",
    "fetched_at": "2026-10-28"
@@ -615,6 +611,10 @@
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
    "fetched_at": "2026-12-19"
+  },
+  "laser-crafter": {
+   "keyword": "laser crafter",
+   "fetched_at": "2026-12-23"
   },
   "lead-anyway": {
    "keyword": "lead anyway",
@@ -1224,6 +1224,8 @@
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
   "cards/bambu-studio/card.md": "e68e24f24a75f939961eda6927f8f96f869a8f8f40d65bfe78d9f2da1125d783",
   "cards/bambu-studio/competitors.json": "032ada8e0738ffd320e528f871d4982918dd5620fca5e979476d080ac03759c8",
+  "cards/bearing-arms/card.md": "2c89f9e5e2972c6b3c5e80327643009635b666a2b54560263bc1ac7ca661cac9",
+  "cards/bearing-arms/competitors.json": "88fe3a3878d62859fcb76042f26f7f2162c3764d28b57d507d43f135cd5e11fd",
   "cards/beekeeping/card.md": "0f1b54b41d960a2cc7df1c8d3451a9611720362661fc75577239d91a2d53a7aa",
   "cards/beekeeping/competitors.json": "790c97f70acfba0846559ad37bdcee0be4980dff09bbbb113269d66baf9daf49",
   "cards/beginner-friendly-patterns/card.md": "66fd4cd4deea14dfd11e57994a492cd1c804568078133dd7e86a80867b28aee7",
@@ -1362,6 +1364,8 @@
   "cards/ged-study/competitors.json": "f29a6949257140f0f7d5dcd7f47604692991a0fd239b0fd2e87d64b6b018c5e5",
   "cards/genealogy/card.md": "e3dbc8b5ec0de6feaa061d4e20bb7e8af7b711c4319defaf52957bcb0f79725a",
   "cards/genealogy/competitors.json": "c8f889062b4de5fdbf3135d6d2ed184848da0b64049e7c3dc305da1387b9c03a",
+  "cards/geometry-dash/card.md": "5ad5f8dd9f0b3db459148375ae473dc301b20da561c7849936c5441167741a7d",
+  "cards/geometry-dash/competitors.json": "f65871c9858e664d10389986b5b2929cf77a58ae60de980810f558d1fd38c7d5",
   "cards/gods-goddesses/card.md": "7edc8308ed8f6a2be96d21499b063c7a97d494ecd366387948d599edb8087e4c",
   "cards/gods-goddesses/competitors.json": "7ff9ce6e55f1a07c298effe62f327771bb53e8789772acce1397fb72a3a4353f",
   "cards/going-out/card.md": "90a9e4a777e6f3fab116af93fdb076355ca1aaefbc28f51f30bf8d3b724a33be",
@@ -1452,6 +1456,8 @@
   "cards/kindle-library/competitors.json": "f5e9e27c1cac817a3e5b800fdefd1c684fe2a573379871ebd0b96b9eb14e08bf",
   "cards/kindle-unlimited/card.md": "a5af91fde4601ea808ad0880456a9c2b07045e1173e85fe8fadd5ba0455e914a",
   "cards/kindle-unlimited/competitors.json": "1fb4b718b7e176186f44516ce95cee62ee203c38977a794abbcc98f7ec810362",
+  "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
+  "cards/laser-crafter/competitors.json": "0706291b91d29e5d4bca8bb3d78e25983a6f330d85d284e927b31d6d1eaa625a",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
   "cards/lead-anyway/competitors.json": "3e45784708543d6dff143737cfd225527ed11805e3b61d0b8f5cf4f8c02f7b8d",
   "cards/leading-former/card.md": "2cd028deb7cfb40c72dd20f6aeef8d29353af449fdec9f220544fb5183ddaf89",
@@ -1730,146 +1736,146 @@
  },
  "queue": [
   {
-   "slug": "bearing-arms",
-   "keyword": "bearing arms",
-   "position": 1,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "geometry-dash",
-   "keyword": "geometry dash",
-   "position": 2,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "laser-crafter",
-   "keyword": "laser crafter",
-   "position": 3,
-   "eta_date": "2026-12-23"
-  },
-  {
    "slug": "homemade-mixes",
    "keyword": "homemade mixes",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "mind-potential",
    "keyword": "mind potential",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "finding-meaning",
    "keyword": "finding meaning",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "forget-everyday",
    "keyword": "forget everyday",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "brand-impossible",
    "keyword": "brand impossible",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "area-intelligence",
    "keyword": "area intelligence",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "technical-program",
    "keyword": "technical program",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "electronic-circuit",
    "keyword": "electronic circuit",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 17,
+   "position": 14,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "guided-copywork",
+   "keyword": "guided copywork",
+   "position": 15,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 18,
+   "position": 16,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 19,
+   "position": 17,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 20,
+   "position": 18,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 21,
+   "position": 19,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 22,
-   "eta_date": "2026-12-24"
+   "position": 20,
+   "eta_date": "2026-12-25"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 23,
+   "position": 21,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "small-batch-meals",
+   "keyword": "small-batch meals",
+   "position": 22,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
+   "position": 23,
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "budget-friendly-make-ahead",
+   "keyword": "budget-friendly make-ahead",
    "position": 24,
    "eta_date": "2026-12-25"
   },
@@ -1913,12 +1919,12 @@
    "slug": "dog-training",
    "keyword": "dog training",
    "position": 31,
-   "eta_date": "2026-12-25"
+   "eta_date": "2026-12-26"
   }
  ],
  "budget": {
-  "date": "2026-12-22",
-  "used": 226,
+  "date": "2026-12-23",
+  "used": 49,
   "limit": 240
  }
 }
