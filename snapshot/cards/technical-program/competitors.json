@@ -1,0 +1,251 @@
+[
+ {
+  "asin": "B0H5CVXXDT",
+  "title": "The Technical Program Manager's Guide to Practical AI: Workflows and Frameworks for Smarte",
+  "bsr": 87165,
+  "rating": 4.8,
+  "price": 35.99,
+  "pub_date": "2026-10-30",
+  "pages": 352,
+  "publisher": "Packt Publishing",
+  "cats": [
+   [
+    4,
+    "Technical Project Management"
+   ],
+   [
+    6,
+    "Engineering Project Management"
+   ],
+   [
+    6,
+    "Technical Project Management (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 7,
+  "description": "Master AI tools and methodologies to transform from a traditional TPM into an AI-enabled leader, unlocking scale, speed, and impact beyond human capacity limits Key Features AI Foundations, Prompts and Agents frameworks you need as a TPM Practical AI use cases across the Program Lifecycle, Leadership, and Career Management Balance human judgment (EQ) with AI execution through responsible AI practices Book Description Technical Program Managers operate in increasingly complex environments where scale, speed, and cross-functional coordination often exceed human capacity. AI is rapidly transforming how this work gets done, and TPMs need practical ways to apply it in their day-to-day workflows. This book shows you how to use AI across the TPM lifecycle to reduce operational overhead, accelerate decision-making, and increase strategic impact. Each chapter combines hands-on practical AI use cases, frameworks (inputs → AI assist → human verification → output), and practical guidance tailored to TPM workflows, helping you navigate tools, understand trade-offs, and apply AI effectively and responsibly. You’ll learn how to apply AI for planning, technical reviews, dependency management, risk analysis, status reporting, stakeholder communication, workflow automation, portfolio health reporting, hiring, talent growth, and career management. The book also covers prompt engineering, AI agents, governance considerations, and how to evaluate AI tools effectively in enterprise environments. What you will learn AI tools, concepts and methodologies AI agents, workflows and their creation Effective and responsible prompt engineering frameworks AI strategies throughout the program lifecycle AI strategies supporting TPM leaders AI automations for career management Human input (EQ) vs AI driv"
+ },
+ {
+  "asin": "B0GMVJ4ZRB",
+  "title": "Technical Program Management: A Practical Guide for Learning the Technical Program Managem",
+  "bsr": 1156645,
+  "rating": 4.7,
+  "price": 3.99,
+  "pub_date": "2026-02-11",
+  "pages": 391,
+  "publisher": null,
+  "cats": [
+   [
+    176,
+    "Technical Project Management"
+   ],
+   [
+    395,
+    "Engineering Project Management"
+   ],
+   [
+    405,
+    "Technical Project Management (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Technical Program Management is rapidly becoming one of the most critical roles in modern technology organizations—yet it remains one of the least clearly explained. This book closes that gap. Technical Program Management: A Practical Guide for Learning the Technical Program Management (TPM) Discipline is a comprehensive, end-to-end guide designed to help aspiring and practicing TPMs master both the art and science of the role. Whether you are transitioning into TPM from engineering, product management, project management, or are already operating as a TPM and want to level up, this book provides a clear, structured, and practical roadmap. Unlike surface-level overviews, this book goes deep. It covers the full TPM lifecycle—from strategy and discovery through planning, execution, governance, and career growth—while grounding every concept in real-world practices used at high-performing technology organizations. What You’ll Learn What Technical Program Management really is—and how it differs from Product Management and Engineering Management How to define outcomes, scope programs, and align stakeholders across teams and organizations Practical techniques for dependency management, estimation, risk planning, and execution at scale How to operate large, multi-team programs using Agile and modern delivery models Core technical knowledge every TPM should understand, including architecture, APIs, cloud, DevOps, reliability, observability, and security How to communicate effectively with engineers, product leaders, and executives Proven frameworks for governance, metrics, and continuous improvement How to work with vendors and partners while managing third-party risk A clear career blueprint covering interviews, onboarding, promotions, performance, and burnout prevention - Who"
+ },
+ {
+  "asin": "B0DF7SPCM6",
+  "title": "Technical Program Manager's Handbook: Unlock your TPM potential by leading technical proje",
+  "bsr": 866648,
+  "rating": 4.3,
+  "price": 26.59,
+  "pub_date": "2024-09-30",
+  "pages": 370,
+  "publisher": "Packt Publishing",
+  "cats": [
+   [
+    38,
+    "Engineering Project Management"
+   ],
+   [
+    40,
+    "Technical Project Management (Books)"
+   ],
+   [
+    58,
+    "Computer Systems Analysis & Design (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 29,
+  "description": "Explore the TPM role in depth with this revised second edition. New coverage includes advanced program management techniques, emotional intelligence, and AI integration. Join business with technology and elevate your career. Free with your book: DRM-free PDF version + access to Packt's next-gen Reader* Key Features Learn advanced system design principles and architectural concepts necessary for a TPM Get up to speed with AI-driven project planning, risk management, and stakeholder communication tools Benefit from practical tools, methodologies, case studies, and real-world examples Book Description The role of the Technical Program Manager (TPM) is crucial in the tech industry, bridging the gap between technical expertise and business acumen. The second edition of the Technical Program Manager’s Handbook offers a comprehensive guide to excelling in this role. Building on the foundational concepts from the first edition, this updated version introduces new chapters that explore the integration of AI and Emotional Intelligence (EI) in program management. These crucial additions complement the broader focus of the book on bridging business and technology but don’t overshadow it. You'll learn how to apply AI-driven tools to enhance project planning, risk management, and stakeholder communication, as well as how to leverage EI to build strong team relationships and improve leadership effectiveness. This book provides practical tools, methodologies, and case studies, offering insights from industry leaders to help both aspiring and practicing TPMs apply advanced concepts and strategies effectively. It also explores the unique aspects of the TPM role in major tech companies, helping you to navigate and thrive in your career. By the end of this book, you'll have a clear underst"
+ },
+ {
+  "asin": "B0FPTTKBJ5",
+  "title": "Beyond Delivery: How Technical Program Managers Lead Change and Grow with Impact (Beyond t",
+  "bsr": 177307,
+  "rating": 4.8,
+  "price": 3.99,
+  "pub_date": "2025-09-06",
+  "pages": 101,
+  "publisher": null,
+  "cats": [
+   [
+    12,
+    "IT Project Management"
+   ],
+   [
+    14,
+    "Software Project Management"
+   ],
+   [
+    301,
+    "Software Design, Testing & Engineering (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 23,
+  "description": "Beyond Delivery: How Technical Program Managers Lead Change and Grow with Impact Technical Program Managers (TPMs) are the hidden drivers of progress in today’s technology organizations. They are expected to influence without authority, bring clarity to complexity, and keep organizations moving forward when competing priorities threaten to stall momentum. In Beyond Delivery , Johnathan Stephen Sexton draws on over 20 years of experience in Fortune 1 tech leading digital transformation programs that reached millions of customers and associates. This practical guide shows how TPMs can shift from being task managers to becoming leaders who multiply impact across entire organizations. Inside, you’ll discover how to: Influence without authority and earn executive trust Create clarity in the gray zone of competing priorities Build resilience and protect your energy as a leader Design systems that scale impact beyond individual effort Develop other leaders and leave a legacy that outlasts your role Blending real-world corporate lessons with timeless leadership insights from John Maxwell and Sam Walton, Beyond Delivery equips TPMs to stop chasing deliverables and start shaping culture. Whether you are an aspiring TPM, an experienced program leader, or a technology professional seeking to grow your influence, this book will give you the tools, mindset, and confidence to move beyond delivery — and into lasting leadership.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstanceE-Jll2fTF7oU67rvTTpdPA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:i"
+ },
+ {
+  "asin": "B0B5DYXQ9N",
+  "title": "Technical Program Manager's Handbook: Empowering managers to efficiently manage technical ",
+  "bsr": 1524705,
+  "rating": 4.3,
+  "price": 31.91,
+  "pub_date": "2022-12-16",
+  "pages": 214,
+  "publisher": "Packt Publishing",
+  "cats": [
+   [
+    58,
+    "Architecture Project Management"
+   ],
+   [
+    193,
+    "Architecture Project Planning & Management"
+   ],
+   [
+    355,
+    "Computer Systems Analysis & Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 43,
+  "description": "Explore the different aspects of the technical program manager's role in the tech world and get ready to advance your career across the Big Five tech companies Key Features Uncover the secret to becoming a successful technical program manager Learn some of the system design principles and architectural concepts necessary for a TPM Get up and running with a wide range of foundational program management topics Book Description The technical program manager (TPM) is a relatively new role born out of the need of the tech industry to have a specialized practitioner who speaks both tech and business and leverages this bilingual talent to get results that no one else can. This book dives into what makes a TPM tick. You’ll find out which project and program management skills will help you shine and how you can apply your technical skills for effective results. This book looks at the TPM role across the Big Five tech companies (Amazon, Google, Microsoft, Apple, and Meta) to help you discern the most effective skills to be successful no matter which company you work for. Are you already a well-performing TPM looking to see what’s next? This book identifies the career paths for a TPM at the Big Five to help you decide the next step for you. By the end of this book, you’ll have a clear understanding of how to be a TPM, along with a breakdown of the necessary technical and program management skills to develop a clear roadmap for your career. What you will learn Investigate why a TPM is an important role in the tech industry Understand the purpose and uniqueness of the TPM role Discover what makes a successful TPM Navigate project management with your unique technical skills Explorer the career opportunities available for a TPM Compare the TPM role and responsibilities across the Big"
+ },
+ {
+  "asin": "B0CCMM5KLT",
+  "title": "The Technical Program Manager's Guide: Navigating the Path to Success",
+  "bsr": 492650,
+  "rating": 4.1,
+  "price": 19.99,
+  "pub_date": "2023-07-23",
+  "pages": 489,
+  "publisher": null,
+  "cats": [
+   [
+    51,
+    "IT Project Management"
+   ],
+   [
+    56,
+    "Job Interviewing"
+   ],
+   [
+    67,
+    "Software Project Management"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 30,
+  "description": "Welcome to the Fourth Edition of the Technical Program Manager’s Guide to Success . Writing this edition feels like coming full circle. When I published the first edition, the TPM role was still new and undefined in many organisations. Readers told me how the book gave them clarity, helped them prepare for interviews, and built their confidence as they stepped into the role. That feedback has driven every update since. The world has changed, and so has the craft. Technical Program Management today still means tracking projects and applying frameworks, but the harder work is leading through ambiguity, building trust across very different teams, and connecting technology, product and strategy. The TPM of today is as much a strategist and leader as a program driver. This Fourth Edition is written with that reality in mind, and it is organised differently from the ones before it. It is built on four pillars. Parts Three to Six follow the four courses I teach: Product Sense, System Design, Strategic Thinking and Execution Excellence. Each part takes one pillar from first principles to advanced practice. It uses one running case. Most chapters open with a short scenario from Larder , a fictional grocery-delivery company, and use its programs as the worked example throughout: an outage, a push for twenty-minute delivery, a monolith that cannot keep up, a festive-season launch and the incident nobody planned for. The company is invented; the situations are the ones every TPM meets. Each framework is run on Larder’s numbers, so you can see it working, and see where it stops working. It goes beyond one company. Part Seven, Field Cases , steps away from Larder to show three large cross-organisation programs in different worlds: building a streaming platform, running vulnerability "
+ },
+ {
+  "asin": "B0HP7BYX7J",
+  "title": "Series 1 — Technical Program Management Foundations: Book 1 — Part 1 — Understanding the M",
+  "bsr": 3626745,
+  "rating": 5.0,
+  "price": 2.99,
+  "pub_date": "2026-10-25",
+  "pages": 243,
+  "publisher": null,
+  "cats": [
+   [
+    908,
+    "Computer Engineering"
+   ],
+   [
+    1027,
+    "Computer Systems Analysis & Design"
+   ],
+   [
+    2083,
+    "Computer Systems Analysis & Design (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "TECHNICAL PROGRAM MANAGER INTERVIEW GUIDE Series 1 — Technical Program Management Foundations Book 1 — Part 1: Understanding the Modern Technical Program Manager Build the foundations. Understand engineering. Prepare for the modern TPM role. What does it take to become an effective Technical Program Manager in today's rapidly evolving software industry? A TPM does far more than track schedules, organise meetings, or report project status. Modern TPMs work across engineering teams, coordinate complex technical initiatives, manage dependencies, and connect software delivery with business outcomes. In AI-first engineering organisations, they must also understand how evolving tools and workflows influence the way software is built and delivered. This book introduces the foundations of Technical Program Management and helps you understand the role, responsibilities, competencies, and engineering environment that shape successful TPMs. What You'll Learn Chapter 1: The TPM Role in the AI-First Engineering Organization Understand how the modern TPM contributes to engineering execution, cross-functional coordination, technical decision-making, and business outcomes in organisations increasingly adopting AI-assisted engineering practices. Chapter 2: Technical Program Management Competency Framework Explore the core competencies required for effective TPM performance, including technical fluency, program execution, stakeholder management, risk awareness, communication, and decision-making. Chapter 3: The Software Development Lifecycle for TPMs Learn how software moves from requirements and planning through design, development, testing, release, and ongoing operations. Understand where TPMs contribute to coordination, visibility, dependency management, and delivery readiness. Chapt"
+ },
+ {
+  "asin": "B0HFLYJ6XY",
+  "title": "The Technical Program Manager Handbook: Modern Software Engineering, Cloud, AI, DevOps & E",
+  "bsr": 3438679,
+  "rating": null,
+  "price": 9.99,
+  "pub_date": "2026-08-18",
+  "pages": 278,
+  "publisher": null,
+  "cats": [
+   [
+    871,
+    "Technical Project Management"
+   ],
+   [
+    1658,
+    "Engineering Project Management"
+   ],
+   [
+    1728,
+    "Technical Project Management (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "The Technical Program Manager Handbook is a practical guide to leading complex technology initiatives in the era of cloud computing, modern software engineering, DevOps, and artificial intelligence. The role of the Technical Program Manager has evolved. Today's TPM operates at the intersection of business strategy and engineering execution, coordinating increasingly specialized teams while managing the dependencies, risks, decisions, and organizational complexity that determine whether technology programs succeed. This handbook is designed to build the technical fluency required to operate confidently in that environment without requiring the reader to become a software engineer. Beginning with the evolution of technical program management and the structure of modern engineering organizations, the book provides an accessible introduction to the technologies and practices shaping enterprise software delivery today. Topics include: • Modern software engineering organizations and the Software Development Lifecycle • Cloud computing and Amazon Web Services (AWS) • Enterprise databases and Amazon Aurora PostgreSQL • Microservices, APIs, containers, and modern application architecture • DevOps and CI/CD delivery pipelines • Agile engineering and continuous delivery • Artificial intelligence in software engineering • Responsible AI engineering and governance • Leading technical and globally distributed teams • Enterprise modernization and cloud migration programs • Engineering metrics, DORA metrics, and executive reporting • Technical interviews and communicating technical experience effectively Throughout the book, technical concepts are explained from the perspective of the Technical Program Manager: What does the TPM need to understand? What questions should be asked? Where"
+ },
+ {
+  "asin": "B0HQ6WX6TF",
+  "title": "The Technical Program Manager Interview Playbook: A Practical System to Prepare, Practice ",
+  "bsr": 3046468,
+  "rating": null,
+  "price": 5.27,
+  "pub_date": "2026-11-03",
+  "pages": 361,
+  "publisher": null,
+  "cats": [
+   [
+    6325,
+    "Computer Software"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "A practical system to prepare, practice and land senior TPM roles at Big Tech, high-growth startups, global capability centres and enterprises. Turn your delivery experience into answers that show technical judgment and program ownership. Inside: 14 chapters, 100+ interview questions, 8 practice cases and 12 appendices. • Weak answer → strong answer breakdowns with fill-in skeletons for your own stories • System design the TPM way: capacity math, interfaces, SLAs, failure domains and rollout plans, without coding • Governance and financials: agile at scale, RAID/RACI, CPI, SPI and EAC • Bar raiser and executive panel scripts, including the 60-second risk brief • Offer evaluation, leveling and compensation negotiation, with USD and INR figures • Guidance for candidates from IT services and GCCs For project, program and delivery managers moving into TPM, engineering managers, architects, technical product managers, and candidates targeting L5 to L7 or Director-level roles.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceXLeEwLjqT9nt4t5XfOXtxw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K{height:15v"
+ },
+ {
+  "asin": "B0HQWPWYGZ",
+  "title": "Top 50 - Series 1 — Technical Program Management Foundations: Book 2 — Business Context an",
+  "bsr": null,
+  "rating": 4.5,
+  "price": 1.49,
+  "pub_date": "2026-11-08",
+  "pages": 235,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "TOP 50 TPM INTERVIEW QUESTIONS — BOOK 2 A Practical Interview Preparation Guide for Senior Technical Program Manager Roles Preparing for a Technical Program Manager interview requires more than memorizing common questions. Senior TPM interviews test how you think, structure ambiguous problems, connect engineering execution to business outcomes, manage stakeholders, navigate trade-offs, and communicate effectively with technical and executive audiences. Top 50 TPM Interview Questions — Book 2 is a practical interview preparation guide designed to help TPM candidates prepare for these deeper, scenario-based discussions. The book covers 50 high-value TPM interview questions across the areas that matter most for senior Technical Program Manager roles, including: • How software organizations operate • Translating business strategy into engineering programs • Connecting customer outcomes to technical delivery • Organizational structures and decision rights • Stakeholder mapping and ownership boundaries • Establishing credibility with engineering teams • Common TPM failure patterns and lessons learned Each question is designed to help you understand not only what to say , but also how to structure a strong senior-level answer . The book provides practical interview preparation through: • Interviewer intent and what the interviewer is evaluating • What an excellent answer should demonstrate • Natural spoken model answers • Step-by-step reasoning frameworks • Practical examples and fictional business cases • Key technical and organizational trade-offs • Common interview mistakes and weak-answer patterns • Strong interviewer follow-up questions • Senior-level answer enhancements • Key takeaways for rapid revision The book also includes practical preparation material covering inte"
+ }
+]

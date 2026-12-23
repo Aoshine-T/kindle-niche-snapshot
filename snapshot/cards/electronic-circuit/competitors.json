@@ -1,0 +1,244 @@
+[
+ {
+  "asin": "B09WJWGB34",
+  "title": "Open Circuits: The Inner Beauty of Electronic Components",
+  "bsr": 27901,
+  "rating": 4.9,
+  "price": 4.99,
+  "pub_date": "2022-11-01",
+  "pages": 304,
+  "publisher": "No Starch Press",
+  "cats": [
+   [
+    1,
+    "Industrial Product Design"
+   ],
+   [
+    1,
+    "Industrial Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1525,
+  "description": "Open Circuits is a photographic exploration of the beautiful design inside everyday electronics. Its stunning cross-section photography unlocks a hidden world full of elegance, subtle complexity, and wonder. Our phones, computers, and appliances are made of hundreds of internal components, each precisely engineered to perform a certain function, but none intended to actually be seen. Through painstakingly executed, vividly detailed cross-section photography, Open Circuits reveals the surprising—and often accidental—beauty hiding inside the electronic components that drive our everyday devices. From resistors to LEDs, USB cables to headphone jacks, stepper motors to nixie tubes, the book’s arresting imagery transforms more than 130 components into delightful works of art. As you visually dissect the components’ insides, you’ll learn about how they work and how they were made. Open Circuits has something for everyone to appreciate, whether you’re a seasoned electrical engineer, an amateur tinkerer, or simply a lover of art and photography.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceU5Wqn1HPJaTxE7l3NBq1MQ')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._t"
+ },
+ {
+  "asin": "B0BP24ZMLJ",
+  "title": "500 Electronic Projects for Inventors with tested circuits",
+  "bsr": 715624,
+  "rating": 3.9,
+  "price": 12.99,
+  "pub_date": "2022-12-05",
+  "pages": 1532,
+  "publisher": null,
+  "cats": [
+   [
+    7,
+    "PIC Microcontrollers"
+   ],
+   [
+    76,
+    "Microprocessors & System Design"
+   ],
+   [
+    86,
+    "Microprocessor Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 107,
+  "description": "Turn Electronic Ideas into Real Working Projects What could you create if 500 practical electronics projects were placed at your fingertips? From simple transistor circuits to Wi-Fi-connected ESP32 systems, this book opens the door to practical innovation. Have you ever wanted to build an electronic circuit, create a robot, automate a system, or explore the Internet of Things - but were unsure where to begin? 500 Electronic Projects for Inventors with Tested Circuits - New Edition 2027 is an expanded, hands-on project reference created to help curious learners become confident builders and future inventors. Designed for engineering and school students, makers, STEM educators, technicians, researchers, science-fair participants, and electronics hobbyists, this comprehensive volume brings together traditional electronics, Arduino, ESP8266 NodeMCU, ESP32, sensors, robotics, automation, and IoT in one powerful learning resource. The journey begins with essential electronic components and practical circuit foundations. Readers are introduced to resistors, capacitors, diodes, transistors, relays, integrated circuits, displays, power sources, microcontrollers, and test instruments before progressing to hundreds of useful applications. What's Inside this Book? 300 Electronic Circuit Projects : Explore alarms, timers, testers, battery indicators, chargers, amplifiers, lighting systems, power supplies, motor controllers, security circuits, water-level systems, sensor applications, and many other practical devices. 100 Arduino Projects: Build and study projects involving robotics, smart agriculture, home automation, solar tracking, GPS, GSM, RFID, Bluetooth, biometric systems, environmental monitoring, automated machines, and intelligent controls. 100 ESP8266 NodeMCU and ESP32 Pro"
+ },
+ {
+  "asin": "B07GBSHZ5Y",
+  "title": "300 Electronic Projects for Inventors with tested circuits",
+  "bsr": 483711,
+  "rating": 4.1,
+  "price": 9.88,
+  "pub_date": "2018-08-10",
+  "pages": 492,
+  "publisher": null,
+  "cats": [
+   [
+    4,
+    "PIC Microcontrollers"
+   ],
+   [
+    9,
+    "Microelectronics"
+   ],
+   [
+    21,
+    "Microprocessor Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 184,
+  "description": "Turn Electronic Ideas into Real Working Projects What could you create with 300 practical electronics projects at your fingertips? From LED circuits, alarms, timers, and testers to sensors, motor controllers, automation, robotics, and microcontroller projects, this book gives you hundreds of opportunities to learn electronics by building it. 300 Electronic Projects for Inventors with Tested Circuits - New Edition 2027 is a hands-on project reference for students, electronics hobbyists, makers, technicians, STEM educators, science-fair participants, and aspiring inventors. The book begins with essential electronic foundations, introducing resistors, capacitors, inductors, diodes, transistors, integrated circuits, relays, LEDs, switches, power sources, microcontrollers, multimeters, oscilloscopes, and other important components and tools. From there, you can explore 300 numbered electronic projects covering a wide range of practical applications. What's Inside This Book? 300 Practical Electronic Projects covering sensing, timing, switching, lighting, audio, measurement, alarms, power supplies, battery circuits, motor control, communication, automation, robotics, and more. Traditional Electronic Circuits using transistors, 555 timers, op-amps, logic ICs, relays, SCRs, triacs, LEDs, sensors, and other widely used components. Microcontroller Projects featuring selected applications using Arduino, PIC, STM32, ESP8266, ESP32, and other embedded-control technologies. Practical Applications including water-level controllers, battery monitors, emergency lights, security alarms, temperature controllers, motor circuits, environmental monitoring, wireless systems, and home automation. Circuit Diagrams and Explanations to help you understand the input, control, processing, and output"
+ },
+ {
+  "asin": "B0GRLHD77W",
+  "title": "The Secret Life of Circuits: An Illustrated Guide to Electronic Circuit Design",
+  "bsr": 127895,
+  "rating": 4.3,
+  "price": 23.99,
+  "pub_date": "2026-10-20",
+  "pages": 467,
+  "publisher": "No Starch Press",
+  "cats": [
+   [
+    1,
+    "Microelectronics Engineering"
+   ],
+   [
+    3,
+    "Microelectronics"
+   ],
+   [
+    6,
+    "Microprocessors & System Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 16,
+  "description": "Electronic circuit design, drawn by hand and explained from first principles. The Secret Life of Circuits teaches electronic circuit design the way a working engineer actually thinks about it: starting with the physics, using math where it earns its place, the workbench never far away. Across nearly 300 hand-drawn color illustrations, Michal Zalewski builds intuition from the ground up, showing how electrons move through conductors and semiconductors, what’s really going on inside op-amps and current mirrors, how digital logic works at the gate level, and how to carry a design from schematic through PCB fabrication to working firmware. Photographed experiments. Real component behavior. The practical problems that show up in your own designs. Just the right balance of practice and theory: no Laplace transforms and no plumbing analogies. Inside, you’ll learn how to: Reason about real components, including the parasitics, noise, and reflections that ideal models hide Understand analog building blocks like amplifiers, oscillators, and filters at the device level Work with digital logic, memory, and clocking, and see how a rudimentary computer comes together Drive peripherals from a microcontroller and bring an embedded project to life Lay out high-speed PCBs with surface-mount components and get them to work on the first try The Secret Life of Circuits is for inquisitive hobbyists who hit a wall in the usual books, and engineers who want to close the gap between the classroom and where the work actually happens.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceEiruqr0ro0HwZw7D5vwQ-g')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_co"
+ },
+ {
+  "asin": "B00YQ6XTW0",
+  "title": "Zen of Analog Circuit Design",
+  "bsr": 409818,
+  "rating": 4.2,
+  "price": 0.99,
+  "pub_date": "2015-06-01",
+  "pages": 165,
+  "publisher": null,
+  "cats": [
+   [
+    6,
+    "Transistor Engineering"
+   ],
+   [
+    6,
+    "Transistors Electrical Engineering"
+   ],
+   [
+    17,
+    "Transistors Electrical Engineering (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 211,
+  "description": "Zen of Analog Circuit Design RECENTLY UPDATED WITH NEW CONTENT From 2011 till 2013, I taught a course titled Analog Design for all which covered concepts starting with MOS transistors and progressed till the design of two-stage amplifiers. The course introduced concepts in a manner that led the student to the synthesis of new circuits, not merely their analysis . But I still felt that there was a more intuitive way to introduce Analog Circuit Design, one that would bring out the beauty of the subject so that the student could ‘stop and smell the roses’. But why a ‘Zen of Analog’…? Because the foundational concepts in Analog closely mirror human relationships! The purpose of this book is to take a simplified and intuitive path to unlock some profound secrets of Analog. The protagonist of this book is Ang-Lao, a medieval monk who brings his insights into the Analog world to solve the challenges in human relationships. The book addresses a problem statement that much of Analog Circuit Design tries to solve - how do you realize an ideal buffer ? It starts with the simple concepts of voltage sources and current sources. From the I-V curve of the MOS transistor, we see how it behaves much like a Voltage controlled current source (VCCS). The inherent challenge in getting even a simple two-transistor circuit to work is the conflict arising from having two such current source-like elements in series. The digital inverter is shown to be one such circuit that can function like an analog amplifier , albeit over a narrow range of input voltage. The effect of loading on such a circuit is illustrated graphically and is shown as an added challenge in getting it to work in an analog manner. Having understood the complications involved, we see how through the strikingly simple but immens"
+ },
+ {
+  "asin": "B01BYJO2JU",
+  "title": "The Art of Electronics",
+  "bsr": 341922,
+  "rating": 4.8,
+  "price": 104.48,
+  "pub_date": "2015-03-30",
+  "pages": 1124,
+  "publisher": "Cambridge University Press",
+  "cats": [
+   [
+    37,
+    "Circuit Engineering"
+   ],
+   [
+    57,
+    "Circuit Design"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 2206,
+  "description": "At long last, here is the thoroughly revised and updated third edition of the hugely successful The Art of Electronics. It is widely accepted as the best single authoritative book on electronic circuit design, and is in fact so popular that it has been counterfeited - so beware if purchasing from a third party via an online retailer, as you may receive a very inferior physical product. In addition to new or enhanced coverage of many topics, the third edition includes 90 oscilloscope screenshots illustrating the behavior of working circuits, dozens of graphs giving highly useful measured data of the sort that is often buried or omitted in datasheets but which you need when designing circuits, and 80 tables (listing some 1650 active components), enabling intelligent choice of circuit components by listing essential characteristics (both specified and measured) of available parts. The new Art of Electronics retains the feeling of informality and easy access that helped make the earlier editions so successful and popular. It is an indispensable reference and the gold standard for anyone, student or researcher, professional or amateur, who works with electronic circuits.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceMCyfdMGRO8gmSL3bQeX30g')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_8',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_sty"
+ },
+ {
+  "asin": "B0GCHZJ7S9",
+  "title": "Troubleshooting and Repair Techniques For Electronic Circuit Boards: A Practical Troublesh",
+  "bsr": 1227013,
+  "rating": 5.0,
+  "price": 7.99,
+  "pub_date": "2025-12-25",
+  "pages": 362,
+  "publisher": null,
+  "cats": [
+   [
+    700,
+    "Industrial Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Electronics Fault Detection and Repair Techniques is a comprehensive and practical guide designed for technicians, engineers, students, and electronics enthusiasts who want to understand how electronic circuit boards work and how to diagnose and repair them effectively. This book focuses on real-world troubleshooting methods rather than theory alone. It explains how to identify common faults on electronic boards, interpret measurement results, and apply systematic repair techniques using professional tools and logical analysis. Inside this book, you will learn: How electronic circuit boards are structured and how components interact Step-by-step fault detection techniques for electronic boards How to measure voltage, current, resistance, and signals correctly Common failures in power supply circuits (SMPS) and control sections Practical methods for detecting short circuits, open circuits, and unstable supplies The working principles and failure modes of components such as resistors, capacitors, diodes, transistors, ICs, MOSFETs, and regulators Safe and effective repair practices used in professional electronics workshops This book is written in clear and straightforward language, making it suitable for both beginners and intermediate-level readers. Technical concepts are explained with practical examples, helping readers develop a logical troubleshooting mindset rather than relying on guesswork. Whether you are repairing industrial control boards, household appliance electronics, or learning electronics repair as a profession, this book provides a solid foundation and hands-on perspective on electronic fault diagnosis and repair. Who This Book Is For: Electronics repair technicians Electrical and electronics engineering students Maintenance personnel Hobbyists intereste"
+ },
+ {
+  "asin": "B0FRQY8NWR",
+  "title": "Electronics for Absolute Beginners: Learn Circuits, Components, and How to Build Your Firs",
+  "bsr": 316218,
+  "rating": 4.4,
+  "price": 2.99,
+  "pub_date": "2025-09-18",
+  "pages": 55,
+  "publisher": null,
+  "cats": [
+   [
+    144,
+    "Electrical & Electronics"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 58,
+  "description": "Start building circuits with confidence, even if you have never picked up a resistor before. Electronics for Absolute Beginners is a clear and practical introduction for anyone who wants to learn how electronics really work without heavy theory or unnecessary jargon. This hands-on guide starts with the fundamentals of electricity, including voltage, current, and resistance. You will then explore essential components such as resistors, LEDs, capacitors, inductors, and switches, seeing how they come together to form working circuits. Along the way, you will learn how to read circuit diagrams, measure with a multimeter, troubleshoot when things go wrong, and build simple projects like an LED circuit. The book also introduces more advanced topics such as power and energy, AC vs DC, motors and generators, and digital logic, giving you a taste of the wider world of electronics. Finally, you will walk through the process of designing and laying out your first real printed circuit board (PCB) using free software like KiCad. Whether you are a hobbyist, student, artist, or simply curious, this book will help you: Understand electricity in simple, intuitive terms Build and test real circuits with confidence Spot and fix common circuit mistakes Discover how schematics translate into physical boards Explore extra topics like motors, switches, and digital circuits Design and lay out your first real PCB No prior experience is required. All you need is curiosity and a willingness to experiment. If you have ever wanted to build your own gadgets, start a DIY project, or finally understand what is happening inside a circuit, this book is your first step.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstancerueWZ3kUQdd3Nbe0w27T7w')('mark', "
+ },
+ {
+  "asin": "B08H8DFM8H",
+  "title": "Electronics for Beginners: A Practical Introduction to Schematics, Circuits, and Microcont",
+  "bsr": 428421,
+  "rating": 4.7,
+  "price": 30.39,
+  "pub_date": "2020-09-01",
+  "pages": 503,
+  "publisher": "Apress",
+  "cats": [
+   [
+    127,
+    "Single Board Computers (Books)"
+   ],
+   [
+    288,
+    "Computer Hardware"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 369,
+  "description": "Jump start your journey with electronics! If you’ve thought about getting into electronics, but don’t know where to start, this book gives you the information you need. Starting with the basics of electricity and circuits, you'll be introduced to digital electronics and microcontrollers, capacitors and inductors, and amplification circuits – all while gaining the basic tools and information you need to start working with low-power electronics. Electronics for Beginners walks the fine line of focusing on projects-based learning, while still keeping electronics front and center. You'll learn the mathematics of circuits in an uncomplicated fashion and see how schematics map on to actual breadboards. Written for the absolute beginner, this book steers clear of being too math heavy, giving readers the key information they need to get started on their electronics journey. What You’ll Learn Review the basic “patterns” of resistor usage—pull up, pull down, voltage divider, and current limiter Understand the requirements for circuits and how they are put together Read and differentiate what various parts of the schematics do Decide what considerations to take when choosing components Use all battery-powered circuits, so projects are safe Who This Book Is For Makers, students, and beginners of any age interested in getting started with electronics.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceNaVMLATNNOS-RO2HoXi0Fg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-ef"
+ },
+ {
+  "asin": "B09QK16ZBY",
+  "title": "Basic Electronics and Electronic Circuits: Learn Electronics and Free Online Circuit Simul",
+  "bsr": 558135,
+  "rating": 3.9,
+  "price": 9.9,
+  "pub_date": "2022-01-15",
+  "pages": 265,
+  "publisher": null,
+  "cats": [
+   [
+    97,
+    "Circuit Engineering"
+   ],
+   [
+    342,
+    "Electrical & Electronic Circuits"
+   ],
+   [
+    728,
+    "Careers"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 23,
+  "description": "Electronics is a dominant factor in today's high technology world, from wearable electronics and mobile devices to the world wide web and the Internet of everything. Electronics is used in self-driving vehicles, medical equipment, military equipment, biological identity and facial recognition, law enforcement, solar and wind power, and much more. The U.S. Bureau of Labor Statistics predicts that the electronics industry will grow 7 percent from 2020 to 2030, with 22,700 new jobs reach year. The median annual wage for electronic technicians is $65,000, for electronics engineers is $107,540. In this book you learn the basics of DC and AC, series and parallel circuits, and electrostatic and magnetic fields. Learn about semiconductor devices from diodes and bipolar transistors though field effect transistors and operational amplifiers to integrated circuits and digital electronics. You'll learn how to use a free online schematic drawing and circuit simulator application. This book includes well over 100 pictures, diagrams, and schematics.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceMAsLmTAINOhlDY5L4RhjJg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px}._tell-amazon-desktop_style_tell_amazon_modal_spinner__3bz5K,._tell-amazon-desktop_style_tell_amazon_popover_inner__3tPIV{padding:20px 24px 0;width:65vw}._tell"
+ }
+]

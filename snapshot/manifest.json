@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-23T02:57:39Z",
+ "generated_at": "2026-12-23T03:14:23Z",
  "topics": 119,
- "cards": 287,
+ "cards": 291,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 112,
- "elapsed_seconds": 1653,
+ "requests": 178,
+ "elapsed_seconds": 2657,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 7,
-   "requests": 112,
-   "seconds": 1653
+   "words": 11,
+   "requests": 178,
+   "seconds": 2657
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "homemade-mixes",
   "mind-potential",
   "finding-meaning",
-  "forget-everyday"
+  "forget-everyday",
+  "brand-impossible",
+  "area-intelligence",
+  "technical-program",
+  "electronic-circuit"
  ],
  "stopped": null,
  "card_index": {
@@ -124,6 +128,10 @@
    "keyword": "arduino ide",
    "fetched_at": "2026-12-10"
   },
+  "area-intelligence": {
+   "keyword": "area intelligence",
+   "fetched_at": "2026-12-23"
+  },
   "arrl-ham": {
    "keyword": "arrl ham",
    "fetched_at": "2026-12-22"
@@ -187,6 +195,10 @@
   "brain-storytelling": {
    "keyword": "brain storytelling",
    "fetched_at": "2026-10-30"
+  },
+  "brand-impossible": {
+   "keyword": "brand impossible",
+   "fetched_at": "2026-12-23"
   },
   "bucket-retirement": {
    "keyword": "bucket retirement",
@@ -331,6 +343,10 @@
   "electrical-engineering": {
    "keyword": "electrical engineering",
    "fetched_at": "2026-11-01"
+  },
+  "electronic-circuit": {
+   "keyword": "electronic circuit",
+   "fetched_at": "2026-12-23"
   },
   "emergency-preparedness": {
    "keyword": "emergency preparedness",
@@ -1076,6 +1092,10 @@
    "keyword": "taking charge",
    "fetched_at": "2026-12-08"
   },
+  "technical-program": {
+   "keyword": "technical program",
+   "fetched_at": "2026-12-23"
+  },
   "technician-class": {
    "keyword": "technician class",
    "fetched_at": "2026-12-09"
@@ -1230,6 +1250,8 @@
   "cards/appalachian-trail/competitors.json": "f7177ad9e02b6f0dcb056db252001368dc758980771b5acc72cb633b17b72083",
   "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
   "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
+  "cards/area-intelligence/card.md": "2734da46f9c507f6f4f9e52729aa054617966c410dc6109b2232fa3ceefc1d72",
+  "cards/area-intelligence/competitors.json": "bc148e52570c2864c7770b8724b59b5ebddca23efff4529dd07fcd0ac9cd1f09",
   "cards/arrl-ham/card.md": "977f4b8b482130bc08a686140aec250698089588cd1a72a47b58b4eb32829788",
   "cards/arrl-ham/competitors.json": "41d692cf1bf7012b7e58627b4d146f8435a6a7642d3d3f9ff1d8a88f642530ae",
   "cards/artificial-intelligence/card.md": "5d8f17db327f98f004f41ec8b00e932f43b3467dbb36b93df4a569707d1a74e1",
@@ -1262,6 +1284,8 @@
   "cards/brain-hacks/competitors.json": "a84efc99bf669944d8d1bfa6d9a3fa9979e4268b737f986aaba4cfe16fcf6bfb",
   "cards/brain-storytelling/card.md": "a6a2aa60d9f1de5bd841996e5f4bb1fcc144068463c1709df63b80b58b28864a",
   "cards/brain-storytelling/competitors.json": "ea281b6aa123c757f2ac2906566a261d1bc17e265c681d3c73bb980240c767e3",
+  "cards/brand-impossible/card.md": "8c72aeb238ee7a3f3bf9d3c474cb7a35a3ea82dfe13427b7d8d94c4b6c0076a3",
+  "cards/brand-impossible/competitors.json": "7345f85fa090a94440d2a614c8bb3e92a5628dfa21b257599fe87cfe4ce633a9",
   "cards/bucket-retirement/card.md": "b0000ecf9259595ba52cc83b248c7fb0246b76b84af8d254a109683b0bc430e4",
   "cards/bucket-retirement/competitors.json": "d09b2645792112115fcc50787a513f8e28a14ba5c84f32a6b57c459436a55ace",
   "cards/budget-friendly-make-ahead/card.md": "447d1eeb3a20d082e115c833c09764ead9b148b97bb45a787cdcdb7d07f0a450",
@@ -1334,6 +1358,8 @@
   "cards/eduprotocol-field/competitors.json": "690a275e7058266f03550d944157879948bb5e7145c5e611f31139301a72693d",
   "cards/electrical-engineering/card.md": "366b8065fa23845aa70d3daba272cab31ae1c837249250537f84e312fccbcfd2",
   "cards/electrical-engineering/competitors.json": "30f2437bf0305dd7e0168d4c87631b7f1e9c8042fabf2659e5d6578084343fc5",
+  "cards/electronic-circuit/card.md": "8d13fe1e6165307f7a6e0ae482fc2b357d6f309b3acee3f46877e02eeabc8796",
+  "cards/electronic-circuit/competitors.json": "6920c57d91c87b208ac6b8d370f0471dc1ae2d806ee8c8553269e203a4a50bac",
   "cards/emergency-preparedness/card.md": "4dbde09507637542ec47085cc871216bf8ff5e888de3ac1e39409a072cfbe8b0",
   "cards/emergency-preparedness/competitors.json": "fc3ec5c2836a22d658cd7d6e907ffccad5848e299c7eb963dc643be21c2169f9",
   "cards/emergency-proof-off-grid/card.md": "9ef7120a37bef7a27c7473832f25ee8881d29d08c9dfb759668ead70baf7fed6",
@@ -1706,6 +1732,8 @@
   "cards/sweet-hockey/competitors.json": "f1898383b70ffc170e5eb6fbfc961ae6d97712e7329c8dd3a3175d93679834bb",
   "cards/taking-charge/card.md": "42c8bc1606c280829e238398c4be51a54beffd4878c1556eae3f2c73b12b7649",
   "cards/taking-charge/competitors.json": "cd31f8991f9e844e8e51cebf2f1d47fa41196bf3e6acbe98d3ebcd136a2572bf",
+  "cards/technical-program/card.md": "fe70638e9be8743146f1f836b7005b25cdf0af72909cc3ef74d52f4ffdce56bb",
+  "cards/technical-program/competitors.json": "7090ae3d70f694dc842552e8768386029c3b550bcc630fbcced1f0b18ae97af0",
   "cards/technician-class/card.md": "9f92d475e428d8b2d4878a49550c51448ec945ac5c20b8ef63ba432d279a5423",
   "cards/technician-class/competitors.json": "a69fb47861107c65166ebc3284260b3e9091112e21965f3bfcec16153e1d77e6",
   "cards/technician-study/card.md": "e2566d9d71f22b2ae5c1f679387cfc408f9f62a9c61d18083e6ba5e3d3360fae",
@@ -1764,171 +1792,147 @@
  },
  "queue": [
   {
-   "slug": "brand-impossible",
-   "keyword": "brand impossible",
-   "position": 1,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "area-intelligence",
-   "keyword": "area intelligence",
-   "position": 2,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "technical-program",
-   "keyword": "technical program",
-   "position": 3,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "electronic-circuit",
-   "keyword": "electronic circuit",
-   "position": 4,
-   "eta_date": "2026-12-23"
-  },
-  {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-23"
   },
   {
    "slug": "problem-solving",
    "keyword": "problem solving",
-   "position": 6,
-   "eta_date": "2026-12-24"
+   "position": 2,
+   "eta_date": "2026-12-23"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 17,
-   "eta_date": "2026-12-25"
+   "position": 13,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-23",
-  "used": 112,
+  "used": 178,
   "limit": 240
  }
 }
