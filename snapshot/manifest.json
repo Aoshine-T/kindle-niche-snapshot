@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-23T03:14:23Z",
+ "generated_at": "2026-12-23T03:26:12Z",
  "topics": 119,
- "cards": 291,
+ "cards": 294,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 178,
- "elapsed_seconds": 2657,
+ "requests": 223,
+ "elapsed_seconds": 3367,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 11,
-   "requests": 178,
-   "seconds": 2657
+   "words": 14,
+   "requests": 223,
+   "seconds": 3367
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,15 @@
   "brand-impossible",
   "area-intelligence",
   "technical-program",
-  "electronic-circuit"
+  "electronic-circuit",
+  "music-theory",
+  "problem-solving",
+  "machine-learning"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "critical thinking"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -712,6 +718,10 @@
    "keyword": "lymphatic flow",
    "fetched_at": "2026-12-02"
   },
+  "machine-learning": {
+   "keyword": "machine learning",
+   "fetched_at": "2026-12-23"
+  },
   "make-ahead-dry": {
    "keyword": "make-ahead dry",
    "fetched_at": "2026-11-11"
@@ -763,6 +773,10 @@
   "multiplier-mindset": {
    "keyword": "multiplier mindset",
    "fetched_at": "2026-11-09"
+  },
+  "music-theory": {
+   "keyword": "music theory",
+   "fetched_at": "2026-12-23"
   },
   "navy-seal": {
    "keyword": "navy seal",
@@ -863,6 +877,10 @@
   "prepper-survival": {
    "keyword": "prepper survival",
    "fetched_at": "2026-11-22"
+  },
+  "problem-solving": {
+   "keyword": "problem solving",
+   "fetched_at": "2026-12-23"
   },
   "prompt-engineering": {
    "keyword": "prompt engineering",
@@ -1542,6 +1560,8 @@
   "cards/lsat-prep/competitors.json": "49139cfd0299f393eaf850fad03a3e2f0e6dad75b46ad157ead44f6a703e94e8",
   "cards/lymphatic-flow/card.md": "59435dc239fe0c45a2ea5ff66054b26eedef5feb4f075d60681e863e09378413",
   "cards/lymphatic-flow/competitors.json": "397da81fd9505886901ff41fcbb455360a2c2424bde32579390f7319b9334f25",
+  "cards/machine-learning/card.md": "7dc1bbee536d786eff4d6bb7539d1f9beedaecb8dbb4648807fe7c66044158bc",
+  "cards/machine-learning/competitors.json": "394fffc9cd14f835c6d898d021bec27e67eba87522636aa04d497ed24e34a393",
   "cards/make-ahead-dry/card.md": "0f5faff4b4355004047755eea6be5a2654a821dd0050dfd7e61baaa371ab3716",
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
   "cards/marine-solar/card.md": "5d138be7171cc8cdb234f1a3d3b4f8005874adb25de17338ddff47144db8bafa",
@@ -1568,6 +1588,8 @@
   "cards/move-forward/competitors.json": "9d652cf392a8b3e802628afd85048dae13d6994ad4a6cc8dcad5c224d4356f24",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
   "cards/multiplier-mindset/competitors.json": "7411f6c8445ef93ebd00b22cfdb7d3248dda45ef978517a8e16c8ad546d1d77b",
+  "cards/music-theory/card.md": "343efa0cb3a7c5f866ca3e89afaf8040e6b1c500ea116b14a813508cfe32c137",
+  "cards/music-theory/competitors.json": "1104b7ee56113fd4d31825541863e6a898d535faed4f29c9af8aa42a7c7f0f4c",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
   "cards/navy-seal/competitors.json": "b52b323620732a8394d26e40ae6c4154bca06fbb10d6d332ee8ffe0f07c0f739",
   "cards/neurodivergent-adults/card.md": "3ff522f5aee78d1ea6b7034c4366c4cf0c99f65194a5b0476b9da45abf17fa90",
@@ -1618,6 +1640,8 @@
   "cards/practice-tests/competitors.json": "e79f07804e3257ff60c7aea425e718cfcef567f44d34d285a6ca6570ba5fa7c9",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
+  "cards/problem-solving/card.md": "0dfdc5d20a9023f240bad1b2ab702a34ab3f031169a160cfb9df758dbc210ca8",
+  "cards/problem-solving/competitors.json": "6e17c0f6b92ec375aca3f937b3452cdc0d35d0ed0cc42efe35b55acabb59c2e2",
   "cards/prompt-engineering/card.md": "ef519549973c8524fdf59312088702de4b6e50a1fb660ff73a0b09ba4d5ba2d4",
   "cards/prompt-engineering/competitors.json": "ae9e0005a783c6b2b815ce63436e6a9be2e3f5e8b70867e330a21ce974a5f1cd",
   "cards/protect-yourself/card.md": "7b30dafa93e8d9c018acd375cdfba7ddf4c29680bf09e7e8bdb6af4879a3afe9",
@@ -1792,147 +1816,129 @@
  },
  "queue": [
   {
-   "slug": "music-theory",
-   "keyword": "music theory",
-   "position": 1,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "problem-solving",
-   "keyword": "problem solving",
-   "position": 2,
-   "eta_date": "2026-12-23"
-  },
-  {
-   "slug": "machine-learning",
-   "keyword": "machine learning",
-   "position": 3,
-   "eta_date": "2026-12-24"
-  },
-  {
    "slug": "critical-thinking",
    "keyword": "critical thinking",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "learn-ancient",
    "keyword": "learn ancient",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "dry-mix",
    "keyword": "dry mix",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 14,
-   "eta_date": "2026-12-25"
+   "position": 11,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-23",
-  "used": 178,
+  "used": 223,
   "limit": 240
  }
 }

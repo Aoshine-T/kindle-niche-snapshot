@@ -1,0 +1,272 @@
+[
+ {
+  "asin": "B0CF1223R8",
+  "title": "Why Machines Learn: The Elegant Math Behind Modern AI",
+  "bsr": 2503,
+  "rating": 4.7,
+  "price": 9.99,
+  "pub_date": "2024-07-16",
+  "pages": 494,
+  "publisher": "Dutton",
+  "cats": [
+   [
+    1,
+    "Pattern Recognition"
+   ],
+   [
+    1,
+    "Discrete Mathematics"
+   ],
+   [
+    1,
+    "Discrete Mathematics (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 911,
+  "description": "A rich, narrative explanation of the mathematics that has brought us machine learning and the ongoing explosion of artificial intelligence Machine learning systems are making life-altering decisions for us: approving mortgage loans, determining whether a tumor is cancerous, or deciding if someone gets bail. They now influence developments and discoveries in chemistry, biology, and physics—the study of genomes, extrasolar planets, even the intricacies of quantum systems. And all this before large language models such as ChatGPT came on the scene. We are living through a revolution in machine learning-powered AI that shows no signs of slowing down. This technology is based on relatively simple mathematical ideas, some of which go back centuries, including linear algebra and calculus, the stuff of seventeenth- and eighteenth-century mathematics. It took the birth and advancement of computer science and the kindling of 1990s computer chips designed for video games to ignite the explosion of AI that we see today. In this enlightening book, Anil Ananthaswamy explains the fundamental math behind machine learning, while suggesting intriguing links between artificial and natural intelligence. Might the same math underpin them both? As Ananthaswamy resonantly concludes, to make safe and effective use of artificial intelligence, we need to understand its profound capabilities and limitations, the clues to which lie in the math that makes machine learning possible.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstanceqd9CJ1NU8P2kNibgMY-Ikw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color"
+ },
+ {
+  "asin": "B01MQVT2RA",
+  "title": "Machine Learning: New and Collected Stories — A Collection of New and Previously Published",
+  "bsr": 82200,
+  "rating": 4.3,
+  "price": 1.99,
+  "pub_date": "2017-10-03",
+  "pages": 354,
+  "publisher": "William Morrow",
+  "cats": [
+   [
+    42,
+    "Science Fiction Anthologies (Books)"
+   ],
+   [
+    75,
+    "Science Fiction Anthologies"
+   ],
+   [
+    114,
+    "Science Fiction Androids, Robots & Artificial Intelligences (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1223,
+  "description": "A collection of shockingly prescient stories covering topics from aliens to AI, including some that have never before been seen, from the New York Times best-selling author of the Silo trilogy Hugh Howey is known for crafting riveting and immersive page-turners of boundless imagination, spawning millions of fans worldwide, first with his best-selling novel Wool, and then with other enthralling works such as Sand and Beacon 23 . Now comes Machine Learning , an impressive collection of Howey’s science fiction and fantasy short fiction, including three stories set in the world of Wool , two never-before-published tales written exclusively for this volume, and fifteen additional stories collected here for the first time. \"Glitch\" asks what happens when a battle bot refuses to fight. “The Automated Ones” introduces ideas of discrimination in a world populated by both humans and AI, and its sequel “WHILE (u > i) i –;” explores the challenges a human woman and an android face after falling in love. In \"Select Character\" a new mother who is bored with being stuck at home starts playing her husbands' video game according to her own rules-- and makes a surprising discovery. These stories explore everything from artificial intelligence to parallel universes to video games, and each story is accompanied by an author’s note exploring the background and genesis of each story. Howey’s incisive mind makes Machine Learning: New and Collected Stories a compulsively readable and thought-provoking selection of short works—from a modern master at the top of his game.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_3\"]', '#CardInstancev8EA9--E4_m28H0YK-2OVg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_3',{wb: 1})} ._tell-a"
+ },
+ {
+  "asin": "B0FXBZ6DTM",
+  "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch: Concepts, Tools, and Techniques t",
+  "bsr": 310782,
+  "rating": 4.6,
+  "price": 62.1,
+  "pub_date": "2025-10-22",
+  "pages": 1519,
+  "publisher": "O'Reilly Media",
+  "cats": [
+   [
+    4,
+    "Machine Theory (Books)"
+   ],
+   [
+    4,
+    "Computer Vision & Pattern Recognition"
+   ],
+   [
+    5,
+    "Computer Neural Networks"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 96,
+  "description": "The potential of machine learning today is extraordinary, yet many aspiring developers and tech professionals find themselves daunted by its complexity. Whether you're looking to enhance your skill set and apply machine learning to real-world projects or are simply curious about how AI systems function, this book is your jumping-off place. With an approachable yet deeply informative style, author Aurélien Géron delivers the ultimate introductory guide to machine learning and deep learning. Drawing on the Hugging Face ecosystem, with a focus on clear explanations and real-world examples, the book takes you through cutting-edge tools like Scikit-Learn and PyTorch—from basic regression techniques to advanced neural networks. Whether you're a student, professional, or hobbyist, you'll gain the skills to build intelligent systems. Understand ML basics, including concepts like overfitting and hyperparameter tuning Complete an end-to-end ML project using scikit-Learn, covering everything from data exploration to model evaluation Learn techniques for unsupervised learning, such as clustering and anomaly detection Build advanced architectures like transformers and diffusion models with PyTorch Harness the power of pretrained models—including LLMs—and learn to fine-tune them Train autonomous agents using reinforcement learning  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_6\"]', '#CardInstanceqqyX0qJCr10HYRLeE4SFhw')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_6',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-s"
+ },
+ {
+  "asin": "B0BHCFNY9Q",
+  "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+  "bsr": 433732,
+  "rating": 4.7,
+  "price": 47.02,
+  "pub_date": "2022-10-04",
+  "pages": 1447,
+  "publisher": "O'Reilly Media",
+  "cats": [
+   [
+    7,
+    "Computer Vision & Pattern Recognition"
+   ],
+   [
+    11,
+    "Computer Neural Networks"
+   ],
+   [
+    12,
+    "Data Processing"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 924,
+  "description": "Through a recent series of breakthroughs, deep learning has boosted the entire field of machine learning. Now, even programmers who know close to nothing about this technology can use simple, efficient tools to implement programs capable of learning from data. This bestselling book uses concrete examples, minimal theory, and production-ready Python frameworks (Scikit-Learn, Keras, and TensorFlow) to help you gain an intuitive understanding of the concepts and tools for building intelligent systems. With this updated third edition, author Aurélien Géron explores a range of techniques, starting with simple linear regression and progressing to deep neural networks. Numerous code examples and exercises throughout the book help you apply what you've learned. Programming experience is all you need to get started. Use Scikit-learn to track an example ML project end to end Explore several models, including support vector machines, decision trees, random forests, and ensemble methods Exploit unsupervised learning techniques such as dimensionality reduction, clustering, and anomaly detection Dive into neural net architectures, including convolutional nets, recurrent nets, generative adversarial networks, autoencoders, diffusion models, and transformers Use TensorFlow and Keras to build and train neural nets for computer vision, natural language processing, generative models, and deep reinforcement learning  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstanceNB1sIy-BXnyViFruqRj1Tg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-web"
+ },
+ {
+  "asin": "B08NSK6K4K",
+  "title": "Machine Learning, revised and updated edition (The MIT Press Essential Knowledge series)",
+  "bsr": 580960,
+  "rating": 4.2,
+  "price": 12.99,
+  "pub_date": "2021-08-17",
+  "pages": 278,
+  "publisher": "The MIT Press",
+  "cats": [
+   [
+    634,
+    "Engineering Reference (Books)"
+   ],
+   [
+    635,
+    "Artificial Intelligence & Semantics"
+   ],
+   [
+    636,
+    "General Technology & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 101,
+  "description": "MIT presents a concise primer on machine learning—computer programs that learn from data, and the basis of applications like voice recognition and driverless cars. No in-depth knowledge of math or programming required! Today, machine learning underlies a range of applications we use every day, from product recommendations to voice recognition—as well as some we don’t yet use every day, including driverless cars. It is the basis for a new approach to artificial intelligence that aims to program computers to use example data or past experience to solve a given problem. In this volume in the MIT Press Essential Knowledge series, Ethem Alpaydin offers a concise and accessible overview of “the new AI.” This expanded edition offers new material on such challenges facing machine learning as privacy, security, accountability, and bias. Alpaydin explains that as Big Data has grown, the theory of machine learning—the foundation of efforts to process that data into knowledge—has also advanced. He covers: • The evolution of machine learning • Important learning algorithms and example applications • Using machine learning algorithms for pattern recognition • Artificial neural networks inspired by the human brain • Algorithms that learn associations between instances • Reinforcement learning • Transparency, explainability, and fairness in machine learning • The ethical and legal implicates of data-based decision making A comprehensive introduction to machine learning, this book does not require any previous knowledge of mathematics or programming—making it accessible for everyday readers and easily adoptable for classroom syllabi.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_8\"]', '#CardInstanceHbXK2XRRb3QOGftsrDsXyw')('mark', 'bb')} if(window.ue"
+ },
+ {
+  "asin": "B08RWBSKQB",
+  "title": "Machine Learning for Absolute Beginners: A Plain English Introduction (Third Edition) (Lea",
+  "bsr": 322567,
+  "rating": 4.5,
+  "price": 7.99,
+  "pub_date": "2021-01-01",
+  "pages": 178,
+  "publisher": null,
+  "cats": [
+   [
+    18,
+    "Machine Theory"
+   ],
+   [
+    21,
+    "Machine Theory (Books)"
+   ],
+   [
+    57,
+    "Expert Systems"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 579,
+  "description": "(Featured and recommended by Tableau as the first of \"7 Books About Machine Learning for Beginners\") Want to add 'Machine Learning with Python' to your LinkedIn profile and create your own real estate prediction model? This book and the others in this series will help you do just that. Whether you're an absolute beginner or simply looking to refresh your knowledge, this first book provides the essential skills and hands-on experience needed to build your first predictive model in Python. What Makes This Book Different? Many machine learning textbooks for beginners aren’t truly written for beginners. This book was designed specifically for people starting from zero. This means plain-English explanations and no coding experience required. Where core algorithms are introduced, clear explanations and visual examples are added to make it easy to follow along. New Updated Edition This new edition features extended chapters with quizzes , updated code for 2026 , an easy introduction to coding with Python as well as downloadable resources not included in the Second Edition. What You Will Learn • How to find and download free datasets for machine learning projects • Data cleaning and preparation techniques, including one-hot encoding, binning, and handling missing values • How to prepare data for accurate analysis using methods like k-fold validation • Regression analysis to identify trends and make predictions • k -means clustering to uncover hidden patterns and relationships in data • The fundamentals of neural networks and how modern AI systems learn • A step-by-step beginner project to predict house prices using Python and machine learning Machine learning doesn't have to be intimidating. This book gives you the skills to build your first prediction model in Python, step by "
+ },
+ {
+  "asin": "B0H7WXBPYJ",
+  "title": "Machine Learning Mastery: Concepts, Solved Problems & MCQs: A Practical Guide to Supervise",
+  "bsr": 935187,
+  "rating": 4.9,
+  "price": 1.0,
+  "pub_date": "2026-07-07",
+  "pages": 97,
+  "publisher": null,
+  "cats": [
+   [
+    523,
+    "Two-Hour Computers & Technology Short Reads"
+   ],
+   [
+    2541,
+    "Computer Programming"
+   ],
+   [
+    7401,
+    "Computer Programming (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Machine Learning Mastery is a comprehensive, beginner-to-advanced guide designed for students, professionals, researchers, and AI enthusiasts who want to build a strong foundation in Machine Learning. This book explains complex concepts using simple language, intuitive examples, mathematical derivations, solved problems, real-world case studies, interview questions, and extensive practice exercises. Inside this book, you'll learn: • Supervised Learning Algorithms • Unsupervised Learning Techniques • Linear & Logistic Regression • Decision Trees & Random Forests • Naive Bayes • K-Means, Hierarchical Clustering & DBSCAN • Eigenvalues, Eigenvectors & PCA • Model Evaluation (ROC-AUC, Precision, Recall, F1 Score) • Mathematical Foundations of Machine Learning • Real Industry Case Studies • Interview Questions with Detailed Answers • Step-by-Step Solved Examples • 300+ Practice Questions & MCQs Whether you are preparing for university exams, technical interviews, data science competitions, or building a career in Artificial Intelligence, this book provides both theoretical understanding and practical problem-solving skills. Who Should Read This Book? Engineering Students BCA, MCA, B.Tech & M.Tech Students Data Science Aspirants AI & Machine Learning Beginners Working Professionals Interview Preparation Candidates Researchers This book is designed to make Machine Learning easier to understand, easier to practice, and easier to master.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_1\"]', '#CardInstance9C5uGmoKGP5VReoRCpAAYg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_1',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0"
+ },
+ {
+  "asin": "B0FX5VKG3H",
+  "title": "Machine Learning For Dummies",
+  "bsr": 803101,
+  "rating": 4.8,
+  "price": 21.0,
+  "pub_date": "2025-10-20",
+  "pages": 425,
+  "publisher": "For Dummies",
+  "cats": [
+   [
+    66,
+    "Artificial Intelligence Expert Systems"
+   ],
+   [
+    98,
+    "Open Source Programming"
+   ],
+   [
+    121,
+    "Software Development (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 7,
+  "description": "The most human-friendly book on machine learning Somewhere buried in all the systems that drive artificial intelligence, you'll find machine learning—the process that allows technology to build knowledge based on data and patterns. Machine Learning For Dummies is an excellent starting point for anyone who wants deeper insight into how all this learning actually happens. This book offers an overview of machine learning and its most important practical applications. Then, you'll dive into the tools, code, and math that make machine learning go—and you'll even get step-by-step instructions for testing it out on your own. For an easy-to-follow introduction to building smart algorithms, this Dummies guide is your go-to. Piece together what machine learning is, what it can do, and what it can't do Learn the basics of machine learning code and how it integrates with large datasets Understand the mathematical principles that AI uses to make itself smarter Consider real-world applications of machine learning and write your own algorithms With clear explanations and hands-on instruction, Machine Learning For Dummies is a great entry-level resource for developers looking to get started with AI and machine learning.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_5\"]', '#CardInstanceeUS8ZpV53END1MV38aVzeg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_5',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4"
+ },
+ {
+  "asin": "B0HKWNKJQ1",
+  "title": "Python for AI, Machine Learning, and Deep Learning: Build practical AI applications with X",
+  "bsr": 944683,
+  "rating": 5.0,
+  "price": 39.99,
+  "pub_date": "2026-10-23",
+  "pages": 752,
+  "publisher": "Packt Publishing",
+  "cats": [
+   [
+    94,
+    "Computer Neural Networks"
+   ],
+   [
+    120,
+    "Natural Language Processing (Books)"
+   ],
+   [
+    197,
+    "Natural Language Processing"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 10,
+  "description": "Learn AI, machine learning, and deep learning with Python from the ground up, then build and tune models with XGBoost, TensorFlow, PyTorch, CNNs, RNNs, transformers, and transfer learning through practical Python projects. Key Features Build Python, data science, mathematics, and statistics foundations for machine learning Train, evaluate, and tune regression, classification, ensemble, XGBoost, LightGBM, and CatBoost models Create CNN, RNN, transformer, and transfer learning projects with TensorFlow, Keras, and PyTorch Book Description Learning modern AI often feels fragmented: Python in one resource, mathematics in another, and deep learning or transformers somewhere else. This book brings those foundations into one practical progression, helping you connect the concepts behind machine learning with the code used to build models. You will start with Python programming, NumPy, Pandas, data visualization, exploratory data analysis, linear algebra, calculus, probability, and statistics. From there, you will build supervised learning skills across regression, classification, k-NN, feature engineering, model evaluation, cross-validation, and hyperparameter tuning. You will then work with ensemble methods including random forests, gradient boosting, XGBoost, LightGBM, and CatBoost, while learning to handle imbalanced data and justify modeling decisions. The final part moves into neural networks and deep learning with TensorFlow, Keras, and PyTorch. You will build CNNs for image classification, explore RNNs, LSTMs, GRUs, word embeddings, and sequence-to-sequence models, and understand attention and transformer architectures through BERT and GPT examples. You will finish by applying transfer learning and fine-tuning to computer vision and NLP tasks, supported by projects that "
+ },
+ {
+  "asin": "B0GFDBZMK5",
+  "title": "Machine Learning for Trading: A disciplined workflow from research to live execution, with",
+  "bsr": 671728,
+  "rating": 4.2,
+  "price": 51.43,
+  "pub_date": "2026-07-24",
+  "pages": 828,
+  "publisher": "Packt Publishing",
+  "cats": [
+   [
+    55,
+    "Computer Neural Networks"
+   ],
+   [
+    170,
+    "Neural Networks"
+   ],
+   [
+    388,
+    "Artificial Intelligence & Semantics"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 29,
+  "description": "Build and deploy AI-driven trading systems using the 7-Stage workflow with pandas, Polars, LightGBM, PyTorch, Optuna, zipline-reloaded, MLflow, Feast, and SHAP Key Features Build point-in-time pipelines, integrate alternative data, and ensure data integrity Build and validate predictive models using GBMs, Transformers, and causal inference frameworks to create robust, interpretable alpha signals Deploy RAG systems, autonomous financial agents, and diffusion-based synthetic data generators Book Description The rapid rise of AI and the growing complexity of financial markets have transformed quantitative trading into a data-driven, process-oriented discipline. This third edition provides a comprehensive blueprint for designing, validating, and deploying systematic trading strategies powered by modern machine learning. It introduces the 7 stage ML4T Workflow, a professional framework that unites data engineering, model development, validation, and live deployment into one cohesive process. It demonstrates how to turn raw market, fundamental, and alternative data into predictive signals and robust, production-ready trading systems. You’ll learn to build advanced pipelines for feature engineering, model evaluation, and portfolio optimization using libraries such as Polars, LightGBM, PyTorch, and Optuna. Practical notebooks illustrate every stage of the workflow, from factor testing and backtesting with zipline reloaded to live deployment with MLOps tools such as MLflow, Feast, and Prometheus. Additional coverage of synthetic data generation, Graph Neural Networks, and Reinforcement Learning extends the toolkit for building resilient, adaptive strategies that thrive in dynamic markets. By the end of this book, you’ll be proficient to build your own industrial-grade “alpha fac"
+ }
+]
