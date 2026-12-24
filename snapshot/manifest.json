@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-24T02:43:43Z",
+ "generated_at": "2026-12-24T02:57:00Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 48,
- "elapsed_seconds": 807,
+ "requests": 96,
+ "elapsed_seconds": 1603,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 5,
-   "requests": 48,
-   "seconds": 807
+   "words": 9,
+   "requests": 96,
+   "seconds": 1603
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,11 @@
   "artificial-intelligence",
   "learn-ancient",
   "dry-mix",
-  "ati-teas"
+  "ati-teas",
+  "adult-ccrn",
+  "guided-copywork",
+  "lonely-planet",
+  "agentic-ai"
  ],
  "stopped": null,
  "card_index": {
@@ -48,7 +52,7 @@
   },
   "adult-ccrn": {
    "keyword": "adult ccrn",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "affordable-retirement": {
    "keyword": "affordable retirement",
@@ -60,7 +64,7 @@
   },
   "agentic-ai": {
    "keyword": "agentic ai",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-24"
   },
   "ai-actually": {
    "keyword": "ai actually",
@@ -488,7 +492,7 @@
   },
   "guided-copywork": {
    "keyword": "guided copywork",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-24"
   },
   "guided-devotional": {
    "keyword": "guided devotional",
@@ -684,7 +688,7 @@
   },
   "lonely-planet": {
    "keyword": "lonely planet",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "long-term-survival": {
    "keyword": "long-term survival",
@@ -1222,14 +1226,14 @@
   "cards/actually-matters/competitors.json": "e2c3b43aa4151f28e17efcb5d1de65af9f8984d004f898e68c2a49f3c558c8bc",
   "cards/adams-time/card.md": "29230bc047337e8b97fdff51629de588d92d1ab9dddd4be2c2b278b3b4f311c6",
   "cards/adams-time/competitors.json": "2cb88e72a04ba866f81d597124205afd09c36c19424d84906ea8f9eac19bc35b",
-  "cards/adult-ccrn/card.md": "b7f8e8135dd7aeff149e046d6908617992e7288227708a7bdc880890fd119c7a",
-  "cards/adult-ccrn/competitors.json": "05e1b808e888b0d5e1660e28d9471bc9a1ccc64c88f4ad8af095cdcddb39a8cb",
+  "cards/adult-ccrn/card.md": "d11cddbc78b8e41c7d403cac979777024ab6734138a1b422deff3d48246716f5",
+  "cards/adult-ccrn/competitors.json": "21983032849509877987ab6024d7d4f3277d51383a16f7ac514def9173c1914c",
   "cards/affordable-retirement/card.md": "57bf4819295c0fd99c60b0cbc02daa8b6227ab0b996ced59615c0c9052a69a2c",
   "cards/affordable-retirement/competitors.json": "b8e13a5e1f4dc707c4a6b709d694b48f1637e5321247c9d6f14cb57bfcc76c4a",
   "cards/agent-operator/card.md": "28c342def492846d6d59a57136f7074588ef2ff5ef62e470e1d623d08c6445b1",
   "cards/agent-operator/competitors.json": "a9ea581682f15b45c3fc8e293d45bcb856d1188124d59bdeac19be9ba2fdbd14",
-  "cards/agentic-ai/card.md": "6f34d0d30f427cfaeba02a1c95e2710bd86bc88416e2e8c57731e81611027730",
-  "cards/agentic-ai/competitors.json": "f187a88cc1c8e94e9eefcb19693fc19e0315379a241b508d3a2e24c3ead6f14f",
+  "cards/agentic-ai/card.md": "e0a79b5e7f7138b2d019d2cf2e5a8628ec0f901b21df55c8bfc3bf98da78a445",
+  "cards/agentic-ai/competitors.json": "9ebe830680f8de1261bf6de7470aaa6337f673e6f5027a244bdd43d6af5fb68c",
   "cards/ai-actually/card.md": "d6b6ba31894ecb756bf7b06064caa4a37657cb2a57ca7ebba8065ede23898fb2",
   "cards/ai-actually/competitors.json": "4fd87f9b7bc2e672fd1ffd792bffcfd41cd98fe6059421c773b2738ea0ca61ed",
   "cards/ai-agent/card.md": "ef4d3156960b77f0013dff6c4f0a66f7379615a139add0494680b11b2d778070",
@@ -1442,8 +1446,8 @@
   "cards/grok-bot/competitors.json": "0113aa4971b21aff28305d2867c080364078f90815856c2d65aa5ad0fadb1b9d",
   "cards/gta-vi/card.md": "669784e8a84460108aab935f0d9d9386a713d06dcc091fa076817a4fd2c27fe7",
   "cards/gta-vi/competitors.json": "b929486807ec9f41134d5fb10f0b6aac306175015b9e4f87e7ee6a0035b51bd9",
-  "cards/guided-copywork/card.md": "8bc2120a13742342cfb65a1e7141fb6786302da5ed56238cbe2a15fc2daab21a",
-  "cards/guided-copywork/competitors.json": "c7926774026669c9b6bbaf3e83eef0ebd524c53eb1c9ea08949d19daa9cd3ecd",
+  "cards/guided-copywork/card.md": "62e487ee9217b6300ec39796de5ad8d09acdc95955a6a8d7909ef212c05a16c5",
+  "cards/guided-copywork/competitors.json": "00f4a71a24dbf5c8f84f82554543f60a2d3635920b248d97ba4830745600c7d8",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
   "cards/ham-radio/card.md": "e4cba804de66d0dea0c246dba11258b7f241875941d0d4e451f04f854055ad09",
@@ -1540,8 +1544,8 @@
   "cards/less-useful/competitors.json": "ab8123b43f3bce152068f3178a0f1de9d84c87e4a4d9827997b37d4feb7ec6ce",
   "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
   "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
-  "cards/lonely-planet/card.md": "c005ff2a143772ba15e1cb881cf07d5bd245f732e287aba142a5f91d03043105",
-  "cards/lonely-planet/competitors.json": "dee8a9219c01e89d173d82c0870e87a2e06895ab008c12b66089d82f250031c2",
+  "cards/lonely-planet/card.md": "477d122eb6ecc57b82163a88e5cde158cb1209a70b66d749d3d72061e460d68e",
+  "cards/lonely-planet/competitors.json": "1bef88efd78e173f18c9c7927847931f6ae99eee689174bc449dc8aff04eb6fe",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
   "cards/lost-skills/card.md": "1d102eec5dad217bdbf8d6d0f1c4a8e91ef6dd1744067f8f4ec9d93e80880b4a",
@@ -1810,135 +1814,111 @@
  },
  "queue": [
   {
-   "slug": "adult-ccrn",
-   "keyword": "adult ccrn",
-   "position": 1,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "guided-copywork",
-   "keyword": "guided copywork",
-   "position": 2,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "lonely-planet",
-   "keyword": "lonely planet",
-   "position": 3,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "agentic-ai",
-   "keyword": "agentic ai",
-   "position": 4,
-   "eta_date": "2026-12-24"
-  },
-  {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "ai-industry",
    "keyword": "ai industry",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "academic-talk",
    "keyword": "academic talk",
-   "position": 10,
-   "eta_date": "2026-12-25"
+   "position": 6,
+   "eta_date": "2026-12-24"
   },
   {
    "slug": "comptia-security",
    "keyword": "comptia security",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 21,
-   "eta_date": "2026-12-26"
+   "position": 17,
+   "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-24",
-  "used": 48,
+  "used": 96,
   "limit": 240
  }
 }
