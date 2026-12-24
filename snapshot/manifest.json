@@ -1,50 +1,38 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-23T03:26:12Z",
+ "generated_at": "2026-12-24T02:43:43Z",
  "topics": 119,
- "cards": 294,
+ "cards": 295,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 223,
- "elapsed_seconds": 3367,
+ "requests": 48,
+ "elapsed_seconds": 807,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 14,
-   "requests": 223,
-   "seconds": 3367
+   "words": 5,
+   "requests": 48,
+   "seconds": 807
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "bearing-arms",
-  "geometry-dash",
-  "laser-crafter",
-  "homemade-mixes",
-  "mind-potential",
-  "finding-meaning",
-  "forget-everyday",
-  "brand-impossible",
-  "area-intelligence",
-  "technical-program",
-  "electronic-circuit",
-  "music-theory",
-  "problem-solving",
-  "machine-learning"
+  "critical-thinking",
+  "artificial-intelligence",
+  "learn-ancient",
+  "dry-mix",
+  "ati-teas"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "critical thinking"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -144,7 +132,7 @@
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "asl-pocket": {
    "keyword": "asl pocket",
@@ -156,7 +144,7 @@
   },
   "ati-teas": {
    "keyword": "ati teas",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "autodesk-fusion": {
    "keyword": "autodesk fusion",
@@ -306,6 +294,10 @@
    "keyword": "credit repair",
    "fetched_at": "2026-12-21"
   },
+  "critical-thinking": {
+   "keyword": "critical thinking",
+   "fetched_at": "2026-12-24"
+  },
   "crochet": {
    "keyword": "crochet",
    "fetched_at": "2026-12-20"
@@ -340,7 +332,7 @@
   },
   "dry-mix": {
    "keyword": "dry mix",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-24"
   },
   "eduprotocol-field": {
    "keyword": "eduprotocol field",
@@ -668,7 +660,7 @@
   },
   "learn-ancient": {
    "keyword": "learn ancient",
-   "fetched_at": "2026-11-17"
+   "fetched_at": "2026-12-24"
   },
   "learn-faster": {
    "keyword": "learn faster",
@@ -1272,14 +1264,14 @@
   "cards/area-intelligence/competitors.json": "bc148e52570c2864c7770b8724b59b5ebddca23efff4529dd07fcd0ac9cd1f09",
   "cards/arrl-ham/card.md": "977f4b8b482130bc08a686140aec250698089588cd1a72a47b58b4eb32829788",
   "cards/arrl-ham/competitors.json": "41d692cf1bf7012b7e58627b4d146f8435a6a7642d3d3f9ff1d8a88f642530ae",
-  "cards/artificial-intelligence/card.md": "5d8f17db327f98f004f41ec8b00e932f43b3467dbb36b93df4a569707d1a74e1",
-  "cards/artificial-intelligence/competitors.json": "d1a4346025db50e14c47d9339b913170b9c545c9da1f1fb4479661b9f4155c05",
+  "cards/artificial-intelligence/card.md": "4881ea0875344df71b37bbb19c26881a74444fe5b02a8c0689100d5a1e687c10",
+  "cards/artificial-intelligence/competitors.json": "2c470d2cc033aa107ea3bfe2b98931ae0f7d97e90880510a39fc26f8ac85dca3",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
   "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
   "cards/asvab-study/card.md": "8cc6721373e3d73a79f916293834badd90cdd0c1328efd3a6f63b73c6eeaef78",
   "cards/asvab-study/competitors.json": "371e9bca5b9f4e40b16bf2105e5caf8aecf3e3a4e8eccca9b9dfae460e18fd80",
-  "cards/ati-teas/card.md": "e68da12b0402fd85238b58660c5ec7e8d0387d6b3f6c004a42157d572baa4160",
-  "cards/ati-teas/competitors.json": "ed1871925c6990ac1e74f669ce8d908311a8df58524bd25f4afa969d8d44a7f6",
+  "cards/ati-teas/card.md": "7a273a9af8bca45fd8d9740161486b4489da7a7ad3fdf2d247d47269355eb50d",
+  "cards/ati-teas/competitors.json": "086496dd68ff652ed12faca0ed6ee528051e6a3fca53529624d16d9eae1b9d32",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
   "cards/autodesk-fusion/competitors.json": "0410afe068ec2a734ab23b4bbf39a917512435bcb2b04777031d42df66c4a045",
   "cards/bambu-studio/card.md": "e68e24f24a75f939961eda6927f8f96f869a8f8f40d65bfe78d9f2da1125d783",
@@ -1354,6 +1346,8 @@
   "cards/connected-relationships/competitors.json": "f0fb3a6884a2e20d4011a1530f496a6090fc83337d7bab41d874289612057acb",
   "cards/credit-repair/card.md": "0c83ffb874aba68ddb23d7ab68decc7aa07ea6a51b556f9d339b3e096f818df1",
   "cards/credit-repair/competitors.json": "6160f8eeee59df06da277f90c9fa5f37a7c358f8ad8db55e18c02e34964b843c",
+  "cards/critical-thinking/card.md": "51ce551a08681c888ab14f0b456b0d7789f8bb8dc29728ca830fe7be3e615c1b",
+  "cards/critical-thinking/competitors.json": "fcbfbbf00e874aed274d13b998fefc6e2bdb85ca848a95e5501e05b0e2259eef",
   "cards/crochet/card.md": "61ea60820ba0debeb823e2271f6c5a70521d7754491cc80cb4f76d010c0518b0",
   "cards/crochet/competitors.json": "7ea0167e13da8affec534860bb1c5cfacd68dc28046c2f35ff5d5ed3cdb43fea",
   "cards/cybersecurity-skills/card.md": "959a6a2c91f63a1000000d38192102ce5d47a0010a5d293a6ec55976f1cbfb40",
@@ -1370,8 +1364,8 @@
   "cards/draw-faces/competitors.json": "fdc767fe3e9f8474da8f63813ae18a63e1e4211bc35022152c7ff2ee4d5410d0",
   "cards/draw-realistic/card.md": "47c71e0dcd0f839475b376ba224e35ef28e6bf837141eaa0a066436fd79791b9",
   "cards/draw-realistic/competitors.json": "9faf61958d07a36af1874d3506b1e0d979dd7413ae5d2513a680bad424a1e06d",
-  "cards/dry-mix/card.md": "568a86cc593b4aa855becb3a43bc22eb83b350527dbb561447e0967a698d6cd2",
-  "cards/dry-mix/competitors.json": "6581dcbb593ae170c72b6063f6153019052dfc13acb1f1c726d27c4b7b5bc283",
+  "cards/dry-mix/card.md": "275758b73c48dcde47c9ae5d5cd15a4cc226eda1ac8c08372c248568ef85f204",
+  "cards/dry-mix/competitors.json": "462c3175e78ed896a2120ff922d77c3c5d591edbc18d81adedf07e2928de6a19",
   "cards/eduprotocol-field/card.md": "a1759dbd333db3e8ed5f5f69b956c871c247fc135ed91238b5976b234eb4d391",
   "cards/eduprotocol-field/competitors.json": "690a275e7058266f03550d944157879948bb5e7145c5e611f31139301a72693d",
   "cards/electrical-engineering/card.md": "366b8065fa23845aa70d3daba272cab31ae1c837249250537f84e312fccbcfd2",
@@ -1534,8 +1528,8 @@
   "cards/leading-former/competitors.json": "e4a263f1dabbf1edf81ea756acdc5c689c5aa775b7fe83cade8511c09292c107",
   "cards/learn-ai/card.md": "1a249df7945cd18bf8ad79b45624db279162e9eae2e3bc04c3da4e8438f4771a",
   "cards/learn-ai/competitors.json": "b99b32d6ff644a586dafbabed621ad6f44e6582a1f8877c43b77c63bf7188e63",
-  "cards/learn-ancient/card.md": "1e2a782faac662e6c8e2073b013b20692015c6ee979b89581494f8820fcf5d43",
-  "cards/learn-ancient/competitors.json": "083ca82905405ccb75c13c78b87dfee2c1cf7415cf4f02f1308041ecd5b7d478",
+  "cards/learn-ancient/card.md": "4510227374661f0b42ba7e833dafb3e4ea7711e7fe2a52928191fa4deb18d281",
+  "cards/learn-ancient/competitors.json": "1063ea9dffd17d66fd3fb57a1c279d42cbdc660156ce1f6088b529ad668b6df1",
   "cards/learn-faster/card.md": "226642bc90be9bdc0d8803d07b07e96dd94cc22df011373e39c6aee7ae80ea01",
   "cards/learn-faster/competitors.json": "2b8e9dea1d0b884574d1228dcaa6f195183a23b1e7573d821d34a8900dc32868",
   "cards/learn-hebrew/card.md": "f360274d0c2147009221157828ed08a360c6def0e9d80b9ed599fb2a05243e01",
@@ -1816,56 +1810,56 @@
  },
  "queue": [
   {
-   "slug": "critical-thinking",
-   "keyword": "critical thinking",
+   "slug": "adult-ccrn",
+   "keyword": "adult ccrn",
    "position": 1,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "learn-ancient",
-   "keyword": "learn ancient",
-   "position": 2,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "dry-mix",
-   "keyword": "dry mix",
-   "position": 3,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 4,
+   "position": 2,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "lonely-planet",
+   "keyword": "lonely planet",
+   "position": 3,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "agentic-ai",
    "keyword": "agentic ai",
-   "position": 5,
+   "position": 4,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "diy-projects",
    "keyword": "diy projects",
-   "position": 6,
+   "position": 5,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "sign-language",
    "keyword": "sign language",
-   "position": 7,
+   "position": 6,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "off-grid-survival",
    "keyword": "off-grid survival",
-   "position": 8,
+   "position": 7,
    "eta_date": "2026-12-24"
   },
   {
    "slug": "adams-time",
    "keyword": "adams time",
+   "position": 8,
+   "eta_date": "2026-12-24"
+  },
+  {
+   "slug": "ai-industry",
+   "keyword": "ai industry",
    "position": 9,
    "eta_date": "2026-12-24"
   },
@@ -1873,72 +1867,78 @@
    "slug": "academic-talk",
    "keyword": "academic talk",
    "position": 10,
-   "eta_date": "2026-12-24"
+   "eta_date": "2026-12-25"
+  },
+  {
+   "slug": "comptia-security",
+   "keyword": "comptia security",
+   "position": 11,
+   "eta_date": "2026-12-25"
   },
   {
    "slug": "small-batch-meals",
    "keyword": "small-batch meals",
-   "position": 11,
-   "eta_date": "2026-12-24"
+   "position": 12,
+   "eta_date": "2026-12-25"
   },
   {
    "slug": "scaffolding-complex",
    "keyword": "scaffolding complex",
-   "position": 12,
+   "position": 13,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 13,
+   "position": 14,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 14,
+   "position": 15,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 15,
+   "position": 16,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 16,
+   "position": 17,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 17,
+   "position": 18,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 18,
+   "position": 19,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 19,
+   "position": 20,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 20,
-   "eta_date": "2026-12-25"
+   "position": 21,
+   "eta_date": "2026-12-26"
   }
  ],
  "budget": {
-  "date": "2026-12-23",
-  "used": 223,
+  "date": "2026-12-24",
+  "used": 48,
   "limit": 240
  }
 }
