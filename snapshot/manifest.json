@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-24T03:11:32Z",
+ "generated_at": "2026-12-24T03:28:04Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 151,
- "elapsed_seconds": 2476,
+ "requests": 215,
+ "elapsed_seconds": 3467,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 13,
-   "requests": 151,
-   "seconds": 2476
+   "words": 17,
+   "requests": 215,
+   "seconds": 3467
   },
   "seeds": {
    "seeds": 34
@@ -38,13 +38,17 @@
   "diy-projects",
   "sign-language",
   "off-grid-survival",
-  "adams-time"
+  "adams-time",
+  "ai-industry",
+  "academic-talk",
+  "comptia-security",
+  "small-batch-meals"
  ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-24"
   },
   "actually-matters": {
    "keyword": "actually matters",
@@ -92,7 +96,7 @@
   },
   "ai-industry": {
    "keyword": "ai industry",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "ai-pricing": {
    "keyword": "ai pricing",
@@ -288,7 +292,7 @@
   },
   "comptia-security": {
    "keyword": "comptia security",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-24"
   },
   "conflict-resolution": {
    "keyword": "conflict resolution",
@@ -1024,7 +1028,7 @@
   },
   "small-batch-meals": {
    "keyword": "small-batch meals",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-24"
   },
   "small-changes": {
    "keyword": "small changes",
@@ -1224,8 +1228,8 @@
   }
  },
  "files": {
-  "cards/academic-talk/card.md": "cb3c339dea890fc3247808c24d8a2b5c3357b89df273383eaea7b424dcda4ae1",
-  "cards/academic-talk/competitors.json": "582e64836af2fc04916633190a1d4209b3840d4ce3c075caeb00178b960d7a13",
+  "cards/academic-talk/card.md": "4d0c3e27b8895129e79af47fac217a3654713c399844e38072960b1039d38c32",
+  "cards/academic-talk/competitors.json": "f7d0755b0667fd2205017d5d2f429bf04712040fac8abc4cc17ddb00f1bc9cfe",
   "cards/actually-matters/card.md": "6c99de8f6852e8c04b54a3b5d97217ee6e47008c7d6cd76ad544abc73b7182a9",
   "cards/actually-matters/competitors.json": "e2c3b43aa4151f28e17efcb5d1de65af9f8984d004f898e68c2a49f3c558c8bc",
   "cards/adams-time/card.md": "a4258b6a26889143ae41e277d90dcac79983365b90c4bafd4410372018462d25",
@@ -1248,8 +1252,8 @@
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
   "cards/ai-for-beginners/card.md": "8333901ef2f000693255f127912a0317c76dc0dc70a2d9c59436948a8ce2ead3",
   "cards/ai-for-beginners/competitors.json": "1c5a378a91ece6732a4b3e96c5839d962b06e5be1db5973c89ef1b03ca6e76fd",
-  "cards/ai-industry/card.md": "70093f3312fb1bd3b695d6a3bd494bf7457983b42259f297c8c2780914ba5177",
-  "cards/ai-industry/competitors.json": "4aec994cc9980974548c00e3885d15b008bf1ead282ab5a22221509363b183c1",
+  "cards/ai-industry/card.md": "113e47238951407dd76951204860225268c3c0bb25e6547cddf5e5f85108bbd9",
+  "cards/ai-industry/competitors.json": "5d917527507462940ee7e2a3c3eb2e7c3bed2d2ff9ac4c12903630afac6c7b78",
   "cards/ai-pricing/card.md": "8ab9772008bcb6cdf8c9dd082fa9fcf5b7250f81928414eb7aa15bd3d318dc18",
   "cards/ai-pricing/competitors.json": "483e77c55e9d698c1f61f04a967328bdb655d2cd16fa89fc27a40f1fe5019cc0",
   "cards/ai-prompts/card.md": "5122a629c67529d3c90f5119008e15a297a08e3248d086a8abd4ed1f0a9e4432",
@@ -1346,8 +1350,8 @@
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
   "cards/comptia-linux/competitors.json": "d9e44a9786896f33f29f7c66a4edbe1956e57dba0d9bedab648a3fa4bdcf0192",
-  "cards/comptia-security/card.md": "227817ae114901c9c8bccee292b3444d617eecca2addffbc2604c0437d3e3b46",
-  "cards/comptia-security/competitors.json": "eebbe9c960def6e3c38d492ce7756ec2f54720f56153960de948850de608be69",
+  "cards/comptia-security/card.md": "5a7c42069097b3e1a371df35b5928b01169601232e696ef158fa93f85911b761",
+  "cards/comptia-security/competitors.json": "c3412bfa2ea6d0aadb0fbd5768d52fff029e287e1e3de7aff281442c34acfb92",
   "cards/conflict-resolution/card.md": "690f90fb24f0c1e91f374b14bc8d70ff45daafa50078e1681de555a405cb35ec",
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
@@ -1714,8 +1718,8 @@
   "cards/size-organization/competitors.json": "7a4f020d00aca08e83287ff9f8e0c3a11ea6d8b69c5170a31a9461f8fa4a7c66",
   "cards/sleep-better/card.md": "c2d301672dde561ccda111a374c77b88f4712947dc519134c904c7b9d4d7ef7b",
   "cards/sleep-better/competitors.json": "56b1c7be90e29c5dcaa272a58ca439762e260037ff82b85b14c053a69daea2a9",
-  "cards/small-batch-meals/card.md": "8cf4ba8916c7937f614d61e7cc8326a782138e3e771d4ccecfae0fc4a47a0290",
-  "cards/small-batch-meals/competitors.json": "e7d8d932fc4ac82ed5c61e9dc5556b73eb8a0080cb1bb73dc6bead3186203588",
+  "cards/small-batch-meals/card.md": "6315575c87e834509137e613ab7f9a2bd3a7b24954ca91b69975841c89bd6cde",
+  "cards/small-batch-meals/competitors.json": "d05d8fff6277ac7f404aa30a7e19a2444afa1402085e3ef2e31c8c16c638373e",
   "cards/small-changes/card.md": "e429fc737fa98af3e549e696f86025eb664b2227b037d0642b168629445a3324",
   "cards/small-changes/competitors.json": "09f75f23901b0351bd1c905e20c9741761abbfdf7756a57be29d75d6b2cfb770",
   "cards/small-engine/card.md": "8dbd68d2973aabc712b26b6cb64e7651c62ac18eeff20c35fabdd39192b6ccdc",
@@ -1818,87 +1822,63 @@
  },
  "queue": [
   {
-   "slug": "ai-industry",
-   "keyword": "ai industry",
+   "slug": "scaffolding-complex",
+   "keyword": "scaffolding complex",
    "position": 1,
    "eta_date": "2026-12-24"
   },
   {
-   "slug": "academic-talk",
-   "keyword": "academic talk",
-   "position": 2,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "comptia-security",
-   "keyword": "comptia security",
-   "position": 3,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "small-batch-meals",
-   "keyword": "small-batch meals",
-   "position": 4,
-   "eta_date": "2026-12-24"
-  },
-  {
-   "slug": "scaffolding-complex",
-   "keyword": "scaffolding complex",
-   "position": 5,
-   "eta_date": "2026-12-25"
-  },
-  {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-24",
-  "used": 151,
+  "used": 215,
   "limit": 240
  }
 }
