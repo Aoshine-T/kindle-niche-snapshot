@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-24T03:28:04Z",
+ "generated_at": "2026-12-24T03:31:05Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 215,
- "elapsed_seconds": 3467,
+ "requests": 225,
+ "elapsed_seconds": 3648,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 17,
-   "requests": 215,
-   "seconds": 3467
+   "words": 18,
+   "requests": 225,
+   "seconds": 3648
   },
   "seeds": {
    "seeds": 34
@@ -42,9 +42,13 @@
   "ai-industry",
   "academic-talk",
   "comptia-security",
-  "small-batch-meals"
+  "small-batch-meals",
+  "scaffolding-complex"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "budget-friendly make-ahead"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -984,7 +988,7 @@
   },
   "scaffolding-complex": {
    "keyword": "scaffolding complex",
-   "fetched_at": "2026-11-12"
+   "fetched_at": "2026-12-24"
   },
   "self-help-author": {
    "keyword": "self-help author",
@@ -1696,8 +1700,8 @@
   "cards/ruined-earth/competitors.json": "939811b24d16ab264b7ff3b41a2c802b4449fd2f763700ba09533e737c5d2a64",
   "cards/safe-haven/card.md": "a10c9d2f29a58b9af50f7a45b579aca7467c11e10d4743e4aed491110d7242fe",
   "cards/safe-haven/competitors.json": "92003ac91cf181f7a4839f8fd632c7922f4bb6307397f38f05c9a91e6b70938d",
-  "cards/scaffolding-complex/card.md": "ab2bbd27442734218d8dda732fdde337a84d11cee21f8e4d3a011dcdd274963a",
-  "cards/scaffolding-complex/competitors.json": "a7771a1196c4c0a7244bf5762088c07553e563e80a7eb718a2086dd088980e76",
+  "cards/scaffolding-complex/card.md": "4f7434302f5b60f41be20f7f0c1f84dd11adedea1b2d59dcb81123d766e209d2",
+  "cards/scaffolding-complex/competitors.json": "af59c7294cd561e5865f8da10b9f26c719184854f3cdf61896f9f49e770c152b",
   "cards/self-help-author/card.md": "f25d6f6af21029e8899c8a098d29f53e0ab47e558f79fbda2f5029be62473643",
   "cards/self-help-author/competitors.json": "799159494083f401e87279b9cda17f7bce4a80e5e57e39ef0637fef9ffc92d4c",
   "cards/self-publishing/card.md": "3c2e9352908822587e067c9c51df6416ed4f269fac131da6a89d787ac8412d90",
@@ -1822,63 +1826,57 @@
  },
  "queue": [
   {
-   "slug": "scaffolding-complex",
-   "keyword": "scaffolding complex",
-   "position": 1,
-   "eta_date": "2026-12-24"
-  },
-  {
    "slug": "budget-friendly-make-ahead",
    "keyword": "budget-friendly make-ahead",
-   "position": 2,
+   "position": 1,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-app",
    "keyword": "kindle app",
-   "position": 3,
+   "position": 2,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "kindle-library",
    "keyword": "kindle library",
-   "position": 4,
+   "position": 3,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 5,
+   "position": 4,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 6,
+   "position": 5,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 7,
+   "position": 6,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 8,
+   "position": 7,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 9,
+   "position": 8,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-24",
-  "used": 215,
+  "used": 225,
   "limit": 240
  }
 }
