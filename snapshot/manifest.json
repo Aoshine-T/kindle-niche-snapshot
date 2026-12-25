@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-24T03:31:05Z",
+ "generated_at": "2026-12-25T02:41:44Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,46 +9,28 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 225,
- "elapsed_seconds": 3648,
+ "requests": 47,
+ "elapsed_seconds": 675,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 18,
-   "requests": 225,
-   "seconds": 3648
+   "words": 3,
+   "requests": 47,
+   "seconds": 675
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "critical-thinking",
-  "artificial-intelligence",
-  "learn-ancient",
-  "dry-mix",
-  "ati-teas",
-  "adult-ccrn",
-  "guided-copywork",
-  "lonely-planet",
-  "agentic-ai",
-  "diy-projects",
-  "sign-language",
-  "off-grid-survival",
-  "adams-time",
-  "ai-industry",
-  "academic-talk",
-  "comptia-security",
-  "small-batch-meals",
-  "scaffolding-complex"
+  "budget-friendly-make-ahead",
+  "kindle-app",
+  "kindle-library"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "budget-friendly make-ahead"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -216,7 +198,7 @@
   },
   "budget-friendly-make-ahead": {
    "keyword": "budget-friendly make-ahead",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-25"
   },
   "budget-friendly-recipes": {
    "keyword": "budget-friendly recipes",
@@ -648,11 +630,11 @@
   },
   "kindle-app": {
    "keyword": "kindle app",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-25"
   },
   "kindle-library": {
    "keyword": "kindle library",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-25"
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
@@ -1314,8 +1296,8 @@
   "cards/brand-impossible/competitors.json": "7345f85fa090a94440d2a614c8bb3e92a5628dfa21b257599fe87cfe4ce633a9",
   "cards/bucket-retirement/card.md": "b0000ecf9259595ba52cc83b248c7fb0246b76b84af8d254a109683b0bc430e4",
   "cards/bucket-retirement/competitors.json": "d09b2645792112115fcc50787a513f8e28a14ba5c84f32a6b57c459436a55ace",
-  "cards/budget-friendly-make-ahead/card.md": "447d1eeb3a20d082e115c833c09764ead9b148b97bb45a787cdcdb7d07f0a450",
-  "cards/budget-friendly-make-ahead/competitors.json": "5f6c48daad2958c82157560ff8a5338b36706335277f6c14d840639e4e6553b9",
+  "cards/budget-friendly-make-ahead/card.md": "c68ff770f8fee5c77a7f3a00c5297f6be7eec174c03655a9f8b4bd252d4fbfa0",
+  "cards/budget-friendly-make-ahead/competitors.json": "1ac961ab5c9127fd5a5bf6341d67b9a4f3116712fb1e1e7903713edefd87a8e5",
   "cards/budget-friendly-recipes/card.md": "f6ccc6f8fe362736e40917d14d8f4f48699906d57bfca1a837f8b2c6e2f70d96",
   "cards/budget-friendly-recipes/competitors.json": "72e9345f7c439bd5f050053144f19300fa8c6b140ed759445382a4e74fa95854",
   "cards/budgeting/card.md": "47c8589f4351a4ea94e30f15f14d3b8fa491472c8ac6a09af58d089a138fe469",
@@ -1530,10 +1512,10 @@
   "cards/isometrics-anywhere/competitors.json": "e4a2eb6b650860ef359ae65e6b2cba3535241f255323c1af17c7ef55aa0a7930",
   "cards/just-add-water-mason/card.md": "1ee51c7ba22a9edf9e7375744e073eb861fc77b5d8230e00e45276235b61c8b4",
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
-  "cards/kindle-app/card.md": "91a9009d3a71a829be230d4aea1f3752ba21f0d82583880bfcfefc7989ce32cc",
-  "cards/kindle-app/competitors.json": "e51167a875baa091d95843059a5215b1231fcd63c96115f2687af902b424d8d8",
-  "cards/kindle-library/card.md": "7eccf6cd19f92001f244965412dc6c70779e42c78ad7a1749afb62dc0e6a4bff",
-  "cards/kindle-library/competitors.json": "f5e9e27c1cac817a3e5b800fdefd1c684fe2a573379871ebd0b96b9eb14e08bf",
+  "cards/kindle-app/card.md": "485520ba9ea33762b0134ff760a15273ea1bf99c5d69b9ceb47588d34ff0d492",
+  "cards/kindle-app/competitors.json": "f2cfb1904a28c9c389bb3d4f7d57e4e01cebc78351bc760883783aab5e97c1bc",
+  "cards/kindle-library/card.md": "4e42dcc28e5256d15cb2f9b2c1a67226fb5423dd9361cab644934f02ec4cd0e8",
+  "cards/kindle-library/competitors.json": "11059c38158738c4fec5086c15d32d4e862bc4bdaddeece13cd373880994bd3e",
   "cards/kindle-unlimited/card.md": "a5af91fde4601ea808ad0880456a9c2b07045e1173e85fe8fadd5ba0455e914a",
   "cards/kindle-unlimited/competitors.json": "1fb4b718b7e176186f44516ce95cee62ee203c38977a794abbcc98f7ec810362",
   "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
@@ -1826,57 +1808,39 @@
  },
  "queue": [
   {
-   "slug": "budget-friendly-make-ahead",
-   "keyword": "budget-friendly make-ahead",
-   "position": 1,
-   "eta_date": "2026-12-25"
-  },
-  {
-   "slug": "kindle-app",
-   "keyword": "kindle app",
-   "position": 2,
-   "eta_date": "2026-12-25"
-  },
-  {
-   "slug": "kindle-library",
-   "keyword": "kindle library",
-   "position": 3,
-   "eta_date": "2026-12-25"
-  },
-  {
    "slug": "potty-training",
    "keyword": "potty training",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "relieve-stress",
    "keyword": "relieve stress",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-25"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
-  "date": "2026-12-24",
-  "used": 225,
+  "date": "2026-12-25",
+  "used": 47,
   "limit": 240
  }
 }
