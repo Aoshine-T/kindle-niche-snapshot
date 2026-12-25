@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-25T02:41:44Z",
+ "generated_at": "2026-12-25T02:57:08Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 47,
- "elapsed_seconds": 675,
+ "requests": 105,
+ "elapsed_seconds": 1600,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 3,
-   "requests": 47,
-   "seconds": 675
+   "words": 7,
+   "requests": 105,
+   "seconds": 1600
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "budget-friendly-make-ahead",
   "kindle-app",
-  "kindle-library"
+  "kindle-library",
+  "potty-training",
+  "relieve-stress",
+  "woodworking",
+  "home-repair"
  ],
  "stopped": null,
  "card_index": {
@@ -538,7 +542,7 @@
   },
   "home-repair": {
    "keyword": "home repair",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-25"
   },
   "homemade-bread": {
    "keyword": "homemade bread",
@@ -854,7 +858,7 @@
   },
   "potty-training": {
    "keyword": "potty training",
-   "fetched_at": "2026-12-09"
+   "fetched_at": "2026-12-25"
   },
   "practice-questions": {
    "keyword": "practice questions",
@@ -926,7 +930,7 @@
   },
   "relieve-stress": {
    "keyword": "relieve stress",
-   "fetched_at": "2026-11-12"
+   "fetched_at": "2026-12-25"
   },
   "restaurant-favorites": {
    "keyword": "restaurant favorites",
@@ -1190,7 +1194,7 @@
   },
   "woodworking": {
    "keyword": "woodworking",
-   "fetched_at": "2026-12-14"
+   "fetched_at": "2026-12-25"
   },
   "work-faster": {
    "keyword": "work faster",
@@ -1466,8 +1470,8 @@
   "cards/hindenburg-disaster/competitors.json": "b4aab18e6be9785aef531ceae3db787ae28995695ddbdc99f20afe7e9e697492",
   "cards/historic-cemeteries/card.md": "7cf8a96a84b32c3799a51907a84bf29d1b06d7b10fcb584e7311d1325c378d78",
   "cards/historic-cemeteries/competitors.json": "5feb05963710bed19a43aaf6af48d27a379f2d893688ec176977584ede6df002",
-  "cards/home-repair/card.md": "53e5e76c0e623f92f9028d05a414e60cb6322adb28771b9f6e30a3daf10e9c60",
-  "cards/home-repair/competitors.json": "71648294baccd5aab9cbc58088a56c42564b436be84b29738b6d4d241a8ea6ea",
+  "cards/home-repair/card.md": "29b250eed8b9ca75a5b96756f3e6737d79e2db6ed24196615c71c64f2f259587",
+  "cards/home-repair/competitors.json": "e5dc0d7276d28062a8448c543209eb734fc108b1d93174f18817527f968280d1",
   "cards/homemade-bread/card.md": "3e3daa54fa1f4ec78d944e6f44afead70c21e98831b0e47668ef1e39ef538a55",
   "cards/homemade-bread/competitors.json": "bcad4a5eea92e89c6b0acc111f93b68163de8be30a27279819cebd48946177e1",
   "cards/homemade-candy/card.md": "8462e7093521b52d39b27606d5bd94c817e4f843f3cbdbc047d5a3fdd558bcfe",
@@ -1624,8 +1628,8 @@
   "cards/perfectly-portioned/competitors.json": "682c24975d83a6030ab45e32464dff3ac7d42bd26ce74388081362a34aec79ac",
   "cards/physical-therapist/card.md": "3f98e0393e3e668be5a62ba312c62a1a5708b6a208b0d1155f1a81a264abffd6",
   "cards/physical-therapist/competitors.json": "670f6e89ca74c0506da5ac3b5c3670b285950348aab4bba66337c92d36c08f8d",
-  "cards/potty-training/card.md": "1ef1de9d4619ca03bb53568e26cecb501427e4486c44a951af73a3ab2da78a78",
-  "cards/potty-training/competitors.json": "779f3179ab1880e816cbfcc8fe3055344648b7f5d6c96c30848287930a3e13fa",
+  "cards/potty-training/card.md": "b1cb877e67a9c8eac85326de3dc3589a91a19ea44d26b5a47bdb24584635a038",
+  "cards/potty-training/competitors.json": "308742a74cdd0fd8e9a154a2c3097932c484f8e3de071da5d5d0ef3488c8380c",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
   "cards/practice-questions/competitors.json": "c5c798991c8587dcd8eac2b02b39c2b7ad8bd6356e7a1e194bfc92156d1027bb",
   "cards/practice-tests/card.md": "89a59d9c58dcb859493c1c0ce82cfa7557cbbbed12ccab80c6475570e4fd1299",
@@ -1660,8 +1664,8 @@
   "cards/real-estate-investing/competitors.json": "b4fc846bdc91a2b7cca5c29b22881c81365803ee686cdff2427217dd2c4dca99",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
   "cards/redemption-problem/competitors.json": "49f3fb145a0ff2a256c1e88cc44de4453e55c03bb8cbd3459df804490ceb79e2",
-  "cards/relieve-stress/card.md": "e6c593038ee53ccadd19e3655cc1ac66c8bfbf887043e7c076bda0564d5d00b4",
-  "cards/relieve-stress/competitors.json": "73add4649ceac5b30626f9e6041e18602f1589a10c66dccee3d627850b3ee806",
+  "cards/relieve-stress/card.md": "8932c02153fa4eb04b8e3cabedfb31e4551880662236b7c3b259e4f0e9223f7c",
+  "cards/relieve-stress/competitors.json": "bc67dd07c473860ddd1a09ea8d72318f6387580dd166ecac92e8536090abe5da",
   "cards/restaurant-favorites/card.md": "154ab00814bbdd99b711010ebe4d838b9ec0843e077d96c538f7cf877dbcd3df",
   "cards/restaurant-favorites/competitors.json": "83ff22548ce3699561284395f44311e00939d3e8470fb1d6ada9865ae5afc622",
   "cards/retirees-repatriados/card.md": "36ea3e66b34da85a88334af75aa60ea44a05ab43d3e40e452ee2680adfff92fb",
@@ -1792,8 +1796,8 @@
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
   "cards/will-listen/competitors.json": "dbe0a04d107cbc80fe8535fa8da45398da296b3fc193bf6960208a0407936ca8",
-  "cards/woodworking/card.md": "648011e9810d4019516280a7b678d6c82d013f0af3abfc2d00a61816132b04a1",
-  "cards/woodworking/competitors.json": "a54ac43158857ef48f496aaeb5bf4a7be31820d28b0acbff280794d8b85e6f44",
+  "cards/woodworking/card.md": "d431948f165e3d652b4b8ca88d6fc5d4973097cfcea49e48a9fedfdb53eb26b3",
+  "cards/woodworking/competitors.json": "0548dbc725f11a51cf5c156530273f077b8fcf982262c8e2ab43b39211931f71",
   "cards/work-faster/card.md": "63c8dd8506bad2dc65c08242bc4aa54913ad11273d939641d755dcdf66801841",
   "cards/work-faster/competitors.json": "dcc54e7693fecb3817ad63d7dd6f9bd237881163d24e2005c070045bc9da98fc",
   "cards/writing-empowered/card.md": "8ff92012b3f01a7fc1f21c7baf29466f190877e72b9ec1abab950c69eddc77dd",
@@ -1808,39 +1812,15 @@
  },
  "queue": [
   {
-   "slug": "potty-training",
-   "keyword": "potty training",
-   "position": 1,
-   "eta_date": "2026-12-25"
-  },
-  {
-   "slug": "relieve-stress",
-   "keyword": "relieve stress",
-   "position": 2,
-   "eta_date": "2026-12-25"
-  },
-  {
-   "slug": "woodworking",
-   "keyword": "woodworking",
-   "position": 3,
-   "eta_date": "2026-12-25"
-  },
-  {
-   "slug": "home-repair",
-   "keyword": "home repair",
-   "position": 4,
-   "eta_date": "2026-12-25"
-  },
-  {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-25"
   }
  ],
  "budget": {
   "date": "2026-12-25",
-  "used": 47,
+  "used": 105,
   "limit": 240
  }
 }
