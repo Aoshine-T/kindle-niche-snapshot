@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-25T03:01:22Z",
+ "generated_at": "2026-12-26T02:43:55Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,31 +9,28 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 121,
- "elapsed_seconds": 1854,
+ "requests": 52,
+ "elapsed_seconds": 822,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 8,
-   "requests": 121,
-   "seconds": 1854
+   "words": 5,
+   "requests": 52,
+   "seconds": 822
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "budget-friendly-make-ahead",
-  "kindle-app",
-  "kindle-library",
-  "potty-training",
-  "relieve-stress",
-  "woodworking",
-  "home-repair",
-  "dog-training"
+  "less-useful",
+  "right-broke",
+  "quantum-physics",
+  "nursing-mnemonic",
+  "interaction-count"
  ],
  "stopped": null,
  "card_index": {
@@ -603,7 +600,7 @@
   },
   "interaction-count": {
    "keyword": "interaction count",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
@@ -679,7 +676,7 @@
   },
   "less-useful": {
    "keyword": "less useful",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "linux-mint": {
    "keyword": "linux mint",
@@ -799,7 +796,7 @@
   },
   "nursing-mnemonic": {
    "keyword": "nursing mnemonic",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "off-grid": {
    "keyword": "off grid",
@@ -907,7 +904,7 @@
   },
   "quantum-physics": {
    "keyword": "quantum physics",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "quebec-french": {
    "keyword": "quebec french",
@@ -951,7 +948,7 @@
   },
   "right-broke": {
    "keyword": "right broke",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "right-numbers": {
    "keyword": "right numbers",
@@ -1501,8 +1498,8 @@
   "cards/inner-creativity/competitors.json": "70d662b8231756b4b824f88b5682816b70119c3fc7ed6e5dc754441d1314428e",
   "cards/instant-decisions/card.md": "21e7c3272e8e893817c6737c9d13f7a225974076de9f9c2c84d5b75574d192bb",
   "cards/instant-decisions/competitors.json": "e42cd97cb966386b7a5a24b1840b84bbcb7da4daf5aef607888ed19a8dcedc83",
-  "cards/interaction-count/card.md": "607d59aee0a7dd25fed499f72f377147b3aa4cb2d810fb4039c9725f629754d6",
-  "cards/interaction-count/competitors.json": "3c2a8fd9894bef4ccfeb4254210d7a6dfc796114656cb37d53c53942c4bb6b07",
+  "cards/interaction-count/card.md": "6a2de42ac21ff47bc7331fbc7b98b56fe18c582b55bed5d349fa24d70eeba18b",
+  "cards/interaction-count/competitors.json": "a98ab1f9248896abfef608e1c4be76da71304eab29d8e06d54a8b6b71ca96f5b",
   "cards/intermittent-fasting/card.md": "53d5cffcc4ff8244f4ca580ab068e0a627570da310e7ac86ac2a2c35319b1a5c",
   "cards/intermittent-fasting/competitors.json": "64e6134f7088aaf826ac1c7379c3ddd5c704ec94ceb755aa489066744f854ffd",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
@@ -1539,8 +1536,8 @@
   "cards/learn-hebrew/competitors.json": "117e8965bb83313cdf54ebfd218f0e299f48d2345c8c037ef206518e3ca1d687",
   "cards/less-time/card.md": "3d3cd7f2fba169440550144f7002eef4b0083d523229efe3a92b0150f49ce19d",
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
-  "cards/less-useful/card.md": "90c741f49c4e24486f53b82aca814d52ddd594ea5b0764bb20e51e5349b9d4a9",
-  "cards/less-useful/competitors.json": "ab8123b43f3bce152068f3178a0f1de9d84c87e4a4d9827997b37d4feb7ec6ce",
+  "cards/less-useful/card.md": "52f6411b9bb9e91814dbcd0188c1552b90ffc2a64f1acfc39e9342b75898c9ba",
+  "cards/less-useful/competitors.json": "76ea1fa61a72fa538a3e5e613d349c802eec118855899a75269f59d8a28997c3",
   "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
   "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
   "cards/lonely-planet/card.md": "477d122eb6ecc57b82163a88e5cde158cb1209a70b66d749d3d72061e460d68e",
@@ -1599,8 +1596,8 @@
   "cards/nik-silver/competitors.json": "a052d0c18dcd2a5bfe73373b1fb04307bf5c486b2faba9b323e3d443f52582d8",
   "cards/north-america/card.md": "bd25b7384b73af1fc58dbc170511653f2155d100f2a7722c076e7493e7774dae",
   "cards/north-america/competitors.json": "414e69436cf3285d493e8ed0f70567afac2512c75495413007f70bf0a52c8321",
-  "cards/nursing-mnemonic/card.md": "4f816372fae438f63a85206acd80160527e8a3a26ff182d429ab48ce4c1c012b",
-  "cards/nursing-mnemonic/competitors.json": "7f0663fb67a9d36ba69210f12c0c388769e3ba7877a3846cf906bcec7ccb1e0b",
+  "cards/nursing-mnemonic/card.md": "1ab8a96a34b8c7ccff899ff031633bcd3081d92a684c0836421dfe0b62429853",
+  "cards/nursing-mnemonic/competitors.json": "fc3886dda8f249d1d7d510b5e512fa7c7160d752c7dbcb3f3d60e692cfb39f72",
   "cards/off-grid-mesh/card.md": "c8cae4d6ccc16ba782ad3f6a72d17b50f26c1c8896d8db8665b75a92d7460fe3",
   "cards/off-grid-mesh/competitors.json": "d3b0599efdcaa87302485f2e6574db48fbc606052f4b68831982a0d9a43d2cef",
   "cards/off-grid-meshtastic/card.md": "4628beb7b4730484417063121b03eb65b17d35d02511a16e453cb58dee140024",
@@ -1653,8 +1650,8 @@
   "cards/python-programming/competitors.json": "b128bf9f48070e5592fc535c85e3863a7996d9533880747ec02d1ba9b1b052fe",
   "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
   "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
-  "cards/quantum-physics/card.md": "2b451f35dc716f87f9532ab2e101bc4d61d16eaf70a6e7756d39879fbfe386bb",
-  "cards/quantum-physics/competitors.json": "2b2e1eedc6f50973ef38470f5ccf297479c41848edbe4ded4be4528ff93898ff",
+  "cards/quantum-physics/card.md": "4544bccfa52b47e2fd95467c0f42936575bec291ffb68ac6f9280b0cd651eb10",
+  "cards/quantum-physics/competitors.json": "cafc5cd3b8b9fbfd80bf5439c49908b904219aea04128beafc1f4612da652075",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
@@ -1675,8 +1672,8 @@
   "cards/retirement-planning/competitors.json": "166396287b0d04e9c4cdac33a461988b3f5c764bb4128aa5030627347499a83d",
   "cards/rick-steves/card.md": "10b477a77346114f06ca5f1608d500e7e3d8d09fd5ebe20e2bfb1f3b434d77c6",
   "cards/rick-steves/competitors.json": "92018c6b1fbd5f279b5e51c6027c67f5e95a074cc155dc720974d86f669b6242",
-  "cards/right-broke/card.md": "b9f276e2fafe7713ee2305adb4ce12714a1dcdb59787baaaab07b1122d8f6df1",
-  "cards/right-broke/competitors.json": "5e013fae3d33cfbd1d1daf45d44da67022f7123f39ca850456b6c36389f7567f",
+  "cards/right-broke/card.md": "2c8fc0411e9fe4f19d0e945c7adfa7b774afed2d4f8457b7ab6d0aefca93e53b",
+  "cards/right-broke/competitors.json": "25859ed9a47202c9f3a8093420ff198bb3eca4507becceef3fa7af5024433012",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
   "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
@@ -1811,10 +1808,29 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "8dbce6f0b099cfe027006da16ee838c23bf935fa8465f5260d8dcb0381b5c702"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "household-cybersecurity",
+   "keyword": "household cybersecurity",
+   "position": 1,
+   "eta_date": "2026-12-26"
+  },
+  {
+   "slug": "time-management",
+   "keyword": "time management",
+   "position": 2,
+   "eta_date": "2026-12-26"
+  },
+  {
+   "slug": "kindle-unlimited",
+   "keyword": "kindle unlimited",
+   "position": 3,
+   "eta_date": "2026-12-26"
+  }
+ ],
  "budget": {
-  "date": "2026-12-25",
-  "used": 121,
+  "date": "2026-12-26",
+  "used": 52,
   "limit": 240
  }
 }
