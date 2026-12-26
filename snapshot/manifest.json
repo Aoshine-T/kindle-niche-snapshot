@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-26T02:43:55Z",
+ "generated_at": "2026-12-26T02:53:05Z",
  "topics": 119,
  "cards": 295,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 52,
- "elapsed_seconds": 822,
+ "requests": 84,
+ "elapsed_seconds": 1372,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 474
   },
   "deep": {
-   "words": 5,
-   "requests": 52,
-   "seconds": 822
+   "words": 8,
+   "requests": 84,
+   "seconds": 1372
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,10 @@
   "right-broke",
   "quantum-physics",
   "nursing-mnemonic",
-  "interaction-count"
+  "interaction-count",
+  "household-cybersecurity",
+  "time-management",
+  "kindle-unlimited"
  ],
  "stopped": null,
  "card_index": {
@@ -572,7 +575,7 @@
   },
   "household-cybersecurity": {
    "keyword": "household cybersecurity",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "human-body": {
    "keyword": "human body",
@@ -640,7 +643,7 @@
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "laser-crafter": {
    "keyword": "laser crafter",
@@ -1132,7 +1135,7 @@
   },
   "time-management": {
    "keyword": "time management",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-26"
   },
   "time-traveler": {
    "keyword": "time traveler",
@@ -1484,8 +1487,8 @@
   "cards/homemade-snacks/competitors.json": "85830716630600703382240bea4259292722a63aa50bf2108302d878acc8e1ff",
   "cards/homesteading/card.md": "2dbe0fe00228761486e324c0e64d93288979726590881921eb65441e08c288b9",
   "cards/homesteading/competitors.json": "135ebe170eb441caf1bfd83f69408ec8d9adaf24f639d213d4cec71a26404dce",
-  "cards/household-cybersecurity/card.md": "47f2ce409fe0abd07b7b72f58ec955ba331074860b7530c08f28b01e65c44ac6",
-  "cards/household-cybersecurity/competitors.json": "a4adaedabe516944f3da5cabb74949ed891963863e2a265a8981389fdb71f277",
+  "cards/household-cybersecurity/card.md": "c0d9c78cc3aa9404a85ddaacaddcd7652c052272be2403de4223c5975b58f3be",
+  "cards/household-cybersecurity/competitors.json": "fc207092d4861271859a6cb7060562785fd34bb3e184ce287f72c4f41cdc310c",
   "cards/human-body/card.md": "48c060306147049f3c85ed0c6b5ef06b19ee16e0e9c6ecdd73282fc11868ab44",
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
@@ -1518,8 +1521,8 @@
   "cards/kindle-app/competitors.json": "f2cfb1904a28c9c389bb3d4f7d57e4e01cebc78351bc760883783aab5e97c1bc",
   "cards/kindle-library/card.md": "4e42dcc28e5256d15cb2f9b2c1a67226fb5423dd9361cab644934f02ec4cd0e8",
   "cards/kindle-library/competitors.json": "11059c38158738c4fec5086c15d32d4e862bc4bdaddeece13cd373880994bd3e",
-  "cards/kindle-unlimited/card.md": "a5af91fde4601ea808ad0880456a9c2b07045e1173e85fe8fadd5ba0455e914a",
-  "cards/kindle-unlimited/competitors.json": "1fb4b718b7e176186f44516ce95cee62ee203c38977a794abbcc98f7ec810362",
+  "cards/kindle-unlimited/card.md": "0225588005d790d15aec4fe5ea58ededc6945071a5897911e6ac03a0227b174b",
+  "cards/kindle-unlimited/competitors.json": "c0f4a9474a116830298dfe5a06ba457588324c9369650511fae6efeba8756315",
   "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
   "cards/laser-crafter/competitors.json": "0706291b91d29e5d4bca8bb3d78e25983a6f330d85d284e927b31d6d1eaa625a",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
@@ -1764,8 +1767,8 @@
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
   "cards/thinking-clearly/card.md": "8824c08738bbbbf2e2422c4136a46d0ccdc58127d489870ff311b1bde2435623",
   "cards/thinking-clearly/competitors.json": "9324843b9a327020452cae6ab19d4a2a323b87ba956ce2d59c2c6c6f8fc0333c",
-  "cards/time-management/card.md": "5da726cf7f056f7e98b7fd5129ac964f85cb04d2cbabd00feac7cec442b1ea18",
-  "cards/time-management/competitors.json": "c10c06d8f7d1756f96dcc9ae0c28cb6cbd6fc1633a220787ece4e021174846cd",
+  "cards/time-management/card.md": "624c22b051edf4b0935be2d403b745d2bb2385bbe1594b038c1423754efc09be",
+  "cards/time-management/competitors.json": "f344e8637617834d116126f53a993323f72e309072c83f4e9077bb0eb250069e",
   "cards/time-traveler/card.md": "c185641b82db920f648f4ea5f8934cd52c5d3fb163f2924824482564a7868c25",
   "cards/time-traveler/competitors.json": "6f1d408424c3e0787d33c6006e7d1a6b10f375b29b87d37f1e567d278cb85c27",
   "cards/too-late/card.md": "1e8daa43dd7d8b9faaa523d0d9205b1eda7c9bfdb4c95be5110f6da7ad82eb45",
@@ -1808,29 +1811,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "8dbce6f0b099cfe027006da16ee838c23bf935fa8465f5260d8dcb0381b5c702"
  },
- "queue": [
-  {
-   "slug": "household-cybersecurity",
-   "keyword": "household cybersecurity",
-   "position": 1,
-   "eta_date": "2026-12-26"
-  },
-  {
-   "slug": "time-management",
-   "keyword": "time management",
-   "position": 2,
-   "eta_date": "2026-12-26"
-  },
-  {
-   "slug": "kindle-unlimited",
-   "keyword": "kindle unlimited",
-   "position": 3,
-   "eta_date": "2026-12-26"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2026-12-26",
-  "used": 52,
+  "used": 84,
   "limit": 240
  }
 }
