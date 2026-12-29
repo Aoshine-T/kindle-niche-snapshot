@@ -1,31 +1,35 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-29T02:08:38Z",
+ "generated_at": "2026-12-29T02:41:22Z",
  "topics": 110,
- "cards": 295,
+ "cards": 298,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 489,
+ "requests": 46,
+ "elapsed_seconds": 654,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 16,
-   "requests": 85,
-   "seconds": 1918
+   "words": 3,
+   "requests": 46,
+   "seconds": 654
   },
   "seeds": {
    "seeds": 34
   }
  },
- "new_cards": [],
+ "new_cards": [
+  "lasting-connections",
+  "jesus-will",
+  "nclex-rn-exam"
+ ],
  "stopped": null,
  "card_index": {
   "academic-talk": {
@@ -620,6 +624,10 @@
    "keyword": "isometrics anywhere",
    "fetched_at": "2026-12-09"
   },
+  "jesus-will": {
+   "keyword": "jesus will",
+   "fetched_at": "2026-12-29"
+  },
   "just-add-water-mason": {
    "keyword": "just-add-water mason",
    "fetched_at": "2026-10-24"
@@ -639,6 +647,10 @@
   "laser-crafter": {
    "keyword": "laser crafter",
    "fetched_at": "2026-12-23"
+  },
+  "lasting-connections": {
+   "keyword": "lasting connections",
+   "fetched_at": "2026-12-29"
   },
   "lead-anyway": {
    "keyword": "lead anyway",
@@ -767,6 +779,10 @@
   "navy-seal": {
    "keyword": "navy seal",
    "fetched_at": "2026-11-17"
+  },
+  "nclex-rn-exam": {
+   "keyword": "nclex-rn exam",
+   "fetched_at": "2026-12-29"
   },
   "neurodivergent-adults": {
    "keyword": "neurodivergent adults",
@@ -1506,6 +1522,8 @@
   "cards/iphone-photography/competitors.json": "e6f215ef7917a4a744063ca20fe887becc7ef662b97cd759341d5ef9eb156113",
   "cards/isometrics-anywhere/card.md": "a29642377cdb675632eb3caf6d710691a720b9c0006108c5f5a820b7846dcf70",
   "cards/isometrics-anywhere/competitors.json": "e4a2eb6b650860ef359ae65e6b2cba3535241f255323c1af17c7ef55aa0a7930",
+  "cards/jesus-will/card.md": "8a4b3ed85fc5ba48acc183380ddd51a8ffd4b811ebb83f1ab7fac8ff9e17cc89",
+  "cards/jesus-will/competitors.json": "8d13f461bec0daae18ecf7bd6701be78a28b0e31681d055800c9d5b9d57da33a",
   "cards/just-add-water-mason/card.md": "1ee51c7ba22a9edf9e7375744e073eb861fc77b5d8230e00e45276235b61c8b4",
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
   "cards/kindle-app/card.md": "485520ba9ea33762b0134ff760a15273ea1bf99c5d69b9ceb47588d34ff0d492",
@@ -1516,6 +1534,8 @@
   "cards/kindle-unlimited/competitors.json": "c0f4a9474a116830298dfe5a06ba457588324c9369650511fae6efeba8756315",
   "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
   "cards/laser-crafter/competitors.json": "0706291b91d29e5d4bca8bb3d78e25983a6f330d85d284e927b31d6d1eaa625a",
+  "cards/lasting-connections/card.md": "a7fd7895fc8944c83f89e90cdeb13590bf8cc032524bee4dad0633556237e732",
+  "cards/lasting-connections/competitors.json": "1a704656de0b639eac32609225e0029f3d8d25364e20e48df104a9599ccb63bd",
   "cards/lead-anyway/card.md": "c8f74ddaf337a3b4f3686a27b568233740efb6e279df8702aaf4b46713b9b35b",
   "cards/lead-anyway/competitors.json": "3e45784708543d6dff143737cfd225527ed11805e3b61d0b8f5cf4f8c02f7b8d",
   "cards/leading-former/card.md": "2cd028deb7cfb40c72dd20f6aeef8d29353af449fdec9f220544fb5183ddaf89",
@@ -1580,6 +1600,8 @@
   "cards/music-theory/competitors.json": "1104b7ee56113fd4d31825541863e6a898d535faed4f29c9af8aa42a7c7f0f4c",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
   "cards/navy-seal/competitors.json": "b52b323620732a8394d26e40ae6c4154bca06fbb10d6d332ee8ffe0f07c0f739",
+  "cards/nclex-rn-exam/card.md": "99b99e91da1316a5cb43de2f7c5657d6316dc808ce7a653dcd0e8b1da4b41ee2",
+  "cards/nclex-rn-exam/competitors.json": "d7de0a5cbec62da1c686c5b3bf6270ace1574224c82a9aa1536a485052c859ee",
   "cards/neurodivergent-adults/card.md": "3ff522f5aee78d1ea6b7034c4366c4cf0c99f65194a5b0476b9da45abf17fa90",
   "cards/neurodivergent-adults/competitors.json": "a203e6791b2eae60b44e9b74ca046c59f86224565888228a07b89895a1d9b819",
   "cards/neurodivergent-brain/card.md": "03d878a920eae45ba6b3804870f529dd815e6f21f9cb12162edeb6931b267c6d",
@@ -1804,249 +1826,231 @@
  },
  "queue": [
   {
-   "slug": "lasting-connections",
-   "keyword": "lasting connections",
-   "position": 1,
-   "eta_date": "2026-12-29"
-  },
-  {
-   "slug": "jesus-will",
-   "keyword": "jesus will",
-   "position": 2,
-   "eta_date": "2026-12-29"
-  },
-  {
-   "slug": "nclex-rn-exam",
-   "keyword": "nclex-rn exam",
-   "position": 3,
-   "eta_date": "2026-12-29"
-  },
-  {
    "slug": "existential-despair",
    "keyword": "existential despair",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "sri-lanka",
    "keyword": "sri lanka",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "ai-endgame",
    "keyword": "ai endgame",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "ai-explained",
    "keyword": "ai explained",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "learn-french",
    "keyword": "learn french",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "ninja-creami",
    "keyword": "ninja creami",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "honest-manager",
    "keyword": "honest manager",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "nintendo-switch",
    "keyword": "nintendo switch",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "kindle-explained",
    "keyword": "kindle explained",
-   "position": 12,
+   "position": 9,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "meshtastic-family",
    "keyword": "meshtastic family",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "self-love-roadmap",
    "keyword": "self-love roadmap",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "universal-orlando",
    "keyword": "universal orlando",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "articulation-training",
    "keyword": "articulation training",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "executive-functioning",
    "keyword": "executive functioning",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "adult-children",
    "keyword": "adult children",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "ham-radio",
    "keyword": "ham radio",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "family-meals",
    "keyword": "family meals",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "coding-required",
    "keyword": "coding required",
-   "position": 23,
+   "position": 20,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "learn-faster",
    "keyword": "learn faster",
-   "position": 24,
+   "position": 21,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 25,
+   "position": 22,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mediterranean-diet",
    "keyword": "mediterranean diet",
-   "position": 26,
+   "position": 23,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 27,
+   "position": 24,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 28,
+   "position": 25,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 29,
+   "position": 26,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 30,
+   "position": 27,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 31,
+   "position": 28,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 32,
+   "position": 29,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 33,
+   "position": 30,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 34,
+   "position": 31,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 35,
+   "position": 32,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 36,
+   "position": 33,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 37,
+   "position": 34,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 38,
+   "position": 35,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 39,
+   "position": 36,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 40,
+   "position": 37,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-29",
-  "used": 45,
+  "used": 91,
   "limit": 240
  }
 }
