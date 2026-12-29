@@ -1,0 +1,246 @@
+[
+ {
+  "asin": "B0HGP481SZ",
+  "title": "AI Explained: A Guide for Non-Technical Readers",
+  "bsr": 661251,
+  "rating": 5.0,
+  "price": 19.0,
+  "pub_date": "2026-08-25",
+  "pages": 244,
+  "publisher": "Wiley",
+  "cats": [
+   [
+    145,
+    "Artificial Intelligence Expert Systems"
+   ],
+   [
+    163,
+    "Expert Systems"
+   ],
+   [
+    376,
+    "Generative AI (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 3,
+  "description": "Understand how artificial intelligence actually works, from first principles to generative models AI Explained: A Guide for Non-Technical Readers builds understanding of artificial intelligence from first principles rather than diving in at the top. Written by experienced policy and technical experts, the book walks through rules and logic-based approaches, statistical methods, neural networks, machine learning, and generative models in accessible, structured terms. Each major section concludes with a dedicated use-cases chapter grounding abstract concepts in practical scenarios drawn from healthcare, law, and business. Rather than teaching readers how to build or deploy AI, the book answers a more fundamental question: how do these systems achieve the outcomes they produce? Coverage of AI policy, ethics, and societal impact rounds out the treatment, informed directly by the authors' advisory roles with governments and international bodies. Readers will also find: A structured progression from foundational principles through symbolic, statistical, connective, learning, and generative approaches to AI Real-world use cases connecting each branch of AI to familiar scenarios in professional and everyday contexts Balanced coverage of AI ethics, regulation, and societal impact drawn from direct policy advisory experience Clear explanations of how neural networks, machine learning algorithms, and large language models produce their results An approachable foundation suited equally to cross-disciplinary university courses and independent professional development Written for lawyers, business leaders, policymakers, healthcare professionals, educators, journalists, and other non-technical professionals who need to understand AI rather than build it, this book replaces confusion w"
+ },
+ {
+  "asin": "B0DHHK2R85",
+  "title": "AI Explained: Facts, Fiction, and Future",
+  "bsr": 1214306,
+  "rating": 4.4,
+  "price": 9.99,
+  "pub_date": "2024-09-18",
+  "pages": 98,
+  "publisher": null,
+  "cats": [
+   [
+    758,
+    "Two-Hour Computers & Technology Short Reads"
+   ],
+   [
+    799,
+    "General Anthropology"
+   ],
+   [
+    1850,
+    "Artificial Intelligence & Semantics"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 46,
+  "description": "Written by a human, for humans. Discover the incredible impact of AI with this must-read guide from best-selling author Nigel Poulton. From revolutionising our daily lives to shaping global politics , global economies , national security , and even sports , AI is changing the world in ways we never thought possible. But beware - with great power comes great responsibility, and this book doesn't shy away from the ethical dilemmas , risks , and potential threats of AI. Learn the truth about AIs and how we create them Uncover the potential for positive change in areas such as education, healthcare, transportation, and even sports Gain insights into the latest developments in AI, including ChatGPT, deepfakes, bias, consciousness, and ethics Understand the challenges surrounding AI consciousness and self-awareness Consider the dangers of AIs falling into the wrong hands or AIs going rogue Explore real-world examples and draw your own conclusions about the impact of AI on our economy, local and global politics, national security, and the climate If you're intrigued about AI and want to understand its incredible potential, this book is a game-changer. It reads like a novel but is packed with facts and insights, delivering a thought-provoking exploration of AI that will challenge the way you think about technology and its impact on our daily lives and the future of humanity. Once you pick it up, you won't want to put it down!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstanceSZHIzF1w-fX1Ps6L2fUN8g')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);dis"
+ },
+ {
+  "asin": "B0HTKBMJJS",
+  "title": "AI Explained: The Missing Guide to LLMs, Tokens, RAG, Agents, MCP and Other Key AI Concept",
+  "bsr": 62856,
+  "rating": 5.0,
+  "price": 2.99,
+  "pub_date": "2026-12-21",
+  "pages": 127,
+  "publisher": null,
+  "cats": [
+   [
+    6,
+    "Neural Networks"
+   ],
+   [
+    10,
+    "Computer Neural Networks"
+   ],
+   [
+    17,
+    "Generative AI"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Artificial intelligence is everywhere, and so is its vocabulary. Terms like large language models, tokens, prompt engineering, RAG, AI agents and MCP come up in product launches, news stories and everyday conversations, often as if everyone already knows what they mean. Most people don't. Technical explanations often assume a background in machine learning, while oversimplified ones leave you no clearer about what is really going on. AI Explained fills that gap. It explains the key ideas behind modern AI in plain English, with everyday analogies and clear diagrams, and you don't need a programming background to follow it. Inside, you'll learn: What AI, machine learning, neural networks and deep learning are, and how large, small, vision and multimodal models differ How language models work, including parameters, tokens, context windows, temperature and mixture of experts How models are trained and improved, covering fine-tuning, LoRA, RLHF, distillation, quantization and model routing What prompts, prompt engineering and context engineering really mean, and how APIs and structured outputs work What makes an AI agent different from a model, and how tools, the agent loop and the harness fit together Why models hallucinate, and how grounding, RAG, vector databases and memory help produce reliable answers How agents gain new abilities through MCP, agent skills and computer use, and how sandboxes and human oversight keep them safe How to judge AI systems with benchmarks and evals, how to understand risks like prompt injection and data exfiltration, and how open-weights models compare with closed ones Each chapter ends with a short recap, so you can review the key ideas before moving on. Whether you use AI tools every day, work alongside them, or simply want to understand the"
+ },
+ {
+  "asin": "B0HNN847P8",
+  "title": "AI Explained : A Step-by-Step Guide for Everyday People to Understand and Use Artificial I",
+  "bsr": null,
+  "rating": 4.5,
+  "price": 5.99,
+  "pub_date": "2026-10-20",
+  "pages": 142,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Artificial Intelligence Is Changing the World. Are You Ready to Understand It? Artificial intelligence is transforming how we work, communicate, research, manage businesses, and make everyday decisions. Yet for many adults, AI still feels confusing, intimidating, or designed for people who grew up with technology. AI EXPLAINED by Elias K. Raman makes it approachable. Written for everyday readers, especially adults ages 40 to 69, this practical guide replaces technical jargon with clear explanations, useful examples, and a realistic path to confidence. You do not need programming skills or a background in computers. You only need curiosity. Whether you are a professional, business owner, entrepreneur, retiree, or lifelong learner, this book helps you understand what AI can do and how to decide when it is worth using. WHAT YOU WILL DISCOVER Understand AI Without the Confusion Learn what artificial intelligence is, how it works in everyday terms, where it is already being used, and why its limitations matter. Separate useful possibilities from exaggerated promises. Explore 32 AI Tools Get acquainted with 32 tools and their different purposes. Learn how to compare options for writing, research, organization, creativity, and business tasks instead of chasing every new trend. Try 60 Practical Projects Put ideas into action through relatable projects, including: • Writing professional emails and letters • Improving resumes and preparing for interviews • Researching topics and comparing choices • Brainstorming business and marketing ideas • Organizing schedules and daily responsibilities • Planning trips and personal activities • Creating presentations and written content • Simplifying complex information • Exploring creative interests • Finding ways to work more efficiently As"
+ },
+ {
+  "asin": "B0H8ZQSV58",
+  "title": "Artificial Intelligence Explained: The Ultimate Beginner's Guide to AI, Machine Learning, ",
+  "bsr": 591607,
+  "rating": 5.0,
+  "price": 5.0,
+  "pub_date": "2026-07-15",
+  "pages": 165,
+  "publisher": null,
+  "cats": [
+   [
+    546,
+    "Generative AI"
+   ],
+   [
+    801,
+    "Computers & Technology"
+   ],
+   [
+    828,
+    "Generative AI (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Artificial Intelligence Explained is a clear, practical, and beginner-friendly guide to understanding the fascinating world of AI. Whether you're a student, professional, teacher, entrepreneur, or simply curious about Artificial Intelligence, this book explains complex concepts in simple language using everyday examples and easy-to-understand analogies. You'll learn what Artificial Intelligence is, how it differs from traditional programming, and how technologies such as Machine Learning, Deep Learning, Neural Networks, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Vector Databases, AI Agents, and Transformers work together to power today's intelligent applications. The book also introduces Data Science, Data Analytics, Data Engineering, AI Engineering, and MLOps, helping you understand the broader AI ecosystem. Rather than focusing on complex mathematics or academic theory, this book emphasizes intuition, practical understanding, and real-world applications. By the end, you'll have a solid foundation in AI and a clear roadmap for continuing your learning journey. If you're looking for one comprehensive yet accessible introduction to modern Artificial Intelligence, this book is the perfect place to start.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_7\"]', '#CardInstanceOG97eHZp96s44l5ufR5XAA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_7',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);hei"
+ },
+ {
+  "asin": "B0HS6HTTY1",
+  "title": "AI, Plainly Explained: What It Is, What It Is Not, and How to Use It Well (Plainly Explain",
+  "bsr": 1686995,
+  "rating": 4.5,
+  "price": 2.99,
+  "pub_date": "2026-11-22",
+  "pages": 47,
+  "publisher": null,
+  "cats": [
+   [
+    445,
+    "Computer Literacy"
+   ],
+   [
+    621,
+    "90-Minute Computers & Technology Short Reads"
+   ],
+   [
+    1041,
+    "Computers & Technology Teaching & Reference"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "You hear about AI every day. On the news. At work. In your phone. But what is it, really? And how do you use it without getting fooled? AI, Plainly Explained answers those questions in short, simple sentences. One idea per chapter. No maths, no code and no jargon. If a five-year-old could follow it, so can a busy adult. Inside, you will learn: What AI is: a computer that learns from examples and makes good guesses How chat tools work, and why they can sound sure and still be wrong What AI is good at, and what you should never trust it with How to ask clearly, so you get useful answers the first time How to keep your private details safe How to spot fake voices, pictures and scam messages, and where to report them in the UK How people who work for themselves can use AI for the small jobs Every chapter ends with one thing to remember or one thing to try. A short glossary explains the key words. Facts about UK rules come from official sources, listed at the back so you can check them yourself. This book was written with the help of AI tools and checked against its sources. It explains ideas. It is not financial, tax or legal advice. Part of the Plainly Explained series: big topics, small words.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstance0dZc04eJjJTviNguUFa9JA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_0',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);height:20px;margin-right:4px;width:20px"
+ },
+ {
+  "asin": "B0HB575PHX",
+  "title": "AI Explained: A Beginner's Guide to Understanding Artificial Intelligence",
+  "bsr": 3843526,
+  "rating": 5.0,
+  "price": 5.0,
+  "pub_date": "2026-07-23",
+  "pages": 102,
+  "publisher": null,
+  "cats": [
+   [
+    1200,
+    "Computer Literacy"
+   ],
+   [
+    3687,
+    "Computers & Technology Teaching & Reference"
+   ],
+   [
+    5535,
+    "Generative AI"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 2,
+  "description": "You don't need to code. You don't need maths. You just need someone to explain it properly. Everyone is talking about AI. Most explanations either drown you in jargon or tell you nothing you can actually use. This book does neither. AI Explained takes you from \"I have no idea how this works\" to genuinely comfortable using AI, in 15 short chapters built on everyday comparisons instead of technical language. A toaster versus a learning machine. Training a dog versus training a model. An orchestra tuning itself through feedback. Inside you will find: What AI actually is, and what it is not How machines \"learn\", explained without a single equation What neural networks do, in plain English How ChatGPT and Claude really work under the hood Why AI confidently makes things up, and how to spot it The ethics: bias, fairness, and what to watch for How to write prompts that actually get results Which AI tool to reach for, for which everyday task A 30-day plan for building real, practical fluency A full glossary of AI terms to keep coming back to No jargon. No code. No maths. Just clear explanations that stick, written for total beginners who want to understand AI rather than nod along when it comes up. Whether you are curious, cautious, or simply tired of feeling left behind, this is the book that gets you fluent.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceC0QI6u5phAduwZd-R2noag')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_4',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white"
+ },
+ {
+  "asin": "B0HVM6XL8S",
+  "title": "AI Explained for Parents: A Practical Guide for Families with Kids Ages 6 to 12",
+  "bsr": 1742078,
+  "rating": 5.0,
+  "price": 4.99,
+  "pub_date": "2026-12-10",
+  "pages": 131,
+  "publisher": null,
+  "cats": [
+   [
+    294,
+    "Parent Participation in Education"
+   ],
+   [
+    698,
+    "School-Age Children"
+   ],
+   [
+    1295,
+    "Parent Participation in Education (Books)"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "“Dad, what’s artificial intelligence?” My daughter was 8 when she asked me that, and I answered with another question: “Did you finish your homework?” Today she’s 13, and AI helps her text her friends, reminds her what she still has to do and, if nobody’s looking, does her homework. This book is what I wish I’d had that afternoon. AI Explained for Parents is a practical, dad-to-dad guide to understanding what artificial intelligence is, where it’s already hiding in your home, and how to help your kids use it with good judgment. No tech jargon, no scare tactics: if you can send a voice note, you’re ready. Inside you’ll find: What AI is and how chatbots like ChatGPT, Gemini and Meta AI work, explained with everyday examples. The questions your kid is going to ask you (Is it alive? Does it love me? Why does it use so much water?) with short answers you can say as is. Talking toys, AI “friend” apps and AI-made videos: what to watch for and how to spot them. Fake photos, doctored stickers of classmates, cloned voices and scams, plus the family code word that protects kids and grown-ups alike. AI and school: how to make it a helper instead of a replacement, with prompts that make it teach instead of doing the homework. A quick guide by age (6 to 8, 9 to 10 and 11 to 12), activities to do together, a house rules sheet and a table of minimum ages for popular apps. Dad writes, daughter draws. Every illustration is by Antonia, who also has her own box in every chapter to share how kids really see AI. For moms, dads, grandparents and caregivers who are ready to stop dodging the question and start the conversation.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_4\"]', '#CardInstanceCG5Kvi3jdy71ET9c-F6v_w')('mark', 'bb')} if(window.uet){window.uet("
+ },
+ {
+  "asin": "B0HVXZBB8S",
+  "title": "Notion AI Explained: A Practical Learning Guide to Business Operations, Knowledge, Project",
+  "bsr": null,
+  "rating": null,
+  "price": null,
+  "pub_date": null,
+  "pages": null,
+  "publisher": null,
+  "cats": null,
+  "free_promo": null,
+  "reviews_n": null,
+  "description": "Transform the way you organize, manage, and automate your business with Notion AI. Notion is more than a productivity platform. It combines artificial intelligence, knowledge management, project organization, connected databases, and intelligent automation into a unified digital workspace. Notion AI Explained, part of the How to Business with AI learning guide series from The Symbolic Blend LLC, provides a structured, practical approach to understanding and applying these powerful capabilities. Featuring 56 comprehensive lessons and 168 practical business examples, this guide helps entrepreneurs, business professionals, content creators, students, and teams develop the knowledge and confidence to make Notion AI an effective part of their everyday operations. Discover how to: Create and organize intelligent workspaces, pages, databases, and dashboards. Use Notion AI to generate, refine, summarize, and translate content. Build effective knowledge management systems and company wikis. Manage projects, tasks, responsibilities, and business workflows. Create and configure AI agents for recurring tasks and intelligent automation. Use Agent instructions, skills, routines, and personalization. Conduct research and retrieve information through Enterprise Search. Capture meetings, summarize discussions, and extract actionable insights. Connect external applications, email, calendars, and business resources. Explore Model Context Protocol (MCP), developer tools, and advanced integrations. Understand AI models, usage allowances, credits, permissions, and privacy. Each lesson combines practical explanations, implementation guidance, common mistakes to avoid, and three real-world business scenarios with actionable prompts or operating instructions. The guide also includes an implemen"
+ },
+ {
+  "asin": "B0BRJVFYLM",
+  "title": "AI Explained: Artificial Intelligence: From Origins to the Future",
+  "bsr": 4255995,
+  "rating": 4.0,
+  "price": 2.99,
+  "pub_date": "2023-01-01",
+  "pages": 67,
+  "publisher": null,
+  "cats": [
+   [
+    5576,
+    "Computers & Technology Industry"
+   ],
+   [
+    5886,
+    "Two-Hour Computers & Technology Short Reads"
+   ],
+   [
+    9691,
+    "AI & Semantics"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Artificial Intelligence, or AI, is the buzzword of the year. Yet, it is not generally understood what the enabling technologies of AI are, which is essential to take advantage of their capabilities and adapt to the following changes in society and business driven by AI. This book is a practical tool for those who want to understand what powers AI, how it works, and what the most important concepts associated with AI are. After reading it, you may find AI and its capabilities much easier to understand and be able to foresee what the future holds for us. The accessible language used to describe the complex concepts and engineering principles associated with AI makes this book accessible to anyone without technical skills in this subject. The goal is to democratize AI and let business managers, entrepreneurs, and citizens like you be prepared for the massive adoption of AI. You will not only understand the changes as a consequence of AI but also be part of the change . Antonio Flores (www.antonioflores.us) is a published author of six other books. With more than 20 years of experience, he holds two M.Sc. in Engineering (Telecommunications and Electronics), an International Executive MBA from the top-ranked school IESE, and an M.Sc. in International Trade. He has been a university professor, the founder of four startups, and an executive in large international firms. Flores is a Technology Advisor in Artificial Intelligence, Robotics, and Digitalization for the European Commission and a Senior Member of IEEE. He currently runs the Global Institute of Advisors as the CEO.  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_0\"]', '#CardInstancerUu6FpSCoGbByM_DC9foHg')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_"
+ }
+]

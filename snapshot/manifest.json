@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-29T02:41:22Z",
+ "generated_at": "2026-12-29T02:58:24Z",
  "topics": 110,
- "cards": 298,
+ "cards": 302,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 46,
- "elapsed_seconds": 654,
+ "requests": 114,
+ "elapsed_seconds": 1676,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 3,
-   "requests": 46,
-   "seconds": 654
+   "words": 7,
+   "requests": 114,
+   "seconds": 1676
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "lasting-connections",
   "jesus-will",
-  "nclex-rn-exam"
+  "nclex-rn-exam",
+  "existential-despair",
+  "sri-lanka",
+  "ai-endgame",
+  "ai-explained"
  ],
  "stopped": null,
  "card_index": {
@@ -75,6 +79,14 @@
   "ai-apocalypse": {
    "keyword": "ai apocalypse",
    "fetched_at": "2026-10-29"
+  },
+  "ai-endgame": {
+   "keyword": "ai endgame",
+   "fetched_at": "2026-12-29"
+  },
+  "ai-explained": {
+   "keyword": "ai explained",
+   "fetched_at": "2026-12-29"
   },
   "ai-for-beginners": {
    "keyword": "ai for beginners",
@@ -379,6 +391,10 @@
   "excel": {
    "keyword": "excel",
    "fetched_at": "2026-12-28"
+  },
+  "existential-despair": {
+   "keyword": "existential despair",
+   "fetched_at": "2026-12-29"
   },
   "falling-asleep": {
    "keyword": "falling asleep",
@@ -1068,6 +1084,10 @@
    "keyword": "speak up",
    "fetched_at": "2026-10-28"
   },
+  "sri-lanka": {
+   "keyword": "sri lanka",
+   "fetched_at": "2026-12-29"
+  },
   "stack-high-value": {
    "keyword": "stack high-value",
    "fetched_at": "2026-11-15"
@@ -1248,6 +1268,10 @@
   "cards/ai-agents/competitors.json": "895ec673f500ae8b3d07d50dead60ede0ae83e4135a7adbffacaec52631f72fc",
   "cards/ai-apocalypse/card.md": "ea1f613a732bec7e14760e16ea8e279239e60c1ba69c93902ac4199b6de359c2",
   "cards/ai-apocalypse/competitors.json": "7564e2bc913e68246637c34e7243b606e4f370570df9fbac25b916df07ed3d7a",
+  "cards/ai-endgame/card.md": "da8e599b54b2ad5d0a7252451d9b4eaaf814fc2c19c8667ea32f12063d939afa",
+  "cards/ai-endgame/competitors.json": "037f70de3edc647f96e268b511db794735bc2d5e6ad3676a69465d01611421c7",
+  "cards/ai-explained/card.md": "266fd6dc165c68650ece74c1c76dae99a941a4d38f5b3586be451f7c59ffc02f",
+  "cards/ai-explained/competitors.json": "b4eb71e9f33d9035956fe34a9adc7baf73853201d42c2c8faa338a135ac3501d",
   "cards/ai-for-beginners/card.md": "aa0f1442aae9cc648791279725b949f59e174991a6cceedf87268ccf668e29d8",
   "cards/ai-for-beginners/competitors.json": "1d6c47fea6829f0b9f47f28af5f10fdd0440f2f2379d3f4cbb1d8f1fa58efd09",
   "cards/ai-industry/card.md": "113e47238951407dd76951204860225268c3c0bb25e6547cddf5e5f85108bbd9",
@@ -1400,6 +1424,8 @@
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "ea59e7d7838434be0092301f489347f47612ebd716854aca76406c39366f2ded",
   "cards/excel/competitors.json": "312dc124a288814ff2958f98ad4bd119970acf0e2d6992feb260d06d8ae89a4c",
+  "cards/existential-despair/card.md": "60619a43a1a39cffd8c6673da00e160a336db5efd79d06e7bfb9711bc817f3d7",
+  "cards/existential-despair/competitors.json": "161ae9516ed72513f2e7bf566bf1627c11cd52d22748081a3c366ecdd7ca001d",
   "cards/falling-asleep/card.md": "0445ae36819ec96ec30f5898691d8801dcba8f46ec4cf478ed8327d864a1a589",
   "cards/falling-asleep/competitors.json": "4478ae40a5bb5b8c3263848715ad8e1d1c6714e4a9be5da06b22c6558687c199",
   "cards/family-meals/card.md": "32c98797336c95191b10c0640a610ff4d1913f64f4eaec8e3d8d04329bc69cf7",
@@ -1744,6 +1770,8 @@
   "cards/sourdough/competitors.json": "937d78939e1a9bfdede8184b53860731fb7e732775554ebcd0e1f5fde54307aa",
   "cards/speak-up/card.md": "6b23cfdc5423b7b7e0e0df194e890703e4a97ced67ebeda82d299a11a2b79aa0",
   "cards/speak-up/competitors.json": "5f44c9d12bd95251fe7e71e870ec8f7145db912de55582d17a8179e882151d3d",
+  "cards/sri-lanka/card.md": "f22084e0a8dd774896709cac939d8c64e974b81dce614a87268a41830862f28d",
+  "cards/sri-lanka/competitors.json": "b0d8d5d88ef93b61fe3979452efa9174fbfd1ccb2bf1091af76fcfc11b29bcf0",
   "cards/stack-high-value/card.md": "dd918ed50ae37fd96b8df3219f917240325e216db960063acfac41c62d121d1b",
   "cards/stack-high-value/competitors.json": "aedd890edd42ba06befe6caf7197e54ab9f912ccf911bb8ac68d151c43245023",
   "cards/stand-out/card.md": "18456c9624c3985233c61a102449ef43fc0d68581d812e64a79aa9847d07f062",
@@ -1826,231 +1854,207 @@
  },
  "queue": [
   {
-   "slug": "existential-despair",
-   "keyword": "existential despair",
-   "position": 1,
-   "eta_date": "2026-12-29"
-  },
-  {
-   "slug": "sri-lanka",
-   "keyword": "sri lanka",
-   "position": 2,
-   "eta_date": "2026-12-29"
-  },
-  {
-   "slug": "ai-endgame",
-   "keyword": "ai endgame",
-   "position": 3,
-   "eta_date": "2026-12-29"
-  },
-  {
-   "slug": "ai-explained",
-   "keyword": "ai explained",
-   "position": 4,
-   "eta_date": "2026-12-29"
-  },
-  {
    "slug": "learn-french",
    "keyword": "learn french",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "ninja-creami",
    "keyword": "ninja creami",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-29"
   },
   {
    "slug": "honest-manager",
    "keyword": "honest manager",
-   "position": 7,
-   "eta_date": "2026-12-30"
+   "position": 3,
+   "eta_date": "2026-12-29"
   },
   {
    "slug": "nintendo-switch",
    "keyword": "nintendo switch",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "kindle-explained",
    "keyword": "kindle explained",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "meshtastic-family",
    "keyword": "meshtastic family",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "self-love-roadmap",
    "keyword": "self-love roadmap",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "universal-orlando",
    "keyword": "universal orlando",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "articulation-training",
    "keyword": "articulation training",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "executive-functioning",
    "keyword": "executive functioning",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "adult-children",
    "keyword": "adult children",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "ham-radio",
    "keyword": "ham radio",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "family-meals",
    "keyword": "family meals",
-   "position": 18,
-   "eta_date": "2026-12-31"
+   "position": 14,
+   "eta_date": "2026-12-30"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "coding-required",
    "keyword": "coding required",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "learn-faster",
    "keyword": "learn faster",
-   "position": 21,
+   "position": 17,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 22,
+   "position": 18,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mediterranean-diet",
    "keyword": "mediterranean diet",
-   "position": 23,
+   "position": 19,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 24,
+   "position": 20,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 25,
+   "position": 21,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 26,
+   "position": 22,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 27,
+   "position": 23,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 28,
+   "position": 24,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 29,
-   "eta_date": "2027-01-01"
+   "position": 25,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 30,
+   "position": 26,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 31,
+   "position": 27,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 32,
+   "position": 28,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 33,
+   "position": 29,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 34,
+   "position": 30,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 35,
+   "position": 31,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 36,
+   "position": 32,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 37,
+   "position": 33,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-29",
-  "used": 91,
+  "used": 159,
   "limit": 240
  }
 }
