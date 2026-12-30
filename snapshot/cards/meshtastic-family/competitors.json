@@ -1,0 +1,259 @@
+[
+ {
+  "asin": "B0HP8ZQJ9Q",
+  "title": "Meshtastic Family Emergency Communication Handbook: Stay in Touch When Cell Towers Go Down",
+  "bsr": 121889,
+  "rating": 4.8,
+  "price": 9.97,
+  "pub_date": "2026-11-26",
+  "pages": 217,
+  "publisher": null,
+  "cats": [
+   [
+    2,
+    "Wireless Computer Networks"
+   ],
+   [
+    6,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    8,
+    "Radio & Wireless Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 22,
+  "description": "When the power goes out and your phone shows \"No Service,\" how will your family reach each other? After hurricanes, wildfires, ice storms and earthquakes, cell networks often fail for hours or days, right when you most need to know that your children, your spouse and your parents are safe. Walkie-talkies help, but someone has to be listening at the right moment, and anyone can hear you. Meshtastic turns small, affordable radio devices into a private, encrypted text messaging network that works with no cell towers, no internet, no monthly fees and no ham license. You type on your own phone, just like a text message. This book shows your family exactly how to build one and how to use it when it matters. Written for families, not radio engineers. If you can install an app and follow numbered steps, you can do everything in this book. Inside you will learn how to: • Choose the right device for every person: card trackers for children, pocket nodes for adults, keyboard devices for grandparents without smartphones, and a Home Base Node for your house • Avoid the costly buying mistakes , including the wrong frequency version and devices that do not run Meshtastic • Set up your first two devices in about an hour , step by step, from the box to your first message • Create a private Family Channel with strong encryption and share it safely • Fix the number one setup problem that makes new networks \"not work\" (hint: Long Fast and Long Turbo cannot hear each other) • Get real range with antennas, height and a Home Base Node, and test it on your own streets • Keep your network running for days with power banks and simple solar • Write a Family Communication Plan with triggers, check-in times, a simple message format and meeting places, with a completed sample plan • Practice with 10"
+ },
+ {
+  "asin": "B0HXZD75ZV",
+  "title": "MESHTASTIC FOR EMERGENCY PREPAREDNESS: Building Reliable Off-Grid Communication Networks f",
+  "bsr": null,
+  "rating": null,
+  "price": 12.7,
+  "pub_date": "2026-12-27",
+  "pages": 333,
+  "publisher": null,
+  "cats": [],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "WHEN CELL TOWERS GO DOWN AND THE INTERNET DISAPPEARS, HOW WILL YOU STAY CONNECTED? Emergency preparedness is about more than storing food, water, and supplies. It is also about maintaining communication with your family, neighbors, and community when conventional infrastructure becomes unreliable. Meshtastic for Emergency Preparedness is a practical, step-by-step guide to building independent communication networks using affordable, low-power LoRa radio technology. Whether you are preparing for natural disasters, extended power outages, infrastructure disruptions, or life in remote locations, this book provides the knowledge and practical strategies to establish, test, and maintain an off-grid messaging network. Inside, you will learn how to: Select and configure compatible Meshtastic radio equipment. Establish household and neighborhood mesh networks. Configure private communication channels. Build solar-powered relay stations. Optimize antenna placement, coverage, and network reliability. Manage batteries and emergency power supplies. Develop family emergency communication plans. Prepare portable radio communication kits. Protect communications and personal information. Conduct preparedness drills and network coverage tests. Troubleshoot equipment failures and restore network operations. Integrate Meshtastic into a comprehensive emergency preparedness strategy. Featuring 18 chapters, a step-by-step Quick-Start Guide, emergency preparedness checklists, troubleshooting references, and practical deployment examples, this book is designed for beginners and experienced radio enthusiasts alike. Ideal for preppers, homesteaders, outdoor enthusiasts, emergency preparedness groups, families, and anyone interested in independent communications. Build your network before you nee"
+ },
+ {
+  "asin": "B0FP2SKMZV",
+  "title": "Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication: Second Edition (Off-Grid",
+  "bsr": 75467,
+  "rating": 4.2,
+  "price": 10.7,
+  "pub_date": "2025-08-28",
+  "pages": 136,
+  "publisher": null,
+  "cats": [
+   [
+    1,
+    "Wireless Computer Networks"
+   ],
+   [
+    4,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    9,
+    "Mountaineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 159,
+  "description": "Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication Second Edition Updated December 4, 2026 Stay connected when cell service disappears. This authoritative guide shows you how to turn inexpensive LoRa radios into a decentralized, long-range, private messaging and location network. No towers. No Wi-Fi. No subscriptions. Whether you are preparing for emergencies, coordinating outdoor adventures, running events, or exploring off-grid technology, this book teaches you how to build a resilient mesh that works when everything else fails. Fully updated for the second edition, this book reflects major changes to Meshtastic firmware, security, routing behavior, and device capabilities. What you will learn inside • Set up a secure private mesh in minutes with a clear Quick Start • Choose the right hardware, including LILYGO, Heltec, RAK WisBlock, and Seeed devices • Tune range, speed, hop limits, antennas, batteries, and solar power • Use Client, Client_Mute, Router, Repeater, and Tracker roles correctly • Protect messages with AES-256 channels and end-to-end encrypted direct messages • Integrate with MQTT, Home Assistant, Node-RED, and mapping tools • Apply real-world lessons from outdoor use, events, and emergency response Perfect for Outdoor enthusiasts, families, preparedness groups, event teams, educators, and makers who need reliable communication without relying on infrastructure. Inside you will find setup flows, hardware checklists, role playbooks, power planning guidance, security best practices, and integration recipes you can reuse immediately. When the grid fails, your network should not. Build communications you control that are reliable, private, and ready when it counts. Meshtastic: A Comprehensive Guide to Off-Grid Mesh Communication, Second Edition "
+ },
+ {
+  "asin": "B0DYWXR6VV",
+  "title": "Meshtastic Made Simple: How to Set Up an Emergency Radio Network for Encrypted Off-Grid Co",
+  "bsr": 347310,
+  "rating": 4.6,
+  "price": 6.99,
+  "pub_date": "2025-02-28",
+  "pages": 94,
+  "publisher": null,
+  "cats": [
+   [
+    24,
+    "Wireless Computer Networks"
+   ],
+   [
+    53,
+    "Computer Networks, Protocols & APIs"
+   ],
+   [
+    54,
+    "Radio & Wireless Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 72,
+  "description": "Imagine staying connected with local friends and family without relying on cell towers, WiFi, or expensive satellite services. Meshtastic® makes it possible—and this book shows you how. Whether you’re an outdoor adventurer, a preparedness enthusiast, or a tech tinkerer, this book is your essential companion to understanding this revolutionary open-source mesh communication system. And Meshtastic requires no FCC license to operate! Inside, you’ll discover: • How Meshtastic Works: Learn the fundamentals of mesh networks and how they keep you connected locally or across a region. • Getting Started: Step-by-step instructions to set up your devices and join the Meshtastic community. • Real-World Applications: Explore how Meshtastic is used in off-grid living, hiking, and emergency preparedness, as well as tracking livestock, pets, or loved ones who are at risk of becoming lost. • Tips, Tricks, and Troubleshooting: Advice on optimizing your network for the greatest efficiency and reliability. Whether you’re gearing up for a wilderness trek, preparing for emergencies, or just curious about cutting-edge technology, this book offers practical knowledge and inspiration to keep you connected. Stay connected beyond the grid—Meshtastic makes it possible!  if(window.mix_csa){window.mix_csa('[cel_widget_id=\"tell-amazon-desktop_DetailPage_2\"]', '#CardInstanceujM5DciWdZMamXB0YKuQrA')('mark', 'bb')} if(window.uet){window.uet('bb','tell-amazon-desktop_DetailPage_2',{wb: 1})} ._tell-amazon-desktop_style_tell_amazon_icon_core_report__Fs1ah{color:#0f1111;color:var(--aok-sfs-color-page-primary-normal-fg,#0f1111);display:inline-block;-webkit-filter:none;filter:none;-webkit-filter:var(--aok-sfs-effect-mode-dark-color-silhouette-white,none);filter:var(--aok-sfs-effect-mode-dark-color-silhouette-"
+ },
+ {
+  "asin": "B0H3PK7282",
+  "title": "Meshtastic for Beginners 2026: Build Your Own Off-Grid Communication Network with LoRa, Ma",
+  "bsr": 710455,
+  "rating": 5.0,
+  "price": 6.99,
+  "pub_date": "2026-06-02",
+  "pages": 194,
+  "publisher": null,
+  "cats": [
+   [
+    67,
+    "Wireless Computer Networks"
+   ],
+   [
+    88,
+    "LANs (Books)"
+   ],
+   [
+    157,
+    "Radio & Wireless Engineering"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "Build Your Own Off-Grid Communication Network with LoRa Master Mesh Networking, Set Up Devices, and Stay Connected Without Internet or Cellular Service What happens when the internet goes down? When cell towers fail? When you're deep in the wilderness with no signal? You don’t have to be disconnected. Meshtastic is changing how people communicate—giving you the power to send messages, track locations, and stay connected completely off-grid. But getting started can feel overwhelming if you don’t know where to begin. That’s exactly why this book exists. Meshtastic for Beginners 2026 is your complete, step-by-step guide to building, configuring, and mastering your own decentralized communication network using LoRa technology—no prior experience required. Whether you're a beginner, survival enthusiast, outdoor explorer, or tech-minded builder, this book will take you from zero knowledge to confident deployment. Inside this guide, you will discover: How Meshtastic works and why it’s becoming the future of off-grid communication Step-by-step instructions to set up your first Meshtastic device How to build your own mesh network that works without internet or cellular service The best hardware, antennas, and configurations for maximum range How to send messages, track GPS locations, and manage communication channels Proven techniques to extend battery life and operate in remote environments How to optimize signal strength and avoid common mistakes beginners make Real-world applications for survival, emergencies, outdoor adventures, and more This is not just theory. This book is designed to be practical, actionable, and easy to follow, with clear explanations that simplify even the most technical concepts. By the time you finish, you won’t just understand Meshtastic—you’ll be ab"
+ },
+ {
+  "asin": "B0H2XFDF5T",
+  "title": "Meshtastic Off-Grid Communication for Beginners: A Practical Guide to LoRa Radios, Mesh Me",
+  "bsr": 1402996,
+  "rating": 4.2,
+  "price": 6.5,
+  "pub_date": "2026-05-26",
+  "pages": 251,
+  "publisher": null,
+  "cats": [
+   [
+    166,
+    "Wireless Computer Networks"
+   ],
+   [
+    346,
+    "Radio & Wireless Engineering"
+   ],
+   [
+    591,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "Meshtastic is changing how people communicate when cell service, Wi-Fi, or internet access is unavailable. By combining low-power LoRa radios, mesh networking, mobile apps, GPS location sharing, and private channels, Meshtastic makes it possible to send short messages through local off-grid networks. For outdoor users, travelers, families, preparedness-minded readers, radio hobbyists, and technical learners, it offers a practical way to stay connected when normal networks are unreliable or out of reach. Meshtastic Off-Grid Communication for Beginners is a practical, realistic, and beginner-friendly guide to learning Meshtastic the right way. Instead of exaggerated range claims or unsafe emergency promises, this book focuses on responsible setup, correct regional frequency selection, reliable hardware choices, stable firmware installation, privacy awareness, battery planning, controlled range testing, and real-world troubleshooting. Summary of the Book This book takes you from complete beginner to confident Meshtastic user through a clear step-by-step path. You will learn what Meshtastic is, how LoRa radios support long-range low-power text messaging, how mesh networks use nodes and hops, how to choose beginner-friendly devices, how to flash firmware, connect the app, set the correct region, send messages, create private channels, use GPS responsibly, improve range, and fix common problems. What’s Inside A clear beginner explanation of Meshtastic, LoRa radios, mesh networking, nodes, hops, relays, and message delivery Practical guidance for choosing Meshtastic-compatible hardware, antennas, batteries, enclosures, GPS options, and regional frequency versions Step-by-step help with firmware flashing, Web Flasher setup, USB connections, drivers, device targets, and recovery"
+ },
+ {
+  "asin": "B0FP2RGHPS",
+  "title": "Meshtastic Handbook: A Beginner’s Guide for Creating LoRa Mesh Radio Systems for Off-Grid ",
+  "bsr": 453421,
+  "rating": 3.6,
+  "price": 7.99,
+  "pub_date": "2025-08-27",
+  "pages": 82,
+  "publisher": null,
+  "cats": [
+   [
+    5,
+    "Telephone Systems Engineering"
+   ],
+   [
+    81,
+    "Radio & Wireless Engineering"
+   ],
+   [
+    236,
+    "Radio Communications"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 12,
+  "description": "Stay in Touch When Everything Else Fails—Unlock the Power of Meshtastic LoRa Mesh Radio When cell towers go dark, satellites can’t reach you, or you’re miles off-grid with no signal, how will you stay in contact? The answer is Meshtastic: a rugged, open-source LoRa mesh communication system that works where traditional networks collapse. Whether you’re preparing for disaster, running an off-grid homestead, hiking through the backcountry, or planning for long-term survival, this handbook gives you everything you need to take charge of your own independent network. Forget surface-level tutorials. This guide cuts straight to what works, breaking down Meshtastic in plain language with proven methods, step-by-step builds, and field-tested tactics that give you total control over your communications. By the time you’re through, you’ll know how to create, secure, and expand a private radio mesh that works when nothing else does. Inside, you’ll discover how to: Start from scratch: Understand LoRa technology, mesh networking, and how Meshtastic works—even if you’ve never touched a radio before. Set up your devices fast: Learn flashing, pairing, channel setup, and first-message sending with clear, frustration-free walkthroughs. Build a strong network: Position nodes, deploy repeaters, and extend coverage for maximum reliability and range. Prepare for crisis: Deploy Meshtastic in blackouts, disasters, and long-term SHTF events where communication means survival. Integrate advanced tools: Link with MQTT, Raspberry Pi, and automation setups for global reach and next-level versatility. Keep power flowing: Use solar, batteries, and DIY energy solutions to keep your network running nonstop, no matter the conditions. Lock down security: Protect your system with encryption and access con"
+ },
+ {
+  "asin": "B0FT32QGFZ",
+  "title": "Meshtastic handbook for absolute beginners : A Practical Guide to Building LoRa Mesh Netwo",
+  "bsr": 1408245,
+  "rating": 3.3,
+  "price": 8.0,
+  "pub_date": "2025-09-28",
+  "pages": 223,
+  "publisher": null,
+  "cats": [
+   [
+    59,
+    "Data Transmission Systems"
+   ],
+   [
+    144,
+    "Wireless Computer Networks"
+   ],
+   [
+    594,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 8,
+  "description": "Are you tired of being cut off the moment your phone signal disappears? Have you ever wondered how you would stay in touch with family, friends, or a group if the grid suddenly went down or if you were deep in the mountains? Most of us take constant connectivity for granted until we lose it. But when the cell towers fail, when the internet isn’t there, or when you’re exploring far off the beaten path, how will you communicate? That’s where Meshtastic and LoRa mesh radios come in — and where this handbook becomes your most valuable companion. Imagine being able to send messages, share your location, and stay connected — all without cell service or Wi-Fi. What would that mean for your safety during emergencies? How much more peace of mind would you have while hiking, camping, or prepping for the unexpected? In this book, Robert S. Hurdin takes you by the hand and makes something that seems highly technical feel simple, practical, and usable. You’ll explore not just what Meshtastic is, but how to set it up step by step, how to expand your network, and how to tailor it for your own life. Whether you’re preparing your family for emergencies, planning outdoor adventures, or just curious about building your own off-grid communication system, this book gives you the clarity and confidence to make it happen. Do you know how to power your devices for days without electricity? Have you thought about how to keep your group coordinated when disaster strikes? Wouldn’t you like to understand how to turn a simple device into a lifeline that works even when everything else fails? This isn’t about theory. It’s about giving you the exact knowledge, guidance, and reassurance you need to build a communication system that doesn’t depend on anyone else’s infrastructure. With real-world scenar"
+ },
+ {
+  "asin": "B0FRRRNCPJ",
+  "title": "Meshtastic Essentials: Your Step-by-Step Guide to Secure Off-Grid Communication",
+  "bsr": 2702265,
+  "rating": 4.0,
+  "price": 8.79,
+  "pub_date": "2025-09-19",
+  "pages": 155,
+  "publisher": null,
+  "cats": [
+   [
+    331,
+    "Wireless Computer Networks"
+   ],
+   [
+    662,
+    "Radio & Wireless Engineering"
+   ],
+   [
+    1365,
+    "Radio Operation"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": 1,
+  "description": "In a world where cell signals can vanish during a storm, blackout, or remote trip, having a dependable way to stay connected isn't just helpful—it's essential. Meshtastic Essentials: Your Step-by-Step Guide to Secure Off-Grid Communication shows you how to build your own encrypted mesh network using affordable LoRa technology. This means creating a system that relays messages and locations over miles without relying on grids, towers, or the internet . From understanding the basics of mesh networks to assembling hardware and configuring secure channels, the book walks you through every detail with clear instructions and real-world tips . You'll learn to set up devices that run on batteries for days, expand your network for groups, and troubleshoot issues to keep everything reliable. Whether facing emergencies or seeking everyday independence, this guide empowers you to take control of your communications. Author Lance Corbin brings decades of expertise to these pages. A U.S. Army veteran with over twenty years as a communications specialist , he managed secure lines in remote bases and coordinated teams through disasters and deployments. After retiring, he led workshops for communities and responders, teaching practical, low-cost setups that work when needed most. His straightforward approach— test it, keep it simple, make it last —comes from hard-earned lessons in the field. Who This Book Is For: Hikers and outdoor enthusiasts who venture into areas without cell service and need a way to share locations or check in with groups safely. Preppers and survivalists looking for resilient tools to maintain contact during power outages, natural disasters, or grid failures, with a focus on privacy through encryption. Community leaders and volunteer responders aiming to build nei"
+ },
+ {
+  "asin": "B0FWJV6TDY",
+  "title": "Meshtastic in Action: Real-World Deployments for Daily and Crisis Use",
+  "bsr": 2218785,
+  "rating": 4.2,
+  "price": 8.49,
+  "pub_date": "2025-10-16",
+  "pages": 160,
+  "publisher": null,
+  "cats": [
+   [
+    256,
+    "Wireless Computer Networks"
+   ],
+   [
+    557,
+    "Radio & Wireless Engineering"
+   ],
+   [
+    1107,
+    "Computer Networks, Protocols & APIs"
+   ]
+  ],
+  "free_promo": false,
+  "reviews_n": null,
+  "description": "When the power flickers out or a storm cuts the lines, that sinking feeling hits hard—you're cut off from the people who matter most. In those moments, a simple text or voice check-in isn't just convenient; it's the lifeline that keeps families whole and communities steady. But relying on fragile cell towers and apps that vanish when you need them? That's a risk too many of us take every day. Meshtastic in Action: Real-World Deployments for Daily and Crisis Use changes that. Written by Lance Corbin, a retired U.S. Army communications specialist with over two decades of keeping teams linked through disasters and deployments, this hands-on guide turns the open-source Meshtastic mesh network into your everyday essential. No more guessing if your setup will hold up—Corbin breaks it down into clear, tested steps so you can build resilient networks that work right out of the gate, whether it's a quick family ping during a blackout or coordinating a neighborhood evacuation. Drawing from Corbin's fieldwork in remote bases and community drills, the book shows you how to harness affordable LoRa devices—like the compact T-Beam boards—to create off-grid webs that stretch miles without a single subscription or satellite. You'll learn to weave it into your routine: automated alerts for kids heading home late, shared location pings for hikers on backcountry trails, or voice bridges for volunteer teams sifting through flood debris. It's not about hoarding gear for the end times; it's about quiet confidence in the face of the ordinary disruptions that life throws your way. Through straightforward case studies and phased build plans, Corbin explains why certain tweaks—like solar-powered repeaters on rooftops or encrypted channels for group chats—shine under real pressure. Troubleshoot si"
+ }
+]

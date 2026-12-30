@@ -1,47 +1,36 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-29T03:14:23Z",
+ "generated_at": "2026-12-30T02:40:45Z",
  "topics": 110,
- "cards": 306,
+ "cards": 309,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 175,
- "elapsed_seconds": 2635,
+ "requests": 43,
+ "elapsed_seconds": 625,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 11,
-   "requests": 175,
-   "seconds": 2635
+   "words": 3,
+   "requests": 43,
+   "seconds": 625
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "lasting-connections",
-  "jesus-will",
-  "nclex-rn-exam",
-  "existential-despair",
-  "sri-lanka",
-  "ai-endgame",
-  "ai-explained",
-  "learn-french",
-  "ninja-creami",
-  "honest-manager",
-  "nintendo-switch"
+  "kindle-explained",
+  "meshtastic-family",
+  "self-love-roadmap"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "kindle explained"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -663,6 +652,10 @@
    "keyword": "kindle app",
    "fetched_at": "2026-12-25"
   },
+  "kindle-explained": {
+   "keyword": "kindle explained",
+   "fetched_at": "2026-12-30"
+  },
   "kindle-library": {
    "keyword": "kindle library",
    "fetched_at": "2026-12-25"
@@ -782,6 +775,10 @@
   "mental-health": {
    "keyword": "mental health",
    "fetched_at": "2026-12-19"
+  },
+  "meshtastic-family": {
+   "keyword": "meshtastic family",
+   "fetched_at": "2026-12-30"
   },
   "middle-east": {
    "keyword": "middle east",
@@ -1026,6 +1023,10 @@
   "self-help-author": {
    "keyword": "self-help author",
    "fetched_at": "2026-12-13"
+  },
+  "self-love-roadmap": {
+   "keyword": "self-love roadmap",
+   "fetched_at": "2026-12-30"
   },
   "self-publishing": {
    "keyword": "self publishing",
@@ -1579,6 +1580,8 @@
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
   "cards/kindle-app/card.md": "485520ba9ea33762b0134ff760a15273ea1bf99c5d69b9ceb47588d34ff0d492",
   "cards/kindle-app/competitors.json": "f2cfb1904a28c9c389bb3d4f7d57e4e01cebc78351bc760883783aab5e97c1bc",
+  "cards/kindle-explained/card.md": "2ecdc674113061d5df05b87e5f49d4ef0dde69bb178670b813262035b8e445cd",
+  "cards/kindle-explained/competitors.json": "cf7fdbf07cc17b9d98f9da9ac3041ffc62136ec687cfb5a01bc039773c7a8777",
   "cards/kindle-library/card.md": "4e42dcc28e5256d15cb2f9b2c1a67226fb5423dd9361cab644934f02ec4cd0e8",
   "cards/kindle-library/competitors.json": "11059c38158738c4fec5086c15d32d4e862bc4bdaddeece13cd373880994bd3e",
   "cards/kindle-unlimited/card.md": "0225588005d790d15aec4fe5ea58ededc6945071a5897911e6ac03a0227b174b",
@@ -1639,6 +1642,8 @@
   "cards/mediterranean-diet/competitors.json": "3fd0f21b0312bc3b1215761a0e940032169979b3370bc9b32d09666ccad218fe",
   "cards/mental-health/card.md": "9ba31de3d00156518cb6a591cc1c88972a22201b4cc6ea8c3663350f371307ba",
   "cards/mental-health/competitors.json": "9547d38ae85b6bcf7dc17208ed08fce8dfc03256ca88ce4b10141335d4574998",
+  "cards/meshtastic-family/card.md": "1e417b0923abf64957eac5998ed1f211b6ac10e612651be72038321f1a4fdd0e",
+  "cards/meshtastic-family/competitors.json": "e3cd8762180fce3efd7d90b89eb34e78510f9a25f2e0508372f70a6158f25b3f",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
   "cards/mind-potential/card.md": "00d79b7f0ae30473cf1c05d9de8f7ccceaccac799ff5ebdef89e85930d77aa4a",
@@ -1761,6 +1766,8 @@
   "cards/scaffolding-complex/competitors.json": "af59c7294cd561e5865f8da10b9f26c719184854f3cdf61896f9f49e770c152b",
   "cards/self-help-author/card.md": "f25d6f6af21029e8899c8a098d29f53e0ab47e558f79fbda2f5029be62473643",
   "cards/self-help-author/competitors.json": "799159494083f401e87279b9cda17f7bce4a80e5e57e39ef0637fef9ffc92d4c",
+  "cards/self-love-roadmap/card.md": "11d964b7ff310ec8d8e8e05814b257bc447a31ec7d550d084ebc034fc515d39b",
+  "cards/self-love-roadmap/competitors.json": "09a2d0d59730154bd734802deec00a652d3df96ba2bf41e5739529bf242e0e1d",
   "cards/self-publishing/card.md": "b3fe304f5b177a9111cbc251911b4ee8599fe331e098546ffbb772283ed869b2",
   "cards/self-publishing/competitors.json": "c768cecb127904ac5fec58fe80cf68047ccc3bf0432ac553677d99e2ed64794f",
   "cards/setting-boundaries/card.md": "4d528fe2eed68ce5d611a59ac1a160da05b1ecf8dd2d1b14f00c123edd680dcc",
@@ -1885,183 +1892,177 @@
  },
  "queue": [
   {
-   "slug": "kindle-explained",
-   "keyword": "kindle explained",
-   "position": 1,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "meshtastic-family",
-   "keyword": "meshtastic family",
-   "position": 2,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "self-love-roadmap",
-   "keyword": "self-love roadmap",
-   "position": 3,
-   "eta_date": "2026-12-30"
-  },
-  {
    "slug": "universal-orlando",
    "keyword": "universal orlando",
-   "position": 4,
+   "position": 1,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "articulation-training",
    "keyword": "articulation training",
-   "position": 5,
+   "position": 2,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "executive-functioning",
    "keyword": "executive functioning",
-   "position": 6,
+   "position": 3,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "adult-children",
    "keyword": "adult children",
-   "position": 7,
+   "position": 4,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 8,
+   "position": 5,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "ham-radio",
    "keyword": "ham radio",
-   "position": 9,
+   "position": 6,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "family-meals",
    "keyword": "family meals",
-   "position": 10,
+   "position": 7,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 11,
+   "position": 8,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "coding-required",
    "keyword": "coding required",
-   "position": 12,
-   "eta_date": "2026-12-31"
+   "position": 9,
+   "eta_date": "2026-12-30"
   },
   {
    "slug": "learn-faster",
    "keyword": "learn faster",
-   "position": 13,
+   "position": 10,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 14,
+   "position": 11,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mediterranean-diet",
    "keyword": "mediterranean diet",
-   "position": 15,
+   "position": 12,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 16,
+   "position": 13,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 17,
+   "position": 14,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 18,
+   "position": 15,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 19,
+   "position": 16,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 20,
+   "position": 17,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 21,
+   "position": 18,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 22,
+   "position": 19,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 23,
-   "eta_date": "2027-01-01"
+   "position": 20,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 24,
+   "position": 21,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 25,
+   "position": 22,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 26,
+   "position": 23,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 27,
+   "position": 24,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 28,
+   "position": 25,
+   "eta_date": "2027-01-01"
+  },
+  {
+   "slug": "music-theory",
+   "keyword": "music theory",
+   "position": 26,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 29,
+   "position": 27,
+   "eta_date": "2027-01-01"
+  },
+  {
+   "slug": "machine-learning",
+   "keyword": "machine learning",
+   "position": 28,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
-  "date": "2026-12-29",
-  "used": 220,
+  "date": "2026-12-30",
+  "used": 43,
   "limit": 240
  }
 }
