@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-30T02:56:58Z",
+ "generated_at": "2026-12-30T03:12:40Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 105,
- "elapsed_seconds": 1598,
+ "requests": 165,
+ "elapsed_seconds": 2541,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 7,
-   "requests": 105,
-   "seconds": 1598
+   "words": 11,
+   "requests": 165,
+   "seconds": 2541
   },
   "seeds": {
    "seeds": 34
@@ -32,7 +32,11 @@
   "universal-orlando",
   "articulation-training",
   "executive-functioning",
-  "adult-children"
+  "adult-children",
+  "practice-tests",
+  "ham-radio",
+  "family-meals",
+  "question-pool"
  ],
  "stopped": null,
  "card_index": {
@@ -414,7 +418,7 @@
   },
   "family-meals": {
    "keyword": "family meals",
-   "fetched_at": "2026-12-15"
+   "fetched_at": "2026-12-30"
   },
   "fandom-playbook": {
    "keyword": "fandom playbook",
@@ -522,7 +526,7 @@
   },
   "ham-radio": {
    "keyword": "ham radio",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-30"
   },
   "hands-on-projects": {
    "keyword": "hands-on projects",
@@ -926,7 +930,7 @@
   },
   "practice-tests": {
    "keyword": "practice tests",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-30"
   },
   "prepper-survival": {
    "keyword": "prepper survival",
@@ -978,7 +982,7 @@
   },
   "question-pool": {
    "keyword": "question pool",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-30"
   },
   "real-estate-investing": {
    "keyword": "real estate investing",
@@ -1478,8 +1482,8 @@
   "cards/existential-despair/competitors.json": "161ae9516ed72513f2e7bf566bf1627c11cd52d22748081a3c366ecdd7ca001d",
   "cards/falling-asleep/card.md": "0445ae36819ec96ec30f5898691d8801dcba8f46ec4cf478ed8327d864a1a589",
   "cards/falling-asleep/competitors.json": "4478ae40a5bb5b8c3263848715ad8e1d1c6714e4a9be5da06b22c6558687c199",
-  "cards/family-meals/card.md": "32c98797336c95191b10c0640a610ff4d1913f64f4eaec8e3d8d04329bc69cf7",
-  "cards/family-meals/competitors.json": "5449a0dc3278718e60075d1eae04b497c6ebc4ce1c3ce38b827f4c1f6e9b456e",
+  "cards/family-meals/card.md": "657d648b5be1d4a3fb5128f753a4d7c45053cfd0a572eba0da457392b8323a2a",
+  "cards/family-meals/competitors.json": "c3d66eccd13847cbe5abf55ac633ed1e07b517191b99182e7cb35c40d5df8685",
   "cards/fandom-playbook/card.md": "ac757586c692d21651eebba57aba33170dbb9ce099b6629e1c2acf55c6048c1f",
   "cards/fandom-playbook/competitors.json": "16bf4e50dbc460f5d27fce6cf76e457ae7c39501d7601a96ac77ff99d95e36d3",
   "cards/far-aim/card.md": "d351cbc1f515dbbe422199c773158b9f6ae7af9b37f1a94db0376df7317db311",
@@ -1532,8 +1536,8 @@
   "cards/guided-copywork/competitors.json": "00f4a71a24dbf5c8f84f82554543f60a2d3635920b248d97ba4830745600c7d8",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
-  "cards/ham-radio/card.md": "e4cba804de66d0dea0c246dba11258b7f241875941d0d4e451f04f854055ad09",
-  "cards/ham-radio/competitors.json": "568d9ce9d1123b777c6447e66bbe453d5c89695b8f25226fe101e017e893ed5b",
+  "cards/ham-radio/card.md": "08483f8a207c1a0c9d73de4688f91e1f220404e1fbed55a6f8d9e3b2e2a7f43e",
+  "cards/ham-radio/competitors.json": "eb4083dc3b30b814ed6dd1cfc5f32e16e1d4044641b1df816f33d19efd5529b6",
   "cards/hands-on-projects/card.md": "2907f02539caefca39c534819a7cb7dd86827f3289897683fde9e5590e176122",
   "cards/hands-on-projects/competitors.json": "0174777772a49cb5ae71b4744bb59578f99859807ba631565cdd8e5d0c32a83f",
   "cards/happy-place/card.md": "0234c64afc412f28cc6731d4f791bb39c087b16c421e12afa62f6ab683289b60",
@@ -1734,8 +1738,8 @@
   "cards/potty-training/competitors.json": "308742a74cdd0fd8e9a154a2c3097932c484f8e3de071da5d5d0ef3488c8380c",
   "cards/practice-questions/card.md": "3ed3a2c963bc95fe331566d4af63d09374d21240583ece06b3faf6698c83ab65",
   "cards/practice-questions/competitors.json": "c5c798991c8587dcd8eac2b02b39c2b7ad8bd6356e7a1e194bfc92156d1027bb",
-  "cards/practice-tests/card.md": "89a59d9c58dcb859493c1c0ce82cfa7557cbbbed12ccab80c6475570e4fd1299",
-  "cards/practice-tests/competitors.json": "e79f07804e3257ff60c7aea425e718cfcef567f44d34d285a6ca6570ba5fa7c9",
+  "cards/practice-tests/card.md": "619d6c4e0ca960299e38247537384b0f075417185b8df3548896cc95520a345e",
+  "cards/practice-tests/competitors.json": "064baf0ee40af35e2289d1534276cbac5e06e895151a6ae14ae67de2abf42c65",
   "cards/prepper-survival/card.md": "c9e6fb8e7b67b6229770a99ecd973e492af6dee86b67540ffbcec9411d754bc6",
   "cards/prepper-survival/competitors.json": "7d974d346f36ed999c15ffedec441b65a5406ac58ceefa2696c094cc2a5d3553",
   "cards/problem-solving/card.md": "0dfdc5d20a9023f240bad1b2ab702a34ab3f031169a160cfb9df758dbc210ca8",
@@ -1760,8 +1764,8 @@
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
   "cards/querying-literary/competitors.json": "ad7fa8d4a22f9840bf82a846fea36b66a5506c439389490227db5e1674fa2e2f",
-  "cards/question-pool/card.md": "570de6a44c9b3808eec57342aaf7e2462207e635fc700028e82e166b8c3a6342",
-  "cards/question-pool/competitors.json": "fb48417e9af9209469b1a07e3df90f3fccf730ea970f01dbf8da74e56f76eea0",
+  "cards/question-pool/card.md": "9f93c12f83c66af4bb8595cc4bbdead72aa354c227fbfcd9cce6f0f923ccb6e2",
+  "cards/question-pool/competitors.json": "c12572210c889d51530440914d7265ce3541a4a8cc6782f2c6c17c260f95b6d1",
   "cards/real-estate-investing/card.md": "cf1b4e5cc7cf0a962ad9f1a89074de92282053763138faeba3e661a8b8a46cdd",
   "cards/real-estate-investing/competitors.json": "fe03e6f6021bb83b4e16de29cac079ac5ca6b4672154fa46472883b688dbbfb7",
   "cards/redemption-problem/card.md": "3ca9bac8906d7140d43336f46c44aabf83c8f5d19797af15ae25378593c6f8cd",
@@ -1920,153 +1924,129 @@
  },
  "queue": [
   {
-   "slug": "practice-tests",
-   "keyword": "practice tests",
-   "position": 1,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "ham-radio",
-   "keyword": "ham radio",
-   "position": 2,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "family-meals",
-   "keyword": "family meals",
-   "position": 3,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "question-pool",
-   "keyword": "question pool",
-   "position": 4,
-   "eta_date": "2026-12-30"
-  },
-  {
    "slug": "coding-required",
    "keyword": "coding required",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "learn-faster",
    "keyword": "learn faster",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 7,
-   "eta_date": "2026-12-31"
+   "position": 3,
+   "eta_date": "2026-12-30"
   },
   {
    "slug": "mediterranean-diet",
    "keyword": "mediterranean diet",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 18,
-   "eta_date": "2027-01-01"
+   "position": 14,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 19,
+   "position": 15,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 20,
+   "position": 16,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 21,
+   "position": 17,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 22,
+   "position": 18,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 23,
+   "position": 19,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 24,
+   "position": 20,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-30",
-  "used": 105,
+  "used": 165,
   "limit": 240
  }
 }
