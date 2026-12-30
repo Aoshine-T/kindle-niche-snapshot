@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-30T03:12:40Z",
+ "generated_at": "2026-12-30T03:28:45Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 165,
- "elapsed_seconds": 2541,
+ "requests": 226,
+ "elapsed_seconds": 3506,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 11,
-   "requests": 165,
-   "seconds": 2541
+   "words": 15,
+   "requests": 226,
+   "seconds": 3506
   },
   "seeds": {
    "seeds": 34
@@ -36,9 +36,16 @@
   "practice-tests",
   "ham-radio",
   "family-meals",
-  "question-pool"
+  "question-pool",
+  "coding-required",
+  "learn-faster",
+  "lost-skills",
+  "mediterranean-diet"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "mental health"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -290,7 +297,7 @@
   },
   "coding-required": {
    "keyword": "coding required",
-   "fetched_at": "2026-10-21"
+   "fetched_at": "2026-12-30"
   },
   "college-admission": {
    "keyword": "college admission",
@@ -710,7 +717,7 @@
   },
   "learn-faster": {
    "keyword": "learn faster",
-   "fetched_at": "2026-11-28"
+   "fetched_at": "2026-12-30"
   },
   "learn-french": {
    "keyword": "learn french",
@@ -742,7 +749,7 @@
   },
   "lost-skills": {
    "keyword": "lost skills",
-   "fetched_at": "2026-12-22"
+   "fetched_at": "2026-12-30"
   },
   "love-secure": {
    "keyword": "love secure",
@@ -790,7 +797,7 @@
   },
   "mediterranean-diet": {
    "keyword": "mediterranean diet",
-   "fetched_at": "2026-12-20"
+   "fetched_at": "2026-12-30"
   },
   "mental-health": {
    "keyword": "mental health",
@@ -1418,8 +1425,8 @@
   "cards/clear-explanations/competitors.json": "d4ab2697389c64d469d93248fad72a4d7754a65adff20c036f83bc47366344e1",
   "cards/coach-resistance/card.md": "6a7cd7fafd65fd8c6ebcbf46ce0a60496bb4648e402a0caf193bb502050a85a2",
   "cards/coach-resistance/competitors.json": "cbcb31b079dedb0ce6309bc069c0c017d0767e483e5515691edbea016d932f57",
-  "cards/coding-required/card.md": "a85fb5103ff687e5f996decc8186f5ed607a76f421f0d7f65b6a70d2e7f46129",
-  "cards/coding-required/competitors.json": "21ed8089aa6b869851e4cf5605e47260a0d35cd76a4a0076e7c8b530ce2abbca",
+  "cards/coding-required/card.md": "d340412c4f1612f972fbdf11932a896247e5145ac75e8b15c02de9fee8aef4fe",
+  "cards/coding-required/competitors.json": "6aa8dc7a6bf937156319f437e4f0cd5fa0bd5733d676a8568603a16fd4b2ae38",
   "cards/college-admission/card.md": "ba0c15f803450cbb0781969a342ade237be712ecae274b5f340b04909005f27f",
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
@@ -1628,8 +1635,8 @@
   "cards/learn-ai/competitors.json": "b99b32d6ff644a586dafbabed621ad6f44e6582a1f8877c43b77c63bf7188e63",
   "cards/learn-ancient/card.md": "4510227374661f0b42ba7e833dafb3e4ea7711e7fe2a52928191fa4deb18d281",
   "cards/learn-ancient/competitors.json": "1063ea9dffd17d66fd3fb57a1c279d42cbdc660156ce1f6088b529ad668b6df1",
-  "cards/learn-faster/card.md": "226642bc90be9bdc0d8803d07b07e96dd94cc22df011373e39c6aee7ae80ea01",
-  "cards/learn-faster/competitors.json": "2b8e9dea1d0b884574d1228dcaa6f195183a23b1e7573d821d34a8900dc32868",
+  "cards/learn-faster/card.md": "be4515e466a3772af6783f042ed1e84b41be7ae164c201a777ec85f82f477f3a",
+  "cards/learn-faster/competitors.json": "68e0cb1a333ed2169cbd08b03e149a50cca6ae2fa4f97fda21a76f2d365d92c6",
   "cards/learn-french/card.md": "d81489379eb00e7bc1d96c482a6f484ba2f0428b0630b400b12f9be1e9efff56",
   "cards/learn-french/competitors.json": "075d82b7a26ff67751ed5c94769df3bacb8cc5fea3c4067e29c93c262770039f",
   "cards/learn-hebrew/card.md": "f360274d0c2147009221157828ed08a360c6def0e9d80b9ed599fb2a05243e01",
@@ -1644,8 +1651,8 @@
   "cards/lonely-planet/competitors.json": "1bef88efd78e173f18c9c7927847931f6ae99eee689174bc449dc8aff04eb6fe",
   "cards/long-term-survival/card.md": "19a0a428a06cd7d0e7aafff09e29baf7fe6f4073cdd92ff530d3da8d5b3256a2",
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
-  "cards/lost-skills/card.md": "1d102eec5dad217bdbf8d6d0f1c4a8e91ef6dd1744067f8f4ec9d93e80880b4a",
-  "cards/lost-skills/competitors.json": "ae5e054f22a8b3a5c22f3a903a0ad5c2ab487d700c3bf20e1958435450b04579",
+  "cards/lost-skills/card.md": "f7632e35e3748ea37272fadd01d2034285016470dc4ae970082f5e006a07871e",
+  "cards/lost-skills/competitors.json": "a7146ca573455fb161a6931522d03faa12295b8dab948f786e1c0e1191ccf056",
   "cards/love-secure/card.md": "66b1a6a30683f40903454b4086a28f7d71425802c8967ee38a162949a6122995",
   "cards/love-secure/competitors.json": "99da5f9a6850d692002bf7bff7121e59244d552170d188cc1c0d4eed67912504",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
@@ -1668,8 +1675,8 @@
   "cards/medical-assistant/competitors.json": "6dd6d3dbb05ca1799eb0a611248271c6f6945a5ccd98fa487925117c4d9c899e",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
-  "cards/mediterranean-diet/card.md": "5f0b168cd43f5f0d1450efb89ff46526b22dcc466b3a62d04ee94898674444c4",
-  "cards/mediterranean-diet/competitors.json": "3fd0f21b0312bc3b1215761a0e940032169979b3370bc9b32d09666ccad218fe",
+  "cards/mediterranean-diet/card.md": "d55aee690746972e5b42b2f471cf5a9ee1dced23b12f75d379015cd9b7910a1c",
+  "cards/mediterranean-diet/competitors.json": "7ca2ccacb3cc5f3a29f422ee72490c7265ee0acb0ab80ffb746ed70153cf665d",
   "cards/mental-health/card.md": "9ba31de3d00156518cb6a591cc1c88972a22201b4cc6ea8c3663350f371307ba",
   "cards/mental-health/competitors.json": "9547d38ae85b6bcf7dc17208ed08fce8dfc03256ca88ce4b10141335d4574998",
   "cards/meshtastic-family/card.md": "1e417b0923abf64957eac5998ed1f211b6ac10e612651be72038321f1a4fdd0e",
@@ -1924,129 +1931,105 @@
  },
  "queue": [
   {
-   "slug": "coding-required",
-   "keyword": "coding required",
-   "position": 1,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "learn-faster",
-   "keyword": "learn faster",
-   "position": 2,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "lost-skills",
-   "keyword": "lost skills",
-   "position": 3,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "mediterranean-diet",
-   "keyword": "mediterranean diet",
-   "position": 4,
-   "eta_date": "2026-12-31"
-  },
-  {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 10,
+   "position": 6,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 15,
-   "eta_date": "2027-01-01"
+   "position": 11,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 16,
+   "position": 12,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 17,
+   "position": 13,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 18,
+   "position": 14,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 19,
+   "position": 15,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 20,
+   "position": 16,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-30",
-  "used": 165,
+  "used": 226,
   "limit": 240
  }
 }
