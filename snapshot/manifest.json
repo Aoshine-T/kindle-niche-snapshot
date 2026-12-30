@@ -1,25 +1,25 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-30T02:40:45Z",
+ "generated_at": "2026-12-30T02:56:58Z",
  "topics": 110,
- "cards": 309,
+ "cards": 313,
  "skill": {
   "repo": "netmind-rs-clawcreek-skills",
   "path": "skills/clawcreek-howto-author/steps/01-niche-research/scripts/niche_research.py",
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 43,
- "elapsed_seconds": 625,
+ "requests": 105,
+ "elapsed_seconds": 1598,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 3,
-   "requests": 43,
-   "seconds": 625
+   "words": 7,
+   "requests": 105,
+   "seconds": 1598
   },
   "seeds": {
    "seeds": 34
@@ -28,7 +28,11 @@
  "new_cards": [
   "kindle-explained",
   "meshtastic-family",
-  "self-love-roadmap"
+  "self-love-roadmap",
+  "universal-orlando",
+  "articulation-training",
+  "executive-functioning",
+  "adult-children"
  ],
  "stopped": null,
  "card_index": {
@@ -47,6 +51,10 @@
   "adult-ccrn": {
    "keyword": "adult ccrn",
    "fetched_at": "2026-12-24"
+  },
+  "adult-children": {
+   "keyword": "adult children",
+   "fetched_at": "2026-12-30"
   },
   "affordable-retirement": {
    "keyword": "affordable retirement",
@@ -135,6 +143,10 @@
   "arrl-ham": {
    "keyword": "arrl ham",
    "fetched_at": "2026-12-22"
+  },
+  "articulation-training": {
+   "keyword": "articulation training",
+   "fetched_at": "2026-12-30"
   },
   "artificial-intelligence": {
    "keyword": "artificial intelligence",
@@ -387,6 +399,10 @@
   "excel": {
    "keyword": "excel",
    "fetched_at": "2026-12-28"
+  },
+  "executive-functioning": {
+   "keyword": "executive functioning",
+   "fetched_at": "2026-12-30"
   },
   "existential-despair": {
    "keyword": "existential despair",
@@ -1200,6 +1216,10 @@
    "keyword": "transformative power",
    "fetched_at": "2026-11-19"
   },
+  "universal-orlando": {
+   "keyword": "universal orlando",
+   "fetched_at": "2026-12-30"
+  },
   "usa-road": {
    "keyword": "usa road",
    "fetched_at": "2026-11-20"
@@ -1278,6 +1298,8 @@
   "cards/adams-time/competitors.json": "fd250e00c04ef0c24a7329a5af765ec7486e58f6ce990aefd7b22a200837771e",
   "cards/adult-ccrn/card.md": "d11cddbc78b8e41c7d403cac979777024ab6734138a1b422deff3d48246716f5",
   "cards/adult-ccrn/competitors.json": "21983032849509877987ab6024d7d4f3277d51383a16f7ac514def9173c1914c",
+  "cards/adult-children/card.md": "4a556b96f3fb110c436d1a7a649319094d1b1811ba52884cc871fea2cee809f2",
+  "cards/adult-children/competitors.json": "ab1a68baa4399009d11943db7065490b4455dce7dfb31b832c7a2573f7a85769",
   "cards/affordable-retirement/card.md": "57bf4819295c0fd99c60b0cbc02daa8b6227ab0b996ced59615c0c9052a69a2c",
   "cards/affordable-retirement/competitors.json": "b8e13a5e1f4dc707c4a6b709d694b48f1637e5321247c9d6f14cb57bfcc76c4a",
   "cards/agent-operator/card.md": "28c342def492846d6d59a57136f7074588ef2ff5ef62e470e1d623d08c6445b1",
@@ -1322,6 +1344,8 @@
   "cards/area-intelligence/competitors.json": "bc148e52570c2864c7770b8724b59b5ebddca23efff4529dd07fcd0ac9cd1f09",
   "cards/arrl-ham/card.md": "977f4b8b482130bc08a686140aec250698089588cd1a72a47b58b4eb32829788",
   "cards/arrl-ham/competitors.json": "41d692cf1bf7012b7e58627b4d146f8435a6a7642d3d3f9ff1d8a88f642530ae",
+  "cards/articulation-training/card.md": "2ba27b0c5c5d7e1cddf64496b9ffc203b3134503a5da83608faf9664fab76e65",
+  "cards/articulation-training/competitors.json": "71e6ee1df96cd2837010f65bdce2b58b547642a9f26c9a57bf212dec924ffc6a",
   "cards/artificial-intelligence/card.md": "4881ea0875344df71b37bbb19c26881a74444fe5b02a8c0689100d5a1e687c10",
   "cards/artificial-intelligence/competitors.json": "2c470d2cc033aa107ea3bfe2b98931ae0f7d97e90880510a39fc26f8ac85dca3",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
@@ -1448,6 +1472,8 @@
   "cards/exam-prep/competitors.json": "6b528fdf78e7a38c270a8b59ca3f5d7a18c0d9a80ebe7cfcff35c26a155f5e42",
   "cards/excel/card.md": "ea59e7d7838434be0092301f489347f47612ebd716854aca76406c39366f2ded",
   "cards/excel/competitors.json": "312dc124a288814ff2958f98ad4bd119970acf0e2d6992feb260d06d8ae89a4c",
+  "cards/executive-functioning/card.md": "285a5786550fc6aa224c65b7d5cde3201087abbbd850397e027583b0cdbb50ce",
+  "cards/executive-functioning/competitors.json": "f973a0e8e2b3f9669ec4b6b3d7b5b4dd811405eef81c007fdc3f8a0d554b2b90",
   "cards/existential-despair/card.md": "60619a43a1a39cffd8c6673da00e160a336db5efd79d06e7bfb9711bc817f3d7",
   "cards/existential-despair/competitors.json": "161ae9516ed72513f2e7bf566bf1627c11cd52d22748081a3c366ecdd7ca001d",
   "cards/falling-asleep/card.md": "0445ae36819ec96ec30f5898691d8801dcba8f46ec4cf478ed8327d864a1a589",
@@ -1854,6 +1880,8 @@
   "cards/too-late/competitors.json": "01dc9548715b1281aa9310e7ee8ce973f6bcae273d94bfca0f630b95d7ff0911",
   "cards/transformative-power/card.md": "1534586d404f6bd41e8b518cbb888154f79852e9915475b801d549f06370ab77",
   "cards/transformative-power/competitors.json": "d41b1ae9613e32e56e8059821a1ba0ee9d6a595b129e5639902850edc3c90af8",
+  "cards/universal-orlando/card.md": "96580d892776efd7cbd08265e2951dcb4c95c40791833edd6c575df82c735523",
+  "cards/universal-orlando/competitors.json": "7cdffb908de6014043393065a074ef135bc0e4cec7f1e895243daee7772d59f8",
   "cards/usa-road/card.md": "0e0d5419935946f9cb5a2d6196078e544e295e8686d0fa818c5aecf270c0b2c5",
   "cards/usa-road/competitors.json": "272018d473babd6eace1a33a723b2b4c325570de5f4777e22c237c24e7aff596",
   "cards/vegetable-gardening/card.md": "af030587a5f361a041591c5c010453917a32bcd6bc832532a79799849be2c68f",
@@ -1892,177 +1920,153 @@
  },
  "queue": [
   {
-   "slug": "universal-orlando",
-   "keyword": "universal orlando",
-   "position": 1,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "articulation-training",
-   "keyword": "articulation training",
-   "position": 2,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "executive-functioning",
-   "keyword": "executive functioning",
-   "position": 3,
-   "eta_date": "2026-12-30"
-  },
-  {
-   "slug": "adult-children",
-   "keyword": "adult children",
-   "position": 4,
-   "eta_date": "2026-12-30"
-  },
-  {
    "slug": "practice-tests",
    "keyword": "practice tests",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "ham-radio",
    "keyword": "ham radio",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "family-meals",
    "keyword": "family meals",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "question-pool",
    "keyword": "question pool",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "coding-required",
    "keyword": "coding required",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-30"
   },
   {
    "slug": "learn-faster",
    "keyword": "learn faster",
-   "position": 10,
-   "eta_date": "2026-12-31"
+   "position": 6,
+   "eta_date": "2026-12-30"
   },
   {
    "slug": "lost-skills",
    "keyword": "lost skills",
-   "position": 11,
+   "position": 7,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mediterranean-diet",
    "keyword": "mediterranean diet",
-   "position": 12,
+   "position": 8,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mental-health",
    "keyword": "mental health",
-   "position": 13,
+   "position": 9,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "claude-ai",
    "keyword": "claude ai",
-   "position": 14,
+   "position": 10,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "arduino-ide",
    "keyword": "arduino ide",
-   "position": 15,
+   "position": 11,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 16,
+   "position": 12,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 17,
+   "position": 13,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 18,
+   "position": 14,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 19,
+   "position": 15,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 20,
+   "position": 16,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 21,
-   "eta_date": "2027-01-01"
+   "position": 17,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 22,
+   "position": 18,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 23,
+   "position": 19,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 24,
+   "position": 20,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 25,
+   "position": 21,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 26,
+   "position": 22,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 27,
+   "position": 23,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 28,
+   "position": 24,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-30",
-  "used": 43,
+  "used": 105,
   "limit": 240
  }
 }
