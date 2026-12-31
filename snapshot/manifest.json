@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-31T03:28:24Z",
+ "generated_at": "2026-12-31T03:32:17Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 216,
- "elapsed_seconds": 3497,
+ "requests": 230,
+ "elapsed_seconds": 3729,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 17,
-   "requests": 216,
-   "seconds": 3497
+   "words": 18,
+   "requests": 230,
+   "seconds": 3729
   },
   "seeds": {
    "seeds": 34
@@ -42,9 +42,13 @@
   "mindset-shifts",
   "guided-copywork",
   "in-demand-chief",
-  "actually-matters"
+  "actually-matters",
+  "comptia-security"
  ],
- "stopped": null,
+ "stopped": {
+  "reason": "request-budget",
+  "next": "medical assistant"
+ },
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -308,7 +312,7 @@
   },
   "comptia-security": {
    "keyword": "comptia security",
-   "fetched_at": "2026-12-24"
+   "fetched_at": "2026-12-31"
   },
   "conflict-resolution": {
    "keyword": "conflict resolution",
@@ -1430,8 +1434,8 @@
   "cards/college-admission/competitors.json": "aba1de8cf1c971257d5d66b95133c45a5579d4186c4ce6baa98742de9c78b0fe",
   "cards/comptia-linux/card.md": "84d5dc4e68f0b5838dc300ccd475c406fdee074793e98df9d20fc62e4d2030ef",
   "cards/comptia-linux/competitors.json": "d9e44a9786896f33f29f7c66a4edbe1956e57dba0d9bedab648a3fa4bdcf0192",
-  "cards/comptia-security/card.md": "5a7c42069097b3e1a371df35b5928b01169601232e696ef158fa93f85911b761",
-  "cards/comptia-security/competitors.json": "c3412bfa2ea6d0aadb0fbd5768d52fff029e287e1e3de7aff281442c34acfb92",
+  "cards/comptia-security/card.md": "f567acf5f683eafc95b31dc48b236a10e44f4a2c2152d5808e90719e7eb0da4d",
+  "cards/comptia-security/competitors.json": "2f7c3211e9489ed4ccf047ac16949ecc8798a260bf8f6b68d73226ce9925dd7b",
   "cards/conflict-resolution/card.md": "690f90fb24f0c1e91f374b14bc8d70ff45daafa50078e1681de555a405cb35ec",
   "cards/conflict-resolution/competitors.json": "604c93251757822c45bdeafee54fc4eb6268222693b92ad9f0dc1fba2e302cc7",
   "cards/connected-relationships/card.md": "b087c41619b4315f29c5f9131aa8a71a35836b6eb3ffd9bdb34f0c1bea39d56f",
@@ -1930,51 +1934,45 @@
  },
  "queue": [
   {
-   "slug": "comptia-security",
-   "keyword": "comptia security",
-   "position": 1,
-   "eta_date": "2026-12-31"
-  },
-  {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 2,
+   "position": 1,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 3,
+   "position": 2,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 4,
+   "position": 3,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 5,
+   "position": 4,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 6,
+   "position": 5,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 7,
+   "position": 6,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-31",
-  "used": 216,
+  "used": 230,
   "limit": 240
  }
 }
