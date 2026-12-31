@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-31T02:42:10Z",
+ "generated_at": "2026-12-31T02:57:06Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 41,
- "elapsed_seconds": 723,
+ "requests": 97,
+ "elapsed_seconds": 1619,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 5,
-   "requests": 41,
-   "seconds": 723
+   "words": 9,
+   "requests": 97,
+   "seconds": 1619
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,11 @@
   "lonely-planet",
   "adult-ccrn",
   "agentic-ai",
-  "off-grid-survival"
+  "off-grid-survival",
+  "mental-health",
+  "claude-ai",
+  "adams-time",
+  "arduino-ide"
  ],
  "stopped": null,
  "card_index": {
@@ -44,7 +48,7 @@
   },
   "adams-time": {
    "keyword": "adams time",
-   "fetched_at": "2026-12-24"
+   "fetched_at": "2026-12-31"
   },
   "adult-ccrn": {
    "keyword": "adult ccrn",
@@ -132,7 +136,7 @@
   },
   "arduino-ide": {
    "keyword": "arduino ide",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-31"
   },
   "area-intelligence": {
    "keyword": "area intelligence",
@@ -272,7 +276,7 @@
   },
   "claude-ai": {
    "keyword": "claude ai",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-31"
   },
   "clear-explanations": {
    "keyword": "clear explanations",
@@ -788,7 +792,7 @@
   },
   "mental-health": {
    "keyword": "mental health",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-31"
   },
   "meshtastic-family": {
    "keyword": "meshtastic family",
@@ -1292,8 +1296,8 @@
   "cards/academic-talk/competitors.json": "f7d0755b0667fd2205017d5d2f429bf04712040fac8abc4cc17ddb00f1bc9cfe",
   "cards/actually-matters/card.md": "6c99de8f6852e8c04b54a3b5d97217ee6e47008c7d6cd76ad544abc73b7182a9",
   "cards/actually-matters/competitors.json": "e2c3b43aa4151f28e17efcb5d1de65af9f8984d004f898e68c2a49f3c558c8bc",
-  "cards/adams-time/card.md": "a4258b6a26889143ae41e277d90dcac79983365b90c4bafd4410372018462d25",
-  "cards/adams-time/competitors.json": "fd250e00c04ef0c24a7329a5af765ec7486e58f6ce990aefd7b22a200837771e",
+  "cards/adams-time/card.md": "28dca208d3709bc26f7f57cabc97299376abdb42eec17f16e88e066dccdf7e61",
+  "cards/adams-time/competitors.json": "e74f219ddbd9f1fec4f48503bc15400f5ca1f4922837401e53a76da1bda46a26",
   "cards/adult-ccrn/card.md": "5c8ca8ff108dc78b31fa1140b2191e088370a3df0adc6835344b0b6aa6bd1536",
   "cards/adult-ccrn/competitors.json": "d58416b93d914d2755ddfd1b666f89e3e6b0be6890884923e1439d5f40f3f02b",
   "cards/adult-children/card.md": "4a556b96f3fb110c436d1a7a649319094d1b1811ba52884cc871fea2cee809f2",
@@ -1336,8 +1340,8 @@
   "cards/anxiety-relief/competitors.json": "72d5a8009563bfc6185caab41a07791d2a84740c2da4ab30cfa6392a931dccb4",
   "cards/appalachian-trail/card.md": "e484f2eeca993a2c20a88cc7271a99f32e5ca89f045f1380c9c209f2ca07fd27",
   "cards/appalachian-trail/competitors.json": "f7177ad9e02b6f0dcb056db252001368dc758980771b5acc72cb633b17b72083",
-  "cards/arduino-ide/card.md": "6127884431fd57a3e83dac9d6f138d30775fcbcd2103d42f0f15265320d8b02e",
-  "cards/arduino-ide/competitors.json": "7cafb47f7b3c6e25f1e148229c56a478eafaa5e7d47cc8da833fed09726fd994",
+  "cards/arduino-ide/card.md": "54ac47ad42e1c91f3258e07598efd32725b17e65242a6b5ea70b7bb2e28fc8a1",
+  "cards/arduino-ide/competitors.json": "3b89799c4be61fefd837ec20dbc64428b5a6b90c6f5f72c3877ef694f40da7ac",
   "cards/area-intelligence/card.md": "2734da46f9c507f6f4f9e52729aa054617966c410dc6109b2232fa3ceefc1d72",
   "cards/area-intelligence/competitors.json": "bc148e52570c2864c7770b8724b59b5ebddca23efff4529dd07fcd0ac9cd1f09",
   "cards/arrl-ham/card.md": "977f4b8b482130bc08a686140aec250698089588cd1a72a47b58b4eb32829788",
@@ -1406,8 +1410,8 @@
   "cards/civilian-field/competitors.json": "db933d73f5d15d2cbd6d8818b466638cb0c21222472690effd40e627855a508b",
   "cards/class-act/card.md": "1fdbf4ce30db28d34cd143d325d47db45dba23de3482a030db2acea90908d0a4",
   "cards/class-act/competitors.json": "76f1bddce56f51645d3ea268a2659f0d00a249765f5e3f1d85a52c8884c9fb6c",
-  "cards/claude-ai/card.md": "6ed2138a69ea8b251efabd307f02c095d014c1c72e3b3898ffc665b8e007eac0",
-  "cards/claude-ai/competitors.json": "29e4b3e952330b94b5500a3ca496839b8390a4e46d0faf04da9de3f4951f667e",
+  "cards/claude-ai/card.md": "f6a6d29d683602c8134e0180bdbbaaab21fbc4b3d6d9e69c5201804a5da28056",
+  "cards/claude-ai/competitors.json": "36ac75d5550f73a91768c4578c7cbf92618842d5f93d384f4e15fc091541976d",
   "cards/clear-explanations/card.md": "50b8d29d5530854a47c21f5a21327382ddc196317c0c09194bd9425507349d52",
   "cards/clear-explanations/competitors.json": "d4ab2697389c64d469d93248fad72a4d7754a65adff20c036f83bc47366344e1",
   "cards/coach-resistance/card.md": "6a7cd7fafd65fd8c6ebcbf46ce0a60496bb4648e402a0caf193bb502050a85a2",
@@ -1664,8 +1668,8 @@
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "d55aee690746972e5b42b2f471cf5a9ee1dced23b12f75d379015cd9b7910a1c",
   "cards/mediterranean-diet/competitors.json": "7ca2ccacb3cc5f3a29f422ee72490c7265ee0acb0ab80ffb746ed70153cf665d",
-  "cards/mental-health/card.md": "9ba31de3d00156518cb6a591cc1c88972a22201b4cc6ea8c3663350f371307ba",
-  "cards/mental-health/competitors.json": "9547d38ae85b6bcf7dc17208ed08fce8dfc03256ca88ce4b10141335d4574998",
+  "cards/mental-health/card.md": "4d7a50dbb088b34bd753b56096c25db3443518138b40f7fbd4a0bc5caf42d2ab",
+  "cards/mental-health/competitors.json": "d6de950b2bab0e6ea45c6e2b266ada18e43c3c3276d0edacfb105447873ff487",
   "cards/meshtastic-family/card.md": "1e417b0923abf64957eac5998ed1f211b6ac10e612651be72038321f1a4fdd0e",
   "cards/meshtastic-family/competitors.json": "e3cd8762180fce3efd7d90b89eb34e78510f9a25f2e0508372f70a6158f25b3f",
   "cards/middle-east/card.md": "808fa53edb789b3c94a218c610b5a0caec1f477c94ccf35d7772788cece73b48",
@@ -1918,123 +1922,99 @@
  },
  "queue": [
   {
-   "slug": "mental-health",
-   "keyword": "mental health",
-   "position": 1,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "claude-ai",
-   "keyword": "claude ai",
-   "position": 2,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "adams-time",
-   "keyword": "adams time",
-   "position": 3,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "arduino-ide",
-   "keyword": "arduino ide",
-   "position": 4,
-   "eta_date": "2026-12-31"
-  },
-  {
    "slug": "asvab-study",
    "keyword": "asvab study",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "love-secure",
    "keyword": "love secure",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "test-free-law",
    "keyword": "test-free law",
-   "position": 7,
+   "position": 3,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "lymphatic-flow",
    "keyword": "lymphatic flow",
-   "position": 8,
+   "position": 4,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 9,
+   "position": 5,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 10,
-   "eta_date": "2027-01-01"
+   "position": 6,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 11,
+   "position": 7,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 12,
+   "position": 8,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "comptia-security",
    "keyword": "comptia security",
-   "position": 13,
+   "position": 9,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 14,
+   "position": 10,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 15,
+   "position": 11,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 16,
+   "position": 12,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 17,
+   "position": 13,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 18,
+   "position": 14,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 19,
+   "position": 15,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-31",
-  "used": 41,
+  "used": 97,
   "limit": 240
  }
 }
