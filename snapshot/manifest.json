@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-31T03:13:31Z",
+ "generated_at": "2026-12-31T03:28:24Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 161,
- "elapsed_seconds": 2604,
+ "requests": 216,
+ "elapsed_seconds": 3497,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 13,
-   "requests": 161,
-   "seconds": 2604
+   "words": 17,
+   "requests": 216,
+   "seconds": 3497
   },
   "seeds": {
    "seeds": 34
@@ -38,7 +38,11 @@
   "asvab-study",
   "love-secure",
   "test-free-law",
-  "lymphatic-flow"
+  "lymphatic-flow",
+  "mindset-shifts",
+  "guided-copywork",
+  "in-demand-chief",
+  "actually-matters"
  ],
  "stopped": null,
  "card_index": {
@@ -48,7 +52,7 @@
   },
   "actually-matters": {
    "keyword": "actually matters",
-   "fetched_at": "2026-12-19"
+   "fetched_at": "2026-12-31"
   },
   "adams-time": {
    "keyword": "adams time",
@@ -520,7 +524,7 @@
   },
   "guided-copywork": {
    "keyword": "guided copywork",
-   "fetched_at": "2026-12-24"
+   "fetched_at": "2026-12-31"
   },
   "guided-devotional": {
    "keyword": "guided devotional",
@@ -620,7 +624,7 @@
   },
   "in-demand-chief": {
    "keyword": "in-demand chief",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2026-12-31"
   },
   "independence-self-reliance": {
    "keyword": "independence self-reliance",
@@ -812,7 +816,7 @@
   },
   "mindset-shifts": {
    "keyword": "mindset shifts",
-   "fetched_at": "2026-12-17"
+   "fetched_at": "2026-12-31"
   },
   "move-forward": {
    "keyword": "move forward",
@@ -1298,8 +1302,8 @@
  "files": {
   "cards/academic-talk/card.md": "4d0c3e27b8895129e79af47fac217a3654713c399844e38072960b1039d38c32",
   "cards/academic-talk/competitors.json": "f7d0755b0667fd2205017d5d2f429bf04712040fac8abc4cc17ddb00f1bc9cfe",
-  "cards/actually-matters/card.md": "6c99de8f6852e8c04b54a3b5d97217ee6e47008c7d6cd76ad544abc73b7182a9",
-  "cards/actually-matters/competitors.json": "e2c3b43aa4151f28e17efcb5d1de65af9f8984d004f898e68c2a49f3c558c8bc",
+  "cards/actually-matters/card.md": "259068aa2576f7cca57791804334cd3093eb6e9c6cfbbb7525f37ce7c8fed6e6",
+  "cards/actually-matters/competitors.json": "48845d4138d026b19d2455d6db5f209fb348eacc97fba99341a52f796c164cde",
   "cards/adams-time/card.md": "28dca208d3709bc26f7f57cabc97299376abdb42eec17f16e88e066dccdf7e61",
   "cards/adams-time/competitors.json": "e74f219ddbd9f1fec4f48503bc15400f5ca1f4922837401e53a76da1bda46a26",
   "cards/adult-ccrn/card.md": "5c8ca8ff108dc78b31fa1140b2191e088370a3df0adc6835344b0b6aa6bd1536",
@@ -1534,8 +1538,8 @@
   "cards/grok-bot/competitors.json": "0113aa4971b21aff28305d2867c080364078f90815856c2d65aa5ad0fadb1b9d",
   "cards/gta-vi/card.md": "669784e8a84460108aab935f0d9d9386a713d06dcc091fa076817a4fd2c27fe7",
   "cards/gta-vi/competitors.json": "b929486807ec9f41134d5fb10f0b6aac306175015b9e4f87e7ee6a0035b51bd9",
-  "cards/guided-copywork/card.md": "62e487ee9217b6300ec39796de5ad8d09acdc95955a6a8d7909ef212c05a16c5",
-  "cards/guided-copywork/competitors.json": "00f4a71a24dbf5c8f84f82554543f60a2d3635920b248d97ba4830745600c7d8",
+  "cards/guided-copywork/card.md": "87c202fcedab01376379ee2c3a29362685c4ec804d0cdd72324db4fa58aa979f",
+  "cards/guided-copywork/competitors.json": "830314273620e349a754928f049371202e73af11f806acf289c5e17ba2023f95",
   "cards/guided-devotional/card.md": "24b061852b0591c63494ad7d4a1346f16e53135f2a840ebfb94075c43e5989fc",
   "cards/guided-devotional/competitors.json": "82f9d98d4c2566ba0f4d64fd22e275c09c7d196a54d614219d45d4f344e698d6",
   "cards/ham-radio/card.md": "08483f8a207c1a0c9d73de4688f91e1f220404e1fbed55a6f8d9e3b2e2a7f43e",
@@ -1584,8 +1588,8 @@
   "cards/human-body/competitors.json": "068c9d70fdcb638874fe84da58d116bea8b09c1250002eef15214a13a61233fc",
   "cards/important-relationships/card.md": "cb1f4547984b4165742cec88e730b4b32a38cac63e58c003bd60d109e66baa2e",
   "cards/important-relationships/competitors.json": "b5ac0faf3f98182250f89f32036f670b4b1c78fb22941d67e7755a0f09df8651",
-  "cards/in-demand-chief/card.md": "8774a93ce25b6aaed3b54fee26f9dbefb3eb2aefb82ce504e712ac721a8c8bd3",
-  "cards/in-demand-chief/competitors.json": "3c14b98cd27df3700a6c66f4876688c25b23bf1cfcbb88f183225b985ca4c789",
+  "cards/in-demand-chief/card.md": "5df28199b9bce7e162b3380fabbd1def394783adb57d721e523c86a7372e68f3",
+  "cards/in-demand-chief/competitors.json": "aec29a0e387499854ba47b844089d5af6a72b6d9689719125c4fe43c0168077d",
   "cards/independence-self-reliance/card.md": "e27efe55f0ee8c6dab2929e8f7e513faad00dad58ad58c692ad37424e2e1f15a",
   "cards/independence-self-reliance/competitors.json": "759b9f646806917789d579ac7c2192b0d3cbc6389278aee11d195180419b50b1",
   "cards/inner-creativity/card.md": "15cf3ea4e65b8b13835f19fe19c9ef437787cbd32e17d14ee8f4d6209a88ec0f",
@@ -1680,8 +1684,8 @@
   "cards/middle-east/competitors.json": "3a110b0442b9b1fa96df745868162efab6f97d06c152729b368766facd859a67",
   "cards/mind-potential/card.md": "00d79b7f0ae30473cf1c05d9de8f7ccceaccac799ff5ebdef89e85930d77aa4a",
   "cards/mind-potential/competitors.json": "4f28c5e92a39b080106b926b278215a156d0d85607811df6ed387bbf35bbe96e",
-  "cards/mindset-shifts/card.md": "f66f87e3dc6c41485324b92554309daaf411a96ac83ca29ab01ad513d5aee46c",
-  "cards/mindset-shifts/competitors.json": "798df8c8a64942d8ceaf77c50eabc3b25ba233c88d5e702f5f666794e7583311",
+  "cards/mindset-shifts/card.md": "c9ee8d851ff0374e5dda86b2b3a9b5cfa42bc73dbf86bfc5a84d766c5a927cdd",
+  "cards/mindset-shifts/competitors.json": "90312f5860bb23a5d1bd0670730a88643f0d59b89c41d4648a2c467a469b4a80",
   "cards/move-forward/card.md": "d999b1c9031035bba08d3138e3c4a95b519cf2e4dbc5ea6081dca401cc8bc6b3",
   "cards/move-forward/competitors.json": "9d652cf392a8b3e802628afd85048dae13d6994ad4a6cc8dcad5c224d4356f24",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
@@ -1926,75 +1930,51 @@
  },
  "queue": [
   {
-   "slug": "mindset-shifts",
-   "keyword": "mindset shifts",
+   "slug": "comptia-security",
+   "keyword": "comptia security",
    "position": 1,
    "eta_date": "2026-12-31"
   },
   {
-   "slug": "guided-copywork",
-   "keyword": "guided copywork",
-   "position": 2,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "in-demand-chief",
-   "keyword": "in-demand chief",
-   "position": 3,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "actually-matters",
-   "keyword": "actually matters",
-   "position": 4,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "comptia-security",
-   "keyword": "comptia security",
-   "position": 5,
-   "eta_date": "2027-01-01"
-  },
-  {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 6,
+   "position": 2,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 7,
+   "position": 3,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 8,
+   "position": 4,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 9,
+   "position": 5,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 10,
+   "position": 6,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 11,
+   "position": 7,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-31",
-  "used": 161,
+  "used": 216,
   "limit": 240
  }
 }
