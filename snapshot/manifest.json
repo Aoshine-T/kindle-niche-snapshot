@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-31T02:57:06Z",
+ "generated_at": "2026-12-31T03:13:31Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 97,
- "elapsed_seconds": 1619,
+ "requests": 161,
+ "elapsed_seconds": 2604,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 9,
-   "requests": 97,
-   "seconds": 1619
+   "words": 13,
+   "requests": 161,
+   "seconds": 2604
   },
   "seeds": {
    "seeds": 34
@@ -34,7 +34,11 @@
   "mental-health",
   "claude-ai",
   "adams-time",
-  "arduino-ide"
+  "arduino-ide",
+  "asvab-study",
+  "love-secure",
+  "test-free-law",
+  "lymphatic-flow"
  ],
  "stopped": null,
  "card_index": {
@@ -160,7 +164,7 @@
   },
   "asvab-study": {
    "keyword": "asvab study",
-   "fetched_at": "2026-12-15"
+   "fetched_at": "2026-12-31"
   },
   "ati-teas": {
    "keyword": "ati teas",
@@ -744,7 +748,7 @@
   },
   "love-secure": {
    "keyword": "love secure",
-   "fetched_at": "2026-12-22"
+   "fetched_at": "2026-12-31"
   },
   "lsat-logical": {
    "keyword": "lsat logical",
@@ -756,7 +760,7 @@
   },
   "lymphatic-flow": {
    "keyword": "lymphatic flow",
-   "fetched_at": "2026-12-02"
+   "fetched_at": "2026-12-31"
   },
   "machine-learning": {
    "keyword": "machine learning",
@@ -1192,7 +1196,7 @@
   },
   "test-free-law": {
    "keyword": "test-free law",
-   "fetched_at": "2026-11-24"
+   "fetched_at": "2026-12-31"
   },
   "tested-advice": {
    "keyword": "tested advice",
@@ -1352,8 +1356,8 @@
   "cards/artificial-intelligence/competitors.json": "5ed41bc5f23a4f4fd81e2eefce4e09944ac91c1b171a173bf19c6d8835e7d2b0",
   "cards/asl-pocket/card.md": "65cb49c54eefa93c6a40b463539570c0ff65625fe39c8456da1c4983c6c845e1",
   "cards/asl-pocket/competitors.json": "964695b4df99c1b2c510fe8df37c43d5fa8e0ccbb4da766edfc34fd509b239e2",
-  "cards/asvab-study/card.md": "8cc6721373e3d73a79f916293834badd90cdd0c1328efd3a6f63b73c6eeaef78",
-  "cards/asvab-study/competitors.json": "371e9bca5b9f4e40b16bf2105e5caf8aecf3e3a4e8eccca9b9dfae460e18fd80",
+  "cards/asvab-study/card.md": "1f3686710e8a89d18cd5769b548e91c7d4aa79db0c52f07973ec977b8dcdb04d",
+  "cards/asvab-study/competitors.json": "0aa2efff88d0ba9efd0692252765d74bd0050dbb3fb65fe016515ba4349a17c7",
   "cards/ati-teas/card.md": "7a273a9af8bca45fd8d9740161486b4489da7a7ad3fdf2d247d47269355eb50d",
   "cards/ati-teas/competitors.json": "086496dd68ff652ed12faca0ed6ee528051e6a3fca53529624d16d9eae1b9d32",
   "cards/autodesk-fusion/card.md": "ce4b6c12f6a7e7a570bdeb05a3906f989bab51a0b37c15b77b67372cfe1dc6ee",
@@ -1644,14 +1648,14 @@
   "cards/long-term-survival/competitors.json": "970030209615db69e4531e9db9ec68bb2e82e11d380e907636a27b7b0eb40565",
   "cards/lost-skills/card.md": "f7632e35e3748ea37272fadd01d2034285016470dc4ae970082f5e006a07871e",
   "cards/lost-skills/competitors.json": "a7146ca573455fb161a6931522d03faa12295b8dab948f786e1c0e1191ccf056",
-  "cards/love-secure/card.md": "66b1a6a30683f40903454b4086a28f7d71425802c8967ee38a162949a6122995",
-  "cards/love-secure/competitors.json": "99da5f9a6850d692002bf7bff7121e59244d552170d188cc1c0d4eed67912504",
+  "cards/love-secure/card.md": "adfe4a11a8dbb662eede0a16296112fa7ebdd6917aa6eff5275d99eabfc61137",
+  "cards/love-secure/competitors.json": "e5dd8adf87139fe11828cddae1333e9d928880c72f2cd9c9ffa2d18ab6f7c6dc",
   "cards/lsat-logical/card.md": "220849b995b35e183cd8c416c58e36fe7de051864d8058421847705f3974995f",
   "cards/lsat-logical/competitors.json": "a249c87cc3eac4672a63c37e396073dd851010f554ca8563f605e577975f951f",
   "cards/lsat-prep/card.md": "c13a26b896e0a10862681bc85f29625d08b37eb3caf7d01af09d2f2303e77ea3",
   "cards/lsat-prep/competitors.json": "49139cfd0299f393eaf850fad03a3e2f0e6dad75b46ad157ead44f6a703e94e8",
-  "cards/lymphatic-flow/card.md": "59435dc239fe0c45a2ea5ff66054b26eedef5feb4f075d60681e863e09378413",
-  "cards/lymphatic-flow/competitors.json": "397da81fd9505886901ff41fcbb455360a2c2424bde32579390f7319b9334f25",
+  "cards/lymphatic-flow/card.md": "ffe149ee14e07ac8621d8492b7b3c107d0dad72ad7004074f7c3f84e208b6f5e",
+  "cards/lymphatic-flow/competitors.json": "c83d705014bb23c8ed018ab32a68280581c161cd10f793f4710bafbb272dd349",
   "cards/machine-learning/card.md": "7dc1bbee536d786eff4d6bb7539d1f9beedaecb8dbb4648807fe7c66044158bc",
   "cards/machine-learning/competitors.json": "394fffc9cd14f835c6d898d021bec27e67eba87522636aa04d497ed24e34a393",
   "cards/make-ahead-dry/card.md": "0f5faff4b4355004047755eea6be5a2654a821dd0050dfd7e61baaa371ab3716",
@@ -1868,8 +1872,8 @@
   "cards/technician-study/competitors.json": "eb2846a646cd94a9972e0e7d7f63495f1af2781ce66c399c43a4d8072f076e60",
   "cards/terminal-atc/card.md": "371e64807c1ea55566e82aa1dcf8c708d4851f40c41b4e30b4ec1563db79387e",
   "cards/terminal-atc/competitors.json": "0deef10bab9ddff9cb08e1d8e63ca79cc02f06e2258711f93db1f97034967de8",
-  "cards/test-free-law/card.md": "1c193160c663f660e51d11656bf959070fb61d142901444527dbea10f728ae2b",
-  "cards/test-free-law/competitors.json": "8134e8948a0ba2b66747ae72822a606117290a926eadb9854d191a56551b64e7",
+  "cards/test-free-law/card.md": "4ef42f943d74b53195d0fbf755685f03932a98f5b317f6594229949949dc78a1",
+  "cards/test-free-law/competitors.json": "abfa72c5517de2049e89f062e807fc97fb91558a32b1529fd160c4df6c802e0e",
   "cards/tested-advice/card.md": "1bd120acd2fe1f2ec50c37d14f5f5d65e8ddeda0cfea3c300cbb3f31b0bd2215",
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
   "cards/thinking-clearly/card.md": "8824c08738bbbbf2e2422c4136a46d0ccdc58127d489870ff311b1bde2435623",
@@ -1922,99 +1926,75 @@
  },
  "queue": [
   {
-   "slug": "asvab-study",
-   "keyword": "asvab study",
-   "position": 1,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "love-secure",
-   "keyword": "love secure",
-   "position": 2,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "test-free-law",
-   "keyword": "test-free law",
-   "position": 3,
-   "eta_date": "2026-12-31"
-  },
-  {
-   "slug": "lymphatic-flow",
-   "keyword": "lymphatic flow",
-   "position": 4,
-   "eta_date": "2026-12-31"
-  },
-  {
    "slug": "mindset-shifts",
    "keyword": "mindset shifts",
-   "position": 5,
+   "position": 1,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "guided-copywork",
    "keyword": "guided copywork",
-   "position": 6,
+   "position": 2,
    "eta_date": "2026-12-31"
   },
   {
    "slug": "in-demand-chief",
    "keyword": "in-demand chief",
-   "position": 7,
-   "eta_date": "2027-01-01"
+   "position": 3,
+   "eta_date": "2026-12-31"
   },
   {
    "slug": "actually-matters",
    "keyword": "actually matters",
-   "position": 8,
+   "position": 4,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "comptia-security",
    "keyword": "comptia security",
-   "position": 9,
+   "position": 5,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "medical-assistant",
    "keyword": "medical assistant",
-   "position": 10,
+   "position": 6,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "quantum-mechanics",
    "keyword": "quantum mechanics",
-   "position": 11,
+   "position": 7,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "from-scratch-recipes",
    "keyword": "from-scratch recipes",
-   "position": 12,
+   "position": 8,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 13,
+   "position": 9,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 14,
+   "position": 10,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
-   "position": 15,
+   "position": 11,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2026-12-31",
-  "used": 97,
+  "used": 161,
   "limit": 240
  }
 }
