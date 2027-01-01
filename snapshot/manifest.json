@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2026-12-31T03:32:17Z",
+ "generated_at": "2027-01-01T02:42:53Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,46 +9,29 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 230,
- "elapsed_seconds": 3729,
+ "requests": 48,
+ "elapsed_seconds": 751,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 18,
-   "requests": 230,
-   "seconds": 3729
+   "words": 4,
+   "requests": 48,
+   "seconds": 751
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "artificial-intelligence",
-  "lonely-planet",
-  "adult-ccrn",
-  "agentic-ai",
-  "off-grid-survival",
-  "mental-health",
-  "claude-ai",
-  "adams-time",
-  "arduino-ide",
-  "asvab-study",
-  "love-secure",
-  "test-free-law",
-  "lymphatic-flow",
-  "mindset-shifts",
-  "guided-copywork",
-  "in-demand-chief",
-  "actually-matters",
-  "comptia-security"
+  "kindle-library",
+  "medical-assistant",
+  "quantum-mechanics",
+  "from-scratch-recipes"
  ],
- "stopped": {
-  "reason": "request-budget",
-  "next": "medical assistant"
- },
+ "stopped": null,
  "card_index": {
   "academic-talk": {
    "keyword": "academic talk",
@@ -476,7 +459,7 @@
   },
   "from-scratch-recipes": {
    "keyword": "from-scratch recipes",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2027-01-01"
   },
   "full-length-practice": {
    "keyword": "full-length practice",
@@ -688,7 +671,7 @@
   },
   "kindle-library": {
    "keyword": "kindle library",
-   "fetched_at": "2026-12-25"
+   "fetched_at": "2027-01-01"
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
@@ -792,7 +775,7 @@
   },
   "medical-assistant": {
    "keyword": "medical assistant",
-   "fetched_at": "2026-12-22"
+   "fetched_at": "2027-01-01"
   },
   "medicinal-herbs": {
    "keyword": "medicinal herbs",
@@ -976,7 +959,7 @@
   },
   "quantum-mechanics": {
    "keyword": "quantum mechanics",
-   "fetched_at": "2026-12-10"
+   "fetched_at": "2027-01-01"
   },
   "quantum-physics": {
    "keyword": "quantum physics",
@@ -1516,8 +1499,8 @@
   "cards/foolproof-recipes/competitors.json": "dcbd662523f473a9376ec1d29a4d17ae1789c88ca6bddb65fedd031eff272794",
   "cards/forget-everyday/card.md": "07701b711beb328dbb345fefacfe788f45fbb14152fbae87c1ece78a9d8eca6b",
   "cards/forget-everyday/competitors.json": "b21ba73d96281a21bdd3aa49df3a0352d56f73f62cba9036019a935edfbbfede",
-  "cards/from-scratch-recipes/card.md": "209dc2d55280129d3a09982fd091e77c6e9e849ea693c6e78bdda4252d4bde33",
-  "cards/from-scratch-recipes/competitors.json": "a7ba80746213a1cad2131dc1b7f3ac77b9015a74e3d623542067415f1d40a3b5",
+  "cards/from-scratch-recipes/card.md": "302ce2e784729507b7edb36e8cce299439e5cab3af1b6a9e4b4a17b415ce7cb3",
+  "cards/from-scratch-recipes/competitors.json": "9796f7686a679f537ae2517837f457a13fa6723e586f6d1cfa21807b377dc1b2",
   "cards/full-length-practice/card.md": "1ee63a95fa3328c0f9649cbc1df01bd6b47d021ac9e1ac1be4414f20650872bb",
   "cards/full-length-practice/competitors.json": "338bf658467b0b07645259f2a1e41a46dc6353e1536e19211ec864ccedc40f17",
   "cards/gaap-explained/card.md": "66a3553da0df80ed106a893a6132fea4655d279edaf8d7ab4d33eae3b9d4a57c",
@@ -1622,8 +1605,8 @@
   "cards/kindle-app/competitors.json": "f2cfb1904a28c9c389bb3d4f7d57e4e01cebc78351bc760883783aab5e97c1bc",
   "cards/kindle-explained/card.md": "2ecdc674113061d5df05b87e5f49d4ef0dde69bb178670b813262035b8e445cd",
   "cards/kindle-explained/competitors.json": "cf7fdbf07cc17b9d98f9da9ac3041ffc62136ec687cfb5a01bc039773c7a8777",
-  "cards/kindle-library/card.md": "4e42dcc28e5256d15cb2f9b2c1a67226fb5423dd9361cab644934f02ec4cd0e8",
-  "cards/kindle-library/competitors.json": "11059c38158738c4fec5086c15d32d4e862bc4bdaddeece13cd373880994bd3e",
+  "cards/kindle-library/card.md": "ac25c3210560eba197099039a6d6d9310a926e779b78ebaaf16456f46d51c162",
+  "cards/kindle-library/competitors.json": "e69b80b4d28fd997ec792a96ecdb9770a0c8dd92de14b4970b09bdcb01a6a58e",
   "cards/kindle-unlimited/card.md": "0225588005d790d15aec4fe5ea58ededc6945071a5897911e6ac03a0227b174b",
   "cards/kindle-unlimited/competitors.json": "c0f4a9474a116830298dfe5a06ba457588324c9369650511fae6efeba8756315",
   "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
@@ -1674,8 +1657,8 @@
   "cards/mature-bass/competitors.json": "1fe1579e28c08de91a7cdab39a08a64c3706af920e631b2c0b74a09b3a4c2eef",
   "cards/meal-prep/card.md": "ec3b34e861c9aec03bac2bcb111ab7e4f15ffb6a3055e27ec2ea1f4709fed682",
   "cards/meal-prep/competitors.json": "0ae433e65dc7927b4b44a3cb8e7d70c86b524c85f4cdd0c9f5536e2256bc0c56",
-  "cards/medical-assistant/card.md": "f18490392966f8423f2666d7872c1ea488467d2d221dd2a6badf3ec66c36afbc",
-  "cards/medical-assistant/competitors.json": "6dd6d3dbb05ca1799eb0a611248271c6f6945a5ccd98fa487925117c4d9c899e",
+  "cards/medical-assistant/card.md": "8aaed7e23f2aa87b92d96ce912221134d6b613ba1b24d2e2e903809ec1f8ec91",
+  "cards/medical-assistant/competitors.json": "565cf3f06ce50af98ccae242f21e800e5e5f1b826d893aca7fc1d213dece9ba8",
   "cards/medicinal-herbs/card.md": "454dec7005df18615824dd98e1ef8b8af8a5767955f463d1b50d161092578703",
   "cards/medicinal-herbs/competitors.json": "57e80c3ecab0d53a3b616201ff611390b320d1220574f5042bf6c1bd7ad746a5",
   "cards/mediterranean-diet/card.md": "d55aee690746972e5b42b2f471cf5a9ee1dced23b12f75d379015cd9b7910a1c",
@@ -1766,8 +1749,8 @@
   "cards/publishing-faster/competitors.json": "918fad5afc8ec7139c4ba8a4fe74b44685f4868560f0d8b0392d894cedbc9e9b",
   "cards/python-programming/card.md": "ae5eace5bf1c34cf98252536088ad751063e62cc192b1b71ab7c03eaea536467",
   "cards/python-programming/competitors.json": "39f987ad3fd45af057646fd9410bb14df6927da84e538d705fc88411fda79ab8",
-  "cards/quantum-mechanics/card.md": "cc08f9579e9f8c39e6204678043237c3a00b592461d5aab9d9defdfaa27abf83",
-  "cards/quantum-mechanics/competitors.json": "bb82c533b1cdb7470461d6cdf765320078af48808629bfc47e12182018e9a7c8",
+  "cards/quantum-mechanics/card.md": "1b1357d8a71a81ec929585af159d11991fe5bc88b540f461782dc6080441f633",
+  "cards/quantum-mechanics/competitors.json": "b104e0674bc4772d7c33e2f0f563a72b2fe89be2c7c68970ab051816951977ce",
   "cards/quantum-physics/card.md": "4544bccfa52b47e2fd95467c0f42936575bec291ffb68ac6f9280b0cd651eb10",
   "cards/quantum-physics/competitors.json": "cafc5cd3b8b9fbfd80bf5439c49908b904219aea04128beafc1f4612da652075",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
@@ -1934,45 +1917,51 @@
  },
  "queue": [
   {
-   "slug": "medical-assistant",
-   "keyword": "medical assistant",
+   "slug": "kindle-app",
+   "keyword": "kindle app",
    "position": 1,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "quantum-mechanics",
-   "keyword": "quantum mechanics",
-   "position": 2,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "from-scratch-recipes",
-   "keyword": "from-scratch recipes",
-   "position": 3,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "music-theory",
    "keyword": "music theory",
-   "position": 4,
+   "position": 2,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "warren-buffett",
    "keyword": "warren buffett",
-   "position": 5,
+   "position": 3,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "machine-learning",
    "keyword": "machine learning",
+   "position": 4,
+   "eta_date": "2027-01-01"
+  },
+  {
+   "slug": "woodworking",
+   "keyword": "woodworking",
+   "position": 5,
+   "eta_date": "2027-01-01"
+  },
+  {
+   "slug": "home-repair",
+   "keyword": "home repair",
    "position": 6,
+   "eta_date": "2027-01-01"
+  },
+  {
+   "slug": "dog-training",
+   "keyword": "dog training",
+   "position": 7,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
-  "date": "2026-12-31",
-  "used": 230,
+  "date": "2027-01-01",
+  "used": 48,
   "limit": 240
  }
 }
