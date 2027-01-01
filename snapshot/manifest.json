@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2027-01-01T02:58:34Z",
+ "generated_at": "2027-01-01T03:10:53Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 108,
- "elapsed_seconds": 1693,
+ "requests": 157,
+ "elapsed_seconds": 2432,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 8,
-   "requests": 108,
-   "seconds": 1693
+   "words": 11,
+   "requests": 157,
+   "seconds": 2432
   },
   "seeds": {
    "seeds": 34
@@ -33,7 +33,10 @@
   "kindle-app",
   "music-theory",
   "warren-buffett",
-  "machine-learning"
+  "machine-learning",
+  "woodworking",
+  "home-repair",
+  "dog-training"
  ],
  "stopped": null,
  "card_index": {
@@ -335,7 +338,7 @@
   },
   "dog-training": {
    "keyword": "dog training",
-   "fetched_at": "2026-12-25"
+   "fetched_at": "2027-01-01"
   },
   "draft-survival": {
    "keyword": "draft survival",
@@ -567,7 +570,7 @@
   },
   "home-repair": {
    "keyword": "home repair",
-   "fetched_at": "2026-12-25"
+   "fetched_at": "2027-01-01"
   },
   "homemade-bread": {
    "keyword": "homemade bread",
@@ -1267,7 +1270,7 @@
   },
   "woodworking": {
    "keyword": "woodworking",
-   "fetched_at": "2026-12-25"
+   "fetched_at": "2027-01-01"
   },
   "work-faster": {
    "keyword": "work faster",
@@ -1439,8 +1442,8 @@
   "cards/diy-atmospheric/competitors.json": "44bcde02bb85a5eeec19adf46e45b18b5c00e5062ee01b535f04ce91149a7015",
   "cards/diy-projects/card.md": "e8ae49691dd6d10b83a33278f1de20509350f597e263d027b16d7939137faae2",
   "cards/diy-projects/competitors.json": "ebb571be22949148ec7fc7fcfba57986cdcf7a44450d0134eda23c3ad8b0d048",
-  "cards/dog-training/card.md": "126e097904dd37eecf3061ad23544675e56993a0a8f0d147e0ede4daaedc1bce",
-  "cards/dog-training/competitors.json": "435496f81191bcecfabf86cc40fe88221ca8026c4888045e05be2dd9f16e22ce",
+  "cards/dog-training/card.md": "b5078819fb194d80288c9ecc7275cc5a632cbb8f3dbb33da7bd02beca55caf5c",
+  "cards/dog-training/competitors.json": "04d00015bca7dbd97e1427f80e3ae7aa24aec46a4c3dd921619401a4dd3cb5e8",
   "cards/draft-survival/card.md": "912f47b1b6bd6cbde97390a8f395322acc40a836e1fa23a3201a682142a40ec8",
   "cards/draft-survival/competitors.json": "881eb0e79b390d614dcb299fdb92bc87252aa271a2a0a6996b014831756c84ce",
   "cards/draw-faces/card.md": "0103b9d91644ba1add870390479a9e29b6a26483215f6888a9ba2d851d508f8c",
@@ -1555,8 +1558,8 @@
   "cards/hindenburg-disaster/competitors.json": "b4aab18e6be9785aef531ceae3db787ae28995695ddbdc99f20afe7e9e697492",
   "cards/historic-cemeteries/card.md": "7cf8a96a84b32c3799a51907a84bf29d1b06d7b10fcb584e7311d1325c378d78",
   "cards/historic-cemeteries/competitors.json": "5feb05963710bed19a43aaf6af48d27a379f2d893688ec176977584ede6df002",
-  "cards/home-repair/card.md": "29b250eed8b9ca75a5b96756f3e6737d79e2db6ed24196615c71c64f2f259587",
-  "cards/home-repair/competitors.json": "e5dc0d7276d28062a8448c543209eb734fc108b1d93174f18817527f968280d1",
+  "cards/home-repair/card.md": "418b9a70a9eb1c1bec3155254201da4d86c597f9960abc0ebed87ec292e2495f",
+  "cards/home-repair/competitors.json": "2202689bef088cf839b851694991478c9d49ab9a83faf4f2088f213e07ceefab",
   "cards/homemade-bread/card.md": "3e3daa54fa1f4ec78d944e6f44afead70c21e98831b0e47668ef1e39ef538a55",
   "cards/homemade-bread/competitors.json": "bcad4a5eea92e89c6b0acc111f93b68163de8be30a27279819cebd48946177e1",
   "cards/homemade-candy/card.md": "8462e7093521b52d39b27606d5bd94c817e4f843f3cbdbc047d5a3fdd558bcfe",
@@ -1905,8 +1908,8 @@
   "cards/weight-loss/competitors.json": "144ef69c64fa5f8379a49f7d29ba8ffe866e7d44c972255b280695745651d999",
   "cards/will-listen/card.md": "202bab1aabf42d704a3fbec29200fd1ae264eb2d55157b491fd6bd4426f4519b",
   "cards/will-listen/competitors.json": "dbe0a04d107cbc80fe8535fa8da45398da296b3fc193bf6960208a0407936ca8",
-  "cards/woodworking/card.md": "d431948f165e3d652b4b8ca88d6fc5d4973097cfcea49e48a9fedfdb53eb26b3",
-  "cards/woodworking/competitors.json": "0548dbc725f11a51cf5c156530273f077b8fcf982262c8e2ab43b39211931f71",
+  "cards/woodworking/card.md": "9a1c0801beea324b2bd6d82debe09fa0838e82dca93b27a9f15d6cc4ea70b906",
+  "cards/woodworking/competitors.json": "e46883f5f6ad344a144a3d313abb45f83b1a7a211c513e20141f696c8a500abc",
   "cards/work-faster/card.md": "63c8dd8506bad2dc65c08242bc4aa54913ad11273d939641d755dcdf66801841",
   "cards/work-faster/competitors.json": "dcc54e7693fecb3817ad63d7dd6f9bd237881163d24e2005c070045bc9da98fc",
   "cards/writing-empowered/card.md": "8ff92012b3f01a7fc1f21c7baf29466f190877e72b9ec1abab950c69eddc77dd",
@@ -1919,29 +1922,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "293fe0658d6ce84edddaa67741931a4ee60e8563aba10f3a9bd4ddbf536fcbec"
  },
- "queue": [
-  {
-   "slug": "woodworking",
-   "keyword": "woodworking",
-   "position": 1,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "home-repair",
-   "keyword": "home repair",
-   "position": 2,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "dog-training",
-   "keyword": "dog training",
-   "position": 3,
-   "eta_date": "2027-01-01"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2027-01-01",
-  "used": 108,
+  "used": 157,
   "limit": 240
  }
 }
