@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2027-01-01T02:42:53Z",
+ "generated_at": "2027-01-01T02:58:34Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 48,
- "elapsed_seconds": 751,
+ "requests": 108,
+ "elapsed_seconds": 1693,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 4,
-   "requests": 48,
-   "seconds": 751
+   "words": 8,
+   "requests": 108,
+   "seconds": 1693
   },
   "seeds": {
    "seeds": 34
@@ -29,7 +29,11 @@
   "kindle-library",
   "medical-assistant",
   "quantum-mechanics",
-  "from-scratch-recipes"
+  "from-scratch-recipes",
+  "kindle-app",
+  "music-theory",
+  "warren-buffett",
+  "machine-learning"
  ],
  "stopped": null,
  "card_index": {
@@ -663,7 +667,7 @@
   },
   "kindle-app": {
    "keyword": "kindle app",
-   "fetched_at": "2026-12-25"
+   "fetched_at": "2027-01-01"
   },
   "kindle-explained": {
    "keyword": "kindle explained",
@@ -755,7 +759,7 @@
   },
   "machine-learning": {
    "keyword": "machine learning",
-   "fetched_at": "2026-12-23"
+   "fetched_at": "2027-01-01"
   },
   "make-ahead-dry": {
    "keyword": "make-ahead dry",
@@ -815,7 +819,7 @@
   },
   "music-theory": {
    "keyword": "music theory",
-   "fetched_at": "2026-12-23"
+   "fetched_at": "2027-01-01"
   },
   "navy-seal": {
    "keyword": "navy seal",
@@ -1239,7 +1243,7 @@
   },
   "warren-buffett": {
    "keyword": "warren buffett",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2027-01-01"
   },
   "water-freedom": {
    "keyword": "water freedom",
@@ -1601,8 +1605,8 @@
   "cards/jesus-will/competitors.json": "8d13f461bec0daae18ecf7bd6701be78a28b0e31681d055800c9d5b9d57da33a",
   "cards/just-add-water-mason/card.md": "1ee51c7ba22a9edf9e7375744e073eb861fc77b5d8230e00e45276235b61c8b4",
   "cards/just-add-water-mason/competitors.json": "a411beccd7b87fc8c80338514c80a7ae8bdbb73f09cca7dc8f4d3d6f6ca6a513",
-  "cards/kindle-app/card.md": "485520ba9ea33762b0134ff760a15273ea1bf99c5d69b9ceb47588d34ff0d492",
-  "cards/kindle-app/competitors.json": "f2cfb1904a28c9c389bb3d4f7d57e4e01cebc78351bc760883783aab5e97c1bc",
+  "cards/kindle-app/card.md": "537ed2069f31d32d19f14d70eca3a4afc6fb1b5310c4c0882fe31256c00c540f",
+  "cards/kindle-app/competitors.json": "a2a394e9a88ac23b8bd4f8fecc0232e89841fed09dcea443886a4272b2d2f382",
   "cards/kindle-explained/card.md": "2ecdc674113061d5df05b87e5f49d4ef0dde69bb178670b813262035b8e445cd",
   "cards/kindle-explained/competitors.json": "cf7fdbf07cc17b9d98f9da9ac3041ffc62136ec687cfb5a01bc039773c7a8777",
   "cards/kindle-library/card.md": "ac25c3210560eba197099039a6d6d9310a926e779b78ebaaf16456f46d51c162",
@@ -1647,8 +1651,8 @@
   "cards/lsat-prep/competitors.json": "49139cfd0299f393eaf850fad03a3e2f0e6dad75b46ad157ead44f6a703e94e8",
   "cards/lymphatic-flow/card.md": "ffe149ee14e07ac8621d8492b7b3c107d0dad72ad7004074f7c3f84e208b6f5e",
   "cards/lymphatic-flow/competitors.json": "c83d705014bb23c8ed018ab32a68280581c161cd10f793f4710bafbb272dd349",
-  "cards/machine-learning/card.md": "7dc1bbee536d786eff4d6bb7539d1f9beedaecb8dbb4648807fe7c66044158bc",
-  "cards/machine-learning/competitors.json": "394fffc9cd14f835c6d898d021bec27e67eba87522636aa04d497ed24e34a393",
+  "cards/machine-learning/card.md": "387a95145083d0c46a8f0993931f88c36cf0d0a551267148ef74f6f2600420c7",
+  "cards/machine-learning/competitors.json": "eba65eede9e7e974e5ff4adb31fb6aa2e4122e0bb966252af1311a2049b39c92",
   "cards/make-ahead-dry/card.md": "0f5faff4b4355004047755eea6be5a2654a821dd0050dfd7e61baaa371ab3716",
   "cards/make-ahead-dry/competitors.json": "97df0e0fbd9f94adef629b03005ce7ec3dade94a80c96a0aecfec936ccd9db3c",
   "cards/marine-solar/card.md": "5d138be7171cc8cdb234f1a3d3b4f8005874adb25de17338ddff47144db8bafa",
@@ -1677,8 +1681,8 @@
   "cards/move-forward/competitors.json": "9d652cf392a8b3e802628afd85048dae13d6994ad4a6cc8dcad5c224d4356f24",
   "cards/multiplier-mindset/card.md": "36f1739785579e1651f3a51f4ab74e5a899682d58580ea3ca98140281047feed",
   "cards/multiplier-mindset/competitors.json": "7411f6c8445ef93ebd00b22cfdb7d3248dda45ef978517a8e16c8ad546d1d77b",
-  "cards/music-theory/card.md": "343efa0cb3a7c5f866ca3e89afaf8040e6b1c500ea116b14a813508cfe32c137",
-  "cards/music-theory/competitors.json": "1104b7ee56113fd4d31825541863e6a898d535faed4f29c9af8aa42a7c7f0f4c",
+  "cards/music-theory/card.md": "fe4becbf114766d718f7e8000cf5cd46df93d9a5bf3ff36efc80cdba66950157",
+  "cards/music-theory/competitors.json": "6b2f6d801ce5651b3eb1e90dfb3e0a0747d09330f6e335f77a4f28f80e533766",
   "cards/navy-seal/card.md": "40d024606c318e50d483ebf35d4be255141950fc255b34d24bd4dc8a8ef6b5f5",
   "cards/navy-seal/competitors.json": "b52b323620732a8394d26e40ae6c4154bca06fbb10d6d332ee8ffe0f07c0f739",
   "cards/nclex-rn-exam/card.md": "99b99e91da1316a5cb43de2f7c5657d6316dc808ce7a653dcd0e8b1da4b41ee2",
@@ -1889,8 +1893,8 @@
   "cards/waking-up/competitors.json": "9773fb767c1e64aa373932e0f3405b83361d01dc5d028886f39ae652e5e095b6",
   "cards/walt-disney/card.md": "170705276d6ddde822cec8910998e741ef73292f21369bac2b2dffd3f754719d",
   "cards/walt-disney/competitors.json": "c705d308f3bff26bd9486b2fdbdff762d90d31c1c8a1dd7de4a3404334f2de24",
-  "cards/warren-buffett/card.md": "a246e612abe01e90a498dddad5f6f6e1d7e98cd79b71df7e8da95cf802ab3792",
-  "cards/warren-buffett/competitors.json": "489795d4ce1baa29ae9c89db860ea0ada08d470a2ec8459bd75c46544e85fb57",
+  "cards/warren-buffett/card.md": "ea422632a7e22a8bb6c4dbcbee8bee343b57bb50e2710f521abda7193554f026",
+  "cards/warren-buffett/competitors.json": "bcb20a49c80b2d38905c009e1eac77990c2595f21c65e646def92225a253b18f",
   "cards/water-freedom/card.md": "ef7d1c629c1926209b343ef91eafca5cdfe857c28797d4ec985d45982114a77f",
   "cards/water-freedom/competitors.json": "a76c069741867e28956890c17c2ece2ad000db20da6cae7a207b83e9e96f8495",
   "cards/water-independence/card.md": "08c090eebfa8786ade41603844b69f37d15bd73ab2d41ff1db5cec02ffeea17b",
@@ -1917,51 +1921,27 @@
  },
  "queue": [
   {
-   "slug": "kindle-app",
-   "keyword": "kindle app",
-   "position": 1,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "music-theory",
-   "keyword": "music theory",
-   "position": 2,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "warren-buffett",
-   "keyword": "warren buffett",
-   "position": 3,
-   "eta_date": "2027-01-01"
-  },
-  {
-   "slug": "machine-learning",
-   "keyword": "machine learning",
-   "position": 4,
-   "eta_date": "2027-01-01"
-  },
-  {
    "slug": "woodworking",
    "keyword": "woodworking",
-   "position": 5,
+   "position": 1,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "home-repair",
    "keyword": "home repair",
-   "position": 6,
+   "position": 2,
    "eta_date": "2027-01-01"
   },
   {
    "slug": "dog-training",
    "keyword": "dog training",
-   "position": 7,
+   "position": 3,
    "eta_date": "2027-01-01"
   }
  ],
  "budget": {
   "date": "2027-01-01",
-  "used": 48,
+  "used": 108,
   "limit": 240
  }
 }
