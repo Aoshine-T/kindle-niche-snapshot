@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2027-01-02T02:42:54Z",
+ "generated_at": "2027-01-02T02:46:53Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,17 +9,17 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 45,
- "elapsed_seconds": 768,
+ "requests": 61,
+ "elapsed_seconds": 1007,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 5,
-   "requests": 45,
-   "seconds": 768
+   "words": 6,
+   "requests": 61,
+   "seconds": 1007
   },
   "seeds": {
    "seeds": 34
@@ -30,7 +30,8 @@
   "kindle-unlimited",
   "quantum-physics",
   "time-management",
-  "less-useful"
+  "less-useful",
+  "interaction-count"
  ],
  "stopped": null,
  "card_index": {
@@ -628,7 +629,7 @@
   },
   "interaction-count": {
    "keyword": "interaction count",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "intermittent-fasting": {
    "keyword": "intermittent fasting",
@@ -1584,8 +1585,8 @@
   "cards/inner-creativity/competitors.json": "70d662b8231756b4b824f88b5682816b70119c3fc7ed6e5dc754441d1314428e",
   "cards/instant-decisions/card.md": "21e7c3272e8e893817c6737c9d13f7a225974076de9f9c2c84d5b75574d192bb",
   "cards/instant-decisions/competitors.json": "e42cd97cb966386b7a5a24b1840b84bbcb7da4daf5aef607888ed19a8dcedc83",
-  "cards/interaction-count/card.md": "6a2de42ac21ff47bc7331fbc7b98b56fe18c582b55bed5d349fa24d70eeba18b",
-  "cards/interaction-count/competitors.json": "a98ab1f9248896abfef608e1c4be76da71304eab29d8e06d54a8b6b71ca96f5b",
+  "cards/interaction-count/card.md": "a4cb320c3a0de87c950eabd8287a82fd5b2ab78e632e3a1b0244f631b5a6f9a6",
+  "cards/interaction-count/competitors.json": "8a6f5298aeb304518c951d7114c6a4e521a4209374050cdf786f04a3016bd261",
   "cards/intermittent-fasting/card.md": "baad83e3464acec191812c127e31ca16287c39be3550afa50570cab248bfdc3e",
   "cards/intermittent-fasting/competitors.json": "f4b61861c57b78aba190141e2c3c4221d4c3a0689cf0701c02672b9fa3fabce6",
   "cards/international-bestselling/card.md": "99bcaf6d011a95ad4393f425aed6481fb7067fd816fd520277f0f98528d75915",
@@ -1916,17 +1917,10 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "293fe0658d6ce84edddaa67741931a4ee60e8563aba10f3a9bd4ddbf536fcbec"
  },
- "queue": [
-  {
-   "slug": "interaction-count",
-   "keyword": "interaction count",
-   "position": 1,
-   "eta_date": "2027-01-02"
-  }
- ],
+ "queue": [],
  "budget": {
   "date": "2027-01-02",
-  "used": 45,
+  "used": 61,
   "limit": 240
  }
 }
