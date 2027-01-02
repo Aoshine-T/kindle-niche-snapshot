@@ -1,6 +1,6 @@
 {
  "schema": "kindle-niche-snapshot/0.1",
- "generated_at": "2027-01-01T03:10:53Z",
+ "generated_at": "2027-01-02T02:42:54Z",
  "topics": 110,
  "cards": 313,
  "skill": {
@@ -9,34 +9,28 @@
   "branch": "staging",
   "commit": "91621897954c0a6e6388d545022873449b86be45"
  },
- "requests": 157,
- "elapsed_seconds": 2432,
+ "requests": 45,
+ "elapsed_seconds": 768,
  "steps": {
   "topics": {
    "requests": 45,
    "seconds": 489
   },
   "deep": {
-   "words": 11,
-   "requests": 157,
-   "seconds": 2432
+   "words": 5,
+   "requests": 45,
+   "seconds": 768
   },
   "seeds": {
    "seeds": 34
   }
  },
  "new_cards": [
-  "kindle-library",
-  "medical-assistant",
-  "quantum-mechanics",
-  "from-scratch-recipes",
-  "kindle-app",
-  "music-theory",
-  "warren-buffett",
-  "machine-learning",
-  "woodworking",
-  "home-repair",
-  "dog-training"
+  "right-broke",
+  "kindle-unlimited",
+  "quantum-physics",
+  "time-management",
+  "less-useful"
  ],
  "stopped": null,
  "card_index": {
@@ -682,7 +676,7 @@
   },
   "kindle-unlimited": {
    "keyword": "kindle unlimited",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "laser-crafter": {
    "keyword": "laser crafter",
@@ -726,7 +720,7 @@
   },
   "less-useful": {
    "keyword": "less useful",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "linux-mint": {
    "keyword": "linux mint",
@@ -970,7 +964,7 @@
   },
   "quantum-physics": {
    "keyword": "quantum physics",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "quebec-french": {
    "keyword": "quebec french",
@@ -1014,7 +1008,7 @@
   },
   "right-broke": {
    "keyword": "right broke",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "right-numbers": {
    "keyword": "right numbers",
@@ -1206,7 +1200,7 @@
   },
   "time-management": {
    "keyword": "time management",
-   "fetched_at": "2026-12-26"
+   "fetched_at": "2027-01-02"
   },
   "time-traveler": {
    "keyword": "time traveler",
@@ -1614,8 +1608,8 @@
   "cards/kindle-explained/competitors.json": "cf7fdbf07cc17b9d98f9da9ac3041ffc62136ec687cfb5a01bc039773c7a8777",
   "cards/kindle-library/card.md": "ac25c3210560eba197099039a6d6d9310a926e779b78ebaaf16456f46d51c162",
   "cards/kindle-library/competitors.json": "e69b80b4d28fd997ec792a96ecdb9770a0c8dd92de14b4970b09bdcb01a6a58e",
-  "cards/kindle-unlimited/card.md": "0225588005d790d15aec4fe5ea58ededc6945071a5897911e6ac03a0227b174b",
-  "cards/kindle-unlimited/competitors.json": "c0f4a9474a116830298dfe5a06ba457588324c9369650511fae6efeba8756315",
+  "cards/kindle-unlimited/card.md": "3e680c297d575e7a20c327b1474ad42645d46cd7e13b6c43848471efbd1dd2cb",
+  "cards/kindle-unlimited/competitors.json": "3c12888a8f7d0f7490271a89bd8190f2bdfc067c8eedd883209d072d17740b10",
   "cards/laser-crafter/card.md": "6d0a53a22d75670bd3ed9da9f6e3c713e8c1848a7d3f06d6d36d9d71e935681e",
   "cards/laser-crafter/competitors.json": "0706291b91d29e5d4bca8bb3d78e25983a6f330d85d284e927b31d6d1eaa625a",
   "cards/lasting-connections/card.md": "a7fd7895fc8944c83f89e90cdeb13590bf8cc032524bee4dad0633556237e732",
@@ -1636,8 +1630,8 @@
   "cards/learn-hebrew/competitors.json": "117e8965bb83313cdf54ebfd218f0e299f48d2345c8c037ef206518e3ca1d687",
   "cards/less-time/card.md": "3d3cd7f2fba169440550144f7002eef4b0083d523229efe3a92b0150f49ce19d",
   "cards/less-time/competitors.json": "f40f9d97e902d318fa8bf5b08d73bb5d20366d0bd222d4521f9d141b9750b059",
-  "cards/less-useful/card.md": "52f6411b9bb9e91814dbcd0188c1552b90ffc2a64f1acfc39e9342b75898c9ba",
-  "cards/less-useful/competitors.json": "76ea1fa61a72fa538a3e5e613d349c802eec118855899a75269f59d8a28997c3",
+  "cards/less-useful/card.md": "fa55ff20756776045c875bbcd3614adf051d9e977f7b7c7dfd624923093f0673",
+  "cards/less-useful/competitors.json": "c8637f14b570a9cea2e4a24ad9c4a288cc3736b03651ae21e3461f901df6b103",
   "cards/linux-mint/card.md": "e7d8698597daaeafb812115245ea210aa513e9a95322ab85891dff8410bd3eff",
   "cards/linux-mint/competitors.json": "2396b12a3cb4328fcf8c65c961afe02f3f5ae02fff0b4bbf51078acc9f28e45a",
   "cards/lonely-planet/card.md": "f90dafb4d5e65b841a678993d941dd8f1516814f5683cc59e90d0819d10f7f86",
@@ -1758,8 +1752,8 @@
   "cards/python-programming/competitors.json": "39f987ad3fd45af057646fd9410bb14df6927da84e538d705fc88411fda79ab8",
   "cards/quantum-mechanics/card.md": "1b1357d8a71a81ec929585af159d11991fe5bc88b540f461782dc6080441f633",
   "cards/quantum-mechanics/competitors.json": "b104e0674bc4772d7c33e2f0f563a72b2fe89be2c7c68970ab051816951977ce",
-  "cards/quantum-physics/card.md": "4544bccfa52b47e2fd95467c0f42936575bec291ffb68ac6f9280b0cd651eb10",
-  "cards/quantum-physics/competitors.json": "cafc5cd3b8b9fbfd80bf5439c49908b904219aea04128beafc1f4612da652075",
+  "cards/quantum-physics/card.md": "7c8869dc76ebdff6b75ba4215c40e3cd7d152048cff49a60c5538d6938d2b651",
+  "cards/quantum-physics/competitors.json": "d739813aaa14147b1c4a5a25cac735a50ba9a300b060e4c7dbb352442ae1b635",
   "cards/quebec-french/card.md": "9e56d74713e796ad944c7ec9a787a7f9afa3d6957ce9f862f8ba92326b763518",
   "cards/quebec-french/competitors.json": "86ff7fcea7671442d6fcd6757d0b253f93f72f9153a749e5599ec7e0fb0d0609",
   "cards/querying-literary/card.md": "742138f0d3d01d03ed778888df12eda86d104e0422f81529372ee83c5fc74c5c",
@@ -1780,8 +1774,8 @@
   "cards/retirement-planning/competitors.json": "76dd161bf5569f06823fa110ab497a5c47bd275498708414c8bc65f96b73127b",
   "cards/rick-steves/card.md": "10b477a77346114f06ca5f1608d500e7e3d8d09fd5ebe20e2bfb1f3b434d77c6",
   "cards/rick-steves/competitors.json": "92018c6b1fbd5f279b5e51c6027c67f5e95a074cc155dc720974d86f669b6242",
-  "cards/right-broke/card.md": "2c8fc0411e9fe4f19d0e945c7adfa7b774afed2d4f8457b7ab6d0aefca93e53b",
-  "cards/right-broke/competitors.json": "25859ed9a47202c9f3a8093420ff198bb3eca4507becceef3fa7af5024433012",
+  "cards/right-broke/card.md": "bbb7bad43a26394948750dfb0cfbdbd6ee32bf9b0b202b8ff17c7efe3f10347d",
+  "cards/right-broke/competitors.json": "3aa0fb4d7274d27442893a8a8e6ded3101b84135414c7997038b88e2c771590e",
   "cards/right-numbers/card.md": "36d490f973ad3ee30874c23088bf069c43998d810419af924e5773da728b763a",
   "cards/right-numbers/competitors.json": "e260973acf74a4bab502a37c54b243b4646d3d8c00435e761d64d6b4c6c3c75c",
   "cards/risk-register/card.md": "6bbd56b6c5933aff7c01eebfe7ff7347ce2c6a60e9321704afd02f83155ad2df",
@@ -1876,8 +1870,8 @@
   "cards/tested-advice/competitors.json": "199eaf7fafc5072730b6d154164f3e93fa20c92668a0092bd049b61f0717515b",
   "cards/thinking-clearly/card.md": "8824c08738bbbbf2e2422c4136a46d0ccdc58127d489870ff311b1bde2435623",
   "cards/thinking-clearly/competitors.json": "9324843b9a327020452cae6ab19d4a2a323b87ba956ce2d59c2c6c6f8fc0333c",
-  "cards/time-management/card.md": "624c22b051edf4b0935be2d403b745d2bb2385bbe1594b038c1423754efc09be",
-  "cards/time-management/competitors.json": "f344e8637617834d116126f53a993323f72e309072c83f4e9077bb0eb250069e",
+  "cards/time-management/card.md": "9e69205f31fcdac851e372e91ab7ad566130d7d7aee0b34b9adc0dc768a23279",
+  "cards/time-management/competitors.json": "58aa498772dce824cbf3698bd13824431f47346b478ce72398aaf3d61fec24f8",
   "cards/time-traveler/card.md": "c185641b82db920f648f4ea5f8934cd52c5d3fb163f2924824482564a7868c25",
   "cards/time-traveler/competitors.json": "6f1d408424c3e0787d33c6006e7d1a6b10f375b29b87d37f1e567d278cb85c27",
   "cards/too-late/card.md": "1e8daa43dd7d8b9faaa523d0d9205b1eda7c9bfdb4c95be5110f6da7ad82eb45",
@@ -1922,10 +1916,17 @@
   "cards/youtube-millionaire/competitors.json": "9d4a6f8949467305cfd5dbcaace30fa1b27e40e58cce02539b9de2896f5f63fb",
   "topics.json": "293fe0658d6ce84edddaa67741931a4ee60e8563aba10f3a9bd4ddbf536fcbec"
  },
- "queue": [],
+ "queue": [
+  {
+   "slug": "interaction-count",
+   "keyword": "interaction count",
+   "position": 1,
+   "eta_date": "2027-01-02"
+  }
+ ],
  "budget": {
-  "date": "2027-01-01",
-  "used": 157,
+  "date": "2027-01-02",
+  "used": 45,
   "limit": 240
  }
 }
